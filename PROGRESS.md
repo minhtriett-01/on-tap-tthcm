@@ -1,6 +1,6 @@
 # Theo dõi tiến độ
 
-Cập nhật lần cuối: 17/12/2026 12:31
+Cập nhật lần cuối: 17/12/2026 12:33
 
 ## Đợt nâng cấp: câu hỏi khó hơn (v2)
 
@@ -10,12 +10,12 @@ Mục tiêu: làm lại toàn bộ 500 câu hỏi khó hơn nhiều theo `docs/Q
 
 | Chương | Cần | Đã soạn v2 | Nhớ / Hiểu / Vận dụng | Rà soát | Đưa lên web |
 |---|---:|---|---|---|---|
-| 1 | 40 | **xong 40/40** | 8 / 18 / 14 | ✅ xong | – |
-| 2 | 80 | **xong 80/80** | 16 / 36 / 28 | ✅ xong (sửa 9 câu) | – |
-| 3 | 100 | **xong 100/100** | 20 / 45 / 35 | ✅ xong (sửa 1 câu) | – |
-| 4 | 90 | **xong 90/90** | 18 / 41 / 31 | ✅ xong (sửa 8 câu) | – |
-| 5 | 70 | **xong 70/70** | 14 / 32 / 24 | ✅ xong (sửa 3 câu) | – |
-| 6 | 120 | **xong 120/120** | 24 / 54 / 42 | ✅ xong (sửa 8 câu) | – |
+| 1 | 40 | **xong 40/40** | 8 / 18 / 14 | ✅ xong | ✅ |
+| 2 | 80 | **xong 80/80** | 16 / 36 / 28 | ✅ xong (sửa 9 câu) | ✅ |
+| 3 | 100 | **xong 100/100** | 20 / 45 / 35 | ✅ xong (sửa 1 câu) | ✅ |
+| 4 | 90 | **xong 90/90** | 18 / 41 / 31 | ✅ xong (sửa 8 câu) | ✅ |
+| 5 | 70 | **xong 70/70** | 14 / 32 / 24 | ✅ xong (sửa 3 câu) | ✅ |
+| 6 | 120 | **xong 120/120** | 24 / 54 / 42 | ✅ xong (sửa 8 câu) | ✅ |
 
 ## Các đợt đã soạn xong (check_batch 0 lỗi)
 
