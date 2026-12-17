@@ -43,7 +43,8 @@ Mỗi câu trong file dữ liệu có: `id`, `section`, `sectionTitle`, `page`, 
 - Nguồn: bản scan giáo trình 271 trang. Toàn bộ sách được OCR tiếng Việt (tesseract, gói `vie`) và giữ nguyên số trang PDF cho từng đoạn.
 - Bản đồ kiến thức từng chương được lập trước khi soạn câu: mọi mục/tiểu mục, luận điểm, mốc thời gian, tác phẩm, trích dẫn quan trọng đều được ghi lại.
 - Câu hỏi được soạn theo từng mục, mỗi đợt tối đa 20 câu, sau đó rà lại với trang nguồn.
-- Phân bố mức độ toàn bộ 500 câu: khoảng 30% nhớ, 40% hiểu & phân tích, 30% vận dụng.
+- Bộ câu hỏi hiện tại là bản nâng cấp độ khó: ưu tiên câu phải suy luận, đáp án nhiễu "gần đúng" (cùng chủ đề, cùng độ dài, khác một chi tiết nhỏ), hạn chế câu chỉ cần đọc một câu là thấy đáp án.
+- Phân bố mức độ toàn bộ 500 câu: khoảng 20% nhớ, 45% hiểu & phân tích, 35% vận dụng.
 - Mỗi câu có 4 đáp án, đúng 1 đáp án; đáp án nhiễu lấy từ những ý dễ nhầm trong chính giáo trình.
 - Lời giải thích gắn với nội dung từng đáp án (không gọi theo chữ A/B/C/D vì đáp án được xáo trộn khi chạy).
 
@@ -53,7 +54,7 @@ Mỗi câu trong file dữ liệu có: `id`, `section`, `sectionTitle`, `page`, 
 
 1. **Số trang**: số trang hiển thị và lưu trong dữ liệu là **trang PDF**, đúng theo yêu cầu. Trang in trên sách nhỏ hơn 2 đơn vị (trang in 11 = PDF trang 9). Trên web chỉ hiện "Trang PDF N".
 2. **Chia mục**: các mục được chia theo tiêu đề gốc của sách (cấp La Mã và cấp số), có tham khảo mục lục. Tiêu đề bị OCR sai đã được sửa tối thiểu theo ngữ cảnh; phần nào không đọc được chắc chắn thì ghi chú trong bản đồ chương chứ không đoán bừa.
-3. **Mức độ**: Nhớ = sự kiện, mốc, khái niệm; Hiểu & phân tích = giải thích, phân biệt, sắp xếp, phát hiện sai; Vận dụng = liên hệ mục/chương, tình huống thực tế.
+3. **Mức độ**: Nhớ = sự kiện, mốc, khái niệm; Hiểu & phân tích = giải thích, phân biệt, sắp xếp, phát hiện sai; Vận dụng = liên hệ mục/chương, tình huống thực tế. Bản hiện tại theo tỉ lệ 20/45/35 để câu hỏi khó hơn.
 4. **Đề thi thử 40 câu**: lấy ngẫu nhiên theo tỉ lệ số câu từng chương (3/6/8/7/6/10), sau đó xáo lại toàn bộ; thời gian 45 phút; hết giờ tự nộp.
 5. **Lưu trữ**: dùng một khóa `localStorage` duy nhất là `tthcm_progress_v1` (tiến độ từng câu, câu đánh dấu, lịch sử điểm, bài thi đang dở, giao diện sáng/tối).
 6. **Trích dẫn căn cứ**: đoạn `quote` được giữ **nguyên văn theo bản OCR** (kể cả khi OCR có lỗi chính tả) để bảo đảm đối chiếu được với nguồn; phần câu hỏi và đáp án dùng tiếng Việt đã chuẩn hóa theo nội dung giáo trình.

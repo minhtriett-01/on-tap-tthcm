@@ -48,28 +48,28 @@ window.TTHCM_DATA.chapters[1] = {
    "sectionTitle": "Mục tiêu",
    "page": 9,
    "level": "nho",
-   "quote": "những kiến thức cơ bản về một số vấn đề chung (nhập môn) của môn học Tư tưởng Hồ Chí Minh",
-   "question": "Theo phần Mục tiêu của chương, mục tiêu về kiến thức của môn học Tư tưởng Hồ Chí Minh hướng tới điều gì?",
+   "quote": "bước đầu có được tư duy và kỹ năng đúng đắn, phù hợp khi phân tích cả về mặt lý luận và thực tiễn",
+   "question": "Theo mục tiêu của chương 1, việc phân tích các vấn đề đặt ra trong cuộc sống cần đạt được tư duy và kỹ năng phù hợp trên những phương diện nào?",
    "options": [
     {
-     "text": "Trang bị những kiến thức cơ bản về một số vấn đề chung (nhập môn) của môn học Tư tưởng Hồ Chí Minh.",
+     "text": "Lý luận và thực tiễn",
      "correct": true,
-     "why": "Đúng: đây chính là nội dung được nêu ở mục 1, mục tiêu về kiến thức."
+     "why": "Giáo trình nêu rõ sinh viên bước đầu có được tư duy và kỹ năng đúng đắn, phù hợp khi phân tích cả về mặt lý luận và thực tiễn các vấn đề đặt ra trong cuộc sống."
     },
     {
-     "text": "Rèn luyện tư duy và kỹ năng phân tích các vấn đề lý luận và thực tiễn.",
+     "text": "Lý luận và đạo đức",
      "correct": false,
-     "why": "Sai: đây là mục tiêu về kỹ năng, không phải mục tiêu về kiến thức."
+     "why": "Đạo đức cách mạng thuộc mục tiêu về tư tưởng; mục tiêu về kỹ năng chỉ nói đến lý luận và thực tiễn."
     },
     {
-     "text": "Giúp sinh viên tin tưởng vào sự lãnh đạo của Đảng Cộng sản Việt Nam.",
+     "text": "Thực tiễn và đạo đức",
      "correct": false,
-     "why": "Sai: nội dung này thuộc mục tiêu về tư tưởng."
+     "why": "Cặp này thiếu mặt lý luận và thêm đạo đức, không đúng cách mô tả mục tiêu về kỹ năng."
     },
     {
-     "text": "Bồi dưỡng ý chí và hành động phấn đấu cho mục tiêu, lý tưởng của cách mạng.",
+     "text": "Chính trị và tư tưởng",
      "correct": false,
-     "why": "Sai: ý chí và hành động phấn đấu cho mục tiêu, lý tưởng cách mạng nằm trong mục tiêu về tư tưởng."
+     "why": "Đây không phải hai phương diện được nêu trong mục tiêu về kỹ năng của chương."
     }
    ]
   },
@@ -79,462 +79,462 @@ window.TTHCM_DATA.chapters[1] = {
    "sectionTitle": "Mục tiêu",
    "page": 9,
    "level": "hieu",
-   "quote": "tin tưởng vào sự lãnh đạo của Đảng Cộng sản Việt Nam, góp phần tiếp thêm sức mạnh cho sinh viên",
-   "question": "Việc môn học giúp sinh viên thêm tin tưởng vào sự lãnh đạo của Đảng Cộng sản Việt Nam trực tiếp thuộc mục tiêu nào?",
+   "quote": "thêm tin tưởng vào chế độ chính trị xã hội chủ nghĩa, tin tưởng vào sự lãnh đạo của Đảng Cộng sản Việt Nam",
+   "question": "Trong ba mục tiêu của chương, mục tiêu về tư tưởng hướng trực tiếp nhất đến kết quả nào?",
    "options": [
     {
-     "text": "Về tư tưởng.",
+     "text": "Tin tưởng vào chế độ xã hội chủ nghĩa và sự lãnh đạo của Đảng Cộng sản Việt Nam",
      "correct": true,
-     "why": "Đúng: mục tiêu về tư tưởng nêu việc tin tưởng vào chế độ chính trị xã hội chủ nghĩa và tin tưởng vào sự lãnh đạo của Đảng Cộng sản Việt Nam."
+     "why": "Giáo trình nêu mục tiêu tư tưởng là giúp sinh viên thêm tin tưởng vào chế độ chính trị xã hội chủ nghĩa và sự lãnh đạo của Đảng Cộng sản Việt Nam."
     },
     {
-     "text": "Về kiến thức.",
+     "text": "Nắm được những vấn đề chung (nhập môn) của môn Tư tưởng Hồ Chí Minh",
      "correct": false,
-     "why": "Sai: mục tiêu về kiến thức chỉ nói tới việc trang bị những kiến thức cơ bản của môn học."
+     "why": "Đây là nội dung của mục tiêu về kiến thức, không phải mục tiêu về tư tưởng."
     },
     {
-     "text": "Về kỹ năng.",
+     "text": "Hình thành tư duy và kỹ năng phân tích vấn đề lý luận và thực tiễn",
      "correct": false,
-     "why": "Sai: mục tiêu về kỹ năng hướng tới tư duy và kỹ năng phân tích các vấn đề lý luận và thực tiễn."
+     "why": "Đây là nội dung của mục tiêu về kỹ năng, được mô tả tách riêng với mục tiêu tư tưởng."
     },
     {
-     "text": "Về phương pháp nghiên cứu.",
+     "text": "Ghi nhớ các mốc đại hội trong quá trình nhận thức của Đảng",
      "correct": false,
-     "why": "Sai: phần Mục tiêu không nêu mục tiêu về phương pháp nghiên cứu; nội dung phương pháp thuộc mục III của chương."
+     "why": "Mục tiêu tư tưởng không dừng ở ghi nhớ mốc mà hướng tới niềm tin vào chế độ và vai trò lãnh đạo của Đảng."
     }
    ]
   },
   {
    "id": "C1-003",
    "section": "1.2",
-   "sectionTitle": "Khái niệm tư tưởng Hồ Chí Minh",
+   "sectionTitle": "Khái niệm Tư tưởng Hồ Chí Minh",
    "page": 10,
    "level": "nho",
    "quote": "Đại hội đại biểu toàn quốc lần thứ XI của Đảng Cộng sản Việt Nam (năm 2011) nêu khái niệm",
-   "question": "Mở đầu phần khái niệm Tư tưởng Hồ Chí Minh, giáo trình dẫn khái niệm này theo văn kiện Đại hội đại biểu toàn quốc lần thứ mấy của Đảng Cộng sản Việt Nam?",
+   "question": "Khái niệm “Tư tưởng Hồ Chí Minh” được giáo trình dẫn làm căn cứ chính thức là khái niệm do đại hội nào nêu?",
    "options": [
     {
-     "text": "Đại hội XI (năm 2011).",
+     "text": "Đại hội XI (2011)",
      "correct": true,
-     "why": "Đúng: giáo trình nêu Đại hội XI của Đảng Cộng sản Việt Nam (năm 2011) đã nêu khái niệm Tư tưởng Hồ Chí Minh."
+     "why": "Giáo trình mở đầu mục 1.2 bằng khái niệm do Đại hội đại biểu toàn quốc lần thứ XI (năm 2011) nêu."
     },
     {
-     "text": "Đại hội VII (năm 1991).",
+     "text": "Đại hội IX (2001)",
      "correct": false,
-     "why": "Sai: Đại hội VII là mốc khẳng định tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động, không phải nơi nêu khái niệm được dẫn trong giáo trình."
+     "why": "Đại hội IX (2001) đã nhận thức đầy đủ hơn về tư tưởng Hồ Chí Minh nhưng khái niệm được giáo trình trích dẫn không phải của đại hội này."
     },
     {
-     "text": "Đại hội IX (năm 2001).",
+     "text": "Đại hội X (2006)",
      "correct": false,
-     "why": "Sai: Đại hội IX được giáo trình nói là đã nhận thức đầy đủ hơn, nhưng khái niệm đầy đủ được dẫn ở đây là của Đại hội XI."
+     "why": "Đại hội X (2006) khẳng định tư tưởng Hồ Chí Minh là nền tảng tư tưởng, kim chỉ nam cho hành động, không nêu khái niệm."
     },
     {
-     "text": "Đại hội II (năm 1951).",
+     "text": "Đại hội VII (1991)",
      "correct": false,
-     "why": "Sai: Đại hội II nêu đường lối chính trị, tác phong và đạo đức Hồ Chủ tịch, chưa đưa ra khái niệm Tư tưởng Hồ Chí Minh."
+     "why": "Đại hội VII (1991) khẳng định lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, chứ không nêu khái niệm."
     }
    ]
   },
   {
    "id": "C1-004",
    "section": "1.2",
-   "sectionTitle": "Khái niệm tư tưởng Hồ Chí Minh",
-   "page": 12,
+   "sectionTitle": "Khái niệm Tư tưởng Hồ Chí Minh",
+   "page": 16,
    "level": "nho",
-   "quote": "nền nếp làm việc và đạo đức cách mạng của Đẳng ta hiện nay là đường lối, tác phong và đạo đức Hồ Chủ tịch",
-   "question": "Đại hội nào đã nêu rõ “Đường lối chính trị, nền nếp làm việc và đạo đức cách mạng của Đảng ta hiện nay là đường lối, tác phong và đạo đức Hồ Chủ tịch”?",
+   "quote": "tại khóa họp Đại Hội đồng lần thứ 24 ở Pari, từ ngày 20/10 đến ngày 20/11/1987, đã ra Nghị quyết",
+   "question": "Nghị quyết của UNESCO về kỷ niệm 100 năm Ngày sinh của Chủ tịch Hồ Chí Minh được thông qua tại khóa họp nào và trong khoảng thời gian nào?",
    "options": [
     {
-     "text": "Đại hội II (tháng 2/1951).",
+     "text": "Khóa họp Đại Hội đồng lần thứ 24 tại Pari, từ 20/10 đến 20/11/1987",
      "correct": true,
-     "why": "Đúng: đây là khẳng định được giáo trình dẫn ngay trong đoạn nói về Đại hội II của Đảng."
+     "why": "Giáo trình nêu UNESCO họp Đại Hội đồng lần thứ 24 ở Pari, từ ngày 20/10 đến ngày 20/11/1987, đã ra Nghị quyết 24/18.6.5."
     },
     {
-     "text": "Đại hội IV (tháng 12/1976).",
+     "text": "Khóa họp Đại Hội đồng lần thứ 24 tại Pari, từ 20/10 đến 20/11/1990",
      "correct": false,
-     "why": "Sai: Đại hội IV đánh giá công lao của Chủ tịch Hồ Chí Minh đối với cách mạng Việt Nam."
+     "why": "Năm 1990 là năm được nghị quyết ghi nhận đánh dấu 100 năm Ngày sinh, không phải năm khóa họp thông qua nghị quyết."
     },
     {
-     "text": "Đại hội V (tháng 3/1982).",
+     "text": "Khóa họp Đại Hội đồng lần thứ 18 tại Pari, từ 20/10 đến 20/11/1987",
      "correct": false,
-     "why": "Sai: Đại hội V nhấn mạnh việc tổ chức học tập có hệ thống tư tưởng, đạo đức, tác phong của Chủ tịch Hồ Chí Minh."
+     "why": "Khóa họp được giáo trình nêu là lần thứ 24, không phải lần thứ 18."
     },
     {
-     "text": "Đại hội VII (năm 1991).",
+     "text": "Khóa họp Đại Hội đồng lần thứ 24 tại Hà Nội, từ 20/10 đến 20/11/1987",
      "correct": false,
-     "why": "Sai: Đại hội VII khẳng định lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động."
+     "why": "Khóa họp diễn ra tại Pari, không phải Hà Nội; các chi tiết còn lại mới đúng."
     }
    ]
   },
   {
    "id": "C1-005",
    "section": "1.2",
-   "sectionTitle": "Khái niệm tư tưởng Hồ Chí Minh",
+   "sectionTitle": "Khái niệm Tư tưởng Hồ Chí Minh",
    "page": 14,
-   "level": "nho",
-   "quote": "Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động",
-   "question": "Đại hội nào khẳng định “Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động”?",
+   "level": "hieu",
+   "quote": "Đại hội đại biểu toàn quốc lần thứ VII của Đẳng (năm 1991) là một mốc lón khi nêu cao tư tưởng Hồ Chí Minh",
+   "question": "Giáo trình đánh giá Đại hội VII (1991) là “một mốc lớn” chủ yếu vì lý do nào?",
    "options": [
     {
-     "text": "Đại hội VII (năm 1991).",
+     "text": "Đảng khẳng định lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động",
      "correct": true,
-     "why": "Đúng: giáo trình gọi đây là một trong những điểm mới của Đại hội VII và coi Đại hội VII là mốc lớn khi nêu cao tư tưởng Hồ Chí Minh."
+     "why": "Đây chính là điểm mới được giáo trình nhấn mạnh: Đảng đánh giá đúng tầm vóc tư tưởng Hồ Chí Minh và khẳng định vai trò nền tảng tư tưởng, kim chỉ nam cho hành động."
     },
     {
-     "text": "Đại hội VI (tháng 12/1986).",
+     "text": "Đảng nêu khái niệm hoàn chỉnh về tư tưởng Hồ Chí Minh và khẳng định đó là tài sản tinh thần của dân tộc",
      "correct": false,
-     "why": "Sai: Đại hội VI nhấn mạnh kế thừa di sản quý báu về tư tưởng và lý luận cách mạng của Chủ tịch Hồ Chí Minh."
+     "why": "Khái niệm về tư tưởng Hồ Chí Minh được giáo trình dẫn là của Đại hội XI (2011), không phải Đại hội VII."
     },
     {
-     "text": "Đại hội IX (tháng 4/2001).",
+     "text": "Đảng đề ra đường lối đổi mới toàn diện và kế thừa di sản tư tưởng, lý luận cách mạng của Chủ tịch Hồ Chí Minh",
      "correct": false,
-     "why": "Sai: Đại hội IX nêu định nghĩa tư tưởng Hồ Chí Minh đầy đủ hơn, không phải câu khẳng định này."
+     "why": "Đường lối đổi mới toàn diện là nội dung Đại hội VI (1986) đề ra; Đại hội VII có ý nghĩa ở việc nêu cao tư tưởng Hồ Chí Minh."
     },
     {
-     "text": "Đại hội XIII (năm 2021).",
+     "text": "Đảng ghi nhận tư tưởng Hồ Chí Minh trong Hiến pháp và khẳng định đó là nền tảng tư tưởng của Nhà nước",
      "correct": false,
-     "why": "Sai: Đại hội XIII khẳng định quan điểm “Kiên định và vận dụng phát triển sáng tạo chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh”."
+     "why": "Hiến pháp năm 1999 là văn bản được nhắc đến sau đó; lý do Đại hội VII là mốc lớn nằm ở sự khẳng định của chính Đại hội."
     }
    ]
   },
   {
    "id": "C1-006",
    "section": "1.2",
-   "sectionTitle": "Khái niệm tư tưởng Hồ Chí Minh",
-   "page": 17,
-   "level": "nho",
-   "quote": "Ghi nhận năm 1990 sẽ đánh đấu 100 năm kỷ niệm Ngày sinh của Chủ tịch Hồ Chí Minh",
-   "question": "Nghị quyết của UNESCO tại khóa họp Đại Hội đồng lần thứ 24 (năm 1987) đã ghi nhận năm 1990 là dịp nào?",
+   "sectionTitle": "Khái niệm Tư tưởng Hồ Chí Minh",
+   "page": 14,
+   "level": "hieu",
+   "quote": "Đại hội đại biểu toàn quốc lần thứ VI của Đẳng (tháng 12/1986) đã để ra đường lối đổi mới toàn diện ở nước ta",
+   "question": "Cặp ghép nào đúng giữa đại hội và nội dung được giáo trình nêu?",
    "options": [
     {
-     "text": "Kỷ niệm 100 năm Ngày sinh của Chủ tịch Hồ Chí Minh.",
+     "text": "Đại hội VI (1986) – đề ra đường lối đổi mới toàn diện",
      "correct": true,
-     "why": "Đúng: nghị quyết ghi nhận năm 1990 sẽ đánh dấu 100 năm kỷ niệm Ngày sinh của Chủ tịch Hồ Chí Minh."
+     "why": "Giáo trình nêu Đại hội VI (tháng 12/1986) đã đề ra đường lối đổi mới toàn diện ở nước ta."
     },
     {
-     "text": "Kỷ niệm 100 năm thành lập Đảng Cộng sản Việt Nam.",
+     "text": "Đại hội VII (1991) – đề ra đường lối đổi mới toàn diện",
      "correct": false,
-     "why": "Sai: nội dung được ghi nhận là Ngày sinh của Chủ tịch Hồ Chí Minh, không phải thành lập Đảng."
+     "why": "Đại hội VII (1991) được nêu là mốc lớn về nêu cao tư tưởng Hồ Chí Minh, không phải đại hội đề ra đường lối đổi mới."
     },
     {
-     "text": "Kỷ niệm 100 năm Cách mạng Tháng Tám thành công.",
+     "text": "Đại hội VI (1986) – khẳng định tư tưởng Hồ Chí Minh làm nền tảng tư tưởng",
      "correct": false,
-     "why": "Sai: nghị quyết nói về Ngày sinh của Chủ tịch Hồ Chí Minh, không nhắc tới Cách mạng Tháng Tám."
+     "why": "Đại hội VI nhấn mạnh kế thừa di sản tư tưởng, lý luận của Chủ tịch Hồ Chí Minh; việc khẳng định làm nền tảng tư tưởng gắn với Đại hội VII."
     },
     {
-     "text": "Kỷ niệm 90 năm Ngày sinh của Chủ tịch Hồ Chí Minh.",
+     "text": "Đại hội V (1982) – khẳng định tư tưởng Hồ Chí Minh làm nền tảng tư tưởng",
      "correct": false,
-     "why": "Sai: nghị quyết ghi nhận 100 năm kỷ niệm Ngày sinh, không phải 90 năm."
+     "why": "Đại hội V (1982) nhấn mạnh việc học tập có hệ thống tư tưởng, đạo đức, tác phong Hồ Chí Minh, chưa khẳng định làm nền tảng tư tưởng."
     }
    ]
   },
   {
    "id": "C1-007",
    "section": "1.2",
-   "sectionTitle": "Khái niệm tư tưởng Hồ Chí Minh",
-   "page": 11,
+   "sectionTitle": "Khái niệm Tư tưởng Hồ Chí Minh",
+   "page": 13,
    "level": "hieu",
-   "quote": "một bộ phận cấu thành làm nên nền tảng tư tưởng và kim chỉ nam cho hành động của Đảng và cách mạng Việt Nam",
-   "question": "Nội hàm “Ba là” trong cách giáo trình phân tích khái niệm tại Đại hội XI khẳng định điều gì về tư tưởng Hồ Chí Minh?",
+   "quote": "tổ chức học tập một cách có hệ thống tư tưởng, đạo đức, tác phong của Chủ tịch Hồ Chí Minh",
+   "question": "Đại hội IV (1976) và Đại hội V (1982) được giáo trình gắn với hai nội dung nào?",
    "options": [
     {
-     "text": "Tư tưởng Hồ Chí Minh là tài sản tinh thần quý giá, cùng với chủ nghĩa Mác - Lênin làm nên nền tảng tư tưởng và kim chỉ nam cho hành động.",
+     "text": "IV – đánh giá công lao của Hồ Chí Minh với cách mạng; V – nhấn mạnh học tập tư tưởng, đạo đức, tác phong",
      "correct": true,
-     "why": "Đúng: “Ba là” nêu ý nghĩa của tư tưởng Hồ Chí Minh và khẳng định đây là bộ phận cấu thành nền tảng tư tưởng, kim chỉ nam cho hành động."
+     "why": "Giáo trình dẫn Đại hội IV (tháng 12/1976) đánh giá thắng lợi chống Mỹ gắn với tên tuổi Hồ Chí Minh; Đại hội V (tháng 3/1982) nhấn mạnh học tập có hệ thống tư tưởng, đạo đức, tác phong."
     },
     {
-     "text": "Tư tưởng Hồ Chí Minh là hệ thống quan điểm toàn diện, sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam.",
+     "text": "IV – nhấn mạnh học tập tư tưởng, đạo đức, tác phong; V – đánh giá công lao của Hồ Chí Minh với cách mạng",
      "correct": false,
-     "why": "Sai: đây là nội dung thuộc “Một là” - bản chất khoa học, cách mạng và nội dung cơ bản của tư tưởng Hồ Chí Minh."
+     "why": "Đảo ngược hai đại hội: đánh giá công lao thuộc Đại hội IV, yêu cầu học tập thuộc Đại hội V."
     },
     {
-     "text": "Tư tưởng Hồ Chí Minh có cơ sở hình thành từ chủ nghĩa Mác - Lênin, truyền thống dân tộc và tinh hoa văn hóa nhân loại.",
+     "text": "IV – đề ra đường lối đổi mới toàn diện; V – khẳng định lấy tư tưởng Hồ Chí Minh làm nền tảng",
      "correct": false,
-     "why": "Sai: đây là nội dung thuộc “Hai là” - cơ sở hình thành tư tưởng Hồ Chí Minh."
+     "why": "Đường lối đổi mới thuộc Đại hội VI (1986); khẳng định nền tảng tư tưởng thuộc Đại hội VII (1991)."
     },
     {
-     "text": "Tư tưởng Hồ Chí Minh là kết quả ghi nhận quá trình nhận thức không đơn giản của Đảng Cộng sản Việt Nam.",
+     "text": "IV – nêu khái niệm về tư tưởng Hồ Chí Minh; V – ghi nhận sự tôn vinh của UNESCO",
      "correct": false,
-     "why": "Sai: nhận xét về quá trình nhận thức được nêu sau phần phân tích khái niệm, không phải nội dung của “Ba là”."
+     "why": "Khái niệm gắn với Đại hội XI (2011); sự tôn vinh của UNESCO diễn ra năm 1987, không gắn với hai đại hội này."
     }
    ]
   },
   {
    "id": "C1-008",
    "section": "1.2",
-   "sectionTitle": "Khái niệm tư tưởng Hồ Chí Minh",
-   "page": 12,
+   "sectionTitle": "Khái niệm Tư tưởng Hồ Chí Minh",
+   "page": 10,
    "level": "hieu",
-   "quote": "ảnh hưởng quan điểm tả khuynh của Đại hội VI Quốc tế Cộng sản (năm 1928)",
-   "question": "Vì sao giáo trình cho rằng việc nhận thức về tư tưởng Hồ Chí Minh từ sau khi thành lập Đảng là “một quá trình không đơn giản”?",
+   "quote": "chỉ rõ nội hàm cơ bản của tư tưởng Hồ Chí Minh, cơ sở hình thành cũng như ý nghĩa",
+   "question": "Trong phần phân tích khái niệm Đại hội XI, cặp nào ghép đúng giữa “Một là / Hai là / Ba là” và nội dung?",
    "options": [
     {
-     "text": "Vì đã có sự hiểu không đúng từ Quốc tế Cộng sản và một số người trong Đảng Cộng sản Đông Dương, chịu ảnh hưởng quan điểm tả khuynh về tập hợp lực lượng cách mạng ở thuộc địa.",
+     "text": "Hai là – cơ sở hình thành từ chủ nghĩa Mác - Lênin, truyền thống dân tộc và tinh hoa văn hóa nhân loại",
      "correct": true,
-     "why": "Đúng: giáo trình nêu nguyên nhân này và cho biết thực tế đã chứng minh sự đúng đắn của quan điểm Hồ Chí Minh."
+     "why": "Giáo trình phân tích “Hai là” về cơ sở hình thành: chủ nghĩa Mác - Lênin là giá trị cơ bản nhất, cùng truyền thống dân tộc và tinh hoa văn hóa nhân loại."
     },
     {
-     "text": "Vì Hồ Chí Minh chưa được quốc tế biết đến nên khó thuyết phục được người khác.",
+     "text": "Một là – cơ sở hình thành từ chủ nghĩa Mác - Lênin, truyền thống dân tộc và tinh hoa văn hóa nhân loại",
      "correct": false,
-     "why": "Sai: nguyên nhân được sách nêu là sự hiểu không đúng và ảnh hưởng tả khuynh, không phải việc Người chưa được biết đến."
+     "why": "“Một là” nói về bản chất khoa học, cách mạng và nội dung cơ bản, không phải cơ sở hình thành."
     },
     {
-     "text": "Vì Đảng chưa có Cương lĩnh chính trị nên chưa có căn cứ để đánh giá tư tưởng Hồ Chí Minh.",
+     "text": "Ba là – bản chất khoa học và cách mạng, nội dung cơ bản của tư tưởng Hồ Chí Minh",
      "correct": false,
-     "why": "Sai: ngay từ khi ra đời, Đảng đã thông qua Cương lĩnh chính trị đầu tiên thể hiện nội dung rất cơ bản của tư tưởng Hồ Chí Minh."
+     "why": "“Ba là” nói về ý nghĩa của tư tưởng Hồ Chí Minh, không phải bản chất khoa học và cách mạng."
     },
     {
-     "text": "Vì tư tưởng Hồ Chí Minh mâu thuẫn với thực tiễn cách mạng Việt Nam nên bị phê phán.",
+     "text": "Hai là – ý nghĩa soi đường cho sự nghiệp cách mạng của nhân dân ta",
      "correct": false,
-     "why": "Sai: thực tế đã chứng minh sự đúng đắn của quan điểm Hồ Chí Minh; khó khăn đến từ nhận thức tả khuynh, không từ mâu thuẫn với thực tiễn."
+     "why": "Ý nghĩa thuộc “Ba là”; “Hai là” dành cho cơ sở hình thành."
     }
    ]
   },
   {
    "id": "C1-009",
    "section": "1.2",
-   "sectionTitle": "Khái niệm tư tưởng Hồ Chí Minh",
-   "page": 13,
+   "sectionTitle": "Khái niệm Tư tưởng Hồ Chí Minh",
+   "page": 11,
    "level": "hieu",
-   "quote": "tổ chức học tập một cách có hệ thống tư tưởng, đạo đức, tác phong của Chủ tịch Hồ Chí Minh trong toàn Đảng",
-   "question": "Cặp nào sau đây ghép đúng đại hội với nội dung được giáo trình nhắc tới?",
+   "quote": "chủ nghĩa Mác - Lênin - giá trị cơ bản nhất trong quá trình hình thành và phát triển của tư tưởng Hồ Chí Minh",
+   "question": "Theo giáo trình, yếu tố nào được xem là “giá trị cơ bản nhất” trong quá trình hình thành và phát triển tư tưởng Hồ Chí Minh?",
    "options": [
     {
-     "text": "Đại hội V (tháng 3/1982) - phải đặc biệt coi trọng việc tổ chức học tập có hệ thống tư tưởng, đạo đức, tác phong của Chủ tịch Hồ Chí Minh.",
+     "text": "Chủ nghĩa Mác - Lênin",
      "correct": true,
-     "why": "Đúng: giáo trình dẫn Đại hội V nhấn mạnh việc học tập có hệ thống tư tưởng, đạo đức, tác phong của Chủ tịch Hồ Chí Minh trong toàn Đảng."
+     "why": "Giáo trình nêu rõ chủ nghĩa Mác - Lênin là giá trị cơ bản nhất trong quá trình hình thành và phát triển của tư tưởng Hồ Chí Minh."
     },
     {
-     "text": "Đại hội IV (tháng 12/1976) - khẳng định lấy tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động.",
+     "text": "Truyền thống tốt đẹp của dân tộc",
      "correct": false,
-     "why": "Sai: khẳng định đó thuộc Đại hội VII (1991); Đại hội IV đánh giá công lao của Chủ tịch Hồ Chí Minh với cách mạng Việt Nam."
+     "why": "Truyền thống dân tộc là nguồn gốc được tiếp thu, nhưng không được đánh giá là giá trị cơ bản nhất."
     },
     {
-     "text": "Đại hội VI (tháng 12/1986) - phải học tập một cách có hệ thống tư tưởng, đạo đức, tác phong của Chủ tịch Hồ Chí Minh.",
+     "text": "Tinh hoa văn hóa nhân loại",
      "correct": false,
-     "why": "Sai: nội dung học tập có hệ thống là của Đại hội V (1982); Đại hội VI nhấn mạnh kế thừa di sản quý báu về tư tưởng và lý luận cách mạng."
+     "why": "Tinh hoa văn hóa nhân loại cũng là nguồn gốc hình thành, nhưng không phải giá trị cơ bản nhất."
     },
     {
-     "text": "Đại hội VII (năm 1991) - kế thừa di sản quý báu về tư tưởng và lý luận cách mạng của Chủ tịch Hồ Chí Minh.",
+     "text": "Thực tiễn cách mạng của Người",
      "correct": false,
-     "why": "Sai: đó là nội dung của Đại hội VI (1986); Đại hội VII khẳng định tư tưởng Hồ Chí Minh là nền tảng tư tưởng, kim chỉ nam cho hành động."
+     "why": "Thực tiễn hoạt động cách mạng là cơ sở của nhận thức, không được nêu là “giá trị cơ bản nhất”."
     }
    ]
   },
   {
    "id": "C1-010",
    "section": "1.2",
-   "sectionTitle": "Khái niệm tư tưởng Hồ Chí Minh",
-   "page": 15,
+   "sectionTitle": "Khái niệm Tư tưởng Hồ Chí Minh",
+   "page": 10,
    "level": "hieu",
-   "quote": "Đẳng ta đã nhận thức về tư tưởng Hồ Chí Minh một cách đây đủ hơn",
-   "question": "Điểm nào cho thấy Đại hội IX (tháng 4/2001) đã nhận thức về tư tưởng Hồ Chí Minh đầy đủ hơn?",
+   "quote": "từ đó phản ánh những vấn đề có tính quy luật của cách mạng Việt Nam",
+   "question": "Phát biểu nào sau đây KHÔNG đúng với khái niệm tư tưởng Hồ Chí Minh do Đại hội XI nêu?",
    "options": [
     {
-     "text": "Đã nêu tư tưởng Hồ Chí Minh là hệ thống quan điểm toàn diện, sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam và chỉ rõ nguồn gốc hình thành.",
+     "text": "Là sự tiếp thu văn hóa nhân loại, không gắn với chủ nghĩa Mác - Lênin",
      "correct": true,
-     "why": "Đúng: đó là nội dung định nghĩa được dẫn ngay sau nhận xét của giáo trình rằng Đại hội IX nhận thức đầy đủ hơn."
+     "why": "Khái niệm khẳng định tư tưởng Hồ Chí Minh là kết quả vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin, nên nói “không gắn” là sai."
     },
     {
-     "text": "Lần đầu tiên đưa ra khái niệm “Tư tưởng Hồ Chí Minh”.",
+     "text": "Là hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam",
      "correct": false,
-     "why": "Sai: khái niệm được giáo trình dẫn theo Đại hội XI (2011), không phải Đại hội IX."
+     "why": "Đây là một phần đúng của khái niệm: hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam."
     },
     {
-     "text": "Khẳng định lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động.",
+     "text": "Là kết quả vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta",
      "correct": false,
-     "why": "Sai: đây là khẳng định của Đại hội VII (1991)."
+     "why": "Khái niệm nêu rõ đây là kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta."
     },
     {
-     "text": "Bổ sung ý nghĩa “tài sản tinh thần vô cùng to lớn và quý giá... mãi mãi soi đường” vào khái niệm.",
+     "text": "Là tài sản tình thần vô cùng to lớn và quý giá của Đảng và dân tộc ta",
      "correct": false,
-     "why": "Sai: phần ý nghĩa đó nằm trong khái niệm được dẫn theo Đại hội XI (2011), không phải định nghĩa tại Đại hội IX."
+     "why": "Khái niệm khẳng định đây là tài sản tình thần vô cùng to lớn và quý giá của Đảng và dân tộc ta."
     }
    ]
   },
   {
    "id": "C1-011",
    "section": "1.2",
-   "sectionTitle": "Khái niệm tư tưởng Hồ Chí Minh",
+   "sectionTitle": "Khái niệm Tư tưởng Hồ Chí Minh",
    "page": 15,
-   "level": "hieu",
-   "quote": "Cương lãnh năm 1991), được bổ sung, phát triển năm 2011 và trong Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam",
-   "question": "Điều gì cho thấy việc lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động không chỉ là khẳng định của riêng Đại hội VII?",
+   "level": "van-dung",
+   "quote": "Đẳng ta đã nhận thức về tư tưởng Hồ Chí Minh một cách đây đủ hơn",
+   "question": "Một sinh viên viết: “Đại hội IX (2001) là đại hội đã nêu khái niệm hiện hành về tư tưởng Hồ Chí Minh”. Đánh giá nào phù hợp với giáo trình?",
    "options": [
     {
-     "text": "Điều đó còn được ghi nhận trong Cương lĩnh năm 1991 (bổ sung, phát triển năm 2011) và trong Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam.",
+     "text": "Chưa chính xác: Đại hội IX nhận thức đầy đủ hơn, nhưng khái niệm được giáo trình dẫn là của Đại hội XI (2011)",
      "correct": true,
-     "why": "Đúng: giáo trình nêu khẳng định của Đại hội VII cũng đã được ghi nhận trong Cương lĩnh và Hiến pháp."
+     "why": "Đại hội IX nêu khái niệm đầy đủ hơn, nhưng khái niệm chính thức được giáo trình trích dẫn ở đầu mục 1.2 là của Đại hội XI (2011)."
     },
     {
-     "text": "Vì Đại hội II (1951) đã nêu đường lối chính trị của Đảng là đường lối, tác phong và đạo đức Hồ Chủ tịch.",
+     "text": "Chính xác: Đại hội IX đã nêu đầy đủ hệ thống quan điểm và nguồn gốc của tư tưởng Hồ Chí Minh",
      "correct": false,
-     "why": "Sai: đó là sự đồng nhất đường lối của Đảng với Hồ Chủ tịch, không phải ghi nhận nền tảng tư tưởng trong Cương lĩnh, Hiến pháp."
+     "why": "Đại hội IX đúng là đã nhận thức đầy đủ hơn, nhưng đó không phải khái niệm hiện hành được dẫn; kết luận “chính xác” là sai."
     },
     {
-     "text": "Vì Đại hội IV (1976) đã đánh giá công lao to lớn của Chủ tịch Hồ Chí Minh.",
+     "text": "Chưa chính xác: Đại hội VII (1991) mới là đại hội nêu khái niệm về tư tưởng Hồ Chí Minh",
      "correct": false,
-     "why": "Sai: đánh giá công lao không phải là ghi nhận nền tảng tư tưởng trong văn kiện Cương lĩnh hay Hiến pháp."
+     "why": "Đại hội VII (1991) khẳng định nền tảng tư tưởng, không nêu khái niệm tư tưởng Hồ Chí Minh."
     },
     {
-     "text": "Vì UNESCO đã tôn vinh Hồ Chí Minh năm 1987.",
+     "text": "Chính xác: Đại hội X (2006) đã khẳng định lại nguyên văn khái niệm của Đại hội IX",
      "correct": false,
-     "why": "Sai: đây là sự tôn vinh quốc tế, không phải ghi nhận nền tảng tư tưởng trong Cương lĩnh, Hiến pháp Việt Nam."
+     "why": "Đại hội X (2006) khẳng định tư tưởng Hồ Chí Minh là nền tảng, kim chỉ nam; không có việc khẳng định nguyên văn khái niệm của Đại hội IX."
     }
    ]
   },
   {
    "id": "C1-012",
    "section": "1.2",
-   "sectionTitle": "Khái niệm tư tưởng Hồ Chí Minh",
-   "page": 16,
-   "level": "hieu",
-   "quote": "Kiên định và vận dụng phát triển sáng tạo chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh",
-   "question": "Quan điểm chỉ đạo của Đại hội XIII (năm 2021) về chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh nhấn mạnh điều gì?",
+   "sectionTitle": "Khái niệm Tư tưởng Hồ Chí Minh",
+   "page": 12,
+   "level": "van-dung",
+   "quote": "nền nếp làm việc và đạo đức cách mạng của Đẳng ta hiện nay là đường lối, tác phong và đạo đức Hồ Chủ tịch",
+   "question": "Một thí sinh cho rằng “tư tưởng Hồ Chí Minh trở thành nền tảng tư tưởng của Đảng từ Đại hội II (1951)”. Cần đánh giá thế nào?",
    "options": [
     {
-     "text": "Vừa kiên định, vừa vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh.",
+     "text": "Chưa đúng: Đại hội II khẳng định đường lối, tác phong, đạo đức của Đảng là của Hồ Chủ tịch; Đại hội VII (1991) mới khẳng định làm nền tảng tư tưởng",
      "correct": true,
-     "why": "Đúng: quan điểm chỉ đạo được giáo trình dẫn nêu đồng thời cả kiên định và vận dụng, phát triển sáng tạo."
+     "why": "Đại hội II nêu đường lối, tác phong, đạo đức của Đảng hiện nay là của Hồ Chủ tịch; việc khẳng định làm nền tảng tư tưởng, kim chỉ nam là điểm mới của Đại hội VII."
     },
     {
-     "text": "Chỉ cần kiên định, giữ nguyên chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh.",
+     "text": "Đúng: Đại hội II đã khẳng định tư tưởng Hồ Chí Minh là nền tảng tư tưởng, kim chỉ nam cho hành động của Đảng",
      "correct": false,
-     "why": "Sai: quan điểm còn nói tới vận dụng và phát triển sáng tạo, không chỉ kiên định."
+     "why": "Đại hội II chưa khẳng định tư tưởng Hồ Chí Minh là nền tảng tư tưởng; đó là nội dung được nêu ở Đại hội VII."
     },
     {
-     "text": "Chỉ cần phát triển sáng tạo, không cần kiên định.",
+     "text": "Chưa đúng: Đại hội IV (1976) mới là đại hội khẳng định tư tưởng Hồ Chí Minh làm nền tảng tư tưởng của Đảng",
      "correct": false,
-     "why": "Sai: quan điểm đặt cả hai yêu cầu là kiên định và vận dụng, phát triển sáng tạo."
+     "why": "Đại hội IV (1976) đánh giá công lao của Hồ Chí Minh, không khẳng định làm nền tảng tư tưởng."
     },
     {
-     "text": "Tách riêng chủ nghĩa Mác - Lênin khỏi tư tưởng Hồ Chí Minh để phát triển từng hệ tư tưởng.",
+     "text": "Đúng: Đại hội II diễn ra khi Hồ Chí Minh còn sống nên có giá trị như một sự khẳng định chính thức",
      "correct": false,
-     "why": "Sai: quan điểm nêu hai hệ tư tưởng cùng với nhau, không tách rời."
+     "why": "Việc Hồ Chí Minh còn sống không làm cho Đại hội II trở thành mốc khẳng định nền tảng tư tưởng."
     }
    ]
   },
   {
    "id": "C1-013",
    "section": "1.2",
-   "sectionTitle": "Khái niệm tư tưởng Hồ Chí Minh",
-   "page": 10,
+   "sectionTitle": "Khái niệm Tư tưởng Hồ Chí Minh",
+   "page": 14,
    "level": "van-dung",
-   "quote": "kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta",
-   "question": "Một sinh viên nói: “Tư tưởng Hồ Chí Minh chẳng qua là chủ nghĩa Mác - Lênin được diễn đạt bằng tiếng Việt”. Dựa vào khái niệm tại Đại hội XI, nhận xét nào đúng?",
+   "quote": "Hồ Chí Minh chính là kết quả sự vận dụng sáng tạo chủ nghĩa Mác - Lênin trong điều kiện cụ thể của nước ta",
+   "question": "Để làm bằng chứng cho nhận định “tư tưởng Hồ Chí Minh là sự vận dụng sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta”, đoạn trích nào từ Đại hội VII là phù hợp nhất?",
    "options": [
     {
-     "text": "Không đúng: tư tưởng Hồ Chí Minh là kết quả vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta, đồng thời kế thừa truyền thống dân tộc và tinh hoa văn hoá nhân loại.",
+     "text": "Tư tưởng Hồ Chí Minh chính là kết quả sự vận dụng sáng tạo chủ nghĩa Mác - Lênin trong điều kiện cụ thể của nước ta",
      "correct": true,
-     "why": "Đúng: khái niệm nêu rõ sự vận dụng và phát triển sáng tạo, cùng việc kế thừa truyền thống dân tộc và tiếp thu tinh hoa văn hoá nhân loại, chứ không phải chỉ diễn đạt lại."
+     "why": "Đoạn trích trực tiếp nói tư tưởng Hồ Chí Minh là kết quả vận dụng sáng tạo chủ nghĩa Mác - Lênin trong điều kiện cụ thể của nước ta, khớp với nhận định cần chứng minh."
     },
     {
-     "text": "Đúng: khái niệm chỉ nêu chủ nghĩa Mác - Lênin là nguồn gốc duy nhất của tư tưởng Hồ Chí Minh.",
+     "text": "Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động",
      "correct": false,
-     "why": "Sai: ngoài chủ nghĩa Mác - Lênin, khái niệm còn nêu truyền thống tốt đẹp của dân tộc và tinh hoa văn hoá nhân loại."
+     "why": "Đoạn này nói về vai trò nền tảng tư tưởng, không chứng minh cho sự vận dụng sáng tạo."
     },
     {
-     "text": "Đúng: tư tưởng Hồ Chí Minh không có nội dung riêng nào ngoài những điều đã có trong chủ nghĩa Mác - Lênin.",
+     "text": "Đảng đã đánh giá đúng tầm vóc tư tưởng Hồ Chí Minh trong sự nghiệp cách mạng Việt Nam",
      "correct": false,
-     "why": "Sai: khái niệm nhấn mạnh sự phát triển sáng tạo vào điều kiện cụ thể của nước ta và sự kế thừa, tiếp thu các giá trị khác."
+     "why": "Đây là đánh giá về tầm vóc, không phải bằng chứng về việc vận dụng sáng tạo chủ nghĩa Mác - Lênin."
     },
     {
-     "text": "Không đúng: tư tưởng Hồ Chí Minh chỉ là sự tiếp thu tinh hoa văn hoá nhân loại, không liên quan chủ nghĩa Mác - Lênin.",
+     "text": "Tư tưởng Hồ Chí Minh đã trở thành một tài sản tinh thần quý báu của Đảng ta và của cả dân tộc",
      "correct": false,
-     "why": "Sai: khái niệm nêu chủ nghĩa Mác - Lênin là nguồn gốc cơ bản, bên cạnh truyền thống dân tộc và tinh hoa văn hoá nhân loại."
+     "why": "Đoạn này nói về giá trị, ý nghĩa của tư tưởng Hồ Chí Minh, không nói tới sự vận dụng chủ nghĩa Mác - Lênin."
     }
    ]
   },
   {
    "id": "C1-014",
    "section": "1.2",
-   "sectionTitle": "Khái niệm tư tưởng Hồ Chí Minh",
-   "page": 14,
+   "sectionTitle": "Khái niệm Tư tưởng Hồ Chí Minh",
+   "page": 12,
    "level": "van-dung",
-   "quote": "tư tưởng Hồ Chí Minh đã trở thành yếu tố chỉ đạo làm nên thắng lợi cho cách mạng Việt Nam",
-   "question": "Một người cho rằng tư tưởng Hồ Chí Minh chỉ có giá trị trong thời kỳ trước đổi mới. Dựa vào nội dung về Đại hội VII, nên trả lời thế nào?",
+   "quote": "Đã có sự hiểu không đúng từ Quốc tế Cộng sản và từ một số-người trong Đảng Cộng sản Đông Dương",
+   "question": "Khi chứng minh quá trình nhận thức của Đảng về tư tưởng Hồ Chí Minh “không đơn giản”, nên dẫn chi tiết nào từ giáo trình?",
    "options": [
     {
-     "text": "Không đúng, vì thực tế cách mạng Việt Nam nói chung và những năm đổi mới đã chứng tỏ tư tưởng Hồ Chí Minh là yếu tố chỉ đạo làm nên thắng lợi, và Đại hội VII khẳng định đó là nền tảng tư tưởng, kim chỉ nam cho hành động.",
+     "text": "Hiểu không đúng từ Quốc tế Cộng sản và một số người trong Đảng Cộng sản Đông Dương do quan điểm tả khuynh (1928)",
      "correct": true,
-     "why": "Đúng: giáo trình dựa vào chính thực tế cách mạng và thời kỳ đổi mới để khẳng định vai trò chỉ đạo của tư tưởng Hồ Chí Minh, đồng thời nêu nó là nền tảng tư tưởng, kim chỉ nam."
+     "why": "Giáo trình nêu đã có sự hiểu không đúng từ Quốc tế Cộng sản và một số người trong Đảng Cộng sản Đông Dương, do ảnh hưởng quan điểm tả khuynh của Đại hội VI Quốc tế Cộng sản (1928) - đúng là biểu hiện của quá trình không đơn giản."
     },
     {
-     "text": "Đúng, vì Đại hội VII chỉ nói tới chủ nghĩa Mác - Lênin.",
+     "text": "Đại hội II (1951) khẳng định đường lối, tác phong, đạo đức của Đảng hiện nay là của Hồ Chủ tịch",
      "correct": false,
-     "why": "Sai: Đại hội VII nêu cả chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động."
+     "why": "Đây là bước khẳng định lại tư tưởng Hồ Chí Minh, không phải chi tiết chứng minh sự không đơn giản."
     },
     {
-     "text": "Đúng, vì Đại hội VII chỉ nhấn mạnh việc học tập đạo đức của Người.",
+     "text": "UNESCO thông qua nghị quyết về kỷ niệm 100 năm Ngày sinh của Chủ tịch Hồ Chí Minh",
      "correct": false,
-     "why": "Sai: Đại hội VII đánh giá tầm vóc tư tưởng Hồ Chí Minh và khẳng định vai trò nền tảng tư tưởng, không chỉ là học tập đạo đức."
+     "why": "Đây là sự ghi nhận ở bình diện quốc tế, không phải chi tiết về những hiểu không đúng trong quá trình nhận thức của Đảng."
     },
     {
-     "text": "Không đúng, vì Đại hội VII đã phủ nhận vai trò của chủ nghĩa Mác - Lênin.",
+     "text": "Đại hội VII (1991) khẳng định lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng",
      "correct": false,
-     "why": "Sai: Đại hội VII khẳng định cả chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh, không phủ nhận chủ nghĩa Mác - Lênin."
+     "why": "Đây là mốc khẳng định nền tảng tư tưởng, không phải chi tiết về thử thách, hiểu không đúng."
     }
    ]
   },
   {
    "id": "C1-015",
    "section": "1.2",
-   "sectionTitle": "Khái niệm tư tưởng Hồ Chí Minh",
-   "page": 16,
+   "sectionTitle": "Khái niệm Tư tưởng Hồ Chí Minh",
+   "page": 17,
    "level": "van-dung",
-   "quote": "những nhân tố không thể thiếu trong tư tưởng và hành động của toàn Đẳng, toàn quân, toàn đân Việt Nam",
-   "question": "Một sinh viên nói chỉ cần học tư tưởng Hồ Chí Minh, không cần chú ý đạo đức và phong cách của Người. Dựa vào đánh giá của các kỳ đại hội trong giáo trình, nhận xét nào đúng?",
+   "quote": "năm 1990 sẽ đánh đấu 100 năm kỷ niệm Ngày sinh của Chủ tịch Hồ Chí Minh, Anh hùng giải phóng dân tộc",
+   "question": "Một bài viết nêu: “Năm 1987, UNESCO tôn vinh Hồ Chí Minh nhân 100 năm Ngày sinh của Người”. Cần chỉnh lại thế nào cho đúng với giáo trình?",
    "options": [
     {
-     "text": "Không đúng, vì giáo trình khẳng định tư tưởng, đạo đức, phong cách Hồ Chí Minh là những nhân tố không thể thiếu trong tư tưởng và hành động của toàn Đảng, toàn quân, toàn dân.",
+     "text": "Năm 1987 là năm UNESCO ra nghị quyết; năm 1990 mới là năm được ghi nhận đánh dấu 100 năm kỷ niệm Ngày sinh",
      "correct": true,
-     "why": "Đúng: giáo trình đặt tư tưởng, đạo đức, phong cách Hồ Chí Minh cùng nhau như những nhân tố không thể thiếu."
+     "why": "Giáo trình nêu nghị quyết được thông qua tại khóa họp năm 1987, còn nội dung nghị quyết ghi nhận năm 1990 sẽ đánh dấu 100 năm kỷ niệm Ngày sinh."
     },
     {
-     "text": "Đúng, vì đạo đức và phong cách chỉ là phần phụ, không liên quan đến tư tưởng.",
+     "text": "Năm 1987 đúng là năm kỷ niệm 100 năm Ngày sinh; nghị quyết được ra sau đó vào năm 1990",
      "correct": false,
-     "why": "Sai: giáo trình nêu cả ba cùng là nhân tố không thể thiếu, không coi đạo đức, phong cách là phần phụ tách khỏi tư tưởng."
+     "why": "Khóa họp ra nghị quyết diễn ra năm 1987, nhưng năm kỷ niệm 100 năm Ngày sinh được ghi nhận là 1990."
     },
     {
-     "text": "Đúng, vì các đại hội chỉ nhắc tới tư tưởng Hồ Chí Minh mà không nhắc đạo đức, phong cách.",
+     "text": "UNESCO không tôn vinh Hồ Chí Minh mà chỉ tôn vinh các danh nhân văn hóa khác",
      "correct": false,
-     "why": "Sai: đoạn về các kỳ đại hội tiếp sau có nhắc cả tư tưởng, đạo đức, phong cách Hồ Chí Minh."
+     "why": "Nghị quyết ghi nhận Hồ Chí Minh là Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam, tức có sự tôn vinh."
     },
     {
-     "text": "Không đúng, vì đạo đức và phong cách hoàn toàn thay thế được tư tưởng.",
+     "text": "Năm 1990 là năm UNESCO ra nghị quyết; còn 100 năm Ngày sinh rơi vào năm 1987",
      "correct": false,
-     "why": "Sai: giáo trình nói chúng là những nhân tố không thể thiếu cùng nhau, không nói cái này thay thế cái kia."
+     "why": "Đảo ngược hai mốc: nghị quyết ra năm 1987, còn kỷ niệm 100 năm Ngày sinh được ghi nhận vào năm 1990."
     }
    ]
   },
   {
    "id": "C1-016",
    "section": "1.2",
-   "sectionTitle": "Khái niệm tư tưởng Hồ Chí Minh",
-   "page": 17,
+   "sectionTitle": "Khái niệm Tư tưởng Hồ Chí Minh",
+   "page": 15,
    "level": "van-dung",
-   "quote": "của Chủ tịch Hồ Chí Minh, Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam",
-   "question": "Khi giới thiệu Hồ Chí Minh tại một diễn đàn văn hóa quốc tế, cách giới thiệu nào phù hợp nhất với Nghị quyết UNESCO năm 1987 được giáo trình dẫn?",
+   "quote": "đã được ghi nhận trong Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (Cương lãnh năm 1991)",
+   "question": "Một bạn cho rằng “chỉ đến Đại hội XI (2011), tư tưởng Hồ Chí Minh mới được ghi nhận trong các văn kiện chính trị - pháp lý quan trọng”. Giáo trình cho thấy điều gì?",
    "options": [
     {
-     "text": "Giới thiệu Người vừa là Anh hùng giải phóng dân tộc vừa là Nhà văn hóa kiệt xuất của Việt Nam.",
+     "text": "Tư tưởng Hồ Chí Minh đã được ghi nhận trong Cương lĩnh năm 1991 (bổ sung, phát triển năm 2011) và Hiến pháp năm 1999 (sửa đổi, bổ sung năm 2013)",
      "correct": true,
-     "why": "Đúng: nghị quyết ghi nhận Hồ Chí Minh là Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam."
+     "why": "Giáo trình nêu việc khẳng định này đã được ghi nhận trong Cương lĩnh năm 1991, được bổ sung, phát triển năm 2011 và trong Hiến pháp năm 1999, sửa đổi, bổ sung năm 2013."
     },
     {
-     "text": "Chỉ giới thiệu Người là nhà hoạt động chính trị của một quốc gia.",
+     "text": "Tư tưởng Hồ Chí Minh chỉ được ghi nhận trong Cương lĩnh năm 2011 và Hiến pháp năm 2013",
      "correct": false,
-     "why": "Sai: nghị quyết tôn vinh cả phương diện giải phóng dân tộc và văn hóa, không chỉ phương diện chính trị."
+     "why": "Đây là các mốc bổ sung, sửa đổi; bản gốc đã có từ Cương lĩnh 1991 và Hiến pháp 1999."
     },
     {
-     "text": "Chỉ giới thiệu Người là nhà văn hóa, không nhắc tới sự nghiệp giải phóng dân tộc.",
+     "text": "Tư tưởng Hồ Chí Minh được ghi nhận lần đầu trong Hiến pháp năm 1999, trước cả Cương lĩnh năm 1991",
      "correct": false,
-     "why": "Sai: nghị quyết nêu cả danh hiệu Anh hùng giải phóng dân tộc."
+     "why": "Cương lĩnh năm 1991 có trước Hiến pháp năm 1999, nên không thể nói Hiến pháp ghi nhận lần đầu."
     },
     {
-     "text": "Giới thiệu Người là biểu tượng của phong trào cộng sản quốc tế.",
+     "text": "Tư tưởng Hồ Chí Minh không được ghi nhận trong Hiến pháp mà chỉ trong Cương lĩnh của Đảng",
      "correct": false,
-     "why": "Sai: đó không phải danh hiệu mà Nghị quyết UNESCO năm 1987 ghi nhận theo giáo trình."
+     "why": "Giáo trình nêu rõ cả Hiến pháp năm 1999 (sửa đổi, bổ sung năm 2013) cũng ghi nhận nội dung này."
     }
    ]
   },
@@ -544,28 +544,28 @@ window.TTHCM_DATA.chapters[1] = {
    "sectionTitle": "Đối tượng nghiên cứu",
    "page": 17,
    "level": "nho",
-   "quote": "toàn bộ những quan điểm của Hồ Chí Minh thể hiện trong di sản của Người",
-   "question": "Đối tượng nghiên cứu của môn học Tư tưởng Hồ Chí Minh được giáo trình xác định là gì?",
+   "quote": "Môn học Tư tưởng Hồ Chí Minh là một nội dung của chuyên ngành Hồ Chí Minh học",
+   "question": "Môn học Tư tưởng Hồ Chí Minh là một nội dung của chuyên ngành nào và thuộc ngành nào?",
    "options": [
     {
-     "text": "Toàn bộ những quan điểm của Hồ Chí Minh thể hiện trong di sản của Người.",
+     "text": "Chuyên ngành Hồ Chí Minh học, thuộc ngành Khoa học chính trị",
      "correct": true,
-     "why": "Đúng: đây là định nghĩa về đối tượng nghiên cứu được nêu ở mục 1.3."
+     "why": "Giáo trình nêu môn học là một nội dung của chuyên ngành Hồ Chí Minh học, nằm trong ngành Khoa học chính trị."
     },
     {
-     "text": "Chỉ những tác phẩm văn học do Hồ Chí Minh viết.",
+     "text": "Chuyên ngành Hồ Chí Minh học, thuộc ngành Triết học",
      "correct": false,
-     "why": "Sai: giáo trình nêu không chỉ bài viết mà còn bài nói, hoạt động cách mạng và cuộc sống hằng ngày của Người."
+     "why": "Chuyên ngành đúng là Hồ Chí Minh học, nhưng ngành được nêu là Khoa học chính trị, không phải Triết học."
     },
     {
-     "text": "Chỉ hoạt động cách mạng của Hồ Chí Minh ở nước ngoài.",
+     "text": "Chuyên ngành Lịch sử Đảng, thuộc ngành Khoa học chính trị",
      "correct": false,
-     "why": "Sai: hoạt động cách mạng là một phần, nhưng đối tượng là toàn bộ quan điểm của Người thể hiện trong di sản."
+     "why": "Lịch sử Đảng không phải chuyên ngành được nêu; môn học thuộc chuyên ngành Hồ Chí Minh học."
     },
     {
-     "text": "Đường lối của Đảng Cộng sản Việt Nam qua các đại hội.",
+     "text": "Chuyên ngành Tư tưởng Hồ Chí Minh, thuộc ngành Văn hóa học",
      "correct": false,
-     "why": "Sai: đối tượng môn học là những quan điểm của Hồ Chí Minh thể hiện trong di sản của Người, không phải toàn bộ đường lối của Đảng."
+     "why": "Tên chuyên ngành và ngành đều không đúng: đó là Hồ Chí Minh học, thuộc ngành Khoa học chính trị."
     }
    ]
   },
@@ -573,30 +573,30 @@ window.TTHCM_DATA.chapters[1] = {
    "id": "C1-018",
    "section": "1.3",
    "sectionTitle": "Đối tượng nghiên cứu",
-   "page": 18,
+   "page": 17,
    "level": "hieu",
-   "quote": "đó là quá trình “hiện thực hóa” hệ thống quan điểm của Hồ Chí Minh trong quá trình phát triển của dân tộc Việt Nam",
-   "question": "Vì sao đối tượng nghiên cứu của môn học không chỉ là hệ thống quan điểm của Hồ Chí Minh mà còn gồm quá trình “hiện thực hóa” hệ thống đó?",
+   "quote": "được phẩn ánh trong những bài nói, bài viết, trong hoạt động cách mạng và trong cuộc sống hằng ngày của Người",
+   "question": "Vì sao khi nghiên cứu đối tượng của môn học không thể chỉ dựa vào các bài viết, bài nói đã in của Hồ Chí Minh?",
    "options": [
     {
-     "text": "Vì hệ thống quan điểm của Người vận động trong thực tiễn, được cách mạng Việt Nam vận dụng và phát triển sáng tạo trong điều kiện mới.",
+     "text": "Vì quan điểm của Người còn được phản ánh trong hoạt động cách mạng và cuộc sống hằng ngày",
      "correct": true,
-     "why": "Đúng: giáo trình nêu đối tượng còn là quá trình hệ thống quan điểm vận động trong thực tiễn, được vận dụng và phát triển sáng tạo trong điều kiện mới."
+     "why": "Giáo trình nêu hệ thống quan điểm của Hồ Chí Minh được phản ánh trong bài nói, bài viết, trong hoạt động cách mạng và trong cuộc sống hằng ngày; chỉ đọc bài in là bỏ sót hai nguồn sau."
     },
     {
-     "text": "Vì di sản của Hồ Chí Minh chỉ gồm các văn bản đã được in thành sách.",
+     "text": "Vì đối tượng nghiên cứu còn gồm quá trình hệ thống quan điểm vận động trong thực tiễn",
      "correct": false,
-     "why": "Sai: giáo trình nêu di sản thể hiện trong bài nói, bài viết, hoạt động cách mạng và cuộc sống hằng ngày của Người."
+     "why": "Đây cũng là một mặt của đối tượng, nhưng không trả lời trực tiếp vì sao không thể chỉ dựa vào bài viết, bài nói."
     },
     {
-     "text": "Vì thực tiễn cách mạng không cần dựa vào lý luận.",
+     "text": "Vì các bài viết, bài nói chỉ chiếm phần nhỏ trong di sản tinh thần của Người",
      "correct": false,
-     "why": "Sai: quá trình hiện thực hóa chính là vận dụng và phát triển quan điểm lý luận, không phải bỏ qua lý luận."
+     "why": "Giáo trình không đánh giá như vậy; vấn đề là quan điểm còn thể hiện ở hoạt động cách mạng và cuộc sống hằng ngày."
     },
     {
-     "text": "Vì môn học chỉ nghiên cứu hoạt động thực tiễn, không nghiên cứu quan điểm lý luận.",
+     "text": "Vì hoạt động cách mạng của Người diễn ra trước khi các bài viết ra đời",
      "correct": false,
-     "why": "Sai: giáo trình nêu đối tượng gồm cả hệ thống quan điểm và quá trình vận động của nó trong thực tiễn."
+     "why": "Không có nhận định này; hoạt động cách mạng và bài viết của Người gắn với nhau suốt cuộc đời."
     }
    ]
   },
@@ -607,27 +607,27 @@ window.TTHCM_DATA.chapters[1] = {
    "page": 18,
    "level": "hieu",
    "quote": "phấn đấu cho sự nghiệp giải phóng dân tộc, giải phóng xã hội, giải phóng giai cấp, giải phống con người",
-   "question": "Cách liệt kê “giải phóng dân tộc, giải phóng xã hội, giải phóng giai cấp, giải phóng con người” cho thấy điều gì về mục tiêu phấn đấu trong cuộc đời hoạt động của Hồ Chí Minh?",
+   "question": "Bốn mục tiêu giải phóng được giáo trình nêu theo trình tự nào?",
    "options": [
     {
-     "text": "Mục tiêu cuối cùng là giải phóng con người, sau các mục tiêu giải phóng dân tộc, xã hội và giai cấp.",
+     "text": "Giải phóng dân tộc, giải phóng xã hội, giải phóng giai cấp, giải phóng con người",
      "correct": true,
-     "why": "Đúng: giáo trình liệt kê bốn mục tiêu theo thứ tự và đặt giải phóng con người ở cuối."
+     "why": "Giáo trình nêu đúng trình tự: giải phóng dân tộc, giải phóng xã hội, giải phóng giai cấp, giải phóng con người."
     },
     {
-     "text": "Giải phóng giai cấp là mục tiêu duy nhất, các mục tiêu khác chỉ là phương tiện.",
+     "text": "Giải phóng giai cấp, giải phóng dân tộc, giải phóng xã hội, giải phóng con người",
      "correct": false,
-     "why": "Sai: giáo trình liệt kê cả bốn mục tiêu, không coi giải phóng giai cấp là duy nhất."
+     "why": "Đảo vị trí: giải phóng giai cấp đứng sau giải phóng dân tộc và giải phóng xã hội."
     },
     {
-     "text": "Giải phóng con người là bước đầu tiên, sau đó mới tới giải phóng dân tộc.",
+     "text": "Giải phóng dân tộc, giải phóng giai cấp, giải phóng xã hội, giải phóng con người",
      "correct": false,
-     "why": "Sai: thứ tự trong giáo trình đặt giải phóng dân tộc trước và giải phóng con người sau cùng."
+     "why": "Đảo vị trí của giải phóng xã hội và giải phóng giai cấp so với trình tự giáo trình."
     },
     {
-     "text": "Bốn mục tiêu loại trừ nhau nên không thể cùng theo đuổi.",
+     "text": "Giải phóng con người, giải phóng dân tộc, giải phóng xã hội, giải phóng giai cấp",
      "correct": false,
-     "why": "Sai: giáo trình nêu chúng như một chuỗi mục tiêu cùng hướng tới trong sự nghiệp phấn đấu."
+     "why": "Đảo ngược hoàn toàn: giải phóng con người đứng sau cùng trong trình tự giáo trình nêu."
     }
    ]
   },
@@ -635,30 +635,30 @@ window.TTHCM_DATA.chapters[1] = {
    "id": "C1-020",
    "section": "1.3",
    "sectionTitle": "Đối tượng nghiên cứu",
-   "page": 17,
+   "page": 18,
    "level": "van-dung",
-   "quote": "được phẩn ánh trong những bài nói, bài viết, trong hoạt động cách mạng và trong cuộc sống hằng ngày của Người",
-   "question": "Một sinh viên nói chỉ cần đọc các bài viết của Hồ Chí Minh là đủ để nghiên cứu môn học. Dựa vào cách xác định đối tượng nghiên cứu, nhận xét nào đúng?",
+   "quote": "đó là quá trình “hiện thực hóa” hệ thống quan điểm của Hồ Chí Minh trong quá trình phát triển của dân tộc Việt Nam",
+   "question": "Một đề tài đặt vấn đề: “Tư tưởng Hồ Chí Minh được Đảng và nhân dân vận dụng, phát triển sáng tạo trong công cuộc đổi mới”. Đề tài khai thác khía cạnh nào của đối tượng nghiên cứu?",
    "options": [
     {
-     "text": "Không đúng, vì hệ thống quan điểm của Người còn được phản ánh trong bài nói, hoạt động cách mạng và cuộc sống hằng ngày, chưa kể quá trình hiện thực hóa trong thực tiễn.",
+     "text": "Quá trình “hiện thực hóa” hệ thống quan điểm của Hồ Chí Minh trong thực tiễn phát triển của dân tộc Việt Nam",
      "correct": true,
-     "why": "Đúng: giáo trình nêu di sản thể hiện trong bài nói, bài viết, hoạt động cách mạng, cuộc sống hằng ngày và còn nghiên cứu quá trình hiện thực hóa."
+     "why": "Giáo trình nêu đối tượng còn là quá trình hệ thống quan điểm vận động trong thực tiễn, tức quá trình “hiện thực hóa” và vận dụng, phát triển sáng tạo trong điều kiện mới - đúng với đề tài."
     },
     {
-     "text": "Đúng, vì di sản của Hồ Chí Minh chỉ gồm những bài viết đã xuất bản.",
+     "text": "Toàn bộ quan điểm của Hồ Chí Minh thể hiện trong di sản của Người",
      "correct": false,
-     "why": "Sai: giáo trình nêu di sản gồm bài nói, bài viết, hoạt động cách mạng và cuộc sống hằng ngày."
+     "why": "Đây là khía cạnh thứ nhất của đối tượng (toàn bộ quan điểm trong di sản), không phải quá trình vận dụng trong đổi mới."
     },
     {
-     "text": "Đúng, vì hoạt động thực tiễn không phản ánh tư tưởng của Người.",
+     "text": "Bốn mục tiêu giải phóng dân tộc, xã hội, giai cấp, con người",
      "correct": false,
-     "why": "Sai: giáo trình nói tư tưởng còn được phản ánh trong hoạt động cách mạng của Người."
+     "why": "Bốn mục tiêu giải phóng là định hướng của sự nghiệp, không phải khía cạnh “quá trình vận động, hiện thực hóa”."
     },
     {
-     "text": "Không đúng, vì chỉ có quá trình hiện thực hóa mới là đối tượng nghiên cứu.",
+     "text": "Vị trí của môn học trong chuyên ngành Hồ Chí Minh học",
      "correct": false,
-     "why": "Sai: đối tượng gồm cả hệ thống quan điểm và quá trình hiện thực hóa, không phải chỉ một trong hai."
+     "why": "Đây là thông tin về chuyên ngành đào tạo, không liên quan đến nội dung đề tài."
     }
    ]
   },
@@ -666,30 +666,30 @@ window.TTHCM_DATA.chapters[1] = {
    "id": "C1-021",
    "section": "1.4",
    "sectionTitle": "Cơ sở phương pháp luận của việc nghiên cứu tư tưởng Hồ Chí Minh",
-   "page": 18,
+   "page": 19,
    "level": "nho",
-   "quote": "lấy phương pháp luận chủ nghĩa duy vật biện chứng và chủ nghĩa đuy vật lịch sử Mác - Lênin làm cơ sở",
-   "question": "Cơ sở phương pháp luận của việc nghiên cứu tư tưởng Hồ Chí Minh được giáo trình xác định là gì?",
+   "quote": "Sự thống nhất chặt chẽ giữa tính đẳng và tính khoa học là một nguyên tắc rất cơ bản",
+   "question": "Trong năm nguyên tắc phương pháp luận của việc nghiên cứu tư tưởng Hồ Chí Minh, nguyên tắc nào được giáo trình đánh giá là “rất cơ bản”?",
    "options": [
     {
-     "text": "Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử Mác - Lênin",
+     "text": "Thống nhất tính đảng và tính khoa học",
      "correct": true,
-     "why": "Đúng: giáo trình nêu phương pháp luận Hồ Chí Minh lấy phương pháp luận chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử Mác - Lênin làm cơ sở."
+     "why": "Giáo trình nêu rõ sự thống nhất chặt chẽ giữa tính đảng và tính khoa học là một nguyên tắc rất cơ bản trong phương pháp luận nghiên cứu tư tưởng Hồ Chí Minh."
     },
     {
-     "text": "Chủ nghĩa duy vật biện chứng, không bao gồm chủ nghĩa duy vật lịch sử",
+     "text": "Thống nhất lý luận và thực tiễn",
      "correct": false,
-     "why": "Sai: giáo trình nêu cả chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử, không tách bỏ một nửa."
+     "why": "Đây là một trong năm nguyên tắc nhưng giáo trình không dùng cụm “rất cơ bản” cho nó; nội dung nổi bật của nó là chống bệnh khinh lý luận và bệnh “lý luận suông”."
     },
     {
-     "text": "Chủ nghĩa duy vật lịch sử thay thế cho chủ nghĩa duy vật biện chứng",
+     "text": "Quan điểm lịch sử - cụ thể",
      "correct": false,
-     "why": "Sai: hai bộ phận được nêu cùng nhau làm cơ sở, không có sự thay thế."
+     "why": "Nguyên tắc này gắn với việc vận dụng chủ nghĩa duy vật lịch sử và quan điểm của V.I. Lênin, không phải nguyên tắc được đánh giá “rất cơ bản”."
     },
     {
-     "text": "Phương pháp luận riêng của Hồ Chí Minh, tách khỏi chủ nghĩa Mác - Lênin",
+     "text": "Quan điểm toàn diện và hệ thống",
      "correct": false,
-     "why": "Sai: giáo trình nhấn mạnh phương pháp luận nghiên cứu phải phù hợp với phương pháp luận của chính Hồ Chí Minh và của chủ nghĩa Mác - Lênin."
+     "why": "Nguyên tắc này nhấn mạnh sự gắn kết các yếu tố quanh hạt nhân cốt lõi, không phải nguyên tắc được nêu là “rất cơ bản”."
     }
    ]
   },
@@ -698,29 +698,29 @@ window.TTHCM_DATA.chapters[1] = {
    "section": "1.4",
    "sectionTitle": "Cơ sở phương pháp luận của việc nghiên cứu tư tưởng Hồ Chí Minh",
    "page": 19,
-   "level": "nho",
-   "quote": "Sự thống nhất chặt chẽ giữa tính đẳng và tính khoa học là một nguyên tắc rất cơ bản",
-   "question": "Nguyên tắc nào được giáo trình đánh giá là rất cơ bản trong phương pháp luận nghiên cứu tư tưởng Hồ Chí Minh?",
+   "level": "hieu",
+   "quote": "Nghiên cứu tư tưởng Hồ Chí Minh phải đứng trên lập trường giai cấp công nhân",
+   "question": "Yêu cầu nào sau đây thuộc mặt “tính đảng” trong nguyên tắc thống nhất tính đảng và tính khoa học?",
    "options": [
     {
-     "text": "Thống nhất tính đảng và tính khoa học",
+     "text": "Đứng trên lập trường giai cấp công nhân và quán triệt Cương lĩnh, đường lối, quan điểm của Đảng",
      "correct": true,
-     "why": "Đúng: giáo trình viết sự thống nhất chặt chẽ giữa tính đảng và tính khoa học là một nguyên tắc rất cơ bản."
+     "why": "Giáo trình nêu nghiên cứu phải đứng trên lập trường giai cấp công nhân, trên quan điểm chủ nghĩa Mác - Lênin và quán triệt Cương lĩnh, đường lối, quan điểm của Đảng Cộng sản Việt Nam - đó là nội dung của tính đảng."
     },
     {
-     "text": "Thống nhất lý luận và thực tiễn",
+     "text": "Bảo đảm tính khách quan của các luận đề nêu ra",
      "correct": false,
-     "why": "Đây cũng là nguyên tắc phương pháp luận, nhưng giáo trình không gọi nó là nguyên tắc rất cơ bản như trường hợp thống nhất tính đảng và tính khoa học."
+     "why": "Đây là yêu cầu của mặt tính khoa học: các luận đề phải khách quan, khoa học, chứ không phải lập trường giai cấp."
     },
     {
-     "text": "Quan điểm lịch sử - cụ thể",
+     "text": "Vận dụng chủ nghĩa duy vật lịch sử, xem sự vật trong tiến trình phát sinh - phát triển",
      "correct": false,
-     "why": "Đây là một quan điểm cần vận dụng, không phải nguyên tắc được nêu là rất cơ bản."
+     "why": "Đây là nội dung của quan điểm lịch sử - cụ thể, một nguyên tắc khác."
     },
     {
-     "text": "Quan điểm kế thừa và phát triển",
+     "text": "Không tuyệt đối hóa mặt nào giữa lý luận và thực tiễn",
      "correct": false,
-     "why": "Đây là quan điểm phương pháp luận khác, không phải nguyên tắc rất cơ bản được giáo trình nhấn mạnh."
+     "why": "Đây là nội dung của nguyên tắc thống nhất lý luận và thực tiễn."
     }
    ]
   },
@@ -728,30 +728,30 @@ window.TTHCM_DATA.chapters[1] = {
    "id": "C1-023",
    "section": "1.4",
    "sectionTitle": "Cơ sở phương pháp luận của việc nghiên cứu tư tưởng Hồ Chí Minh",
-   "page": 22,
-   "level": "nho",
-   "quote": "xung quanh hạt nhân cốt lõi là tư tưởng độc lập, tự do, dân chủ và chủ nghĩa xã hội",
-   "question": "Hạt nhân cốt lõi của hệ thống tư tưởng Hồ Chí Minh được giáo trình xác định là gì?",
+   "page": 20,
+   "level": "hieu",
+   "quote": "Lý luận cũng như cái tên (hoặc viên đạn). Thực hành cũng như cái đích để bắn.",
+   "question": "Hình ảnh “lý luận như cái tên (hoặc viên đạn), thực hành như cái đích để bắn” nhằm nhấn mạnh yêu cầu nào?",
    "options": [
     {
-     "text": "Tư tưởng độc lập, tự do, dân chủ và chủ nghĩa xã hội",
+     "text": "Lý luận phải được đem ra thực hành và thực hành phải nhằm theo lý luận",
      "correct": true,
-     "why": "Đúng: giáo trình nói hệ thống tư tưởng xoay quanh hạt nhân cốt lõi là tư tưởng độc lập, tự do, dân chủ và chủ nghĩa xã hội."
+     "why": "Tên phải bắn vào đích: giáo trình kết luận “Lý luận phải đem ra thực hành. Thực hành phải nhằm theo lý luận” và cảnh báo có tên mà không bắn hoặc bắn lung tung thì cũng như không có tên."
     },
     {
-     "text": "Tư tưởng giải phóng dân tộc và giải phóng con người",
+     "text": "Có lý luận là đủ, không cần thực hành",
      "correct": false,
-     "why": "Sai: đây là mục tiêu giải phóng được nêu ở phần đối tượng nghiên cứu, không phải hạt nhân cốt lõi của hệ thống."
+     "why": "Trái với hình ảnh: có tên mà không bắn thì vô ích, như không có tên."
     },
     {
-     "text": "Mối quan hệ giữa vấn đề dân tộc và vấn đề giai cấp",
+     "text": "Thực hành là tất cả, lý luận chỉ là phương tiện phụ",
      "correct": false,
-     "why": "Sai: đây là một mối quan hệ trọng yếu cần giải quyết, không phải hạt nhân cốt lõi."
+     "why": "Giáo trình nhấn mạnh không tuyệt đối hóa mặt nào giữa lý luận và thực tiễn; hình ảnh nói lên sự gắn kết hai chiều, không hạ thấp lý luận."
     },
     {
-     "text": "Những vấn đề cơ bản của cách mạng Việt Nam",
+     "text": "Lý luận phải có trước thực hành về mặt thời gian",
      "correct": false,
-     "why": "Sai: đây là đối tượng bao quát của tư tưởng, không phải hạt nhân được nêu."
+     "why": "Hình ảnh nói về sự gắn kết và định hướng giữa lý luận với thực hành, không bàn thứ tự thời gian."
     }
    ]
   },
@@ -762,27 +762,27 @@ window.TTHCM_DATA.chapters[1] = {
    "page": 21,
    "level": "hieu",
    "quote": "xem sự vật, hiện tượng đó đã xuất hiện trong lịch sử như thế nào, trải qua những giai đoạn phát triển chủ yếu nào",
-   "question": "Khi vận dụng quan điểm lịch sử - cụ thể, người nghiên cứu tư tưởng Hồ Chí Minh cần xem xét sự vật, hiện tượng như thế nào?",
+   "question": "Nội dung nào sau đây KHÔNG thuộc quan điểm lịch sử - cụ thể trong nghiên cứu tư tưởng Hồ Chí Minh?",
    "options": [
     {
-     "text": "Xem xét trong mối liên hệ lịch sử từ lúc xuất hiện, qua các giai đoạn phát triển đến hiện nay",
+     "text": "Tìm ra các điểm tương đồng giữa các giai cấp, tầng lớp để nhân lên, tạo ra lực lượng cách mạng tổng hợp",
      "correct": true,
-     "why": "Đúng: giáo trình yêu cầu xem sự vật đã xuất hiện trong lịch sử như thế nào, trải qua những giai đoạn phát triển chủ yếu nào, rồi từ quan điểm phát triển đó xem hiện nay."
+     "why": "Đây là nội dung của quan điểm toàn diện và hệ thống: giải quyết mối quan hệ dân tộc - giai cấp trong tổng thể, nhân điểm tương đồng và hạn chế khác biệt, không phải của quan điểm lịch sử - cụ thể."
     },
     {
-     "text": "Chỉ xét trạng thái hiện tại, bỏ qua quá trình hình thành và phát triển của sự vật",
+     "text": "Vận dụng chủ nghĩa duy vật lịch sử vào nghiên cứu tư tưởng Hồ Chí Minh",
      "correct": false,
-     "why": "Sai: bỏ qua quá trình lịch sử là trái với yêu cầu của quan điểm lịch sử - cụ thể."
+     "why": "Đây chính là yêu cầu mở đầu của quan điểm lịch sử - cụ thể trong giáo trình."
     },
     {
-     "text": "Chỉ dựa vào ý kiến chủ quan của người nghiên cứu về hiện tượng được xem xét",
+     "text": "Xem sự vật đã xuất hiện trong lịch sử thế nào, trải qua những giai đoạn phát triển chủ yếu nào",
      "correct": false,
-     "why": "Sai: quan điểm này đòi hỏi xem xét khách quan theo mối liên hệ lịch sử, không thay bằng ý chủ quan."
+     "why": "Đây là nội dung trực tiếp của quan điểm lịch sử - cụ thể, dựa theo quan điểm của V.I. Lênin."
     },
     {
-     "text": "Tách sự vật khỏi điều kiện lịch sử cụ thể để tìm ra bản chất thuần túy của nó",
+     "text": "Nhận thức bản chất tư tưởng mang dấu ấn quá trình phát triển lịch sử, sáng tạo, đổi mới",
      "correct": false,
-     "why": "Sai: tách khỏi điều kiện lịch sử làm mất chính đặc điểm mà quan điểm lịch sử - cụ thể cần nắm."
+     "why": "Đây là kết quả khi nắm vững quan điểm lịch sử - cụ thể theo giáo trình."
     }
    ]
   },
@@ -790,30 +790,30 @@ window.TTHCM_DATA.chapters[1] = {
    "id": "C1-025",
    "section": "1.4",
    "sectionTitle": "Cơ sở phương pháp luận của việc nghiên cứu tư tưởng Hồ Chí Minh",
-   "page": 20,
+   "page": 23,
    "level": "hieu",
-   "quote": "có kinh nghiệm mà không có lý luận, cũng như một mắt sáng, một mắt mờ",
-   "question": "Theo Hồ Chí Minh, người “có kinh nghiệm mà không có lý luận” được ví như thế nào?",
+   "quote": "Muốn thích nghị, phải luôn luôn tự đổi mới để phát triển.",
+   "question": "Theo quan điểm kế thừa và phát triển, câu “Muốn thích nghi, phải luôn luôn tự đổi mới để phát triển” hàm ý gì?",
    "options": [
     {
-     "text": "Một mắt sáng, một mắt mờ",
+     "text": "Thích nghi không phải là giữ nguyên mà là tự đổi mới, khẳng định cái mới, bắt kịp cái tiến bộ",
      "correct": true,
-     "why": "Đúng: giáo trình dẫn hình ảnh có kinh nghiệm mà không có lý luận cũng như một mắt sáng, một mắt mờ."
+     "why": "Giáo trình giải thích quá trình phát triển là quá trình khẳng định cái mới, phủ định cái cũ, giải phóng khỏi ràng buộc lạc hậu để bắt kịp cái tiên tiến, tiến bộ."
     },
     {
-     "text": "Một cái hòm đựng sách",
+     "text": "Thích nghi là chấp nhận mọi hoàn cảnh mà không cần thay đổi",
      "correct": false,
-     "why": "Sai: hình ảnh này chỉ người xem nhiều sách mà không biết đem ra thực hành, tức bệnh lý luận suông."
+     "why": "Ngược lại, giáo trình nói muốn thích nghi thì phải luôn luôn tự đổi mới."
     },
     {
-     "text": "Cái kim chỉ nam chỉ phương hướng",
+     "text": "Chỉ cần đổi mới khi hoàn cảnh đã thay đổi hoàn toàn",
      "correct": false,
-     "why": "Sai: đây là hình ảnh khẳng định vai trò chỉ hướng của lý luận nói chung, không phải lời phê bình người “có kinh nghiệm mà không có lý luận”."
+     "why": "Giáo trình nói “luôn luôn”, vì sự vật, hiện tượng ở trong trạng thái vận động, biến đổi không ngừng."
     },
     {
-     "text": "Cái tên không có đích để bắn",
+     "text": "Phát triển là từ bỏ toàn bộ giá trị cũ",
      "correct": false,
-     "why": "Sai: hình ảnh này nói về lý luận không gắn với thực hành, không phải về người có kinh nghiệm thiếu lý luận."
+     "why": "Nguyên tắc là kế thừa và phát triển: phủ định cái cũ gắn với khẳng định cái mới, không phải phủ định sạch trơn."
     }
    ]
   },
@@ -821,30 +821,30 @@ window.TTHCM_DATA.chapters[1] = {
    "id": "C1-026",
    "section": "1.4",
    "sectionTitle": "Cơ sở phương pháp luận của việc nghiên cứu tư tưởng Hồ Chí Minh",
-   "page": 19,
-   "level": "hieu",
-   "quote": "vì thực tiễn khái quát nên lý luận và chính lý luận lại chỉ đạo thực tiễn",
-   "question": "Vì sao Hồ Chí Minh vừa coi trọng lý luận, vừa coi trọng thực tiễn?",
+   "page": 21,
+   "level": "van-dung",
+   "quote": "bản chất tư tưởng đó mang đậm dấu ấn của quá trình phát triển lịch sử",
+   "question": "Một sinh viên trích nguyên văn một luận điểm trong bài nói của Hồ Chí Minh ở thời kỳ kháng chiến rồi kết luận luận điểm đó đúng nguyên nghĩa cho mọi giai đoạn, không xét bối cảnh ra đời và giai đoạn phát triển của tư tưởng. Cách làm này vi phạm rõ nhất nguyên tắc nào?",
    "options": [
     {
-     "text": "Vì thực tiễn khái quát nên lý luận và chính lý luận lại chỉ đạo thực tiễn",
+     "text": "Quan điểm lịch sử - cụ thể",
      "correct": true,
-     "why": "Đúng: giáo trình giải thích trực tiếp như vậy khi nói Người vừa coi trọng lý luận, vừa coi trọng thực tiễn."
+     "why": "Nguyên tắc này đòi xem sự vật đã xuất hiện trong lịch sử thế nào, qua những giai đoạn phát triển chủ yếu nào và hiện nay ra sao; tách luận điểm khỏi bối cảnh sẽ không nhận thức được bản chất mang dấu ấn lịch sử của tư tưởng."
     },
     {
-     "text": "Vì lý luận quan trọng hơn thực tiễn nên cần ưu tiên lý luận",
+     "text": "Quan điểm toàn diện và hệ thống",
      "correct": false,
-     "why": "Sai: giáo trình không tuyệt đối hóa mặt nào giữa lý luận và thực tiễn."
+     "why": "Nguyên tắc này bàn về mối liên hệ giữa các bộ phận trong hệ thống quanh hạt nhân cốt lõi, không trực tiếp bàn về bối cảnh thời gian của luận điểm."
     },
     {
-     "text": "Vì thực tiễn luôn đúng còn lý luận chỉ là phần phụ không cần thiết",
+     "text": "Thống nhất lý luận và thực tiễn",
      "correct": false,
-     "why": "Sai: giáo trình nhấn mạnh lý luận chỉ đạo thực tiễn, không hạ thấp lý luận như vậy."
+     "why": "Nguyên tắc này đòi lý luận gắn với thực tiễn, không phải đòi xét bối cảnh ra đời của một luận điểm."
     },
     {
-     "text": "Vì lý luận và thực tiễn là hai lĩnh vực tách rời, không liên quan",
+     "text": "Quan điểm kế thừa và phát triển",
      "correct": false,
-     "why": "Sai: giáo trình xem chúng thống nhất biện chứng, trong lý luận đã có thực tiễn và ngược lại."
+     "why": "Nguyên tắc này bàn về vận dụng, phát triển tư tưởng trong điều kiện lịch sử mới; lỗi ở tình huống là hiểu sai nguyên nghĩa vì thiếu bối cảnh, thuộc quan điểm lịch sử - cụ thể."
     }
    ]
   },
@@ -852,30 +852,30 @@ window.TTHCM_DATA.chapters[1] = {
    "id": "C1-027",
    "section": "1.4",
    "sectionTitle": "Cơ sở phương pháp luận của việc nghiên cứu tư tưởng Hồ Chí Minh",
-   "page": 23,
+   "page": 22,
    "level": "van-dung",
-   "quote": "không chỉ biết kế thừa, vận dụng mà còn phải biết phát triển sáng tạo tư tưởng của Người trong điều kiện lịch sử mới",
-   "question": "Một nhóm sinh viên cho rằng chỉ cần học thuộc và lặp lại nguyên văn tư tưởng Hồ Chí Minh là đủ. Theo quan điểm kế thừa và phát triển, nhận định đó thiếu điều gì?",
+   "quote": "Nếu tách rời một yếu tố nào đó khỏi hệ thống sẽ hiểu sai tư tưởng Hồ Chí Minh.",
+   "question": "Một sinh viên chuyên sâu tư tưởng đại đoàn kết của Hồ Chí Minh nhưng không đặt nó trong hệ thống quanh hạt nhân độc lập, tự do, dân chủ và chủ nghĩa xã hội, rồi kết luận đại đoàn kết là mục đích tự thân. Kết luận đó mắc lỗi gì theo nguyên tắc toàn diện và hệ thống?",
    "options": [
     {
-     "text": "Sự phát triển sáng tạo tư tưởng của Người trong điều kiện lịch sử mới",
+     "text": "Đã tách rời một yếu tố khỏi hệ thống nên hiểu sai tư tưởng Hồ Chí Minh",
      "correct": true,
-     "why": "Đúng: giáo trình đòi hỏi không chỉ kế thừa, vận dụng mà còn phát triển sáng tạo trong điều kiện lịch sử mới và bối cảnh cụ thể."
+     "why": "Giáo trình cảnh báo tách rời một yếu tố khỏi hệ thống sẽ hiểu sai; đại đoàn kết phải được đặt trong mối liên hệ với hạt nhân độc lập, tự do, dân chủ và chủ nghĩa xã hội."
     },
     {
-     "text": "Việc kế thừa tư tưởng của Người",
+     "text": "Đã bỏ qua bối cảnh lịch sử ra đời của tư tưởng đại đoàn kết",
      "correct": false,
-     "why": "Sai: học thuộc và lặp lại nguyên văn chính là kế thừa tư tưởng; điều còn thiếu là sự phát triển sáng tạo."
+     "why": "Đó là lỗi thuộc quan điểm lịch sử - cụ thể, không phải lỗi mà tình huống nêu."
     },
     {
-     "text": "Việc giữ nguyên tư tưởng của Người trong mọi hoàn cảnh",
+     "text": "Đã không kiểm chứng tư tưởng đại đoàn kết với thực tiễn cách mạng",
      "correct": false,
-     "why": "Sai: giữ nguyên trong mọi hoàn cảnh chính là thiếu phát triển sáng tạo, trái với yêu cầu vận dụng vào điều kiện lịch sử mới."
+     "why": "Đó là vấn đề của nguyên tắc thống nhất lý luận và thực tiễn; tình huống nêu lỗi về vị trí của yếu tố trong hệ thống."
     },
     {
-     "text": "Việc tách tư tưởng của Người khỏi thực tiễn cách mạng",
+     "text": "Đã không kế thừa và phát triển tư tưởng đại đoàn kết",
      "correct": false,
-     "why": "Sai: tách khỏi thực tiễn là khuynh hướng sai, không phải điều cần bổ sung."
+     "why": "Kế thừa và phát triển bàn về vận dụng tư tưởng trong điều kiện mới; ở đây là nhận thức sai về vị trí của đại đoàn kết trong hệ thống."
     }
    ]
   },
@@ -883,30 +883,30 @@ window.TTHCM_DATA.chapters[1] = {
    "id": "C1-028",
    "section": "1.4",
    "sectionTitle": "Cơ sở phương pháp luận của việc nghiên cứu tư tưởng Hồ Chí Minh",
-   "page": 22,
+   "page": 20,
    "level": "van-dung",
-   "quote": "Nếu tách rời một yếu tố nào đó khỏi hệ thống sẽ hiểu sai tư tưởng Hồ Chí Minh.",
-   "question": "Một sinh viên chỉ nghiên cứu một bài viết duy nhất của Hồ Chí Minh rồi kết luận về toàn bộ tư tưởng của Người. Theo quan điểm toàn diện và hệ thống, cách làm đó sai ở chỗ nào?",
+   "quote": "dù xem được hằng ngàn hàng vạn quyển lý luận, nếu không biết đem ra thực hành, thì khác nào một cái hòm đựng sách",
+   "question": "Một nhóm đọc rất nhiều sách lý luận nhưng không đem ra thực hành, lại thích trích dẫn để “lòe” người khác. Hồ Chí Minh ví nhóm người này với hình ảnh nào?",
    "options": [
     {
-     "text": "Đã tách rời một yếu tố khỏi hệ thống nên dễ hiểu sai tư tưởng Hồ Chí Minh",
+     "text": "Một cái hòm đựng sách",
      "correct": true,
-     "why": "Đúng: giáo trình chỉ rõ nếu tách rời một yếu tố nào đó khỏi hệ thống sẽ hiểu sai tư tưởng Hồ Chí Minh."
+     "why": "Đúng, vì đọc nhiều mà không đem ra thực hành thì sách chỉ chất chứa trong hòm; giáo trình nói phải ra sức thực hành mới thành người biết lý luận."
     },
     {
-     "text": "Đã bỏ qua quan điểm lịch sử - cụ thể nên không thấy bối cảnh hình thành",
+     "text": "Một mắt sáng, một mắt mờ",
      "correct": false,
-     "why": "Sai: đây là hạn chế theo quan điểm lịch sử - cụ thể, không phải lỗi chính mà quan điểm toàn diện và hệ thống chỉ ra."
+     "why": "Hình ảnh này dành cho người có kinh nghiệm mà không có lý luận, không phải người đọc nhiều mà không thực hành."
     },
     {
-     "text": "Đã không phân biệt phương pháp lôgíc với phương pháp lịch sử",
+     "text": "Người nhắm mắt mà đi",
      "correct": false,
-     "why": "Sai: đây là vấn đề phương pháp cụ thể, không phải lỗi về tính hệ thống của tư tưởng."
+     "why": "Hình ảnh này dành cho người không có lý luận, trong khi nhóm này đọc rất nhiều lý luận."
     },
     {
-     "text": "Đã không kế thừa và phát triển tư tưởng của Người trong điều kiện mới",
+     "text": "Cái tên bắn lung tung",
      "correct": false,
-     "why": "Sai: đây là nội dung của quan điểm kế thừa và phát triển, không phải lỗi được nêu cho trường hợp này."
+     "why": "Hình ảnh này dành cho người thực hành không nhằm theo lý luận; nhóm này còn chưa thực hành, nên hình ảnh đúng là hòm đựng sách."
     }
    ]
   },
@@ -914,30 +914,30 @@ window.TTHCM_DATA.chapters[1] = {
    "id": "C1-029",
    "section": "1.5",
    "sectionTitle": "Một số phương pháp cụ thể",
-   "page": 23,
+   "page": 24,
    "level": "nho",
-   "quote": "nghiên cứu một cách tổng quát nhằm tìm ra được bản chất vốn có của sự vật, hiện tượng và khái quát thành lý luận",
-   "question": "Mục đích của phương pháp lôgíc khi nghiên cứu tư tưởng Hồ Chí Minh là gì?",
+   "quote": "phương pháp nghiên cứu lịch sử tư tưởng là cách vận dụng sát hợp với nghiên cứu tư tưởng Hồ Chí Minh",
+   "question": "Phương pháp nào được giáo trình đánh giá là “cách vận dụng sát hợp với nghiên cứu tư tưởng Hồ Chí Minh”?",
    "options": [
     {
-     "text": "Tìm ra bản chất vốn có của sự vật, hiện tượng và khái quát thành lý luận",
+     "text": "Phương pháp nghiên cứu lịch sử tư tưởng",
      "correct": true,
-     "why": "Đúng: giáo trình nêu phương pháp lôgíc nghiên cứu tổng quát nhằm tìm bản chất vốn có và khái quát thành lý luận."
+     "why": "Đúng nguyên văn: giáo trình nêu phương pháp nghiên cứu lịch sử tư tưởng là cách vận dụng sát hợp với việc nghiên cứu tư tưởng Hồ Chí Minh."
     },
     {
-     "text": "Trình bày sự vật theo trình tự thời gian từ phát sinh, phát triển đến hệ quả",
+     "text": "Phương pháp lôgíc",
      "correct": false,
-     "why": "Sai: đây là cách nghiên cứu của phương pháp lịch sử."
+     "why": "Phương pháp lôgíc nhằm tìm bản chất vốn có và khái quát thành lý luận; giáo trình không đánh giá nó là “sát hợp” như phương pháp lịch sử tư tưởng."
     },
     {
-     "text": "Thu thập ý kiến bằng bảng hỏi và xử lý số liệu điều tra xã hội học",
+     "text": "Phương pháp phân tích văn bản",
      "correct": false,
-     "why": "Sai: đây là một phương pháp cụ thể khác, không phải phương pháp lôgíc."
+     "why": "Đây là phương pháp cần thiết nhưng phải kết hợp với nghiên cứu thực tiễn, không được nêu là “cách vận dụng sát hợp”."
     },
     {
-     "text": "Phân tích toàn bộ tác phẩm văn học và bài nói của Hồ Chí Minh",
+     "text": "Phương pháp điều tra xã hội học",
      "correct": false,
-     "why": "Sai: đây là công việc của phương pháp phân tích văn bản, không phải mục đích của phương pháp lôgíc."
+     "why": "Đây chỉ là phương pháp bổ sung được nêu ở cuối mục, không phải phương pháp được đánh giá “sát hợp”."
     }
    ]
   },
@@ -947,28 +947,28 @@ window.TTHCM_DATA.chapters[1] = {
    "sectionTitle": "Một số phương pháp cụ thể",
    "page": 24,
    "level": "hieu",
-   "quote": "rất cân thiết phải kết hợp sử dụng một cách chặt chế phương pháp lôgíc và phương pháp lịch sử",
-   "question": "Vì sao giáo trình yêu cầu kết hợp chặt chẽ phương pháp lôgíc với phương pháp lịch sử khi nghiên cứu tư tưởng Hồ Chí Minh?",
+   "quote": "nghiên cứu sự vật và hiện tượng theo trình tự thời gian, quá trình diễn biến đi từ phát sinh, phát triển đến hệ quả của nó",
+   "question": "Sự khác nhau cơ bản giữa phương pháp lịch sử và phương pháp lôgíc là gì?",
    "options": [
     {
-     "text": "Vì lôgíc khái quát bản chất thành lý luận, lịch sử theo dõi quá trình diễn biến; cần kết hợp cả hai",
+     "text": "Lịch sử đi theo trình tự thời gian từ phát sinh đến hệ quả; lôgíc khái quát bản chất vốn có thành lý luận",
      "correct": true,
-     "why": "Đúng: lôgíc tìm bản chất vốn có và khái quát lý luận, lịch sử nghiên cứu theo trình tự thời gian, nên cần kết hợp chặt chẽ."
+     "why": "Giáo trình mô tả phương pháp lịch sử theo trình tự thời gian, diễn biến; còn phương pháp lôgíc nghiên cứu tổng quát nhằm tìm bản chất vốn có của sự vật, hiện tượng và khái quát thành lý luận."
     },
     {
-     "text": "Vì chỉ cần phương pháp lịch sử là đủ để tìm ra bản chất của tư tưởng Hồ Chí Minh",
+     "text": "Lịch sử khái quát bản chất thành lý luận; lôgíc đi theo trình tự thời gian",
      "correct": false,
-     "why": "Sai: nếu chỉ theo trình tự lịch sử thì thiếu khái quát lôgíc để tìm bản chất."
+     "why": "Đây là sự đảo ngược vai trò của hai phương pháp so với giáo trình."
     },
     {
-     "text": "Vì phương pháp lôgíc không áp dụng được cho sự vật có quá trình lịch sử phát triển",
+     "text": "Lịch sử chỉ dùng cho quá khứ, lôgíc chỉ dùng cho hiện tại",
      "correct": false,
-     "why": "Sai: giáo trình vẫn dùng lôgíc để tìm bản chất, mối liên hệ tất yếu của sự vật."
+     "why": "Giáo trình không phân chia như vậy; cả hai đều dùng trong nghiên cứu tư tưởng Hồ Chí Minh và cần kết hợp."
     },
     {
-     "text": "Vì hai phương pháp thực chất là một, chỉ khác tên gọi nên dùng cách nào cũng được",
+     "text": "Lôgíc phải đi trước, lịch sử đi sau để kiểm chứng",
      "correct": false,
-     "why": "Sai: giáo trình phân biệt rõ lôgíc (tổng quát, bản chất) với lịch sử (trình tự thời gian) nên mới cần kết hợp."
+     "why": "Giáo trình đòi kết hợp chặt chẽ hai phương pháp, không nêu thứ tự trước sau."
     }
    ]
   },
@@ -977,29 +977,29 @@ window.TTHCM_DATA.chapters[1] = {
    "section": "1.5",
    "sectionTitle": "Một số phương pháp cụ thể",
    "page": 24,
-   "level": "van-dung",
+   "level": "hieu",
    "quote": "Có nhiều nội dung phản ánh tư tưởng Hồ Chí Minh không ở trong văn bản mà là ở trong chỉ đạo",
-   "question": "Một sinh viên chỉ đọc toàn tập Hồ Chí Minh mà không tìm hiểu hoạt động chỉ đạo cách mạng của Người. Theo giáo trình, sinh viên đó bỏ sót điều gì?",
+   "question": "Vì sao nghiên cứu tư tưởng Hồ Chí Minh không thể chỉ phân tích văn bản mà phải kết hợp nghiên cứu hoạt động thực tiễn của Người?",
    "options": [
     {
-     "text": "Nhiều nội dung tư tưởng phản ánh qua chỉ đạo thực tiễn, không chỉ qua văn bản",
+     "text": "Vì di sản của Người không chỉ là tác phẩm mà còn ở toàn bộ cuộc đời hoạt động, thực tiễn chỉ đạo; nhiều nội dung không nằm trong văn bản",
      "correct": true,
-     "why": "Đúng: giáo trình nêu di sản không chỉ là tác phẩm mà còn ở toàn bộ cuộc đời hoạt động, nhiều nội dung không ở văn bản mà ở chỉ đạo thực tiễn."
+     "why": "Giáo trình nói rõ điều này: tư tưởng còn phản ánh qua hoạt động thực tiễn chỉ đạo cách mạng và cuộc sống hằng ngày, là bộ phận quan trọng của hệ thống quan điểm."
     },
     {
-     "text": "Không bỏ sót gì, vì toàn tập văn bản đã chứa đựng mọi tư tưởng của Người",
+     "text": "Vì các văn bản trong Toàn tập chưa được tập hợp đầy đủ và còn đang sưu tầm",
      "correct": false,
-     "why": "Sai: giáo trình khẳng định còn nhiều nội dung phản ánh qua thực tiễn chỉ đạo và hoạt động của Người."
+     "why": "Đó là lý do cần bổ sung tư liệu, nhưng không phải lý do phải nghiên cứu thực tiễn chỉ đạo: thực tiễn chỉ đạo tự nó là một bộ phận của tư tưởng."
     },
     {
-     "text": "Chỉ bỏ sót phần thơ văn của Hồ Chí Minh chưa được tuyển vào toàn tập",
+     "text": "Vì phương pháp phân tích văn bản không phù hợp với tư tưởng Hồ Chí Minh",
      "correct": false,
-     "why": "Sai: thiếu sót là bỏ qua thực tiễn chỉ đạo, không phải chỉ một thể loại văn bản."
+     "why": "Giáo trình nói trước hết phải dựa vào tác phẩm; văn bản vẫn là cơ sở đầu tiên, chỉ là không đủ."
     },
     {
-     "text": "Chỉ bỏ sót các bài nói chưa được in thành sách trong bộ toàn tập",
+     "text": "Vì hoạt động thực tiễn quan trọng hơn mọi văn bản",
      "correct": false,
-     "why": "Sai: vấn đề là di sản thực tiễn nói chung, không chỉ bài nói chưa in."
+     "why": "Giáo trình nói kết hợp, không xếp hơn kém giữa văn bản và thực tiễn."
     }
    ]
   },
@@ -1007,30 +1007,30 @@ window.TTHCM_DATA.chapters[1] = {
    "id": "C1-032",
    "section": "1.5",
    "sectionTitle": "Một số phương pháp cụ thể",
-   "page": 25,
+   "page": 24,
    "level": "van-dung",
-   "quote": "các phương pháp chuyên ngành và liên ngành cần được sử dụng để nghiên cứu toàn bộ hệ thống tư tưởng Hồ Chí Minh",
-   "question": "Tư tưởng Hồ Chí Minh thể hiện qua nhiều lĩnh vực như chính trị, triết học, kinh tế, quân sự, văn hóa. Theo giáo trình, nên dùng nhóm phương pháp nào để nghiên cứu?",
+   "quote": "rất cân thiết phải kết hợp sử dụng một cách chặt chế phương pháp lôgíc và phương pháp lịch sử",
+   "question": "Một nhóm sinh viên nghiên cứu một bài nói của Hồ Chí Minh nhưng chỉ tra từ ngữ, bố cục văn bản, không đối chiếu hoàn cảnh lịch sử và hoạt động chỉ đạo cách mạng gắn với bài nói đó. Theo mục 1.5, nhóm cần bổ sung cách làm nào?",
    "options": [
     {
-     "text": "Các phương pháp chuyên ngành và liên ngành",
+     "text": "Kết hợp phương pháp lôgíc với phương pháp lịch sử, đồng thời kết hợp phân tích văn bản với nghiên cứu hoạt động thực tiễn của Hồ Chí Minh",
      "correct": true,
-     "why": "Đúng: vì tư tưởng thể hiện qua nhiều lĩnh vực, giáo trình yêu cầu sử dụng phương pháp chuyên ngành và liên ngành."
+     "why": "Giáo trình yêu cầu kết hợp chặt chẽ lôgíc và lịch sử, và phân tích văn bản phải đi với nghiên cứu thực tiễn chỉ đạo; nhóm đang thiếu cả bối cảnh lịch sử lẫn thực tiễn."
     },
     {
-     "text": "Chỉ phương pháp lịch sử theo trình tự thời gian",
+     "text": "Chỉ bổ sung phương pháp điều tra xã hội học",
      "correct": false,
-     "why": "Sai: lịch sử là một phương pháp cần thiết nhưng không đủ cho hệ thống nhiều lĩnh vực."
+     "why": "Điều tra xã hội học là phương pháp có thể dùng, nhưng không giải quyết trực tiếp việc bỏ bối cảnh lịch sử và thực tiễn chỉ đạo."
     },
     {
-     "text": "Chỉ phương pháp phân tích văn bản và ghi chép tư liệu",
+     "text": "Chỉ dùng phương pháp chuyên ngành văn học",
      "correct": false,
-     "why": "Sai: phân tích văn bản không bao quát hết các lĩnh vực thể hiện tư tưởng."
+     "why": "Phương pháp chuyên ngành chỉ hẹp vào một lĩnh vực; tư tưởng Hồ Chí Minh thể hiện qua nhiều lĩnh vực nên cần cả liên ngành, và vẫn phải kết hợp lịch sử với thực tiễn."
     },
     {
-     "text": "Chỉ phương pháp điều tra xã hội học",
+     "text": "Thay văn bản bằng hồi ký của người khác viết về Hồ Chí Minh",
      "correct": false,
-     "why": "Sai: điều tra xã hội học là phương pháp bổ sung, không thay thế chuyên ngành và liên ngành."
+     "why": "Giáo trình nói trước hết phải dựa vào tác phẩm của Người; hồi ký chỉ bổ sung, không thay thế văn bản."
     }
    ]
   },
@@ -1040,28 +1040,28 @@ window.TTHCM_DATA.chapters[1] = {
    "sectionTitle": "Một số phương pháp cụ thể",
    "page": 25,
    "level": "van-dung",
-   "quote": "cần đổi mới và hiện đại hóa các phương pháp nghiên cứu cụ thể",
-   "question": "Một nhóm nghiên cứu muốn nâng cao trình độ khoa học của đề tài về tư tưởng Hồ Chí Minh. Theo giáo trình, họ cần làm gì?",
+   "quote": "các phương pháp chuyên ngành và liên ngành cần được sử dụng để nghiên cứu toàn bộ hệ thống tư tưởng Hồ Chí Minh",
+   "question": "Một nhóm nhận hai đề tài: “tư tưởng quân sự của Hồ Chí Minh” và “tư tưởng văn hóa của Hồ Chí Minh”. Theo mục 1.5, nhóm cần sử dụng nhóm phương pháp nào cho cả hai đề tài?",
    "options": [
     {
-     "text": "Đổi mới và hiện đại hóa các phương pháp nghiên cứu cụ thể",
+     "text": "Phương pháp chuyên ngành và liên ngành",
      "correct": true,
-     "why": "Đúng: giáo trình nêu để đạt trình độ khoa học ngày một cao hơn cần đổi mới và hiện đại hóa phương pháp nghiên cứu cụ thể."
+     "why": "Giáo trình giải thích Hồ Chí Minh thể hiện tư tưởng qua nhiều lĩnh vực như chính trị, triết học, kinh tế, quân sự, tư tưởng văn hóa, nên cần cả phương pháp chuyên ngành lẫn liên ngành để nghiên cứu toàn bộ hệ thống và từng tác phẩm."
     },
     {
-     "text": "Chỉ tăng khối lượng văn bản cần đọc mà không đổi phương pháp",
+     "text": "Chỉ phương pháp điều tra xã hội học",
      "correct": false,
-     "why": "Sai: đọc nhiều mà không đổi mới phương pháp thì không nâng cao trình độ khoa học như yêu cầu."
+     "why": "Đây là phương pháp bổ sung, không thể thay thế phương pháp chuyên ngành và liên ngành."
     },
     {
-     "text": "Giữ nguyên phương pháp cũ vì đã từng được sử dụng",
+     "text": "Chỉ phương pháp phân tích văn bản",
      "correct": false,
-     "why": "Sai: giáo trình yêu cầu đổi mới, không giữ nguyên phương pháp cũ."
+     "why": "Phân tích văn bản là cần thiết nhưng không đủ, nhất là khi tư tưởng trải rộng nhiều lĩnh vực."
     },
     {
-     "text": "Chỉ dùng một phương pháp duy nhất cho mọi đề tài",
+     "text": "Chỉ phương pháp lịch sử",
      "correct": false,
-     "why": "Sai: phương pháp cụ thể phải xuất phát từ yêu cầu nghiên cứu nội dung, không áp dụng máy móc một phương pháp."
+     "why": "Phương pháp lịch sử cần kết hợp với lôgíc và các phương pháp khác, không đủ cho hai đề tài đa ngành."
     }
    ]
   },
@@ -1069,30 +1069,30 @@ window.TTHCM_DATA.chapters[1] = {
    "id": "C1-034",
    "section": "1.6",
    "sectionTitle": "Góp phần nâng cao năng lực tư duy lý luận",
-   "page": 26,
+   "page": 27,
    "level": "nho",
-   "quote": "cùng với chủ nghĩa Mác - Lênin làm thành nền tảng tư tưởng và kim chỉ nam cho hành động",
-   "question": "Cùng với chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh làm thành cái gì của Đảng và cách mạng Việt Nam?",
+   "quote": "xây dựng một nước Việt Nam hòa bình, thống nhất, độc lập, đân chủ và giàu mạnh",
+   "question": "Trong mục 1.6, “mong muốn cuối cùng của Hồ Chí Minh” được trích là xây dựng một nước Việt Nam như thế nào?",
    "options": [
     {
-     "text": "Nền tảng tư tưởng và kim chỉ nam cho hành động",
+     "text": "Hòa bình, thống nhất, độc lập, dân chủ và giàu mạnh, góp phần xứng đáng vào sự nghiệp cách mạng thế giới",
      "correct": true,
-     "why": "Đúng: giáo trình nêu cùng với chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh làm thành nền tảng tư tưởng và kim chỉ nam cho hành động."
+     "why": "Đúng trật tự nguyên văn trong giáo trình (OCR ghi “đân chủ”): hòa bình, thống nhất, độc lập, dân chủ và giàu mạnh."
     },
     {
-     "text": "Hệ thống quan điểm toàn diện và sâu sắc",
+     "text": "Hòa bình, độc lập, thống nhất, dân chủ và giàu mạnh",
      "correct": false,
-     "why": "Sai: đây là cách mô tả hệ thống tư tưởng, không phải vai trò làm thành nền tảng tư tưởng được hỏi."
+     "why": "Sai trật tự: giáo trình ghi “hòa bình, thống nhất, độc lập, dân chủ”."
     },
     {
-     "text": "Phương pháp luận nghiên cứu khoa học",
+     "text": "Hòa bình, thống nhất, tự do, dân chủ và giàu mạnh",
      "correct": false,
-     "why": "Sai: phương pháp luận Mác - Lênin là cơ sở, còn câu hỏi là vai trò nền tảng tư tưởng."
+     "why": "Giáo trình ghi “độc lập”, không phải “tự do”."
     },
     {
-     "text": "Di sản tinh thần quý báu của dân tộc Việt Nam",
+     "text": "Giàu mạnh, hòa bình, thống nhất, độc lập và dân chủ",
      "correct": false,
-     "why": "Sai: đây là nhận định về di sản, không phải vai trò cùng chủ nghĩa Mác - Lênin làm thành nền tảng."
+     "why": "Đảo trật tự các từ so với nguyên văn."
     }
    ]
   },
@@ -1100,30 +1100,30 @@ window.TTHCM_DATA.chapters[1] = {
    "id": "C1-035",
    "section": "1.6",
    "sectionTitle": "Góp phần nâng cao năng lực tư duy lý luận",
-   "page": 26,
+   "page": 27,
    "level": "hieu",
-   "quote": "trang bị cho sinh viên trì thức khoa học về hệ thống quan điểm toàn điện và sâu sắc",
-   "question": "Vì sao môn học Tư tưởng Hồ Chí Minh góp phần nâng cao năng lực tư duy lý luận cho sinh viên?",
+   "quote": "trong đó giai đoạn nghiên cứu ở trường đại học rất quan trọng",
+   "question": "Phát biểu nào SAI so với nội dung mục 1.6?",
    "options": [
     {
-     "text": "Vì môn học trang bị tri thức khoa học, hình thành năng lực và phương pháp làm việc, niềm tin",
+     "text": "Năng lực tư duy lý luận chỉ được hình thành ở trường đại học",
      "correct": true,
-     "why": "Đúng: giáo trình nêu môn học góp phần trang bị tri thức khoa học về hệ thống quan điểm, hình thành năng lực, phương pháp làm việc, niềm tin, tình cảm cách mạng và củng cố lập trường."
+     "why": "Sai vì giáo trình nói năng lực đó được hình thành và phát triển từ nhiều nguồn, trải qua nhiều giai đoạn; giai đoạn đại học chỉ là rất quan trọng, gắn với tuổi trẻ."
     },
     {
-     "text": "Vì môn học chỉ cung cấp các sự kiện lịch sử để sinh viên ghi nhớ và thi lại",
+     "text": "Năng lực tư duy lý luận cần thiết để giải quyết những yêu cầu do cuộc sống đặt ra",
      "correct": false,
-     "why": "Sai: giáo trình không giới hạn ở sự kiện; mục tiêu là hình thành năng lực tư duy và phương pháp làm việc."
+     "why": "Đây là phát biểu đúng theo giáo trình, nên không phải đáp án."
     },
     {
-     "text": "Vì môn học chỉ rèn kỹ năng thuyết trình trước đám đông cho sinh viên",
+     "text": "Giai đoạn nghiên cứu ở trường đại học gắn với tuổi trẻ nên rất quan trọng",
      "correct": false,
-     "why": "Sai: thuyết trình không phải nội dung được nêu cho việc nâng cao năng lực tư duy lý luận."
+     "why": "Đây là phát biểu đúng theo giáo trình."
     },
     {
-     "text": "Vì môn học chỉ giúp sinh viên đạt điểm cao hơn các môn khác trong trường",
+     "text": "Môn học góp phần củng cố lập trường, kiên định mục tiêu độc lập dân tộc và chủ nghĩa xã hội",
      "correct": false,
-     "why": "Sai: đây là mục tiêu thiển cận, không phải lý do giáo trình nêu."
+     "why": "Đây là phát biểu đúng theo giáo trình."
     }
    ]
   },
@@ -1132,29 +1132,29 @@ window.TTHCM_DATA.chapters[1] = {
    "section": "1.7",
    "sectionTitle": "Giáo dục và định hướng thực hành đạo đức cách mạng, củng cố niềm tin khoa học gắn liền với trau dồi tình cảm cách mạng, bồi dưỡng lòng yêu nước",
    "page": 28,
-   "level": "hieu",
-   "quote": "góp phần thực bành đạo đức cách mạng, chống chủ nghĩa cá nhân, sống có ích cho xã hội",
-   "question": "Vì sao nghiên cứu môn học Tư tưởng Hồ Chí Minh góp phần giáo dục đạo đức cách mạng?",
+   "level": "nho",
+   "quote": "lòng tự hào về đất nước Việt Nam, về chế độ xã hội chủ nghĩa, về Hồ Chí Minh, về Đẳng Cộng sản Việt Nam",
+   "question": "Theo mục 1.7, môn học góp phần nâng cao lòng tự hào về những đối tượng nào?",
    "options": [
     {
-     "text": "Vì môn học góp phần thực hành đạo đức cách mạng, chống chủ nghĩa cá nhân, sống có ích cho xã hội",
+     "text": "Đất nước Việt Nam, chế độ xã hội chủ nghĩa, Hồ Chí Minh, Đảng Cộng sản Việt Nam",
      "correct": true,
-     "why": "Đúng: giáo trình nêu môn học góp phần thực hành đạo đức cách mạng, chống chủ nghĩa cá nhân, sống có ích cho xã hội, yêu và làm điều tốt, ghét và tránh cái xấu, cái ác."
+     "why": "Đúng bốn đối tượng theo giáo trình."
     },
     {
-     "text": "Vì môn học chủ yếu cung cấp số liệu thống kê về đạo đức xã hội hiện nay",
+     "text": "Đất nước Việt Nam, chế độ xã hội chủ nghĩa, Hồ Chí Minh, Mặt trận Tổ quốc Việt Nam",
      "correct": false,
-     "why": "Sai: môn học hướng tới thực hành đạo đức, không chỉ cung cấp số liệu."
+     "why": "Sai đối tượng cuối: giáo trình nêu Đảng Cộng sản Việt Nam, không phải Mặt trận Tổ quốc."
     },
     {
-     "text": "Vì chỉ cần biết tiểu sử Hồ Chí Minh là tự nhiên có được đạo đức cách mạng",
+     "text": "Đất nước Việt Nam, chế độ xã hội chủ nghĩa, nhân dân Việt Nam, Đảng Cộng sản Việt Nam",
      "correct": false,
-     "why": "Sai: giáo trình nói góp phần thực hành, tu dưỡng chứ không phải có đạo đức tự nhiên từ hiểu biết tiểu sử."
+     "why": "Sai: giáo trình nêu Hồ Chí Minh, không phải nhân dân Việt Nam."
     },
     {
-     "text": "Vì môn học có thể thay thế hoàn toàn việc tu dưỡng, rèn luyện của mỗi con người",
+     "text": "Truyền thống dân tộc, chế độ xã hội chủ nghĩa, Hồ Chí Minh, Đảng Cộng sản Việt Nam",
      "correct": false,
-     "why": "Sai: môn học chỉ góp phần, còn việc tu dưỡng, rèn luyện của mỗi người vẫn là điều cần thiết."
+     "why": "Sai đối tượng đầu: giáo trình nêu đất nước Việt Nam."
     }
    ]
   },
@@ -1164,28 +1164,28 @@ window.TTHCM_DATA.chapters[1] = {
    "sectionTitle": "Giáo dục và định hướng thực hành đạo đức cách mạng, củng cố niềm tin khoa học gắn liền với trau dồi tình cảm cách mạng, bồi dưỡng lòng yêu nước",
    "page": 28,
    "level": "van-dung",
-   "quote": "yêu và làm những điều tốt, điều thiện, ghét và tránh cái xấu, cái ác",
-   "question": "Một sinh viên thấy bạn cùng lớp sống ích kỷ, chỉ lo lợi ích cá nhân. Theo định hướng thực hành đạo đức cách mạng của môn học, sinh viên đó nên ứng xử thế nào?",
+   "quote": "Nghiên cứu môn học Tư tưởng Hồ Chí Minh góp phần thực bành đạo đức cách mạng, chống chủ nghĩa cá nhân",
+   "question": "Một sinh viên nói: “Tôi học Tư tưởng Hồ Chí Minh để biết thêm về cuộc đời Bác, còn đạo đức và lối sống là việc riêng của mỗi người”. Theo mục 1.7, nhận định này bỏ qua yêu cầu nào?",
    "options": [
     {
-     "text": "Tu dưỡng bản thân theo gương Hồ Chí Minh, chống chủ nghĩa cá nhân, sống có ích cho xã hội",
+     "text": "Thực hành đạo đức cách mạng, chống chủ nghĩa cá nhân và thường xuyên tu dưỡng theo tư tưởng, đạo đức, phong cách Hồ Chí Minh",
      "correct": true,
-     "why": "Đúng: giáo trình định hướng yêu và làm điều tốt, điều thiện, ghét và tránh cái xấu, cái ác; thực hành đạo đức cách mạng, chống chủ nghĩa cá nhân."
+     "why": "Mục 1.7 gắn việc hiểu biết cuộc đời, sự nghiệp với thực hành đạo đức cách mạng, chống chủ nghĩa cá nhân và tu dưỡng, rèn luyện bản thân; đó không phải việc riêng."
     },
     {
-     "text": "Chỉ phê phán bạn mà không xem lại và rèn luyện bản thân mình cho tốt hơn",
+     "text": "Đấu tranh phê phán quan điểm sai trái để bảo vệ sự trong sáng của chủ nghĩa Mác - Lênin",
      "correct": false,
-     "why": "Sai: môn học hướng tới tu dưỡng, rèn luyện chính mình chứ không chỉ phê phán người khác."
+     "why": "Đây là nội dung mục 1.6, không phải điều bị bỏ qua trong nhận định về đạo đức, lối sống."
     },
     {
-     "text": "Coi đó là chuyện riêng của bạn, không liên quan đến môn học đang học",
+     "text": "Xây dựng phương pháp học tập, tu dưỡng phù hợp điều kiện cụ thể của bản thân",
      "correct": false,
-     "why": "Sai: thực hành đạo đức cách mạng là định hướng của môn học, gắn với cách sống và cách ứng xử."
+     "why": "Đây là nội dung mục 1.8; nhận định của sinh viên nói về đạo đức, lối sống nên điều bị bỏ qua trước hết thuộc mục 1.7."
     },
     {
-     "text": "Đáp trả bằng cách cũng ưu tiên lợi ích cá nhân để không bị thiệt thòi",
+     "text": "Hiểu biết sâu sắc và toàn diện về cuộc đời, sự nghiệp của Hồ Chí Minh",
      "correct": false,
-     "why": "Sai: làm vậy là chiều theo cái xấu, trái với việc chống chủ nghĩa cá nhân."
+     "why": "Đây chính là điều sinh viên nói tới (“biết thêm về cuộc đời Bác”), không phải điều bị bỏ qua."
     }
    ]
   },
@@ -1194,29 +1194,29 @@ window.TTHCM_DATA.chapters[1] = {
    "section": "1.8",
    "sectionTitle": "Xây dựng, rèn luyện phương pháp và phong cách công tác",
    "page": 29,
-   "level": "nho",
-   "quote": "như phương châm của Hồ Chí Minh: Dĩ bất biến, ứng vạn biến",
-   "question": "Phương châm của Hồ Chí Minh được giáo trình nêu gắn với việc xây dựng phong cách công tác là gì?",
+   "level": "hieu",
+   "quote": "phương pháp học tập, tu dưỡng, rèn luyện phù hợp với điều kiện cụ thể của bản thân",
+   "question": "Hai cụm “phù hợp với điều kiện cụ thể của bản thân” và “phù hợp với hoàn cảnh” trong mục 1.8 cho thấy yêu cầu chung nào?",
    "options": [
     {
-     "text": "Dĩ bất biến, ứng vạn biến",
+     "text": "Vận dụng kiến thức, kỹ năng linh hoạt theo điều kiện và hoàn cảnh cụ thể, không rập khuôn máy móc",
      "correct": true,
-     "why": "Đúng: giáo trình dẫn phương châm của Hồ Chí Minh là Dĩ bất biến, ứng vạn biến."
+     "why": "Giáo trình yêu cầu xây dựng phương pháp học tập, tu dưỡng phù hợp điều kiện cụ thể của bản thân và các phong cách phù hợp với hoàn cảnh; cả hai đều nhấn mạnh sự phù hợp với thực tế cụ thể."
     },
     {
-     "text": "Lý luận như cái kim chỉ nam",
+     "text": "Phải từ bỏ phong cách Hồ Chí Minh vì không ai bắt chước được",
      "correct": false,
-     "why": "Sai: đây là hình ảnh về lý luận chỉ phương hướng trong công việc thực tế, không phải phương châm về phong cách."
+     "why": "Mục 1.7 nói rèn luyện theo tư tưởng, đạo đức, phong cách Hồ Chí Minh; mục 1.8 nói vận dụng phù hợp, không nói từ bỏ."
     },
     {
-     "text": "Nhắm mắt mà đi khi không có lý luận",
+     "text": "Chỉ cần xây dựng phong cách khi điều kiện thuận lợi",
      "correct": false,
-     "why": "Sai: đây là nhận định về vai trò của lý luận, không phải phương châm xây dựng phong cách."
+     "why": "Giáo trình không đặt điều kiện như vậy; phải phù hợp với hoàn cảnh hiện có."
     },
     {
-     "text": "Một mắt sáng, một mắt mờ khi thiếu lý luận",
+     "text": "Điều kiện của bản thân quan trọng hơn hoàn cảnh nên chỉ cần xét bản thân",
      "correct": false,
-     "why": "Sai: đây là hình ảnh phê bình thiếu lý luận, không phải phương châm phong cách."
+     "why": "Mục 1.8 nêu cả hai: điều kiện cụ thể của bản thân và hoàn cảnh."
     }
    ]
   },
@@ -1224,30 +1224,30 @@ window.TTHCM_DATA.chapters[1] = {
    "id": "C1-039",
    "section": "1.8",
    "sectionTitle": "Xây dựng, rèn luyện phương pháp và phong cách công tác",
-   "page": 28,
+   "page": 29,
    "level": "hieu",
-   "quote": "vận dụng tốt hơn những kiến thức và kỹ năng đã nghiên cứu, học tập vào việc xây dựng",
-   "question": "Vì sao nghiên cứu môn học Tư tưởng Hồ Chí Minh giúp người học xây dựng phương pháp và phong cách công tác?",
+   "quote": "giáo dục thế hệ trẻ tiếp tục hình thành và hoàn thiện nhân cách, trở thành những chiến sĩ tiên phong",
+   "question": "Theo mục 1.8, tư tưởng Hồ Chí Minh góp phần giáo dục thế hệ trẻ hướng tới mục tiêu nào?",
    "options": [
     {
-     "text": "Vì người học vận dụng kiến thức, kỹ năng vào xây dựng phương pháp học tập, tu dưỡng phù hợp bản thân",
+     "text": "Hình thành và hoàn thiện nhân cách, trở thành chiến sĩ tiên phong trong xây dựng và bảo vệ Tổ quốc Việt Nam xã hội chủ nghĩa",
      "correct": true,
-     "why": "Đúng: giáo trình nêu người học vận dụng những kiến thức, kỹ năng đã nghiên cứu, học tập vào xây dựng phương pháp học tập, tu dưỡng, rèn luyện phù hợp với điều kiện cụ thể của bản thân."
+     "why": "Đúng như giáo trình: góp phần làm cho đất nước đàng hoàng hơn, to đẹp hơn như khát vọng của Hồ Chí Minh và mỗi người Việt Nam yêu nước."
     },
     {
-     "text": "Vì môn học quy định sẵn một phong cách duy nhất cho mọi người học áp dụng",
+     "text": "Bồi đắp năng lực lý luận để trở thành công dân có ích cho xã hội",
      "correct": false,
-     "why": "Sai: giáo trình nói xây dựng phong cách phù hợp với hoàn cảnh, không áp đặt một khuôn duy nhất."
+     "why": "Đây là cách diễn đạt của mục 1.6 về năng lực tư duy lý luận, không phải mục tiêu của mục 1.8."
     },
     {
-     "text": "Vì phong cách công tác chỉ phụ thuộc vào điều kiện vật chất của trường học",
+     "text": "Nâng cao lòng tự hào về đất nước, chế độ, Hồ Chí Minh và Đảng",
      "correct": false,
-     "why": "Sai: phong cách được rèn qua vận dụng vào học tập, tu dưỡng, sinh hoạt của bản thân."
+     "why": "Đây là nội dung mục 1.7, không phải mục tiêu của mục 1.8."
     },
     {
-     "text": "Vì người học chỉ cần bắt chước phong cách của người khác mà không cần rèn luyện",
+     "text": "Trang bị tri thức khoa học về hệ thống quan điểm cách mạng Việt Nam",
      "correct": false,
-     "why": "Sai: giáo trình nhấn mạnh việc vận dụng, rèn luyện của chính người học."
+     "why": "Đây là nội dung mục 1.6."
     }
    ]
   },
@@ -1258,27 +1258,27 @@ window.TTHCM_DATA.chapters[1] = {
    "page": 29,
    "level": "van-dung",
    "quote": "phù hợp với hoàn cảnh như phương châm của Hồ Chí Minh: Dĩ bất biến, ứng vạn biến",
-   "question": "Một sinh viên chuyển từ phổ thông lên đại học, điều kiện học tập và sinh hoạt thay đổi. Vận dụng phương châm “Dĩ bất biến, ứng vạn biến”, bạn ấy nên làm gì?",
+   "question": "Trong cuộc họp câu lạc bộ, một sinh viên khăng khăng bảo vệ ý kiến cũ dù có dữ liệu mới, một bạn khác lại đổi ý liên tục theo số đông. Theo phương châm “Dĩ bất biến, ứng vạn biến” ở mục 1.8, cách xử sự nào phù hợp?",
    "options": [
     {
-     "text": "Giữ vững mục tiêu, lý tưởng, nguyên tắc và đổi mới phương pháp học tập, ứng xử phù hợp hoàn cảnh",
+     "text": "Giữ vững nguyên tắc cốt lõi nhưng điều chỉnh cách diễn đạt, cách làm khi có dữ liệu mới",
      "correct": true,
-     "why": "Đúng: bất biến là phần giữ vững, ứng vạn biến là ứng phó linh hoạt; giáo trình nêu xây dựng phong cách phù hợp với hoàn cảnh."
+     "why": "“Bất biến” là phần nguyên tắc cốt lõi giữ vững; “vạn biến” là linh hoạt ứng xử cho phù hợp hoàn cảnh - đúng như việc xây dựng phong cách tư duy, diễn đạt, làm việc, ứng xử theo hoàn cảnh."
     },
     {
-     "text": "Từ bỏ mục tiêu, lý tưởng cũ vì hoàn cảnh học tập và sinh hoạt đã thay đổi hoàn toàn",
+     "text": "Giữ nguyên mọi ý kiến để bảo toàn lập trường",
      "correct": false,
-     "why": "Sai: từ bỏ mục tiêu là buông bất biến, không phải ứng vạn biến."
+     "why": "Đó là “bất biến” cứng nhắc, thiếu “ứng vạn biến”: không điều chỉnh trước dữ liệu mới."
     },
     {
-     "text": "Giữ nguyên mọi thói quen cũ dù chúng không còn phù hợp với hoàn cảnh sống mới",
+     "text": "Thay đổi mọi kết luận theo ý kiến số đông để thích ứng",
      "correct": false,
-     "why": "Sai: giữ nguyên mọi thứ là bỏ qua ứng vạn biến, không phù hợp với hoàn cảnh mới."
+     "why": "Đó là “vạn biến” mà mất “bất biến”: không còn nguyên tắc cốt lõi."
     },
     {
-     "text": "Thay đổi lý tưởng theo môi trường mới để dễ hòa nhập với bạn bè và thầy cô",
+     "text": "Chờ người khác quyết định rồi làm theo để tránh tranh luận",
      "correct": false,
-     "why": "Sai: thay đổi lý tưởng là đánh mất phần bất biến cốt lõi."
+     "why": "Trốn tránh không phải là giữ nguyên tắc (bất biến) lẫn ứng xử linh hoạt (vạn biến)."
     }
    ]
   }

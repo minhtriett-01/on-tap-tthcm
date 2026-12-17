@@ -56,28 +56,28 @@ window.TTHCM_DATA.chapters[4] = {
    "sectionTitle": "Mục tiêu chương",
    "page": 121,
    "level": "nho",
-   "quote": "Trang bị cho sinh viên kiến thức cơ bản của tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam",
-   "question": "Theo mục tiêu chương 4, về kiến thức, chương trang bị cho sinh viên nội dung cơ bản nào?",
+   "quote": "xây dựng Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân trong thời kỳ đổi mới đất nước",
+   "question": "Trong mục tiêu về kỹ năng của chương 4, việc xây dựng Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân được đặt trong bối cảnh nào?",
    "options": [
     {
-     "text": "Tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam và Nhà nước của nhân dân, do nhân dân, vì nhân dân.",
+     "text": "Trong thời kỳ đổi mới đất nước",
      "correct": true,
-     "why": "Đúng: mục 4.1 nêu hai nội dung kiến thức cơ bản là tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam và về Nhà nước của nhân dân, do nhân dân, vì nhân dân."
+     "why": "Mục tiêu về kỹ năng nêu rõ việc xây dựng Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân trong thời kỳ đổi mới đất nước."
     },
     {
-     "text": "Tư tưởng Hồ Chí Minh về đạo đức cách mạng và xây dựng con người mới.",
+     "text": "Trong giai đoạn phát triển kinh tế thị trường",
      "correct": false,
-     "why": "Sai: mục tiêu kiến thức của chương 4 không nêu nội dung đạo đức cách mạng và xây dựng con người mới."
+     "why": "Kinh tế thị trường là bối cảnh gắn với mục tiêu về tư tưởng (củng cố niềm tin vào sự lãnh đạo của Đảng và sự quản lý của Nhà nước), không gắn với mục tiêu kỹ năng."
     },
     {
-     "text": "Tư tưởng Hồ Chí Minh về thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam.",
+     "text": "Trong thời kỳ hội nhập và toàn cầu hóa",
      "correct": false,
-     "why": "Sai: thời kỳ quá độ lên chủ nghĩa xã hội không nằm trong mục tiêu kiến thức của chương 4."
+     "why": "Hội nhập, toàn cầu hóa được nêu cùng với kinh tế thị trường trong mục tiêu về tư tưởng, không phải bối cảnh của mục tiêu kỹ năng."
     },
     {
-     "text": "Tư tưởng Hồ Chí Minh về đoàn kết quốc tế và phát triển văn hóa dân tộc.",
+     "text": "Trong giai đoạn kháng chiến, kiến quốc",
      "correct": false,
-     "why": "Sai: mục tiêu chương 4 chỉ nêu về Đảng và Nhà nước, không nêu đoàn kết quốc tế hay phát triển văn hóa."
+     "why": "Giáo trình không nêu bối cảnh này trong mục tiêu kỹ năng; mục tiêu kỹ năng hướng vào thời kỳ đổi mới đất nước."
     }
    ]
   },
@@ -87,28 +87,28 @@ window.TTHCM_DATA.chapters[4] = {
    "sectionTitle": "Mục tiêu chương",
    "page": 121,
    "level": "hieu",
-   "quote": "Góp phần làm cho sinh viên tìn tưởng vào sự lãnh đạo của Đăng Cộng sản Việt Nam và sự quân lý của Nhà nước",
-   "question": "Trong ba mục tiêu của chương 4, mục tiêu nào hướng tới việc củng cố niềm tin vào sự lãnh đạo của Đảng và sự quản lý của Nhà nước?",
+   "quote": "kiến thức cơ bản của tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam và về Nhà nước Việt Nam Dân chủ Cộng hòa",
+   "question": "Mục tiêu về kiến thức của chương 4 đề cập trực tiếp đến hai nội dung nào của tư tưởng Hồ Chí Minh?",
    "options": [
     {
-     "text": "Mục tiêu về tư tưởng.",
+     "text": "Về Đảng Cộng sản Việt Nam và về Nhà nước Việt Nam Dân chủ Cộng hòa",
      "correct": true,
-     "why": "Đúng: mục 4.1 nêu 'Về tư tưởng: Góp phần làm cho sinh viên... tin tưởng vào sự lãnh đạo của Đảng Cộng sản Việt Nam và sự quản lý của Nhà nước'."
+     "why": "Mục tiêu kiến thức nêu trang bị kiến thức cơ bản về tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam và về Nhà nước Việt Nam Dân chủ Cộng hòa - Nhà nước của nhân dân, do nhân dân, vì nhân dân."
     },
     {
-     "text": "Mục tiêu về kiến thức.",
+     "text": "Về Đảng Cộng sản Việt Nam và về Nhà nước pháp quyền xã hội chủ nghĩa",
      "correct": false,
-     "why": "Sai: mục tiêu kiến thức là trang bị hiểu biết cơ bản về tư tưởng Hồ Chí Minh về Đảng và Nhà nước, không phải củng cố niềm tin."
+     "why": "Nhà nước pháp quyền xã hội chủ nghĩa nằm trong mục tiêu về kỹ năng, còn mục tiêu kiến thức nói về Nhà nước Việt Nam Dân chủ Cộng hòa."
     },
     {
-     "text": "Mục tiêu về kỹ năng.",
+     "text": "Về Nhà nước Việt Nam Dân chủ Cộng hòa và về Nhà nước pháp quyền xã hội chủ nghĩa",
      "correct": false,
-     "why": "Sai: mục tiêu kỹ năng là rèn năng lực phân tích khoa học các vấn đề xây dựng Đảng và Nhà nước pháp quyền xã hội chủ nghĩa."
+     "why": "Cặp này thay nội dung về Đảng bằng Nhà nước pháp quyền xã hội chủ nghĩa (vốn thuộc mục tiêu kỹ năng), nên không đúng với mục tiêu kiến thức."
     },
     {
-     "text": "Mục tiêu về hành vi.",
+     "text": "Về Nhà nước Việt Nam Dân chủ Cộng hòa và về sự nghiệp đổi mới đất nước",
      "correct": false,
-     "why": "Sai: mục 4.1 chỉ nêu ba mục tiêu là kiến thức, kỹ năng và tư tưởng; không có mục tiêu về hành vi."
+     "why": "Mục tiêu kiến thức nêu Đảng Cộng sản Việt Nam gắn với Nhà nước Việt Nam Dân chủ Cộng hòa; 'thời kỳ đổi mới đất nước' chỉ xuất hiện ở mục tiêu kỹ năng."
     }
    ]
   },
@@ -118,28 +118,28 @@ window.TTHCM_DATA.chapters[4] = {
    "sectionTitle": "Mục tiêu chương",
    "page": 121,
    "level": "van-dung",
-   "quote": "trong giai đoạn phát triển kinh tế thị trường, hội nhập, toàn cầu hóa",
-   "question": "Một sinh viên nói: 'Kinh tế thị trường, hội nhập, toàn cầu hóa chỉ là chuyện kinh tế, không liên quan đến tư tưởng Hồ Chí Minh về Đảng và Nhà nước'. Dựa vào mục tiêu chương 4, nhận định nào sau đây phù hợp?",
+   "quote": "sự lãnh đạo của Đăng Cộng sản Việt Nam và sự quân lý của Nhà nước trong giai đoạn phát triển kinh tế thị trường, hội nhập, toàn cầu hóa",
+   "question": "Một nhóm sinh viên muốn thiết kế hoạt động học tập nhằm trực tiếp góp phần thực hiện mục tiêu về tư tưởng của chương 4. Hoạt động nào phù hợp nhất?",
    "options": [
     {
-     "text": "Không đúng: trong bối cảnh đó, chương còn nhằm củng cố niềm tin vào sự lãnh đạo của Đảng và sự quản lý của Nhà nước.",
+     "text": "Tổ chức tọa đàm giúp sinh viên củng cố niềm tin vào sự lãnh đạo của Đảng và sự quản lý của Nhà nước trong giai đoạn kinh tế thị trường, hội nhập, toàn cầu hóa",
      "correct": true,
-     "why": "Đúng: mục 4.1 đặt mục tiêu tư tưởng ngay trong giai đoạn phát triển kinh tế thị trường, hội nhập, toàn cầu hóa."
+     "why": "Mục tiêu về tư tưởng là góp phần làm cho sinh viên tin tưởng vào sự lãnh đạo của Đảng Cộng sản Việt Nam và sự quản lý của Nhà nước trong giai đoạn phát triển kinh tế thị trường, hội nhập, toàn cầu hóa."
     },
     {
-     "text": "Đúng: chương chỉ bàn về kinh tế thị trường nên không liên quan đến vai trò của Đảng.",
+     "text": "Tổ chức rèn luyện kỹ năng phân tích khoa học vấn đề xây dựng Đảng và Nhà nước pháp quyền xã hội chủ nghĩa thời kỳ đổi mới",
      "correct": false,
-     "why": "Sai: chương bàn về tư tưởng Hồ Chí Minh về Đảng và Nhà nước; kinh tế thị trường chỉ là bối cảnh được nêu."
+     "why": "Đây là hoạt động hướng vào mục tiêu về kỹ năng, không trực tiếp thực hiện mục tiêu về tư tưởng."
     },
     {
-     "text": "Chỉ cần học kinh tế thị trường, không cần tìm hiểu tư tưởng về Đảng và Nhà nước.",
+     "text": "Tổ chức kiểm tra trắc nghiệm để sinh viên ghi nhớ kiến thức cơ bản về tư tưởng Hồ Chí Minh về Đảng và Nhà nước",
      "correct": false,
-     "why": "Sai: mục tiêu chương là trang bị kiến thức, kỹ năng và niềm tin về Đảng, Nhà nước, không chỉ kiến thức kinh tế."
+     "why": "Đây là hoạt động hướng vào mục tiêu về kiến thức, không phải mục tiêu về tư tưởng."
     },
     {
-     "text": "Chỉ cần rèn kỹ năng phân tích, không cần học nội dung tư tưởng.",
+     "text": "Tổ chức tham quan di tích lịch sử để minh họa các nội dung về kháng chiến chống ngoại xâm của dân tộc",
      "correct": false,
-     "why": "Sai: chương đặt ra đồng thời cả mục tiêu kiến thức, kỹ năng và tư tưởng."
+     "why": "Hoạt động này không gắn với nội dung mục tiêu về tư tưởng là củng cố niềm tin vào sự lãnh đạo của Đảng và sự quản lý của Nhà nước."
     }
    ]
   },
@@ -149,28 +149,28 @@ window.TTHCM_DATA.chapters[4] = {
    "sectionTitle": "Tính tất yếu và vai trò lãnh đạo của Đảng Cộng sản Việt Nam",
    "page": 122,
    "level": "nho",
-   "quote": "Đảng có vững, cách mệnh mới thành công, cũng như người cầm lái có vững thuyền mới chạy",
-   "question": "Trong tác phẩm Đường cách mệnh (năm 1927), Hồ Chí Minh dùng hình ảnh nào để nói về vai trò của Đảng đối với cách mạng?",
+   "quote": "để trong thì vận động và tổ chức dân chúng, ngoài thì liên lạc với dân tộc bị áp bức",
+   "question": "Trong đoạn trích tác phẩm Đường cách mệnh (năm 1927) được giáo trình dẫn, nhiệm vụ “ở trong” của đảng cách mệnh được xác định là gì?",
    "options": [
     {
-     "text": "Người cầm lái có vững thì con thuyền cách mạng mới chạy.",
+     "text": "Trong thì vận động và tổ chức dân chúng",
      "correct": true,
-     "why": "Đúng: Hồ Chí Minh viết 'Đảng có vững, cách mệnh mới thành công, cũng như người cầm lái có vững thuyền mới chạy'."
+     "why": "Đoạn trích nêu rõ đảng cách mệnh 'để trong thì vận động và tổ chức dân chúng', còn nhiệm vụ đối ngoại là liên lạc với dân tộc bị áp bức và vô sản giai cấp mọi nơi."
     },
     {
-     "text": "Ngọn đuốc soi đường cho đoàn quân cách mạng.",
+     "text": "Trong thì liên lạc với dân tộc bị áp bức",
      "correct": false,
-     "why": "Sai: hình ảnh ngọn đuốc không xuất hiện trong đoạn nói về vai trò của Đảng."
+     "why": "Liên lạc với dân tộc bị áp bức là nhiệm vụ 'ngoài' mà đoạn trích nêu, không phải nhiệm vụ 'ở trong'."
     },
     {
-     "text": "Người chèo thuyền vượt qua sóng gió.",
+     "text": "Ngoài thì vận động và tổ chức dân chúng",
      "correct": false,
-     "why": "Sai: Hồ Chí Minh nói đến người cầm lái, không phải người chèo thuyền."
+     "why": "Vận động và tổ chức dân chúng là nội dung 'trong thì', đáp án này đảo ngược trong và ngoài so với đoạn trích."
     },
     {
-     "text": "Chiếc bánh lái giữ cho thuyền đi đúng hướng.",
+     "text": "Ngoài thì liên lạc với vô sản giai cấp mọi nơi",
      "correct": false,
-     "why": "Sai: bánh lái là bộ phận của thuyền; Người ví Đảng như người cầm lái."
+     "why": "Nội dung này đúng với nhiệm vụ 'ngoài' của đảng cách mệnh, nhưng câu hỏi yêu cầu nhiệm vụ 'ở trong'."
     }
    ]
   },
@@ -178,30 +178,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-005",
    "section": "4.2",
    "sectionTitle": "Tính tất yếu và vai trò lãnh đạo của Đảng Cộng sản Việt Nam",
-   "page": 123,
-   "level": "nho",
-   "quote": "là sản phẩm của sự kết hợp của chủ nghĩa xã hội khoa học với phong trào công nhân",
-   "question": "Theo học thuyết Mác - Lênin, sự ra đời của đảng cộng sản là sản phẩm của sự kết hợp giữa các yếu tố nào?",
+   "page": 122,
+   "level": "hieu",
+   "quote": "Khẳng định đảng cộng sản “như người cầm lái” cho con thuyền cách mạng là quan điểm nhất quán của Hồ Chí Minh",
+   "question": "Giáo trình nhận định thế nào về quan điểm Hồ Chí Minh khẳng định đảng cộng sản “như người cầm lái” cho con thuyền cách mạng?",
    "options": [
     {
-     "text": "Chủ nghĩa xã hội khoa học với phong trào công nhân.",
+     "text": "Là quan điểm nhất quán về vai trò lãnh đạo của Đảng trong suốt quá trình cách mạng, cả trong cách mạng dân tộc dân chủ nhân dân và cách mạng xã hội chủ nghĩa",
      "correct": true,
-     "why": "Đúng: đoạn văn nêu sự ra đời của đảng cộng sản là sản phẩm của sự kết hợp của chủ nghĩa xã hội khoa học với phong trào công nhân."
+     "why": "Giáo trình nêu khẳng định đảng cộng sản 'như người cầm lái' cho con thuyền cách mạng là quan điểm nhất quán về vai trò lãnh đạo của Đảng trong suốt quá trình cách mạng, cả trong cách mạng dân tộc dân chủ nhân dân và cách mạng xã hội chủ nghĩa."
     },
     {
-     "text": "Chủ nghĩa Mác - Lênin với phong trào yêu nước.",
+     "text": "Là quan điểm chỉ đúng trong cách mạng dân tộc dân chủ nhân dân, không áp dụng cho cách mạng xã hội chủ nghĩa",
      "correct": false,
-     "why": "Sai: phong trào yêu nước chỉ được Hồ Chí Minh bổ sung khi nói về Việt Nam, không có trong công thức chung."
+     "why": "Giáo trình khẳng định quan điểm này nhất quán trong suốt quá trình cách mạng, bao gồm cả cách mạng xã hội chủ nghĩa, nên đáp án này thu hẹp sai phạm vi."
     },
     {
-     "text": "Chủ nghĩa xã hội khoa học với phong trào nông dân.",
+     "text": "Là quan điểm chỉ đúng trong cách mạng xã hội chủ nghĩa, không áp dụng cho cách mạng dân tộc dân chủ nhân dân",
      "correct": false,
-     "why": "Sai: học thuyết nói tới phong trào công nhân, không phải phong trào nông dân."
+     "why": "Giáo trình nêu quan điểm này được duy trì trong cả hai cuộc cách mạng, không chỉ trong cách mạng xã hội chủ nghĩa."
     },
     {
-     "text": "Phong trào công nhân với phong trào yêu nước.",
+     "text": "Là quan điểm chỉ nói về vai trò lãnh đạo của Đảng trong đấu tranh vũ trang giành chính quyền",
      "correct": false,
-     "why": "Sai: phong trào yêu nước không phải yếu tố trong công thức chung của học thuyết Mác - Lênin."
+     "why": "Giáo trình không giới hạn hình ảnh 'người cầm lái' trong đấu tranh vũ trang mà khẳng định vai trò lãnh đạo của Đảng suốt tiến trình cách mạng."
     }
    ]
   },
@@ -211,28 +211,28 @@ window.TTHCM_DATA.chapters[4] = {
    "sectionTitle": "Tính tất yếu và vai trò lãnh đạo của Đảng Cộng sản Việt Nam",
    "page": 123,
    "level": "hieu",
-   "quote": "kết quả của sự kết hợp chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước",
-   "question": "So với công thức chung của học thuyết Mác - Lênin về sự ra đời của đảng cộng sản, Hồ Chí Minh đã bổ sung yếu tố nào khi nói về Đảng Cộng sản Việt Nam?",
+   "quote": "đồng thời vận dụng sáng tạo và phát triển lý luận đó vào điều kiện cụ thể của Việt Nam",
+   "question": "Theo trang 123, Hồ Chí Minh đã tiếp nhận lý luận của V.I. Lênin về đảng kiểu mới của giai cấp vô sản như thế nào?",
    "options": [
     {
-     "text": "Phong trào yêu nước.",
+     "text": "Trung thành với học thuyết Mác - Lênin, đồng thời vận dụng sáng tạo và phát triển lý luận đó vào điều kiện cụ thể của Việt Nam",
      "correct": true,
-     "why": "Đúng: Hồ Chí Minh nêu sự ra đời của Đảng Cộng sản Việt Nam là kết quả của sự kết hợp chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước."
+     "why": "Giáo trình nêu đúng: Người trung thành với học thuyết Mác - Lênin, trong đó có lý luận về đảng kiểu mới, đồng thời vận dụng sáng tạo và phát triển lý luận đó vào điều kiện cụ thể của Việt Nam."
     },
     {
-     "text": "Phong trào nông dân.",
+     "text": "Sao chép nguyên xi mô hình đảng kiểu mới của các đảng ở châu Âu",
      "correct": false,
-     "why": "Sai: phong trào nông dân không được nêu trong sự kết hợp làm nên sự ra đời của Đảng."
+     "why": "Giáo trình nói Người vận dụng sáng tạo, phát triển lý luận vào điều kiện Việt Nam chứ không sao chép nguyên xi."
     },
     {
-     "text": "Chủ nghĩa xã hội khoa học.",
+     "text": "Từ bỏ lý luận đảng kiểu mới để xây dựng Đảng theo mô hình đảng dân chủ tư sản",
      "correct": false,
-     "why": "Sai: đây là yếu tố trong công thức chung của học thuyết, không phải yếu tố Hồ Chí Minh bổ sung."
+     "why": "Trái với giáo trình: Người trung thành với học thuyết Mác - Lênin và lý luận về đảng kiểu mới của V.I. Lênin."
     },
     {
-     "text": "Phong trào công nhân.",
+     "text": "Giữ nguyên nội dung đảng kiểu mới của V.I. Lênin, không điều chỉnh gì cho Việt Nam",
      "correct": false,
-     "why": "Sai: phong trào công nhân đã có trong công thức chung của học thuyết Mác - Lênin."
+     "why": "Giáo trình khẳng định Người đã vận dụng sáng tạo và phát triển lý luận đó vào điều kiện cụ thể của Việt Nam."
     }
    ]
   },
@@ -242,28 +242,28 @@ window.TTHCM_DATA.chapters[4] = {
    "sectionTitle": "Tính tất yếu và vai trò lãnh đạo của Đảng Cộng sản Việt Nam",
    "page": 123,
    "level": "hieu",
-   "quote": "mọi giai cấp, tầng lớp, trừ tư sản mại bản và đại địa chủ, đều có mâu thuẫn dân tộc",
-   "question": "Vì sao quan điểm của Hồ Chí Minh về sự ra đời của Đảng Cộng sản Việt Nam (kết hợp cả phong trào yêu nước) lại phù hợp với xã hội Việt Nam?",
+   "quote": "những phong trào đấu tranh của công nhân đã kết hợp được rất nhuần nhuyễn với phong trào yêu nước",
+   "question": "Trang 123 nhận xét gì về quan hệ giữa phong trào đấu tranh của công nhân và phong trào yêu nước ở Việt Nam?",
    "options": [
     {
-     "text": "Vì mọi giai cấp, tầng lớp (trừ tư sản mại bản và đại địa chủ) đều có mâu thuẫn dân tộc với đế quốc và tay sai.",
+     "text": "Hai phong trào đã kết hợp được rất nhuần nhuyễn với nhau",
      "correct": true,
-     "why": "Đúng: đoạn văn nêu mọi giai cấp, tầng lớp, trừ tư sản mại bản và đại địa chủ, đều có mâu thuẫn dân tộc - mâu thuẫn cơ bản giữa toàn thể nhân dân Việt Nam với các thế lực đế quốc và tay sai."
+     "why": "Giáo trình nêu đúng: những phong trào đấu tranh của công nhân đã kết hợp được rất nhuần nhuyễn với phong trào yêu nước."
     },
     {
-     "text": "Vì giai cấp công nhân Việt Nam đã hoàn toàn tách khỏi phong trào yêu nước.",
+     "text": "Hai phong trào hoàn toàn tách biệt nhau",
      "correct": false,
-     "why": "Sai: đoạn văn nói phong trào công nhân đã kết hợp rất nhuần nhuyễn với phong trào yêu nước, không tách khỏi."
+     "why": "Trái với nhận xét của giáo trình về sự kết hợp nhuần nhuyễn."
     },
     {
-     "text": "Vì tư sản mại bản và đại địa chủ là lực lượng lãnh đạo phong trào yêu nước.",
+     "text": "Phong trào yêu nước do giai cấp công nhân lãnh đạo ngay từ đầu",
      "correct": false,
-     "why": "Sai: tư sản mại bản và đại địa chủ bị loại trừ khỏi mâu thuẫn dân tộc, không được coi là lực lượng lãnh đạo."
+     "why": "Trang 123 nói về sự kết hợp, không khẳng định công nhân lãnh đạo ngay từ đầu; một số người yêu nước lúc đầu còn đi theo xu hướng dân chủ tư sản."
     },
     {
-     "text": "Vì phong trào yêu nước chỉ do trí thức lãnh đạo, không liên quan đến công nhân.",
+     "text": "Phong trào công nhân chỉ xuất hiện sau khi Đảng ra đời",
      "correct": false,
-     "why": "Sai: đoạn văn chỉ ra sự kết hợp nhuần nhuyễn giữa phong trào công nhân và phong trào yêu nước."
+     "why": "Phong trào công nhân đã có trước và là một yếu tố dẫn tới sự ra đời của Đảng."
     }
    ]
   },
@@ -273,28 +273,28 @@ window.TTHCM_DATA.chapters[4] = {
    "sectionTitle": "Tính tất yếu và vai trò lãnh đạo của Đảng Cộng sản Việt Nam",
    "page": 122,
    "level": "van-dung",
-   "quote": "sự lãnh đạo của Đảng Cộng sản Việt Nam là một tất yếu, vai trò lãnh đạo của Đảng cũng là một tất yếu",
-   "question": "Trong một buổi thảo luận, bạn A nói: 'Đảng Cộng sản Việt Nam lãnh đạo cách mạng chỉ vì Hồ Chí Minh và một nhóm người đã chọn như vậy'. Vận dụng mục 4.2, ý kiến nào đúng?",
+   "quote": "sự lãnh đạo của Đảng Cộng sản Việt Nam là một tất yếu, vai trò lãnh đạo của Đảng cũng là một tất yếu - điều đó xuất phát từ yêu cầu phát triển của dân tộc Việt Nam",
+   "question": "Trong một buổi thảo luận, có ý kiến cho rằng vai trò lãnh đạo của Đảng Cộng sản Việt Nam chỉ là do Đảng tự khẳng định. Căn cứ vào giáo trình, lập luận phản biện nào đúng nhất?",
    "options": [
     {
-     "text": "Không đúng: sự lãnh đạo của Đảng là một tất yếu, xuất phát từ yêu cầu phát triển của dân tộc Việt Nam.",
+     "text": "Vai trò lãnh đạo của Đảng là một tất yếu, xuất phát từ yêu cầu phát triển của dân tộc Việt Nam",
      "correct": true,
-     "why": "Đúng: đoạn văn nêu sự lãnh đạo và vai trò lãnh đạo của Đảng đều là tất yếu, xuất phát từ yêu cầu phát triển của dân tộc Việt Nam."
+     "why": "Giáo trình khẳng định sự lãnh đạo của Đảng Cộng sản Việt Nam là một tất yếu, vai trò lãnh đạo của Đảng cũng là một tất yếu, điều đó xuất phát từ yêu cầu phát triển của dân tộc Việt Nam."
     },
     {
-     "text": "Đúng: vai trò lãnh đạo hoàn toàn do ý muốn chủ quan của một nhóm người quyết định.",
+     "text": "Vai trò lãnh đạo của Đảng là đương nhiên vì Đảng ra đời trước tất cả các tổ chức chính trị khác",
      "correct": false,
-     "why": "Sai: tính tất yếu không do ý muốn chủ quan mà do yêu cầu phát triển của dân tộc."
+     "why": "Giáo trình không lập luận theo thứ tự ra đời của các tổ chức; tính tất yếu của vai trò lãnh đạo xuất phát từ yêu cầu phát triển của dân tộc Việt Nam."
     },
     {
-     "text": "Đúng: Đảng chỉ lãnh đạo trong cách mạng dân tộc dân chủ nhân dân, không lãnh đạo cách mạng xã hội chủ nghĩa.",
+     "text": "Vai trò lãnh đạo của Đảng do Hồ Chí Minh sáng lập nên thuộc quyền cá nhân Người, không phụ thuộc yêu cầu dân tộc",
      "correct": false,
-     "why": "Sai: đoạn văn nói Đảng lãnh đạo cả cách mạng dân tộc dân chủ nhân dân và cách mạng xã hội chủ nghĩa."
+     "why": "Giáo trình gắn vai trò lãnh đạo với yêu cầu phát triển của dân tộc Việt Nam và sứ mệnh lịch sử được toàn dân tộc trao cho, không quy về cá nhân người sáng lập."
     },
     {
-     "text": "Không đúng, vì vai trò lãnh đạo chỉ là việc nội bộ của một số trí thức tình nguyện, không liên quan đến dân tộc.",
+     "text": "Vai trò lãnh đạo của Đảng chỉ được xác lập sau khi cách mạng giành được chính quyền",
      "correct": false,
-     "why": "Sai: đoạn văn gắn vai trò lãnh đạo với xã hội Việt Nam từ khi có Đảng, không phải việc của một nhóm trí thức tình nguyện."
+     "why": "Giáo trình nói quan điểm về vai trò lãnh đạo nhất quán trong suốt quá trình cách mạng, cả trước và sau khi giành chính quyền, nên mốc này không đúng."
     }
    ]
   },
@@ -304,28 +304,28 @@ window.TTHCM_DATA.chapters[4] = {
    "sectionTitle": "Tính tất yếu và vai trò lãnh đạo của Đảng Cộng sản Việt Nam",
    "page": 123,
    "level": "van-dung",
-   "quote": "là một nguyên tắc vận hành của xã hội Việt Nam từ khi có Đẳng",
-   "question": "Có ý kiến cho rằng: 'Từ khi có Đảng, việc bảo đảm vai trò lãnh đạo của Đảng chỉ là việc nội bộ của Đảng, không liên quan đến cách xã hội Việt Nam vận hành'. Vận dụng mục 4.2, nhận định nào đúng?",
+   "quote": "những phong trào đấu tranh của công nhân đã kết hợp được rất nhuần nhuyễn với phong trào yêu nước",
+   "question": "Có ý kiến trong thảo luận rằng ở Việt Nam, phong trào công nhân và phong trào yêu nước vốn tách rời nhau, chỉ gặp nhau nhờ sự truyền bá lý luận. Căn cứ vào giáo trình, ý kiến nào phản hồi đúng nhất?",
    "options": [
     {
-     "text": "Không đúng: vai trò lãnh đạo của Đảng là nguyên tắc vận hành của xã hội Việt Nam từ khi có Đảng, không chỉ là việc nội bộ.",
+     "text": "Trong thực tế, những phong trào đấu tranh của công nhân đã kết hợp được rất nhuần nhuyễn với phong trào yêu nước",
      "correct": true,
-     "why": "Đúng: đoạn văn khẳng định đó là nguyên tắc vận hành của xã hội Việt Nam từ khi có Đảng."
+     "why": "Giáo trình khẳng định trong thực tế những phong trào đấu tranh của công nhân đã kết hợp được rất nhuần nhuyễn với phong trào yêu nước, nên hai phong trào không tách rời."
     },
     {
-     "text": "Đúng: vai trò lãnh đạo chỉ thuộc phạm vi tổ chức nội bộ, xã hội vận hành theo quy luật tự phát.",
+     "text": "Hai phong trào vốn đối lập về mục tiêu nên chỉ thống nhất khi có Đảng ra đời lãnh đạo",
      "correct": false,
-     "why": "Sai: đoạn văn khẳng định vai trò lãnh đạo của Đảng là nguyên tắc vận hành của xã hội, không chỉ là việc nội bộ."
+     "why": "Giáo trình nêu các phong trào tuy khác nhau về lực lượng, phương thức, khẩu hiệu đấu tranh nhưng cùng chung mục tiêu giành độc lập, tự do cho dân tộc, không đối lập về mục tiêu."
     },
     {
-     "text": "Đúng: xã hội Việt Nam chỉ cần bộ máy Nhà nước vận hành, không cần nguyên tắc lãnh đạo nào khác.",
+     "text": "Phong trào công nhân chỉ gắn với phong trào yêu nước sau khi Đảng Cộng sản Việt Nam ra đời",
      "correct": false,
-     "why": "Sai: đoạn văn nhấn mạnh nguyên tắc bảo đảm, phát huy vai trò lãnh đạo của Đảng, không phải chỉ có bộ máy Nhà nước."
+     "why": "Giáo trình nói trong thực tế phong trào đấu tranh của công nhân đã kết hợp nhuần nhuyễn với phong trào yêu nước trước khi Đảng ra đời, đó cũng là cơ sở cho sự ra đời của Đảng."
     },
     {
-     "text": "Không đúng, vì từ khi có Đảng xã hội Việt Nam không còn tuân theo quy luật vận động nào.",
+     "text": "Phong trào yêu nước thực chất là phong trào công nhân nên không có sự kết hợp nào",
      "correct": false,
-     "why": "Sai: đoạn văn chỉ nói vai trò lãnh đạo là nguyên tắc vận hành, không phủ nhận quy luật vận động của xã hội."
+     "why": "Giáo trình phân biệt hai phong trào nhưng nhấn mạnh sự kết hợp nhuần nhuyễn giữa chúng, không đồng nhất hai phong trào làm một."
     }
    ]
   },
@@ -335,28 +335,28 @@ window.TTHCM_DATA.chapters[4] = {
    "sectionTitle": "Đảng là đạo đức, là văn minh",
    "page": 124,
    "level": "nho",
-   "quote": "Hồ Chí Minh khẳng định: “Đẳng ta là đạo đức, là văn mĩnh”",
-   "question": "Trong bài nói tại Lễ kỷ niệm 30 năm Ngày thành lập Đảng (năm 1960), Hồ Chí Minh khẳng định điều gì về Đảng?",
+   "quote": "Trong bài nói tại Lễ kỷ niệm 30 năm Ngày thành lập Đẳng (năm 1960), Hồ Chí Minh khẳng định",
+   "question": "Hồ Chí Minh khẳng định “Đảng ta là đạo đức, là văn minh” trong sự kiện nào, năm nào?",
    "options": [
     {
-     "text": "Đảng ta là đạo đức, là văn minh.",
+     "text": "Bài nói tại Lễ kỷ niệm 30 năm Ngày thành lập Đảng, năm 1960",
      "correct": true,
-     "why": "Đúng nguyên văn: 'Đẳng ta là đạo đức, là văn mĩnh' (theo bản OCR)."
+     "why": "Giáo trình dẫn: trong bài nói tại Lễ kỷ niệm 30 năm Ngày thành lập Đảng (năm 1960), Hồ Chí Minh khẳng định 'Đảng ta là đạo đức, là văn minh'."
     },
     {
-     "text": "Đảng ta là trí tuệ, là sức mạnh.",
+     "text": "Bài nói tại Lễ kỷ niệm 20 năm Ngày thành lập Đảng, năm 1950",
      "correct": false,
-     "why": "Sai: không có trong phát biểu; 'trí tuệ' chỉ xuất hiện khi nói Đảng văn minh tiêu biểu cho lương tâm, trí tuệ, danh dự dân tộc."
+     "why": "Sai mốc năm và số năm kỷ niệm; giáo trình nêu lễ kỷ niệm 30 năm Ngày thành lập Đảng vào năm 1960."
     },
     {
-     "text": "Đảng ta là lương tâm, là danh dự.",
+     "text": "Bài nói tại Lễ kỷ niệm 30 năm Ngày thành lập Đảng, năm 1959",
      "correct": false,
-     "why": "Sai: lương tâm và danh dự là các yếu tố Đảng văn minh tiêu biểu, không phải câu khẳng định tại lễ kỷ niệm."
+     "why": "Số năm kỷ niệm đúng nhưng năm sai; giáo trình ghi rõ bài nói tại lễ kỷ niệm 30 năm Ngày thành lập Đảng năm 1960."
     },
     {
-     "text": "Đảng ta là đạo đức, là trí tuệ.",
+     "text": "Bài nói tại Lễ kỷ niệm 40 năm Ngày thành lập Đảng, năm 1970",
      "correct": false,
-     "why": "Sai: câu của Hồ Chí Minh là 'đạo đức, là văn minh', không phải 'đạo đức, là trí tuệ'."
+     "why": "Đây không phải sự kiện được giáo trình nêu cho câu nói này; mốc đúng là lễ kỷ niệm 30 năm Ngày thành lập Đảng năm 1960."
     }
    ]
   },
@@ -364,30 +364,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-011",
    "section": "4.3",
    "sectionTitle": "Đảng là đạo đức, là văn minh",
-   "page": 124,
+   "page": 126,
    "level": "nho",
-   "quote": "Người coi đạo đức cách mạng là gốc, là nền tảng của người cách mạng",
-   "question": "Hồ Chí Minh coi đạo đức cách mạng giữ vị trí như thế nào đối với người cách mạng?",
+   "quote": "tiêu biểu cho lương tâm, trí tuệ và danh dự của dân tộc",
+   "question": "Theo Hồ Chí Minh, một Đảng văn minh là Đảng tiêu biểu cho những gì của dân tộc?",
    "options": [
     {
-     "text": "Là gốc, là nền tảng.",
+     "text": "Lương tâm, trí tuệ và danh dự",
      "correct": true,
-     "why": "Đúng: Người coi đạo đức cách mạng là gốc, là nền tảng của người cách mạng."
+     "why": "Giáo trình nêu nội dung đầu tiên về Đảng văn minh: Đảng văn minh là một Đảng tiêu biểu cho lương tâm, trí tuệ và danh dự của dân tộc."
     },
     {
-     "text": "Là mục tiêu sau cùng.",
+     "text": "Đạo đức, trí tuệ và sức mạnh",
      "correct": false,
-     "why": "Sai: đạo đức được coi là gốc, nền tảng, không phải đích cuối cùng."
+     "why": "Đây là cách ghép sai các phạm vi; giáo trình nói Đảng văn minh tiêu biểu cho lương tâm, trí tuệ và danh dự của dân tộc."
     },
     {
-     "text": "Là phương tiện tạm thời.",
+     "text": "Ý chí, tài năng và uy tín",
      "correct": false,
-     "why": "Sai: không phải phương tiện tạm thời mà là nền tảng lâu dài của người cách mạng."
+     "why": "Các phạm trù này không có trong nội dung về Đảng văn minh được giáo trình trình bày."
     },
     {
-     "text": "Là phẩm chất chỉ cần cho cán bộ lãnh đạo.",
+     "text": "Tình cảm, bản lĩnh và danh tiếng",
      "correct": false,
-     "why": "Sai: Người coi đạo đức là gốc, nền tảng của mọi người cách mạng, không riêng cán bộ lãnh đạo."
+     "why": "Đây là những từ gần nghĩa nhưng không đúng cụm được giáo trình dùng: lương tâm, trí tuệ và danh dự của dân tộc."
     }
    ]
   },
@@ -396,29 +396,29 @@ window.TTHCM_DATA.chapters[4] = {
    "section": "4.3",
    "sectionTitle": "Đảng là đạo đức, là văn minh",
    "page": 126,
-   "level": "nho",
-   "quote": "Đãng văn mình là một Đảng tiêu biểu cho lương tâm, trí tuệ và danh dự của dân tộc",
-   "question": "Theo Hồ Chí Minh, nội dung đầu tiên thể hiện Đảng văn minh là gì?",
+   "level": "hieu",
+   "quote": "thành một Đảng có đạo đức cách mạng tức là xây dựng Đảng để Đẳng trỏ thành một Đảng văn minh",
+   "question": "Theo Hồ Chí Minh, việc xây dựng Đảng Cộng sản Việt Nam thành một Đảng có đạo đức cách mạng có quan hệ như thế nào với việc xây dựng Đảng văn minh?",
    "options": [
     {
-     "text": "Đảng tiêu biểu cho lương tâm, trí tuệ và danh dự của dân tộc.",
+     "text": "Xây dựng Đảng có đạo đức cách mạng tức là xây dựng Đảng để Đảng trở thành một Đảng văn minh, một Đảng cách mạng chân chính",
      "correct": true,
-     "why": "Đúng: nội dung 'Một là' - Đảng văn minh là Đảng tiêu biểu cho lương tâm, trí tuệ và danh dự của dân tộc."
+     "why": "Giáo trình khẳng định xây dựng Đảng Cộng sản Việt Nam thành một Đảng có đạo đức cách mạng tức là xây dựng Đảng để Đảng trở thành một Đảng văn minh, hoặc Hồ Chí Minh hay gọi đó là 'một Đảng cách mạng chân chính'."
     },
     {
-     "text": "Đảng hoạt động ngoài khuôn khổ Hiến pháp và pháp luật.",
+     "text": "Xây dựng Đảng có đạo đức cách mạng và xây dựng Đảng văn minh là hai công việc tách rời, không liên quan nhau",
      "correct": false,
-     "why": "Sai: đây là điều trái với nội dung 'Bốn là' - Đảng hoạt động trong khuôn khổ Hiến pháp và pháp luật."
+     "why": "Giáo trình dùng chữ 'tức là' để đồng nhất hai yêu cầu này, cho thấy chúng gắn liền chứ không tách rời."
     },
     {
-     "text": "Đảng chỉ có quan hệ với các đảng anh em, không quan tâm lợi ích dân tộc.",
+     "text": "Xây dựng Đảng có đạo đức cách mạng chỉ là tiền đề để sau này mới đặt ra yêu cầu Đảng văn minh",
      "correct": false,
-     "why": "Sai: nội dung 'Sáu là' nói quan hệ quốc tế trong sáng gắn với bảo vệ lợi ích của dân tộc Việt Nam."
+     "why": "Giáo trình không nêu quan hệ nối tiếp hai giai đoạn; yêu cầu có đạo đức cách mạng được giải thích chính là xây dựng Đảng văn minh."
     },
     {
-     "text": "Đảng đứng trên dân tộc để lãnh đạo.",
+     "text": "Xây dựng Đảng văn minh là bước thay thế yêu cầu đạo đức cách mạng khi Đảng đã cầm quyền",
      "correct": false,
-     "why": "Sai: Đảng không phải là tổ chức đứng trên dân tộc."
+     "why": "Giáo trình trình bày Đảng văn minh gắn liền với đạo đức cách mạng, đồng thời nhấn mạnh phòng, chống tiêu cực trong Đảng cầm quyền, không nói thay thế đạo đức."
     }
    ]
   },
@@ -426,30 +426,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-013",
    "section": "4.3",
    "sectionTitle": "Đảng là đạo đức, là văn minh",
-   "page": 124,
+   "page": 125,
    "level": "hieu",
-   "quote": "Đó là sự nghiệp cách mạng theo chủ nghĩa Mác - Lênin, làm cho dân tộc được độc lập",
-   "question": "Hồ Chí Minh xác định mục đích hoạt động của Đảng là lãnh đạo đấu tranh giải phóng dân tộc, giải phóng xã hội, giải phóng giai cấp, giải phóng con người. Vì sao đây là biểu hiện đạo đức của Đảng?",
+   "quote": "Đẳng không có mục đích riêng; sự ra đời và phát triển của Đảng chỉ có mục đích duy nhất là làm cho đất nước hùng cường",
+   "question": "Phát biểu nào diễn giải đúng nhất nội dung “Đảng không có mục đích riêng” trong những điểm thể hiện đạo đức của Đảng?",
    "options": [
     {
-     "text": "Vì đó là sự nghiệp cách mạng theo chủ nghĩa Mác - Lênin, làm cho dân tộc được độc lập, nhân dân có cuộc sống ấm no, tự do, hạnh phúc thực sự.",
+     "text": "Sự ra đời và phát triển của Đảng chỉ có mục đích duy nhất là làm cho đất nước hùng cường, đi lên chủ nghĩa xã hội, đưa lại quyền lợi cho dân",
      "correct": true,
-     "why": "Đúng: đoạn văn nêu đó là sự nghiệp cách mạng theo chủ nghĩa Mác - Lênin, làm cho dân tộc độc lập, nhân dân ấm no, tự do, hạnh phúc."
+     "why": "Giáo trình viết tiếp ngay sau luận điểm 'Đảng không có mục đích riêng': sự ra đời và phát triển của Đảng chỉ có mục đích duy nhất là làm cho đất nước hùng cường, đi lên chủ nghĩa xã hội, đưa lại quyền lợi cho dân."
     },
     {
-     "text": "Vì mục đích đó chỉ mang lại lợi ích cho giai cấp lãnh đạo.",
+     "text": "Đảng không đặt ra bất kỳ mục tiêu lãnh đạo nào ngoài việc bảo vệ lợi ích riêng của giai cấp công nhân",
      "correct": false,
-     "why": "Sai: mục đích là giải phóng các giai cấp và con người, đưa lại quyền lợi cho dân, không phải riêng giai cấp lãnh đạo."
+     "why": "Giáo trình nêu Đảng luôn trung thành với lợi ích toàn dân tộc; Đảng không có mục đích riêng nghĩa là mục đích duy nhất vì đất nước hùng cường và quyền lợi của dân, không thu về lợi ích riêng của một giai cấp."
     },
     {
-     "text": "Vì Đảng không cần quan tâm đến cuộc sống của nhân dân.",
+     "text": "Đảng chỉ có mục đích duy nhất là giành và giữ chức vụ lãnh đạo trong bộ máy nhà nước",
      "correct": false,
-     "why": "Sai: mục đích là nhân dân có cuộc sống ấm no, tự do, hạnh phúc thực sự."
+     "why": "Giáo trình nêu mục đích duy nhất của Đảng là làm cho đất nước hùng cường, đi lên chủ nghĩa xã hội, đưa lại quyền lợi cho dân, không phải giành giữ chức vụ."
     },
     {
-     "text": "Vì giải phóng dân tộc là mục tiêu duy nhất, không cần giải phóng giai cấp và con người.",
+     "text": "Đảng không có mục đích riêng nên cũng không cần xác định mục đích hoạt động của mình",
      "correct": false,
-     "why": "Sai: mục đích gồm bốn sự giải phóng - dân tộc, xã hội, giai cấp, con người - không chỉ dân tộc."
+     "why": "Ngay điểm thứ nhất giáo trình đã nêu mục đích hoạt động của Đảng là lãnh đạo đấu tranh giải phóng dân tộc, xã hội, giai cấp, con người; 'không mục đích riêng' không có nghĩa là không có mục đích."
     }
    ]
   },
@@ -457,30 +457,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-014",
    "section": "4.3",
    "sectionTitle": "Đảng là đạo đức, là văn minh",
-   "page": 127,
+   "page": 126,
    "level": "hieu",
-   "quote": "Đẳng hoạt động trong khuôn khổ Hiến pháp và pháp luật, Đẳng không phải là tổ chức đứng trên dân tộc",
-   "question": "Phát biểu nào sau đây KHÔNG phù hợp với nội dung 'Đảng văn minh' mà Hồ Chí Minh nêu?",
+   "quote": "mọi lợi ích giai cấp đều phải đặt dưới sự phát triển của dân tộc",
+   "question": "Phát biểu nào trái với nội dung về Đảng văn minh được giáo trình trình bày?",
    "options": [
     {
-     "text": "Đảng là tổ chức đứng trên Hiến pháp, pháp luật và trên dân tộc.",
+     "text": "Lợi ích giai cấp phải được đặt lên trên lợi ích tối cao của dân tộc",
      "correct": true,
-     "why": "Đây là phát biểu KHÔNG phù hợp: đoạn văn khẳng định Đảng hoạt động trong khuôn khổ Hiến pháp và pháp luật, không phải tổ chức đứng trên dân tộc."
+     "why": "Giáo trình nêu Đảng lấy lợi ích tối cao của dân tộc làm trọng, mọi lợi ích giai cấp đều phải đặt dưới sự phát triển của dân tộc; phát biểu này đảo ngược quan hệ nên trái với nội dung Đảng văn minh."
     },
     {
-     "text": "Đảng hoạt động trong khuôn khổ Hiến pháp và pháp luật.",
+     "text": "Mọi hoạt động của Đảng đều phải phù hợp với quy luật vận động của xã hội Việt Nam",
      "correct": false,
-     "why": "Đây là phát biểu phù hợp, đúng nội dung 'Bốn là' về Đảng văn minh."
+     "why": "Đây là nội dung đúng trong yêu cầu về Đảng văn minh: mọi hoạt động của Đảng đều phải phù hợp với quy luật vận động của xã hội Việt Nam."
     },
     {
-     "text": "Đảng phải luôn trong sạch, vững mạnh, làm tròn sứ mệnh lịch sử do nhân dân giao phó.",
+     "text": "Đảng văn minh phải là Đảng có quan hệ quốc tế trong sáng, bảo vệ lợi ích của dân tộc Việt Nam",
      "correct": false,
-     "why": "Đây là phát biểu phù hợp, đúng nội dung 'Ba là' về Đảng văn minh."
+     "why": "Đây là nội dung đúng về Đảng văn minh, còn kèm yêu cầu tôn trọng độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ của các quốc gia khác và vì hòa bình, hữu nghị, phát triển chung."
     },
     {
-     "text": "Đảng có đội ngũ đảng viên tiên phong, gương mẫu trong công tác và cuộc sống.",
+     "text": "Đảng phải luôn luôn trong sạch, vững mạnh, làm tròn sứ mệnh lịch sử do nhân dân, dân tộc giao phó",
      "correct": false,
-     "why": "Đây là phát biểu phù hợp, đúng nội dung 'Năm là' về Đảng văn minh."
+     "why": "Đây là nội dung đúng trong sáu nội dung chủ yếu về Đảng văn minh mà giáo trình trình bày."
     }
    ]
   },
@@ -490,28 +490,28 @@ window.TTHCM_DATA.chapters[4] = {
    "sectionTitle": "Đảng là đạo đức, là văn minh",
    "page": 127,
    "level": "hieu",
-   "quote": "Nếu Đảng không đạo đức, văn minh thì Đảng sẽ bị mất quyền lãnh đạo",
-   "question": "Vì sao Hồ Chí Minh cho rằng nếu Đảng mất đạo đức, văn minh thì sẽ mất quyền lãnh đạo?",
+   "quote": "đều phải là những chiến sĩ tiên phong, gương mẫu trong công tác và cuộc sống hằng ngày",
+   "question": "Về nội dung Đảng văn minh thể hiện ở đội ngũ đảng viên, nhận định nào đúng với giáo trình?",
    "options": [
     {
-     "text": "Vì khi đó Đảng chứng tỏ là tổ chức không trong sạch, vững mạnh; đội ngũ cán bộ, đảng viên thoái hóa, biến chất.",
+     "text": "Từ đảng viên giữ vị trí lãnh đạo, quản lý chủ chốt đến đảng viên không giữ chức vụ lãnh đạo, quản lý đều phải là chiến sĩ tiên phong, gương mẫu trong công tác và cuộc sống hằng ngày",
      "correct": true,
-     "why": "Đúng: đoạn văn nêu khi mất quyền lãnh đạo, Đảng chứng tỏ không trong sạch, vững mạnh, cán bộ, đảng viên thoái hoá, biến chất."
+     "why": "Giáo trình nêu đội ngũ đảng viên, từ những đảng viên giữ chức vụ lãnh đạo, quản lý trong bộ máy Đảng, Nhà nước, các đoàn thể quần chúng, nhất là những đảng viên giữ vị trí lãnh đạo, quản lý chủ chốt, cho đến đảng viên không giữ chức vụ lãnh đạo, quản lý đều phải là những chiến sĩ tiên phong, gương mẫu trong công tác và cuộc sống hằng ngày."
     },
     {
-     "text": "Vì khi đó Đảng vẫn trong sạch, vững mạnh nhưng không đủ số lượng đảng viên.",
+     "text": "Chỉ những đảng viên giữ vị trí lãnh đạo, quản lý chủ chốt mới phải là chiến sĩ tiên phong, gương mẫu trong công tác và cuộc sống hằng ngày",
      "correct": false,
-     "why": "Sai: mất quyền lãnh đạo gắn với không trong sạch, vững mạnh, không phải thiếu số lượng đảng viên."
+     "why": "Giáo trình nêu cả đảng viên không giữ chức vụ lãnh đạo, quản lý cũng phải là những chiến sĩ tiên phong, gương mẫu, không chỉ riêng người giữ vị trí chủ chốt."
     },
     {
-     "text": "Vì khi đó nhân dân không còn nhu cầu được lãnh đạo.",
+     "text": "Đảng viên không giữ chức vụ lãnh đạo, quản lý chỉ cần tiên phong, gương mẫu trong công tác, không cần gương mẫu trong cuộc sống hằng ngày",
      "correct": false,
-     "why": "Sai: đoạn văn không nói do nhân dân không còn nhu cầu, mà do Đảng tự đánh mất phẩm chất đạo đức, văn minh."
+     "why": "Giáo trình yêu cầu tất cả đảng viên đều là chiến sĩ tiên phong, gương mẫu trong công tác và cuộc sống hằng ngày, không tách riêng hai mặt."
     },
     {
-     "text": "Vì khi đó Đảng chuyển sang hoạt động ngoài Hiến pháp và pháp luật.",
+     "text": "Đảng viên giữ chức vụ lãnh đạo, quản lý chỉ cần gương mẫu trong công tác, không cần gương mẫu trong cuộc sống hằng ngày",
      "correct": false,
-     "why": "Sai: đoạn văn nói mất quyền lãnh đạo do mất đạo đức, văn minh, không phải do chuyển sang hoạt động ngoài pháp luật."
+     "why": "Yêu cầu tiên phong, gương mẫu trong công tác và cuộc sống hằng ngày được giáo trình nêu cho toàn bộ đội ngũ đảng viên, kể cả người giữ vị trí lãnh đạo, quản lý."
     }
    ]
   },
@@ -519,30 +519,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-016",
    "section": "4.3",
    "sectionTitle": "Đảng là đạo đức, là văn minh",
-   "page": 125,
+   "page": 127,
    "level": "van-dung",
-   "quote": "Giàu sang không thể quyến rũ, Nghèo khó không thể chuyển lay, Ủy lực không thể khuất phục",
-   "question": "Một đảng viên được đề nghị nhận tiền để bỏ qua sai phạm nhưng vẫn từ chối; khi bị gây áp lực cũng không thay đổi lập trường. Phẩm chất nào mà Hồ Chí Minh nêu được thể hiện rõ nhất ở đây?",
+   "quote": "Nếu Đảng không đạo đức, văn minh thì Đảng sẽ bị mất quyền lãnh đạo",
+   "question": "Một cán bộ phát biểu: “Đảng đã cầm quyền thì đương nhiên giữ quyền lãnh đạo mãi mãi, bất kể chất lượng đạo đức, văn minh của tổ chức đảng và đội ngũ cán bộ, đảng viên.” Căn cứ vào giáo trình, nhận xét nào đúng nhất?",
    "options": [
     {
-     "text": "Giàu sang không thể quyến rũ, nghèo khó không thể chuyển lay, uy lực không thể khuất phục.",
+     "text": "Phát biểu sai, vì nếu Đảng không đạo đức, văn minh thì Đảng sẽ bị mất quyền lãnh đạo",
      "correct": true,
-     "why": "Đúng: đây là ba phẩm chất Hồ Chí Minh nêu cho những người đảng viên kiên quyết nhất, hăng hái nhất, trong sạch nhất."
+     "why": "Giáo trình khẳng định nếu Đảng không đạo đức, văn minh thì Đảng sẽ bị mất quyền lãnh đạo và khi đó Đảng chứng tỏ là một tổ chức không trong sạch, vững mạnh, đội ngũ cán bộ, đảng viên thoái hóa, biến chất."
     },
     {
-     "text": "Cần, kiệm, liêm, chính và luôn luôn chí công vô tư.",
+     "text": "Phát biểu đúng, vì quyền lãnh đạo của Đảng đã được xác lập một lần và không thể thay đổi",
      "correct": false,
-     "why": "Sai: đây là bốn đức chung của đảng viên; tình huống nêu trực tiếp việc đứng vững trước tiền bạc và áp lực, đúng với ba câu Hồ Chí Minh nêu."
+     "why": "Giáo trình không nói quyền lãnh đạo là vĩnh viễn; trái lại, giáo trình nêu rõ Đảng sẽ mất quyền lãnh đạo nếu không còn đạo đức, văn minh."
     },
     {
-     "text": "Trung với Đảng, trung với nước, hiếu với dân.",
+     "text": "Phát biểu sai, vì Đảng chỉ mất quyền lãnh đạo khi Đảng tự nguyện tuyên bố từ bỏ vai trò của mình",
      "correct": false,
-     "why": "Sai: đây là lời dạy về lòng trung hiếu, không nói trực tiếp về chống cám dỗ và áp lực."
+     "why": "Giáo trình gắn việc mất quyền lãnh đạo với tình trạng Đảng không đạo đức, văn minh và đội ngũ cán bộ, đảng viên thoái hóa, biến chất, không nêu điều kiện tự nguyện từ bỏ."
     },
     {
-     "text": "Có tình đồng chí thương yêu lẫn nhau.",
+     "text": "Phát biểu đúng, vì quyền lãnh đạo chỉ phụ thuộc vào số lượng đảng viên chứ không phụ thuộc phẩm chất đạo đức",
      "correct": false,
-     "why": "Sai: tình đồng chí thương yêu nhau nói về quan hệ nội bộ, không phải phẩm chất đứng vững trước cám dỗ."
+     "why": "Giáo trình nhấn mạnh cả đội ngũ cán bộ, đảng viên phải trong sạch, vững mạnh, tiên phong, gương mẫu; phẩm chất đạo đức, văn minh có ý nghĩa quyết định đối với quyền lãnh đạo."
     }
    ]
   },
@@ -552,338 +552,338 @@ window.TTHCM_DATA.chapters[4] = {
    "sectionTitle": "Đảng là đạo đức, là văn minh",
    "page": 126,
    "level": "van-dung",
-   "quote": "Phải giữ gìn Đảng ta thật trong sạch, phải xứng đáng là người lãnh đạo, là người đầy tớ thật trung thành của nhân dân",
-   "question": "Một cán bộ cho rằng: 'Cán bộ là người đứng trên nhân dân, nhân dân phải phục tùng cán bộ'. Vận dụng quan điểm Hồ Chí Minh về Đảng là đạo đức, là văn minh, nhận định nào đúng?",
+   "quote": "phải xứng đáng là người lãnh đạo, là người đầy tớ thật trung thành của nhân dân",
+   "question": "Một cán bộ cho rằng: “Cán bộ, đảng viên đã là người lãnh đạo thì chỉ cần làm tròn vai trò lãnh đạo, không cần phải làm người đầy tớ của nhân dân.” Theo tư tưởng Hồ Chí Minh về đạo đức của Đảng, nhận xét nào đúng?",
    "options": [
     {
-     "text": "Không đúng: cán bộ, đảng viên phải giữ gìn Đảng trong sạch, xứng đáng là người lãnh đạo và là người đầy tớ thật trung thành của nhân dân.",
+     "text": "Sai, vì mỗi đảng viên và cán bộ phải thật sự thấm nhuần đạo đức cách mạng, phải xứng đáng là người lãnh đạo, là người đầy tớ thật trung thành của nhân dân",
      "correct": true,
-     "why": "Đúng: Hồ Chí Minh yêu cầu cán bộ, đảng viên xứng đáng là người lãnh đạo, đồng thời là người đầy tớ thật trung thành của nhân dân."
+     "why": "Giáo trình dẫn lời Hồ Chí Minh: mỗi đảng viên và cán bộ phải thật sự thấm nhuần đạo đức cách mạng, thật sự cần, kiệm, liêm, chính, chí công vô tư; phải giữ gìn Đảng ta thật trong sạch, phải xứng đáng là người lãnh đạo, là người đầy tớ thật trung thành của nhân dân."
     },
     {
-     "text": "Đúng: cán bộ là người lãnh đạo nên nhân dân phải phục tùng mọi ý muốn của cán bộ.",
+     "text": "Đúng, vì Hồ Chí Minh chỉ yêu cầu cán bộ, đảng viên làm người lãnh đạo nhân dân",
      "correct": false,
-     "why": "Sai: cán bộ được yêu cầu làm đầy tớ trung thành của nhân dân, không phải đứng trên nhân dân."
+     "why": "Giáo trình nêu yêu cầu phải xứng đáng với cả hai vai: người lãnh đạo và người đầy tớ thật trung thành của nhân dân, không chỉ vai lãnh đạo."
     },
     {
-     "text": "Đúng: đảng viên chỉ cần là người lãnh đạo, không cần phục vụ nhân dân.",
+     "text": "Sai, vì Hồ Chí Minh cho rằng cán bộ, đảng viên chỉ cần làm người đầy tớ trung thành, không cần làm người lãnh đạo",
      "correct": false,
-     "why": "Sai: người đảng viên phải vừa là người lãnh đạo vừa phục vụ nhân dân."
+     "why": "Giáo trình nêu yêu cầu xứng đáng với cả người lãnh đạo và người đầy tớ thật trung thành của nhân dân, không loại bỏ vai trò lãnh đạo."
     },
     {
-     "text": "Không đúng, vì đảng viên chỉ cần giữ quan hệ tốt trong nội bộ Đảng, không liên quan đến nhân dân.",
+     "text": "Đúng, vì “làm đầy tớ nhân dân” chỉ là cách nói trong thời kỳ chưa giành được chính quyền",
      "correct": false,
-     "why": "Sai: quan điểm đặt quan hệ với nhân dân ở trung tâm - phải xứng đáng với nhân dân."
+     "why": "Giáo trình dẫn lời Hồ Chí Minh trong Di chúc, sau khi đã giành chính quyền, vẫn yêu cầu cán bộ, đảng viên xứng đáng là người lãnh đạo, là người đầy tớ thật trung thành của nhân dân."
     }
    ]
   },
   {
    "id": "C4-018",
-   "section": "4.5",
-   "sectionTitle": "Xây dựng đội ngũ cán bộ, đảng viên",
-   "page": 135,
-   "level": "nho",
-   "quote": "đội ngũ cấn bộ, đẳng viên vừa có đức vừa có tài, trong sạch, vững mạnh",
-   "question": "Hồ Chí Minh yêu cầu xây dựng đội ngũ cán bộ, đảng viên như thế nào?",
+   "section": "4.3",
+   "sectionTitle": "Đảng là đạo đức, là văn minh",
+   "page": 127,
+   "level": "van-dung",
+   "quote": "Đẳng hoạt động trong khuôn khổ Hiến pháp và pháp luật, Đẳng không phải là tổ chức đứng trên dân tộc",
+   "question": "Trong một buổi sinh hoạt, có ý kiến nêu: “Vì Đảng là lực lượng lãnh đạo nên hoạt động của tổ chức đảng không cần đặt trong khuôn khổ Hiến pháp và pháp luật; pháp luật chỉ điều chỉnh cơ quan nhà nước và công dân.” Căn cứ vào tư tưởng Hồ Chí Minh về Đảng văn minh, ý kiến đó đúng hay sai và vì sao?",
    "options": [
     {
-     "text": "Vừa có đức vừa có tài, trong sạch, vững mạnh.",
+     "text": "Sai, vì Đảng văn minh phải hoạt động trong khuôn khổ Hiến pháp và pháp luật, Đảng không phải là tổ chức đứng trên dân tộc",
      "correct": true,
-     "why": "Đúng: Người lưu ý đội ngũ cán bộ, đảng viên phải vừa có đức vừa có tài, trong sạch, vững mạnh."
+     "why": "Giáo trình nêu xây dựng Đảng văn minh thể hiện ở việc Đảng hoạt động trong khuôn khổ Hiến pháp và pháp luật, Đảng không phải là tổ chức đứng trên dân tộc."
     },
     {
-     "text": "Chỉ cần có tài, không cần đức.",
+     "text": "Đúng, vì Đảng là tổ chức lãnh đạo nên được đứng trên Hiến pháp và pháp luật của Nhà nước",
      "correct": false,
-     "why": "Sai: Người yêu cầu vừa đức vừa tài, không chỉ tài."
+     "why": "Giáo trình khẳng định ngược lại: Đảng văn minh hoạt động trong khuôn khổ Hiến pháp và pháp luật và không phải là tổ chức đứng trên dân tộc."
     },
     {
-     "text": "Chỉ cần có đức, không cần tài.",
+     "text": "Đúng, vì Hiến pháp và pháp luật chỉ điều chỉnh hoạt động của Nhà nước, không điều chỉnh tổ chức đảng",
      "correct": false,
-     "why": "Sai: Người yêu cầu vừa đức vừa tài, không chỉ đức."
+     "why": "Giáo trình nêu yêu cầu Đảng hoạt động trong khuôn khổ Hiến pháp và pháp luật, nên không thể nói pháp luật không điều chỉnh hoạt động của tổ chức đảng."
     },
     {
-     "text": "Đông về số lượng là đủ, không cần phẩm chất.",
+     "text": "Sai, vì Đảng chỉ cần hoạt động trong khuôn khổ Hiến pháp, không cần tuân theo pháp luật",
      "correct": false,
-     "why": "Sai: yêu cầu là về phẩm chất (đức, tài), trong sạch, vững mạnh, không phải số lượng."
+     "why": "Giáo trình nêu cả Hiến pháp và pháp luật: Đảng hoạt động trong khuôn khổ Hiến pháp và pháp luật, không tách rời hai yếu tố này."
     }
    ]
   },
   {
    "id": "C4-019",
-   "section": "4.5",
-   "sectionTitle": "Xây dựng đội ngũ cán bộ, đảng viên",
-   "page": 135,
-   "level": "hieu",
-   "quote": "Vì lợi ích của Đảng tức là lợi ích của dân tộc, của Tổ quốc",
-   "question": "Vì sao Hồ Chí Minh yêu cầu cán bộ, đảng viên phải tuyệt đối trung thành với Đảng, đặt lợi ích của Đảng lên trên hết?",
+   "section": "4.4",
+   "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
+   "page": 128,
+   "level": "nho",
+   "quote": "Đẳng muốn vững thì phải có chủ nghĩa làm cốt, trong đẳng ai cũng phải hiểu, ai cũng phải theo chủ nghĩa ấy.",
+   "question": "Luận điểm “Đảng muốn vững thì phải có chủ nghĩa làm cốt…” được Hồ Chí Minh nêu trong tác phẩm nào?",
    "options": [
     {
-     "text": "Vì lợi ích của Đảng cũng là lợi ích của dân tộc, của Tổ quốc.",
+     "text": "Đường cách mệnh",
      "correct": true,
-     "why": "Đúng: đoạn văn giải thích lợi ích của Đảng tức là lợi ích của dân tộc, của Tổ quốc."
+     "why": "Đúng: giáo trình dẫn luận điểm này từ tác phẩm Đường cách mệnh khi trình bày nguyên tắc lấy chủ nghĩa Mác - Lênin làm nền tảng tư tưởng."
     },
     {
-     "text": "Vì Đảng là tổ chức duy nhất được phép hoạt động chính trị.",
+     "text": "Sửa đổi lối làm việc",
      "correct": false,
-     "why": "Sai: đoạn văn không nói Đảng là tổ chức duy nhất; lý do là lợi ích của Đảng gắn với dân tộc, Tổ quốc."
+     "why": "Sai: Sửa đổi lối làm việc được nhắc tới ở mục tự chỉnh đốn, nơi Hồ Chí Minh nêu 12 điều về tư cách đảng chân chính cách mạng, không phải nơi có luận điểm này."
     },
     {
-     "text": "Vì lợi ích của Đảng tách khỏi lợi ích của nhân dân.",
+     "text": "Di chúc",
      "correct": false,
-     "why": "Sai: đoạn văn khẳng định ngược lại - lợi ích của Đảng là lợi ích của dân tộc."
+     "why": "Sai: Di chúc được dẫn cho các ý về đoàn kết, tự phê bình và đoàn kết quốc tế, không phải cho luận điểm “có chủ nghĩa làm cốt”."
     },
     {
-     "text": "Vì đảng viên không được hưởng bất kỳ quyền lợi cá nhân nào.",
+     "text": "Nâng cao đạo đức cách mạng, quét sạch chủ nghĩa cá nhân",
      "correct": false,
-     "why": "Sai: đoạn văn nói khi lợi ích chung mâu thuẫn với lợi ích riêng thì phải hy sinh lợi ích riêng, không phủ nhận mọi quyền lợi cá nhân."
+     "why": "Sai: đây là bài báo năm 1969 về tư cách, đạo đức, chống suy thoái trong cán bộ, đảng viên, không chứa luận điểm nêu trên."
     }
    ]
   },
   {
    "id": "C4-020",
-   "section": "4.5",
-   "sectionTitle": "Xây dựng đội ngũ cán bộ, đảng viên",
-   "page": 136,
-   "level": "van-dung",
-   "quote": "phải đặc biệt phòng, chống tham ô, lãng phí, quan liêu bởi Hồ Chí Minh cho đó là giặc nội xâm",
-   "question": "Một đơn vị có cán bộ sử dụng công quỹ lãng phí, gây phiền hà cho dân khi giải quyết công việc. Theo Hồ Chí Minh, các hiện tượng đó thuộc loại gì và cần xử lý ra sao?",
+   "section": "4.4",
+   "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
+   "page": 128,
+   "level": "hieu",
+   "quote": "phải luôn luôn sáng tạo, vận dụng cho phù hợp với điều kiện hoàn cảnh, từng lúc, từng nơi, không được phép giáo điều.",
+   "question": "Yêu cầu “trung thành với chủ nghĩa Mác - Lênin nhưng đồng thời phải luôn luôn sáng tạo… không được phép giáo điều” chủ yếu nhằm khắc phục khuynh hướng nào?",
    "options": [
     {
-     "text": "Là tham ô, lãng phí, quan liêu - những 'giặc nội xâm', kẻ địch bên trong nên phải đặc biệt phòng, chống.",
+     "text": "Rập khuôn máy móc lý luận, không tính đến điều kiện hoàn cảnh cụ thể của Việt Nam",
      "correct": true,
-     "why": "Đúng: Người coi tham ô, lãng phí, quan liêu là giặc nội xâm, là những kẻ địch bên trong."
+     "why": "Đúng: giáo điều là áp dụng lý luận máy móc, không vận dụng cho phù hợp với điều kiện hoàn cảnh, từng lúc, từng nơi; sáng tạo chính là để khắc phục điều đó."
     },
     {
-     "text": "Chỉ là lỗi hành chính nhỏ, không cần phòng, chống.",
+     "text": "Phủ nhận, xét lại những nguyên lý cơ bản của chủ nghĩa Mác - Lênin",
      "correct": false,
-     "why": "Sai: Người đặc biệt nhấn mạnh phải phòng, chống các tiêu cực này."
+     "why": "Sai: phủ nhận, xét lại đối lập với yêu cầu “trung thành”; giáo trình yêu cầu trung thành nhưng sáng tạo, không cho phép phủ nhận nền tảng lý luận."
     },
     {
-     "text": "Là việc bình thường, vì Hồ Chí Minh cho rằng địch bên trong không đáng sợ.",
+     "text": "Thỏa hiệp, dung hòa với tư tưởng tư sản trong xây dựng Đảng",
      "correct": false,
-     "why": "Sai: Người nói 'Địch bên ngoài không đáng sợ. Địch bên trong đáng sợ hơn, vì nó phá hoại từ trong phá ra'."
+     "why": "Sai: thỏa hiệp về tư tưởng là khuynh hướng khác, không phải nội dung mà cụm “không được phép giáo điều” nhắm tới."
     },
     {
-     "text": "Chỉ cần xử lý khi có kẻ địch bên ngoài xâm nhập.",
+     "text": "Bè phái, cục bộ địa phương trong sinh hoạt Đảng",
      "correct": false,
-     "why": "Sai: địch bên trong phải chống ngay, không cần chờ kẻ địch bên ngoài; Người coi đó là nguy hiểm hơn."
+     "why": "Sai: bè phái, cục bộ là vấn đề tổ chức, sinh hoạt, không phải khuynh hướng vận dụng lý luận mà yêu cầu sáng tạo hướng tới."
     }
    ]
   },
   {
    "id": "C4-021",
-   "section": "4.5",
-   "sectionTitle": "Xây dựng đội ngũ cán bộ, đảng viên",
-   "page": 139,
-   "level": "nho",
-   "quote": "cán bộ là gốc của mọi công việc, “muôn việc thành công hoặc thất bại, đều do cán bộ tốt hoặc kém”",
-   "question": "Theo Hồ Chí Minh, muôn việc thành công hoặc thất bại đều do đâu?",
+   "section": "4.4",
+   "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
+   "page": 129,
+   "level": "hieu",
+   "quote": "đã thảo luận, bày tổ ý kiến rồi thì đi đến tập trung, tức là để cập ý chí thống nhất, hành động thống nhất",
+   "question": "Theo Hồ Chí Minh, quan hệ giữa dân chủ và tập trung trong nguyên tắc tập trung dân chủ được hiểu đúng nhất là gì?",
    "options": [
     {
-     "text": "Do cán bộ tốt hoặc kém.",
+     "text": "Tập trung trên nền tảng dân chủ, dân chủ phải đi đến tập trung thống nhất ý chí và hành động",
      "correct": true,
-     "why": "Đúng: Hồ Chí Minh khẳng định cán bộ là gốc của mọi công việc, muôn việc thành công hoặc thất bại đều do cán bộ tốt hoặc kém."
+     "why": "Đúng: đảng viên bày tỏ hết ý kiến, thảo luận rồi đi đến tập trung để có ý chí, hành động thống nhất, nhờ đó mới có sức mạnh."
     },
     {
-     "text": "Do đường lối đúng hoặc sai.",
+     "text": "Tập trung trước, dân chủ sau — bàn bạc chỉ để giải thích nghị quyết đã được cấp trên quyết định",
      "correct": false,
-     "why": "Sai: trong câu nói này Hồ Chí Minh đặt thành công hay thất bại vào chất lượng đội ngũ cán bộ, không phải vào đường lối."
+     "why": "Sai: quan hệ bị đảo ngược; tập trung phải được xây dựng trên nền tảng dân chủ, không phải dân chủ chỉ để giải thích quyết định có sẵn."
     },
     {
-     "text": "Do số lượng đảng viên đông hoặc ít.",
+     "text": "Dân chủ là quyền tự do vô hạn của đảng viên, không cần đi đến tập trung",
      "correct": false,
-     "why": "Sai: số lượng đông hay ít không phải điều được nói đến; điều quyết định là cán bộ tốt hay kém."
+     "why": "Sai: dân chủ phải đi đến tập trung; khi đã thảo luận thì phải thống nhất ý chí, hành động, không phải tự do vô hạn."
     },
     {
-     "text": "Do điều kiện khách quan thuận lợi hoặc khó khăn.",
+     "text": "Chỉ cần tập trung khi Đảng gặp khó khăn, còn bình thường thì thực hiện dân chủ rộng rãi",
      "correct": false,
-     "why": "Sai: hoàn cảnh khách quan không phải yếu tố Hồ Chí Minh nhấn mạnh trong câu nói này; điều quyết định là cán bộ tốt hay kém."
+     "why": "Sai: tập trung dân chủ là nguyên tắc thường xuyên trong hoạt động của Đảng, không phải biện pháp tùy thời điểm."
     }
    ]
   },
   {
    "id": "C4-022",
-   "section": "4.5",
-   "sectionTitle": "Xây dựng đội ngũ cán bộ, đảng viên",
-   "page": 138,
-   "level": "nho",
-   "quote": "Trong bài báo “Nâng cao đạo đức cách mạng, quết sạch chủ nghĩa cá nhân” (đăng trên báo Nhân dân, số 5409, ngày 3/2/1969)",
-   "question": "Bài báo của Hồ Chí Minh đăng trên báo Nhân dân số 5409, ngày 3/2/1969 có tiêu đề là gì?",
+   "section": "4.4",
+   "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
+   "page": 129,
+   "level": "hieu",
+   "quote": "một là, độc đoán, chuyên quyển, coi thường tập thể; hai là, dựa dẫm tập thể, không đám quyết đoán.",
+   "question": "Phát biểu nào sau đây trái với quan điểm của Hồ Chí Minh về tập thể lãnh đạo và cá nhân phụ trách?",
    "options": [
     {
-     "text": "Nâng cao đạo đức cách mạng, quét sạch chủ nghĩa cá nhân.",
+     "text": "Đã có tập thể lãnh đạo thì cá nhân không cần quyết đoán, cứ chờ tập thể quyết định là đủ",
      "correct": true,
-     "why": "Đúng: giáo trình dẫn bài báo này đăng trên báo Nhân dân, số 5409, ngày 3/2/1969, nơi Người bàn về tư cách, đạo đức và chống suy thoái trong cán bộ, đảng viên."
+     "why": "Đây là phát biểu trái quan điểm: chờ tập thể quyết định, không dám quyết đoán chính là điều thứ hai cần tránh — dựa dẫm tập thể."
     },
     {
-     "text": "Giữ gìn Đảng ta thật trong sạch.",
+     "text": "Tập thể lãnh đạo và cá nhân phụ trách phải luôn luôn đi đôi với nhau",
      "correct": false,
-     "why": "Sai: đây là lời Hồ Chí Minh trong Di chúc về việc giữ gìn Đảng, không phải tiêu đề bài báo ngày 3/2/1969."
+     "why": "Đúng quan điểm: hai vế tập thể lãnh đạo, cá nhân phụ trách phải luôn luôn đi đôi với nhau."
     },
     {
-     "text": "Cần, kiệm, liêm, chính, chí công vô tư.",
+     "text": "Cần tránh cả độc đoán, chuyên quyền, coi thường tập thể lẫn dựa dẫm tập thể, không dám quyết đoán",
      "correct": false,
-     "why": "Sai: đây là những đức tính Người yêu cầu đảng viên, cán bộ thấm nhuần, không phải tên bài báo."
+     "why": "Đúng quan điểm: đây chính là hai điều Hồ Chí Minh lưu ý phải tránh trong hoạt động của Đảng."
     },
     {
-     "text": "Tư cách và đạo đức của người cán bộ cách mạng.",
+     "text": "Có lúc Hồ Chí Minh coi tập thể lãnh đạo là dân chủ, cá nhân phụ trách là tập trung",
      "correct": false,
-     "why": "Sai: tiêu đề này nghe hợp chủ đề nhưng không phải tên bài báo được dẫn trong giáo trình."
+     "why": "Đúng quan điểm: giáo trình ghi rõ cách Hồ Chí Minh gắn tập thể lãnh đạo với dân chủ, cá nhân phụ trách với tập trung."
     }
    ]
   },
   {
    "id": "C4-023",
-   "section": "4.5",
-   "sectionTitle": "Xây dựng đội ngũ cán bộ, đảng viên",
-   "page": 137,
+   "section": "4.4",
+   "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
+   "page": 129,
    "level": "hieu",
-   "quote": "Địch bên trong đáng sợ hơn, vì nó phá hoại từ trong phá ra",
-   "question": "Theo Hồ Chí Minh, vì sao “địch bên trong” đáng sợ hơn “địch bên ngoài”?",
+   "quote": "Hồ Chí Minh coi tự phê bình, tự kiểm điểm, tự sửa chữa là việc làm thường xuyên, “như mỗi ngày phải rửa mặt”",
+   "question": "Phát biểu nào sau đây KHÔNG đúng với quan điểm của Hồ Chí Minh về tự phê bình và phê bình?",
    "options": [
     {
-     "text": "Vì nó phá hoại từ trong phá ra.",
+     "text": "Tự phê bình và phê bình chỉ cần thực hiện khi Đảng hoặc cá nhân đã mắc khuyết điểm nghiêm trọng",
      "correct": true,
-     "why": "Đúng: Hồ Chí Minh giải thích địch bên trong đáng sợ hơn chính vì nó phá hoại từ bên trong."
+     "why": "Đây là phát biểu không đúng: Hồ Chí Minh coi tự phê bình, tự kiểm điểm, tự sửa chữa là việc làm thường xuyên, như mỗi ngày phải rửa mặt."
     },
     {
-     "text": "Vì nó đông và mạnh hơn.",
+     "text": "Tự phê bình và phê bình phải được làm thường xuyên, như mỗi ngày phải rửa mặt",
      "correct": false,
-     "why": "Sai: lý do Người nêu không phải số lượng hay sức mạnh, mà là sự phá hoại từ trong."
+     "why": "Đúng quan điểm: đây là cách Hồ Chí Minh ví tính thường xuyên của tự phê bình, tự kiểm điểm, tự sửa chữa."
     },
     {
-     "text": "Vì nó có vũ khí hiện đại hơn.",
+     "text": "Tự phê bình và phê bình phải trung thực, kiên quyết, đúng người, đúng việc, phải có văn hóa",
      "correct": false,
-     "why": "Sai: vũ khí hiện đại không phải điều được nói tới; nguy hiểm nằm ở việc phá hoại từ bên trong."
+     "why": "Đúng quan điểm: giáo trình nêu rõ các yêu cầu trung thực, kiên quyết, đúng người, đúng việc, có văn hóa."
     },
     {
-     "text": "Vì nó khó phát hiện hơn.",
+     "text": "Thực hành dân chủ rộng rãi, thường xuyên và nghiêm chỉnh tự phê bình và phê bình là cách tốt nhất để củng cố đoàn kết, thống nhất trong Đảng",
      "correct": false,
-     "why": "Sai: khó phát hiện có thể là một khó khăn, nhưng lý do trực tiếp Hồ Chí Minh nêu là nó phá hoại từ trong ra."
+     "why": "Đúng quan điểm: đây là nội dung Hồ Chí Minh viết trong Di chúc về tự phê bình và phê bình."
     }
    ]
   },
   {
    "id": "C4-024",
-   "section": "4.5",
-   "sectionTitle": "Xây dựng đội ngũ cán bộ, đảng viên",
-   "page": 137,
+   "section": "4.4",
+   "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
+   "page": 130,
    "level": "hieu",
-   "quote": "Đảng phải nhận khuyết điểm của mình mà tự sửa chữa, để tiến bộ, và để đạy bảo cán bộ và đảng viên",
-   "question": "Theo Hồ Chí Minh, Đảng nhận khuyết điểm của mình và tự sửa chữa nhằm mục đích gì?",
+   "quote": "Đảng phải giữ kỷ luật rất nghiêm từ trên xuống dưới. Kỷ luật này là tư tưởng phải nhất trí, hành động phải nhất trí.",
+   "question": "Vì sao Hồ Chí Minh cho rằng kỷ luật của Đảng phải nghiêm minh nhưng phải dựa trên lòng tự giác của đảng viên?",
    "options": [
     {
-     "text": "Để tiến bộ và để dạy bảo cán bộ, đảng viên.",
+     "text": "Vì chỉ khi tự giác thì kỷ luật mới nghiêm, bền lâu và thật sự tạo sức mạnh cho Đảng",
      "correct": true,
-     "why": "Đúng: Người nói Đảng phải nhận khuyết điểm mà tự sửa chữa, để tiến bộ, và để dạy bảo cán bộ và đảng viên."
+     "why": "Đúng: giáo trình khẳng định khi đã tự giác thì kỷ luật của Đảng mới nghiêm và mới bền lâu, thực sự tạo sức mạnh cho Đảng."
     },
     {
-     "text": "Để tránh bị quần chúng phê bình.",
+     "text": "Vì kỷ luật chỉ có tác dụng răn đe, không cần sự đồng tình của đảng viên",
      "correct": false,
-     "why": "Sai: Người nhấn mạnh Đảng không sợ phê bình, nên mục đích không phải là trốn tránh phê bình."
+     "why": "Sai: kỷ luật không chỉ để răn đe mà còn dựa trên lòng tự giác của đảng viên về nhiệm vụ của họ đối với Đảng."
     },
     {
-     "text": "Để giữ thể diện của người lãnh đạo.",
+     "text": "Vì đảng viên tự giác thì có thể miễn trừ những kỷ luật đã đặt ra",
      "correct": false,
-     "why": "Sai: mục đích Người nêu là tiến bộ và giáo dục, không phải giữ thể diện."
+     "why": "Sai: tự giác là cơ sở để kỷ luật nghiêm và bền lâu, không phải căn cứ miễn trừ kỷ luật."
     },
     {
-     "text": "Để xử lý những cán bộ mắc lỗi.",
+     "text": "Vì kỷ luật là công việc của cơ quan kiểm tra, không liên quan đến ý thức cá nhân",
      "correct": false,
-     "why": "Sai: nhận khuyết điểm và tự sửa chữa là để tiến bộ, dạy bảo, chứ không chỉ để xử lý người mắc lỗi."
+     "why": "Sai: giáo trình gắn kỷ luật với lòng tự giác của đảng viên, không tách rời ý thức cá nhân."
     }
    ]
   },
   {
    "id": "C4-025",
-   "section": "4.5",
-   "sectionTitle": "Xây dựng đội ngũ cán bộ, đảng viên",
-   "page": 139,
-   "level": "hieu",
-   "quote": "đào tạo họ thành những người thừa kế xây dựng chủ nghĩa xã hội vừa “hồng” vừa “chuyên”",
-   "question": "Theo Hồ Chí Minh, Đảng cần đào tạo đoàn viên, thanh niên thành những người thừa kế xây dựng chủ nghĩa xã hội như thế nào?",
+   "section": "4.4",
+   "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
+   "page": 131,
+   "level": "nho",
+   "quote": "Điều số 9: “Đảng phải chọn lựa những người rất trung thành và rất hăng hái, đoàn kết họ thành nhóm trung kiên lãnh đạo”",
+   "question": "Trong 12 điều về tư cách của đảng chân chính cách mạng nêu ở tác phẩm Sửa đổi lối làm việc, Điều số 9 yêu cầu gì?",
    "options": [
     {
-     "text": "Vừa “hồng” vừa “chuyên”.",
+     "text": "Chọn lựa những người rất trung thành và rất hăng hái, đoàn kết họ thành nhóm trung kiên lãnh đạo",
      "correct": true,
-     "why": "Đúng: giáo trình dẫn yêu cầu đào tạo họ thành người thừa kế xây dựng chủ nghĩa xã hội vừa “hồng” vừa “chuyên”."
+     "why": "Đúng: đây là nội dung Điều số 9 được giáo trình trích dẫn khi nói về tự chỉnh đốn Đảng."
     },
     {
-     "text": "Chỉ cần “hồng” là đủ.",
+     "text": "Luôn luôn tẩy bỏ những phần tử hủ hóa ra ngoài Đảng",
      "correct": false,
-     "why": "Sai: Người yêu cầu cả “hồng” và “chuyên”, không chỉ một mặt."
+     "why": "Sai: đây là nội dung Điều số 10, không phải Điều số 9."
     },
     {
-     "text": "Chỉ cần “chuyên” là đủ.",
+     "text": "Thực hành dân chủ rộng rãi, thường xuyên và nghiêm chỉnh tự phê bình và phê bình",
      "correct": false,
-     "why": "Sai: giỏi chuyên môn mà thiếu đạo đức cách mạng thì không đủ theo yêu cầu của Người."
+     "why": "Sai: đây là nội dung trong Di chúc về tự phê bình và phê bình, không phải Điều số 9."
     },
     {
-     "text": "Ưu tiên “hồng” trước, “chuyên” để sau.",
+     "text": "Giữ gìn sự đoàn kết nhất trí của Đảng như giữ gìn con ngươi của mắt mình",
      "correct": false,
-     "why": "Sai: Người nói vừa “hồng” vừa “chuyên”, không đặt cái nào trước cái nào."
+     "why": "Sai: đây là lời dặn trong Di chúc về đoàn kết, thống nhất trong Đảng, không thuộc Điều số 9."
     }
    ]
   },
   {
    "id": "C4-026",
-   "section": "4.5",
-   "sectionTitle": "Xây dựng đội ngũ cán bộ, đảng viên",
-   "page": 139,
+   "section": "4.4",
+   "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
+   "page": 131,
    "level": "van-dung",
-   "quote": "phải phòng và chống các tiêu cực trong công tác cán bộ; phải thường xuyên kiểm tra, giúp đố cán bộ",
-   "question": "Một cơ quan bổ nhiệm cán bộ nhưng sau đó không kiểm tra, không giúp đỡ họ. Theo Hồ Chí Minh, cách làm đó thiếu điều gì trong công tác cán bộ?",
+   "quote": "việc cần phải làm trước tiên là chỉnh đốn lại Đẳng",
+   "question": "Sau thắng lợi của cuộc kháng chiến chống Mỹ, một cấp ủy cho rằng việc cấp bách nhất là tập trung phát triển kinh tế, còn chỉnh đốn Đảng nên để sau. Cách lý giải nào phù hợp với quan điểm của Hồ Chí Minh?",
    "options": [
     {
-     "text": "Thiếu việc thường xuyên kiểm tra, giúp đỡ cán bộ và phòng, chống tiêu cực trong công tác cán bộ.",
+     "text": "Chỉnh đốn Đảng phải làm trước tiên, vì Đảng không có mục đích tự thân mà hoạt động vì Tổ quốc giàu mạnh, đồng bào sung sướng",
      "correct": true,
-     "why": "Đúng: Người yêu cầu phải phòng và chống các tiêu cực trong công tác cán bộ; phải thường xuyên kiểm tra, giúp đỡ cán bộ."
+     "why": "Đúng: Hồ Chí Minh nêu việc cần làm trước tiên sau thắng lợi là chỉnh đốn lại Đảng; Đảng không có mục đích tự thân, hoạt động vì Tổ quốc giàu mạnh, đồng bào sung sướng."
     },
     {
-     "text": "Thiếu việc đề bạt cán bộ đúng người, đúng việc sau khi bổ nhiệm.",
+     "text": "Chỉnh đốn Đảng chỉ nên làm khi kinh tế đã phát triển, vì đó là điều kiện vật chất để xây dựng Đảng",
      "correct": false,
-     "why": "Sai: cán bộ đã được bổ nhiệm; điều thiếu là kiểm tra, giúp đỡ sau đó."
+     "why": "Sai: cách nói này đảo ngược thứ tự ưu tiên và biến phát triển kinh tế thành điều kiện để chỉnh đốn Đảng."
     },
     {
-     "text": "Thiếu việc kết hợp cán bộ trẻ với cán bộ cũ trong quy hoạch.",
+     "text": "Chỉnh đốn Đảng và phát triển kinh tế là hai việc độc lập, có thể làm việc nào trước cũng được",
      "correct": false,
-     "why": "Sai: đây là một yêu cầu khác trong công tác cán bộ, không phải điều được mô tả thiếu trong tình huống."
+     "why": "Sai: tự chỉnh đốn là nhiệm vụ cực kỳ quan trọng, Hồ Chí Minh xác định phải làm trước tiên chứ không phải tùy ý."
     },
     {
-     "text": "Thiếu việc sử dụng cán bộ địa phương tại chỗ.",
+     "text": "Chỉnh đốn Đảng chỉ cần thiết khi trong Đảng xuất hiện tham ô, lãng phí, quan liêu",
      "correct": false,
-     "why": "Sai: tình huống không nói đến nguồn cán bộ địa phương; vấn đề là không kiểm tra, giúp đỡ cán bộ."
+     "why": "Sai: tự chỉnh đốn phải thường xuyên, không chờ đến khi đã xuất hiện tiêu cực mới tiến hành."
     }
    ]
   },
   {
    "id": "C4-027",
-   "section": "4.5",
-   "sectionTitle": "Xây dựng đội ngũ cán bộ, đảng viên",
-   "page": 139,
+   "section": "4.4",
+   "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
+   "page": 132,
    "level": "van-dung",
-   "quote": "phải kết hợp cán bộ cấp trên phái đến và cán bộ địa phương; phải chống bệnh địa phương cục bộ",
-   "question": "Một địa phương chỉ muốn dùng cán bộ địa phương, không tiếp nhận cán bộ cấp trên phái đến. Theo Hồ Chí Minh, cách làm đó trái với yêu cầu nào?",
+   "quote": "đoàn kết trên cơ sở chủ nghĩa Mác - Lênin, trên cơ sở cương lĩnh, đường lối, quan điểm, nghị quyết của Đảng",
+   "question": "Một chi bộ có hai ý kiến khác nhau về phương án sản xuất. Bí thư đề nghị “gác lại tranh luận để giữ đoàn kết”, không đưa vấn đề ra thảo luận. Theo Hồ Chí Minh, cách làm đó đúng hay sai và vì sao?",
    "options": [
     {
-     "text": "Phải kết hợp cán bộ cấp trên phái đến và cán bộ địa phương; chống bệnh địa phương cục bộ.",
+     "text": "Sai, vì đoàn kết phải trên cơ sở chủ nghĩa Mác - Lênin, cương lĩnh, đường lối, quan điểm, nghị quyết của Đảng chứ không phải đoàn kết hình thức, né tránh thảo luận",
      "correct": true,
-     "why": "Đúng: Người yêu cầu kết hợp cán bộ cấp trên phái đến với cán bộ địa phương và chống bệnh địa phương cục bộ."
+     "why": "Đúng: đoàn kết, thống nhất trong Đảng phải dựa trên cơ sở lý luận và đường lối, nghị quyết; gác lại tranh luận để giữ êm là đoàn kết hình thức."
     },
     {
-     "text": "Phải ưu tiên tuyệt đối cán bộ địa phương vì họ hiểu tình hình tại chỗ.",
+     "text": "Đúng, vì giữ được sự đoàn kết, thống nhất trong cấp ủy là yêu cầu cao nhất",
      "correct": false,
-     "why": "Sai: Người yêu cầu kết hợp hai nguồn cán bộ, không ưu tiên tuyệt đối một phía."
+     "why": "Sai: đoàn kết trong cấp ủy rất quan trọng nhưng phải có nguyên tắc, không phải che giấu những khác biệt bằng cách né tránh thảo luận."
     },
     {
-     "text": "Phải thay hết cán bộ cũ bằng cán bộ trẻ để đổi mới đội ngũ.",
+     "text": "Đúng, vì đoàn kết trong Đảng trước hết là trong cấp ủy, nên cấp ủy phải thống nhất ý kiến trước khi bàn",
      "correct": false,
-     "why": "Sai: Người yêu cầu kết hợp cán bộ trẻ với cán bộ cũ, không phải thay hết."
+     "why": "Sai: thống nhất trước khi bàn không thay thế được thảo luận dân chủ và đoàn kết trên cơ sở cương lĩnh, đường lối."
     },
     {
-     "text": "Phải chỉ dùng cán bộ cấp trên phái đến vì họ có trình độ cao hơn.",
+     "text": "Sai, vì đoàn kết chỉ được xây dựng khi mọi ý kiến đều được chấp thuận, không cần biện luận",
      "correct": false,
-     "why": "Sai: cực đoan ngược lại cũng trái tinh thần kết hợp cả hai nguồn cán bộ."
+     "why": "Sai: đoàn kết không đòi chấp thuận mọi ý kiến, mà phải trên cơ sở chủ nghĩa Mác - Lênin, cương lĩnh, đường lối, nghị quyết của Đảng."
     }
    ]
   },
@@ -891,30 +891,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-028",
    "section": "4.4",
    "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
-   "page": 128,
-   "level": "nho",
-   "quote": "Đảng mà không có chủ nghĩa cũng như người không có trí khôn, tàu không có bàn chỉ nam",
-   "question": "Trong tác phẩm Đường cách mệnh, Hồ Chí Minh ví Đảng không có chủ nghĩa giống với gì?",
+   "page": 134,
+   "level": "van-dung",
+   "quote": "Đảng “học hỏi quần chúng nhưng không theo đuôi quần chúng”? phải chú ý nâng cao dân chúng.",
+   "question": "Một cấp ủy cho rằng “dân muốn gì thì làm nấy” mới là liên hệ mật thiết với nhân dân. Theo Hồ Chí Minh, cách hiểu đó đúng hay sai và vì sao?",
    "options": [
     {
-     "text": "Người không có trí khôn, tàu không có bàn chỉ nam.",
+     "text": "Sai, vì Đảng phải học hỏi quần chúng nhưng không theo đuôi quần chúng, phải chú ý nâng cao dân chúng",
      "correct": true,
-     "why": "Đúng: Người viết Đảng mà không có chủ nghĩa cũng như người không có trí khôn, tàu không có bàn chỉ nam."
+     "why": "Đúng: Hồ Chí Minh yêu cầu học hỏi quần chúng nhưng không theo đuôi quần chúng và phải chú ý nâng cao dân chúng."
     },
     {
-     "text": "Người không có lương tâm, tàu không có thủy thủ.",
+     "text": "Đúng, vì liên hệ mật thiết với nhân dân là làm đúng mọi yêu cầu trước mắt của dân",
      "correct": false,
-     "why": "Sai: hình ảnh Người dùng là trí khôn và bàn chỉ nam, không phải lương tâm hay thủy thủ."
+     "why": "Sai: làm theo mọi yêu cầu trước mắt chính là theo đuôi quần chúng, điều Hồ Chí Minh phê phán."
     },
     {
-     "text": "Nhà không có móng, cây không có gốc.",
+     "text": "Đúng, vì dân là chủ nên mọi quyết định phải theo ý dân, không cần định hướng",
      "correct": false,
-     "why": "Sai: đây không phải hình ảnh trong đoạn văn được dẫn của Người."
+     "why": "Sai: tôn trọng quyền làm chủ của nhân dân không đồng nghĩa với buông lỏng lãnh đạo, không định hướng."
     },
     {
-     "text": "Đèn không có dầu, thuyền không có chèo.",
+     "text": "Sai, vì Đảng chỉ cần giải thích chủ trương cho dân hiểu, không cần học hỏi quần chúng",
      "correct": false,
-     "why": "Sai: Người so sánh với người thiếu trí khôn và tàu thiếu bàn chỉ nam, không phải đèn thiếu dầu hay thuyền thiếu chèo."
+     "why": "Sai: Hồ Chí Minh yêu cầu Đảng học hỏi quần chúng, không chỉ giải thích chủ trương một chiều."
     }
    ]
   },
@@ -922,371 +922,371 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-029",
    "section": "4.4",
    "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
-   "page": 129,
-   "level": "nho",
-   "quote": "Hồ Chí Minh coi tự phê bình, tự kiểm điểm, tự sửa chữa là việc làm thường xuyên, “như mỗi ngày phải rửa mặt”",
-   "question": "Hồ Chí Minh ví tự phê bình, tự kiểm điểm, tự sửa chữa là việc làm thường xuyên như việc gì?",
+   "page": 135,
+   "level": "van-dung",
+   "quote": "Hồ Chí Minh coi cách mạng Việt Nam là một bộ phận khăng khít của cách mạng thế giới",
+   "question": "Trong quan hệ với các đảng anh em, có ý kiến cho rằng chỉ cần xuất phát từ lợi ích dân tộc, không cần quan tâm đến nghĩa vụ quốc tế. Theo Hồ Chí Minh, quan điểm đó trái với nguyên tắc nào?",
    "options": [
     {
-     "text": "Như mỗi ngày phải rửa mặt.",
+     "text": "Đoàn kết quốc tế trong sáng, vì cách mạng Việt Nam là một bộ phận khăng khít của cách mạng thế giới",
      "correct": true,
-     "why": "Đúng: Người coi đó là việc làm thường xuyên, “như mỗi ngày phải rửa mặt”."
+     "why": "Đúng: Đảng phải giữ vững, tăng cường quan hệ quốc tế trong sáng; Hồ Chí Minh coi cách mạng Việt Nam là bộ phận khăng khít của cách mạng thế giới."
     },
     {
-     "text": "Như mỗi ngày phải quét nhà.",
+     "text": "Đoàn kết, thống nhất trong Đảng, vì đoàn kết trong Đảng là điều kiện xây dựng khối đại đoàn kết toàn dân tộc",
      "correct": false,
-     "why": "Sai: Người ví với việc rửa mặt hằng ngày, không phải quét nhà."
+     "why": "Sai: đây là nguyên tắc trong nội bộ Đảng, không phải nguyên tắc điều chỉnh quan hệ với các đảng anh em."
     },
     {
-     "text": "Như mỗi năm phải khám bệnh.",
+     "text": "Tập trung dân chủ, vì quan hệ quốc tế phải theo nguyên tắc tập trung của Đảng",
      "correct": false,
-     "why": "Sai: việc Người nêu là việc nhỏ nhưng phải làm thường xuyên mỗi ngày, không phải mỗi năm."
+     "why": "Sai: tập trung dân chủ là nguyên tắc tổ chức, sinh hoạt nội bộ Đảng, không điều chỉnh nghĩa vụ quốc tế."
     },
     {
-     "text": "Như mỗi bữa phải ăn cơm.",
+     "text": "Tự phê bình và phê bình, vì phải phê bình các đảng anh em để giữ đoàn kết",
      "correct": false,
-     "why": "Sai: hình ảnh được dùng là rửa mặt, nhằm nhấn mạnh sự thường xuyên, không phải ăn cơm."
+     "why": "Sai: tự phê bình và phê bình là nguyên tắc sinh hoạt nội bộ, không phải cơ sở của đoàn kết quốc tế."
     }
    ]
   },
   {
    "id": "C4-030",
-   "section": "4.4",
-   "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
-   "page": 130,
+   "section": "4.5",
+   "sectionTitle": "Xây dựng đội ngũ cán bộ, đảng viên",
+   "page": 136,
    "level": "nho",
-   "quote": "Đẳng ta tuy đông người, nhưng khi tiến đánh chỉ như một người. Điều đó là nhờ trong Đảng có kỷ luật",
-   "question": "Hồ Chí Minh cho rằng Đảng ta tuy đông người nhưng khi tiến đánh chỉ như một người. Điều đó có được là nhờ đâu?",
+   "quote": "tiên phong, gương mẫu, chịu khổ trước nhân dân và vui sau nhân dân, “đẳng viên đi trước, làng nước theo sau”",
+   "question": "Trang 136 dùng câu nào để nói cán bộ, đảng viên phải tiên phong, gương mẫu, chịu khổ trước nhân dân và vui sau nhân dân?",
    "options": [
     {
-     "text": "Nhờ trong Đảng có kỷ luật.",
+     "text": "“Đảng viên đi trước, làng nước theo sau”",
      "correct": true,
-     "why": "Đúng: Người nói Đảng tuy đông người nhưng khi tiến đánh chỉ như một người, điều đó là nhờ trong Đảng có kỷ luật."
+     "why": "Giáo trình dẫn câu này ngay sau yêu cầu tiên phong, gương mẫu, chịu khổ trước nhân dân và vui sau nhân dân."
     },
     {
-     "text": "Nhờ thực hành dân chủ rộng rãi.",
+     "text": "“Dĩ bất biến, ứng vạn biến”",
      "correct": false,
-     "why": "Sai: dân chủ là nguyên tắc quan trọng, nhưng đoạn này giải thích sự thống nhất khi hành động là nhờ kỷ luật."
+     "why": "Đây là phương châm về giữ vững nguyên tắc và linh hoạt sách lược của Hồ Chí Minh, không phải câu ở trang 136 về cán bộ, đảng viên."
     },
     {
-     "text": "Nhờ đường lối đúng đắn.",
+     "text": "“Cần, kiệm, liêm, chính”",
      "correct": false,
-     "why": "Sai: đường lối là yếu tố khác; Người nói rõ điều đó nhờ trong Đảng có kỷ luật."
+     "why": "Đây là các chuẩn mực đạo đức cách mạng, không phải câu được dùng ở trang 136 để nói về tiên phong, gương mẫu."
     },
     {
-     "text": "Nhờ sự giúp đỡ của quốc tế.",
+     "text": "“Đoàn kết, đoàn kết, đại đoàn kết”",
      "correct": false,
-     "why": "Sai: đoàn kết quốc tế là nguyên tắc khác, không phải điều được nói ở đây."
+     "why": "Đây là khẩu hiệu về đại đoàn kết, không gắn với yêu cầu chịu khổ trước nhân dân ở trang 136."
     }
    ]
   },
   {
    "id": "C4-031",
-   "section": "4.4",
-   "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
-   "page": 128,
+   "section": "4.5",
+   "sectionTitle": "Xây dựng đội ngũ cán bộ, đảng viên",
+   "page": 135,
    "level": "hieu",
-   "quote": "phải luôn luôn sáng tạo, vận dụng cho phù hợp với điều kiện hoàn cảnh, từng lúc, từng nơi, không được phép giáo điều",
-   "question": "Theo Hồ Chí Minh, vì sao khi vận dụng chủ nghĩa Mác - Lênin phải sáng tạo, không được giáo điều?",
+   "quote": "đặt lợi ích của Đảng lên trên hết, lên trước hết. Vì lợi ích của Đảng tức là lợi ích của dân tộc",
+   "question": "Cách hiểu nào đúng nhất về yêu cầu “tuyệt đối trung thành với Đảng” của cán bộ, đảng viên?",
    "options": [
     {
-     "text": "Vì phải phù hợp với điều kiện hoàn cảnh, từng lúc, từng nơi.",
+     "text": "Đặt lợi ích của Đảng lên trên hết, lên trước hết; khi lợi ích chung của Đảng mâu thuẫn với lợi ích riêng thì kiên quyết hy sinh lợi ích cá nhân",
      "correct": true,
-     "why": "Đúng: Người yêu cầu vận dụng sáng tạo cho phù hợp với điều kiện hoàn cảnh, từng lúc, từng nơi."
+     "why": "Đúng: giáo trình yêu cầu đặt lợi ích của Đảng lên trên hết, lên trước hết và khi mâu thuẫn thì kiên quyết hy sinh lợi ích cá nhân cho lợi ích của Đảng."
     },
     {
-     "text": "Vì chủ nghĩa Mác - Lênin đã lỗi thời.",
+     "text": "Trung thành với Đảng trước hết là trung thành với cấp trên trực tiếp, làm đúng mọi chỉ đạo của cấp trên",
      "correct": false,
-     "why": "Sai: Người nhấn mạnh trung thành với chủ nghĩa Mác - Lênin, chỉ yêu cầu vận dụng sáng tạo chứ không nói nó lỗi thời."
+     "why": "Sai: trung thành với Đảng gắn với lợi ích của Đảng, dân tộc, Tổ quốc và việc thực hiện Cương lĩnh, đường lối, nguyên tắc, không đồng nhất với phục tùng cấp trên trực tiếp."
     },
     {
-     "text": "Vì mỗi nước có thể làm khác chủ nghĩa Mác - Lênin tùy ý.",
+     "text": "Trung thành với Đảng là tuyệt đối phục tùng, không được nêu ý kiến khác với nghị quyết",
      "correct": false,
-     "why": "Sai: sáng tạo phải trên cơ sở trung thành, không phải tùy ý làm khác."
+     "why": "Sai: trung thành không triệt tiêu dân chủ trong Đảng; đảng viên được bày tỏ ý kiến trước khi đi đến tập trung."
     },
     {
-     "text": "Vì giáo điều giúp áp dụng nhanh hơn.",
+     "text": "Trung thành với Đảng là đặt lợi ích của Đảng ngang với lợi ích cá nhân, tùy hoàn cảnh mà cân nhắc",
      "correct": false,
-     "why": "Sai: Người dứt khoát nói không được phép giáo điều, vì áp dụng máy móc sẽ không phù hợp hoàn cảnh."
+     "why": "Sai: yêu cầu là đặt lợi ích của Đảng lên trên hết, lên trước hết, không phải ngang bằng hay tùy hoàn cảnh cân nhắc."
     }
    ]
   },
   {
    "id": "C4-032",
-   "section": "4.4",
-   "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
-   "page": 129,
+   "section": "4.5",
+   "sectionTitle": "Xây dựng đội ngũ cán bộ, đảng viên",
+   "page": 136,
    "level": "hieu",
-   "quote": "đi đến tập trung, tức là để cập ý chí thống nhất, hành động thống nhất, như thế mới có sức mạnh",
-   "question": "Theo Hồ Chí Minh, sau khi đảng viên đã thảo luận và bày tỏ ý kiến, việc đi đến tập trung nhằm mục đích gì?",
+   "quote": "luôn luôn có tỉnh thần sáng tạo, hăng hái, nêu cao trách nhiệm, dám chịu trách nhiệm trước Đảng, trước nhân dân",
+   "question": "Yêu cầu “năng động, sáng tạo, dám chịu trách nhiệm” của cán bộ, đảng viên được Hồ Chí Minh diễn đạt bằng những biểu hiện nào?",
    "options": [
     {
-     "text": "Để có ý chí thống nhất, hành động thống nhất, từ đó mới có sức mạnh.",
+     "text": "“Thắng không kiêu bại không nản”, có tinh thần sáng tạo, hăng hái, nêu cao trách nhiệm, dám chịu trách nhiệm trước Đảng và nhân dân",
      "correct": true,
-     "why": "Đúng: Người nói đi đến tập trung là để có ý chí thống nhất, hành động thống nhất, như thế mới có sức mạnh."
+     "why": "Đúng: đây là các biểu hiện giáo trình nêu cho yêu cầu luôn luôn chịu trách nhiệm, năng động, sáng tạo."
     },
     {
-     "text": "Để chấm dứt mọi ý kiến khác nhau trong Đảng.",
+     "text": "“Thắng không kiêu bại không nản”, giữ vững lập trường, không dám làm việc gì ngoài chỉ đạo",
      "correct": false,
-     "why": "Sai: thảo luận là để mọi đảng viên bày tỏ hết ý kiến; tập trung để thống nhất ý chí và hành động, không phải cấm ý kiến."
+     "why": "Sai: “không dám làm việc gì ngoài chỉ đạo” trái với tinh thần năng động, sáng tạo, dám chịu trách nhiệm."
     },
     {
-     "text": "Để cấp trên áp đặt ý kiến của mình.",
+     "text": "“Đảng viên đi trước, làng nước theo sau”, chịu khổ trước nhân dân và vui sau nhân dân",
      "correct": false,
-     "why": "Sai: tập trung phải đặt trên nền tảng dân chủ, không phải áp đặt."
+     "why": "Sai: đây là biểu hiện của yêu cầu liên hệ mật thiết với nhân dân, không phải nội dung năng động, sáng tạo."
     },
     {
-     "text": "Để thu hẹp quyền tự do của đảng viên.",
+     "text": "“Cần, kiệm, liêm, chính, chí công vô tư”, thật sự thấm nhuần đạo đức cách mạng",
      "correct": false,
-     "why": "Sai: theo Người, khi đó tự do của đảng viên trở thành phục tùng chân lý - những điều có lợi cho dân, cho nước."
+     "why": "Sai: đây là yêu cầu về đạo đức cách mạng trong Di chúc, không phải nội dung năng động, sáng tạo, dám chịu trách nhiệm."
     }
    ]
   },
   {
    "id": "C4-033",
-   "section": "4.4",
-   "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
-   "page": 129,
+   "section": "4.5",
+   "sectionTitle": "Xây dựng đội ngũ cán bộ, đảng viên",
+   "page": 137,
    "level": "hieu",
-   "quote": "một là, độc đoán, chuyên quyển, coi thường tập thể; hai là, dựa dẫm tập thể, không đám quyết đoán",
-   "question": "Theo Hồ Chí Minh, thực hiện tập thể lãnh đạo, cá nhân phụ trách phải tránh hai điều gì?",
+   "quote": "không đáng sợ. Địch bên trong đáng sợ hơn, vì nó phá hoại từ trong phá ra",
+   "question": "Vì sao Hồ Chí Minh coi tham ô, lãng phí, quan liêu là “giặc nội xâm” đáng sợ hơn kẻ địch bên ngoài?",
    "options": [
     {
-     "text": "Độc đoán, chuyên quyền, coi thường tập thể; và dựa dẫm tập thể, không dám quyết đoán.",
+     "text": "Vì đó là kẻ địch bên trong, phá hoại từ trong phá ra, lại là bạn đồng minh của kẻ địch bên ngoài",
      "correct": true,
-     "why": "Đúng: Người lưu ý hai điều cần tránh là độc đoán, chuyên quyền, coi thường tập thể và dựa dẫm tập thể, không dám quyết đoán."
+     "why": "Đúng: giáo trình dẫn lời Hồ Chí Minh rằng mỗi kẻ địch bên trong là bạn đồng minh của kẻ địch bên ngoài, địch bên trong đáng sợ hơn vì phá hoại từ trong phá ra."
     },
     {
-     "text": "Quá tin cấp dưới; và không tin cấp trên.",
+     "text": "Vì đó là những hành vi vi phạm pháp luật, phải xử lý bằng biện pháp hành chính",
      "correct": false,
-     "why": "Sai: Người nói về quan hệ giữa tập thể và cá nhân trong lãnh đạo, không phải quan hệ cấp trên - cấp dưới."
+     "why": "Sai: trọng tâm cách lý giải của Hồ Chí Minh là tính chất phá hoại từ bên trong, không phải hình thức xử lý hành chính."
     },
     {
-     "text": "Quá thận trọng; và quá nóng vội.",
+     "text": "Vì đó là những hiện tượng chỉ xảy ra ở cán bộ giữ chức vụ cao trong bộ máy",
      "correct": false,
-     "why": "Sai: đây là hai tính khí chung, không phải hai điều Người lưu ý về tập thể lãnh đạo, cá nhân phụ trách."
+     "why": "Sai: giáo trình không giới hạn tham ô, lãng phí, quan liêu ở cán bộ giữ chức vụ cao."
     },
     {
-     "text": "Chỉ làm theo tập thể; và không chịu trách nhiệm cá nhân.",
+     "text": "Vì đó là hậu quả của sự yếu kém về chuyên môn, nghiệp vụ của cán bộ",
      "correct": false,
-     "why": "Sai: đây chỉ là một phía của điều cần tránh; Người còn lưu ý thái cực ngược lại là độc đoán, chuyên quyền, coi thường tập thể."
+     "why": "Sai: đây là biểu hiện thoái hóa về đạo đức, lối sống, tinh thần trách nhiệm, không phải yếu kém chuyên môn nghiệp vụ."
     }
    ]
   },
   {
    "id": "C4-034",
-   "section": "4.4",
-   "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
-   "page": 132,
-   "level": "hieu",
-   "quote": "trước hết là trong cấp ủy, trong những cán bộ lãnh đạo chủ chốt; đoàn kết trên cơ sở chủ nghĩa Mác - Lênin",
-   "question": "Theo Hồ Chí Minh, đoàn kết, thống nhất trong Đảng trước hết phải thực hiện ở đâu và trên cơ sở nào?",
+   "section": "4.5",
+   "sectionTitle": "Xây dựng đội ngũ cán bộ, đảng viên",
+   "page": 138,
+   "level": "nho",
+   "quote": "Trong bài báo “Nâng cao đạo đức cách mạng, quết sạch chủ nghĩa cá nhân” (đăng trên báo Nhân dân, số 5409, ngày 3/2/1969)",
+   "question": "Bài báo “Nâng cao đạo đức cách mạng, quét sạch chủ nghĩa cá nhân” của Hồ Chí Minh được đăng trên báo Nhân dân vào thời gian nào?",
    "options": [
     {
-     "text": "Trong cấp ủy và những cán bộ lãnh đạo chủ chốt; trên cơ sở chủ nghĩa Mác - Lênin, cương lĩnh, đường lối, nghị quyết của Đảng.",
+     "text": "Ngày 3/2/1969",
      "correct": true,
-     "why": "Đúng: giáo trình nêu đoàn kết, thống nhất trong Đảng trước hết là trong cấp ủy, trong những cán bộ lãnh đạo chủ chốt, trên cơ sở chủ nghĩa Mác - Lênin, cương lĩnh, đường lối, nghị quyết của Đảng."
+     "why": "Đúng: giáo trình ghi bài báo đăng trên báo Nhân dân, số 5409, ngày 3/2/1969."
     },
     {
-     "text": "Trong toàn thể đảng viên; trên cơ sở biểu quyết theo đa số để mọi người cùng theo.",
+     "text": "Ngày 10/5/1950",
      "correct": false,
-     "why": "Sai: giáo trình nói trước hết là cấp ủy, cán bộ chủ chốt và dựa trên cương lĩnh, đường lối, nghị quyết, không phải số đông."
+     "why": "Sai: 10/5/1950 là ngày Hồ Chí Minh nói tại Hội nghị Trung ương chuẩn bị cho Đại hội lần thứ II của Đảng, không phải ngày đăng bài báo này."
     },
     {
-     "text": "Trong các hội quần chúng; trên cơ sở sự ủng hộ của nhân dân đối với Đảng.",
+     "text": "Ngày 2/9/1969",
      "correct": false,
-     "why": "Sai: câu này nói về đoàn kết trong Đảng, không phải trong hội quần chúng."
+     "why": "Sai: giáo trình ghi ngày đăng bài báo là 3/2/1969, không phải 2/9/1969."
     },
     {
-     "text": "Trong bộ máy nhà nước; trên cơ sở Hiến pháp và pháp luật của Nhà nước.",
+     "text": "Ngày 3/2/1960",
      "correct": false,
-     "why": "Sai: đoàn kết trong Đảng được đặt trước hết ở cấp ủy và trên cơ sở chủ nghĩa Mác - Lênin, nghị quyết của Đảng."
+     "why": "Sai: mốc được nêu cho bài báo là năm 1969, không phải năm 1960."
     }
    ]
   },
   {
    "id": "C4-035",
-   "section": "4.4",
-   "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
-   "page": 134,
+   "section": "4.5",
+   "sectionTitle": "Xây dựng đội ngũ cán bộ, đảng viên",
+   "page": 138,
    "level": "hieu",
-   "quote": "Đảng “học hỏi quần chúng nhưng không theo đuôi quần chúng”? phải chú ý nâng cao dân chúng",
-   "question": "Theo Hồ Chí Minh, Đảng “học hỏi quần chúng nhưng không theo đuôi quần chúng” nghĩa là gì?",
+   "quote": "có tấm lòng bao dung đi liền với xử lý một cách đúng người, đúng kỷ luật của Đảng và pháp luật của Nhà nước",
+   "question": "Quan điểm của Hồ Chí Minh về xử lý cán bộ, đảng viên vi phạm được thể hiện đúng nhất trong phát biểu nào?",
    "options": [
     {
-     "text": "Phải học dân nhưng đồng thời nâng cao dân chúng, không buông theo mọi ý muốn của quần chúng.",
+     "text": "Có tấm lòng bao dung nhưng phải xử lý đúng người, đúng kỷ luật của Đảng và pháp luật của Nhà nước, bất kể người đó là ai",
      "correct": true,
-     "why": "Đúng: Người yêu cầu Đảng học hỏi quần chúng nhưng không theo đuôi quần chúng, phải chú ý nâng cao dân chúng."
+     "why": "Đúng: giáo trình nêu tấm lòng bao dung phải đi liền với xử lý đúng người, đúng kỷ luật của Đảng và pháp luật của Nhà nước, không phân biệt người đó là ai."
     },
     {
-     "text": "Phải làm đúng mọi điều quần chúng muốn vì quần chúng hiểu thực tế nhất.",
+     "text": "Bao dung, độ lượng là trên hết, nên chỉ cần nhắc nhở, không cần xử lý kỷ luật",
      "correct": false,
-     "why": "Sai: làm theo mọi điều quần chúng muốn chính là theo đuôi quần chúng, điều Người không tán thành."
+     "why": "Sai: bao dung không thay thế kỷ luật; vẫn phải xử lý đúng người, đúng kỷ luật của Đảng và pháp luật."
     },
     {
-     "text": "Không cần học hỏi quần chúng, chỉ cần lãnh đạo theo đường lối của Đảng.",
+     "text": "Kỷ luật phải nghiêm khắc tuyệt đối, không cần quan tâm đến hoàn cảnh, tâm lý người vi phạm",
      "correct": false,
-     "why": "Sai: Người nói rõ Đảng phải học hỏi quần chúng."
+     "why": "Sai: phải xử lý vừa có lý vừa có tình, có tấm lòng bao dung, không phải nghiêm khắc vô điều kiện."
     },
     {
-     "text": "Chỉ giáo dục quần chúng mà không cần lắng nghe ý kiến của họ.",
+     "text": "Việc xử lý phải tùy theo chức vụ: cán bộ cấp cao thì xử lý nhẹ hơn để giữ uy tín",
      "correct": false,
-     "why": "Sai: Người yêu cầu vừa học hỏi vừa nâng cao, chứ không chỉ giáo dục một chiều."
+     "why": "Sai: yêu cầu là bất kể người đó là ai, không có đặc quyền giảm nhẹ theo chức vụ."
     }
    ]
   },
   {
    "id": "C4-036",
-   "section": "4.4",
-   "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
-   "page": 130,
+   "section": "4.5",
+   "sectionTitle": "Xây dựng đội ngũ cán bộ, đảng viên",
+   "page": 139,
    "level": "van-dung",
-   "quote": "khi đã tự giác thì ký luật của Đảng mới nghiêm và mới bền lâu, thực sự tạo sức mạnh cho Đẳng",
-   "question": "Một đảng viên nói: “Kỷ luật Đảng chỉ cần thi hành nghiêm là đủ, không cần đảng viên tự giác”. Theo tư tưởng Hồ Chí Minh, ý kiến đó đúng hay sai và vì sao?",
+   "quote": "phải kết hợp cán bộ cấp trên phái đến và cán bộ địa phương; phải chống bệnh địa phương cục bộ",
+   "question": "Một huyện chỉ bố trí cán bộ người địa phương, không tiếp nhận cán bộ do tỉnh điều về và không đề bạt cán bộ trẻ vì cho rằng “người làng mới hiểu việc làng”. Cách làm đó trái với yêu cầu nào trong công tác cán bộ?",
    "options": [
     {
-     "text": "Sai, vì khi đảng viên đã tự giác thì kỷ luật mới nghiêm và bền lâu, thực sự tạo sức mạnh cho Đảng.",
+     "text": "Kết hợp cán bộ cấp trên phái đến với cán bộ địa phương, chống bệnh địa phương cục bộ, kết hợp cán bộ trẻ với cán bộ cũ",
      "correct": true,
-     "why": "Đúng: Người nhấn mạnh kỷ luật là do lòng tự giác của đảng viên; khi đã tự giác thì kỷ luật mới nghiêm và mới bền lâu."
+     "why": "Đúng: cách làm trên vi phạm đồng thời ba yêu cầu gắn với nhau là kết hợp cán bộ cấp trên với cán bộ địa phương, chống bệnh địa phương cục bộ và kết hợp cán bộ trẻ với cán bộ cũ."
     },
     {
-     "text": "Đúng, vì kỷ luật Đảng chỉ cần thi hành nghiêm là đủ, không cần tự giác.",
+     "text": "Hiểu và đánh giá đúng cán bộ, chú trọng huấn luyện cán bộ thiết thực, có hiệu quả",
      "correct": false,
-     "why": "Sai: Người nhấn mạnh kỷ luật phải do lòng tự giác của đảng viên, có tự giác thì kỷ luật mới bền."
+     "why": "Sai: vấn đề trong tình huống là loại trừ cán bộ ngoài địa phương và cán bộ trẻ, không phải đánh giá hay huấn luyện cán bộ."
     },
     {
-     "text": "Sai, vì kỷ luật Đảng không cần nghiêm, chỉ cần đảng viên tự giác.",
+     "text": "Đề bạt đúng cán bộ, sắp xếp và sử dụng cán bộ cho đúng",
      "correct": false,
-     "why": "Sai: Người vẫn yêu cầu giữ kỷ luật rất nghiêm từ trên xuống dưới; điều còn thiếu là sự tự giác."
+     "why": "Sai: đây là yêu cầu chung về đề bạt, sắp xếp, sử dụng; không trực tiếp điều chỉnh việc chỉ dùng người địa phương."
     },
     {
-     "text": "Đúng, vì lòng tự giác chỉ cần thiết với cán bộ lãnh đạo, không cần với đảng viên thường.",
+     "text": "Thường xuyên kiểm tra, giúp đỡ cán bộ và phòng, chống tiêu cực trong công tác cán bộ",
      "correct": false,
-     "why": "Sai: Người nói về lòng tự giác của đảng viên nói chung, không riêng cán bộ lãnh đạo."
+     "why": "Sai: kiểm tra, giúp đỡ và phòng chống tiêu cực là yêu cầu khác, không phải điều bị vi phạm rõ nhất trong tình huống."
     }
    ]
   },
   {
    "id": "C4-037",
-   "section": "4.4",
-   "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
-   "page": 133,
+   "section": "4.5",
+   "sectionTitle": "Xây dựng đội ngũ cán bộ, đảng viên",
+   "page": 139,
    "level": "van-dung",
-   "quote": "Đảng không phải là một tổ chức để làm quan phát tài. Nó phải làm tròn nhiệm vụ giải phóng dân tộc",
-   "question": "Một cán bộ dùng chức vụ để mưu lợi riêng cho bản thân và gia đình. Theo Hồ Chí Minh, việc đó trái với quan điểm nào về Đảng?",
+   "quote": "cán bộ là gốc của mọi công việc, “muôn việc thành công hoặc thất bại, đều do cán bộ tốt hoặc kém”",
+   "question": "Một đơn vị liên tiếp không hoàn thành nhiệm vụ; người phụ trách giải thích rằng do thiếu kinh phí và điều kiện khách quan. Vận dụng quan điểm “cán bộ là gốc của mọi công việc” của Hồ Chí Minh, cách lý giải nào phù hợp hơn?",
    "options": [
     {
-     "text": "Trái với quan điểm Đảng không phải là tổ chức để làm quan phát tài, mà phải làm tròn nhiệm vụ giải phóng dân tộc.",
+     "text": "Cần xem lại chất lượng cán bộ và công tác cán bộ, vì muôn việc thành công hay thất bại đều do cán bộ tốt hoặc kém",
      "correct": true,
-     "why": "Đúng: Người khẳng định Đảng không phải là một tổ chức để làm quan phát tài, mà phải làm tròn nhiệm vụ giải phóng dân tộc."
+     "why": "Đúng: Hồ Chí Minh khẳng định cán bộ là gốc của mọi công việc, muôn việc thành công hoặc thất bại đều do cán bộ tốt hoặc kém, nên phải xem lại chất lượng và công tác cán bộ."
     },
     {
-     "text": "Trái với nguyên tắc tập trung dân chủ trong tổ chức và sinh hoạt Đảng.",
+     "text": "Chỉ cần bổ sung kinh phí và cải thiện điều kiện vật chất là mọi việc sẽ thành công",
      "correct": false,
-     "why": "Sai: vấn đề ở đây là mục đích của Đảng và lợi ích cá nhân, không phải nguyên tắc tập trung dân chủ."
+     "why": "Sai: cách lý giải này chỉ dựa vào điều kiện vật chất, bỏ qua yếu tố cán bộ mà Hồ Chí Minh coi là gốc của mọi công việc."
     },
     {
-     "text": "Trái với yêu cầu tự phê bình và phê bình thường xuyên trong Đảng.",
+     "text": "Thất bại chủ yếu do cán bộ cấp trên phái đến không am hiểu địa phương",
      "correct": false,
-     "why": "Sai: tự phê bình là việc cần làm, nhưng tình huống nói về việc biến chức vụ thành lợi lộc, không phải về phê bình."
+     "why": "Sai: quy kết một chiều cho cán bộ cấp trên, không đánh giá toàn diện chất lượng và công tác cán bộ."
     },
     {
-     "text": "Trái với chủ trương đoàn kết quốc tế của Đảng với các đảng anh em.",
+     "text": "Thất bại là do cán bộ trẻ thiếu kinh nghiệm, nên chỉ cần thay bằng cán bộ lâu năm",
      "correct": false,
-     "why": "Sai: đoàn kết quốc tế là nội dung khác; điều bị vi phạm là mục đích phục vụ dân tộc, nhân dân của Đảng."
+     "why": "Sai: quy kết một chiều cho cán bộ trẻ, trái với yêu cầu kết hợp cán bộ trẻ với cán bộ cũ."
     }
    ]
   },
   {
    "id": "C4-038",
-   "section": "4.4",
-   "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
-   "page": 134,
+   "section": "4.5",
+   "sectionTitle": "Xây dựng đội ngũ cán bộ, đảng viên",
+   "page": 139,
    "level": "van-dung",
-   "quote": "cách xa dân chúng, không liên hệ chặt chẽ với dân chúng, cũng như đứng lơ lửng giữa trời, nhất định thất bạt",
-   "question": "Một cán bộ chỉ ngồi phòng làm việc, xa dân chúng và không nắm được tình hình của dân. Theo Hồ Chí Minh, cách làm đó dẫn đến điều gì?",
+   "quote": "Đảng cần phải chăm lo giáo dục đạo đức cách mạng cho họ",
+   "question": "Một chi đoàn thanh niên đề nghị chỉ tổ chức các lớp bồi dưỡng chuyên môn, cho rằng đạo đức sẽ tự hình thành qua công việc. Theo Hồ Chí Minh, cần điều chỉnh cách làm đó như thế nào?",
    "options": [
     {
-     "text": "Nhất định thất bại, vì cách xa dân chúng như đứng lơ lửng giữa trời.",
+     "text": "Phải chăm lo giáo dục đạo đức cách mạng, đào tạo thanh niên thành người thừa kế vừa “hồng” vừa “chuyên”",
      "correct": true,
-     "why": "Đúng: Người nhấn mạnh cách xa dân chúng, không liên hệ chặt chẽ với dân chúng cũng như đứng lơ lửng giữa trời, nhất định thất bại."
+     "why": "Đúng: Đảng cần chăm lo giáo dục đạo đức cách mạng cho đoàn viên, thanh niên và đào tạo họ thành người thừa kế xây dựng chủ nghĩa xã hội vừa “hồng” vừa “chuyên”."
     },
     {
-     "text": "Sẽ thành công nếu đường lối của Đảng đúng.",
+     "text": "Chỉ cần bồi dưỡng chuyên môn thật tốt, vì chuyên môn cao sẽ tự bảo đảm đạo đức",
      "correct": false,
-     "why": "Sai: Người khẳng định nhất định thất bại khi xa dân, chứ không chỉ dựa vào đường lối."
+     "why": "Sai: chỉ chú trọng chuyên môn là phiến diện, bỏ qua yêu cầu giáo dục đạo đức cách mạng."
     },
     {
-     "text": "Không ảnh hưởng gì nếu cán bộ có trình độ cao.",
+     "text": "Chỉ cần giáo dục đạo đức, không cần bồi dưỡng chuyên môn vì thanh niên còn trẻ",
      "correct": false,
-     "why": "Sai: Người không miễn trừ cho ai; xa dân chúng là mất lòng tin, nhất định thất bại."
+     "why": "Sai: chỉ giáo dục đạo đức cũng phiến diện, không đáp ứng yêu cầu vừa “hồng” vừa “chuyên”."
     },
     {
-     "text": "Chỉ ảnh hưởng đến uy tín cá nhân, không đến công việc.",
+     "text": "Giao việc thực tế cho thanh niên là đủ, không cần tổ chức giáo dục đạo đức cách mạng",
      "correct": false,
-     "why": "Sai: Người coi đó là nguy cơ thất bại của cả công việc, không riêng uy tín cá nhân."
+     "why": "Sai: giao việc thực tế không thay thế được việc Đảng chăm lo giáo dục đạo đức cách mạng cho thanh niên."
     }
    ]
   },
   {
    "id": "C4-039",
-   "section": "4.4",
-   "sectionTitle": "Những vấn đề nguyên tắc trong hoạt động của Đảng",
-   "page": 131,
-   "level": "van-dung",
-   "quote": "việc cần phải làm trước tiên là chỉnh đốn lại Đẳng",
-   "question": "Sau thắng lợi hoàn toàn của cuộc chống Mỹ, cứu nước, một chi bộ cho rằng không cần chỉnh đốn gì nữa. Theo Hồ Chí Minh, việc cần làm trước tiên là gì?",
+   "section": "4.6",
+   "sectionTitle": "Nhà nước dân chủ",
+   "page": 140,
+   "level": "nho",
+   "quote": "Lời nói đầu của bản Hiến pháp năm 1959 khẳng định: “Nhà nước của ta là Nhà nước dân chủ nhân dân, dựa trên nền tảng liên minh công nông, do giai cấp công nhân lãnh đạo”.",
+   "question": "Lời nói đầu bản Hiến pháp năm 1959 xác định Nhà nước ta dựa trên nền tảng liên minh nào và do giai cấp nào lãnh đạo?",
    "options": [
     {
-     "text": "Chỉnh đốn lại Đảng, làm cho mỗi đảng viên, đoàn viên, chi bộ làm tròn nhiệm vụ, toàn tâm toàn ý phục vụ nhân dân.",
+     "text": "Liên minh công nông, do giai cấp công nhân lãnh đạo",
      "correct": true,
-     "why": "Đúng: Người nêu việc cần phải làm trước tiên là chỉnh đốn lại Đảng, làm cho mỗi đảng viên, đoàn viên, chi bộ đều ra sức làm tròn nhiệm vụ, toàn tâm toàn ý phục vụ nhân dân."
+     "why": "Đúng: Lời nói đầu Hiến pháp 1959 ghi rõ Nhà nước ta dựa trên nền tảng liên minh công nông, do giai cấp công nhân lãnh đạo."
     },
     {
-     "text": "Xây dựng lại cơ sở vật chất của đất nước trước tiên vì chiến tranh đã tàn phá.",
+     "text": "Liên minh công – nông – trí, do giai cấp công nhân lãnh đạo",
      "correct": false,
-     "why": "Sai: tái thiết là cần, nhưng Người nêu việc trước tiên là chỉnh đốn lại Đảng."
+     "why": "Sai: liên minh công – nông – trí là cách giáo trình nói về nòng cốt của nhân dân, không phải câu chữ về nền tảng liên minh trong Lời nói đầu Hiến pháp 1959."
     },
     {
-     "text": "Tăng thêm số lượng đảng viên bằng mọi giá để nhanh chóng lớn mạnh.",
+     "text": "Liên minh công nông, do Đảng Cộng sản Việt Nam lãnh đạo",
      "correct": false,
-     "why": "Sai: Người chú trọng chất lượng và sự trong sạch của Đảng, không phải chạy theo số lượng."
+     "why": "Sai: Lời nói đầu Hiến pháp 1959 ghi do giai cấp công nhân lãnh đạo; vai trò đội tiên phong của Đảng là nội dung phân tích thêm của giáo trình."
     },
     {
-     "text": "Củng cố chính quyền địa phương trước tiên để ổn định trật tự.",
+     "text": "Liên minh công – nông – trí, do Đảng Cộng sản Việt Nam lãnh đạo",
      "correct": false,
-     "why": "Sai: với Người, chỉnh đốn Đảng là việc đi trước, làm cho đảng viên, chi bộ phục vụ nhân dân tốt hơn."
+     "why": "Sai: vừa thay nền tảng liên minh công nông bằng công – nông – trí, vừa thay chủ thể lãnh đạo được ghi trong Hiến pháp."
     }
    ]
   },
   {
    "id": "C4-040",
-   "section": "4.9",
-   "sectionTitle": "Xây dựng Đảng thật sự trong sạch, vững mạnh",
-   "page": 162,
-   "level": "hieu",
-   "quote": "Sai một ly thì đi một dặm, đó là tầm quan trọng của đường lối, chủ trương của Đảng.",
-   "question": "Hồ Chí Minh dùng hình ảnh “sai một ly thì đi một dặm” để nhấn mạnh điều gì?",
+   "section": "4.6",
+   "sectionTitle": "Nhà nước dân chủ",
+   "page": 142,
+   "level": "nho",
+   "quote": "lập nên Nhà nước Việt Nam Dân chủ Cộng hòa - nhà nước dân chủ nhân dân đầu tiên ở Đông Nam Á",
+   "question": "Giáo trình xác định Nhà nước Việt Nam Dân chủ Cộng hòa là nhà nước dân chủ nhân dân đầu tiên ở khu vực nào?",
    "options": [
     {
-     "text": "Tầm quan trọng của đường lối, chủ trương của Đảng.",
+     "text": "Đông Nam Á",
      "correct": true,
-     "why": "Đúng: Người nói sai một ly thì đi một dặm, đó là tầm quan trọng của đường lối, chủ trương của Đảng."
+     "why": "Đúng: giáo trình gọi đây là nhà nước dân chủ nhân dân đầu tiên ở Đông Nam Á."
     },
     {
-     "text": "Tầm quan trọng của công tác cán bộ.",
+     "text": "Đông Dương",
      "correct": false,
-     "why": "Sai: công tác cán bộ là yêu cầu quan trọng khác, nhưng hình ảnh này gắn với đường lối, chủ trương."
+     "why": "Sai: Đông Dương là phạm vi hẹp hơn, không phải khu vực được giáo trình nêu khi xác định vị trí đầu tiên của nhà nước dân chủ nhân dân."
     },
     {
-     "text": "Sự cần thiết của đoàn kết quốc tế.",
+     "text": "Châu Á",
      "correct": false,
-     "why": "Sai: đoàn kết quốc tế không phải điều được nói qua hình ảnh này."
+     "why": "Sai: giáo trình không nói tới phạm vi châu Á mà chỉ xác định trong khu vực Đông Nam Á."
     },
     {
-     "text": "Vai trò của kiểm tra, giám sát.",
+     "text": "Đông Bắc Á",
      "correct": false,
-     "why": "Sai: kiểm tra, giám sát là việc cần làm, nhưng “sai một ly…” nói về đường lối, chủ trương."
+     "why": "Sai: Đông Bắc Á là khu vực khác, không phải phạm vi được nêu trong giáo trình."
     }
    ]
   },
@@ -1294,30 +1294,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-041",
    "section": "4.6",
    "sectionTitle": "Nhà nước dân chủ",
-   "page": 140,
+   "page": 145,
    "level": "nho",
-   "quote": "theo quan điểm của Hồ Chí Minh, là một nhà nước mang bản chất giai cấp công nhân",
-   "question": "Theo Hồ Chí Minh, Nhà nước Việt Nam Dân chủ Cộng hòa mang bản chất của giai cấp nào?",
+   "quote": "thậm chí, “nếu Chính phủ làm hại dân thì đân có quyển đuổi Chính phủ”",
+   "question": "Việc giáo trình dẫn câu “nếu Chính phủ làm hại dân thì dân có quyền đuổi Chính phủ” nhằm minh họa quyền nào của nhân dân?",
    "options": [
     {
-     "text": "Giai cấp công nhân",
+     "text": "Quyền kiểm soát, phê bình nhà nước, bãi miễn đại biểu và giải tán thiết chế quyền lực do dân lập nên",
      "correct": true,
-     "why": "Giáo trình khẳng định Nhà nước Việt Nam Dân chủ Cộng hòa là nhà nước mang bản chất giai cấp công nhân, không phải nhà nước phi giai cấp."
+     "why": "Đúng: câu nói nằm trong đoạn về quyền kiểm soát, phê bình, bãi miễn đại biểu và giải tán thiết chế quyền lực mà nhân dân đã lập nên."
     },
     {
-     "text": "Giai cấp nông dân",
+     "text": "Quyền bầu cử, phúc quyết theo trình tự dân chủ khi lập nên nhà nước",
      "correct": false,
-     "why": "Nông dân là một thành phần trong liên minh công – nông – trí, không phải giai cấp quy định bản chất của Nhà nước."
+     "why": "Sai: bầu cử, phúc quyết gắn với việc nhân dân “cử ra”, “tổ chức nên” nhà nước, không phải nội dung câu nói về việc đuổi Chính phủ."
     },
     {
-     "text": "Tầng lớp trí thức",
+     "text": "Quyền trực tiếp quyết định mọi vấn đề liên quan đến vận mệnh quốc gia, dân tộc",
      "correct": false,
-     "why": "Trí thức là một bộ phận trong nòng cốt nhân dân, không phải giai cấp giữ bản chất Nhà nước."
+     "why": "Sai: đây là nội dung của dân chủ trực tiếp, còn câu nói minh họa quyền kiểm soát và bãi miễn."
     },
     {
-     "text": "Nhà nước toàn dân, phi giai cấp",
+     "text": "Quyền tham gia công việc chung, đóng góp xây dựng lợi ích chung",
      "correct": false,
-     "why": "Giáo trình phủ định cách hiểu Nhà nước là “nhà nước toàn dân” theo nghĩa phi giai cấp."
+     "why": "Sai: tham gia công việc chung, đóng góp xây dựng lợi ích chung thuộc nghĩa vụ của người làm chủ, không phải quyền được nói tới."
     }
    ]
   },
@@ -1325,30 +1325,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-042",
    "section": "4.6",
    "sectionTitle": "Nhà nước dân chủ",
-   "page": 141,
+   "page": 148,
    "level": "nho",
-   "quote": "hoạt động của các tổ chức đẳng và đảng viên của mình trong bộ máy, cơ quan nhà nước",
-   "question": "Theo Hồ Chí Minh, ngoài đường lối, chủ trương và công tác kiểm tra, Đảng cầm quyền bằng phương thức nào?",
+   "quote": "Theo Hồ Chí Minh, thước đo một Nhà nước vì dân là phải được lòng dân.",
+   "question": "Theo giáo trình, thước đo một Nhà nước vì dân là gì?",
    "options": [
     {
-     "text": "Thông qua hoạt động của tổ chức đảng và đảng viên trong bộ máy, cơ quan nhà nước",
+     "text": "Được lòng dân, để dân tin, dân mến, dân yêu",
      "correct": true,
-     "why": "Đây là phương thức được giáo trình nêu: Đảng cầm quyền bằng hoạt động của các tổ chức đảng và đảng viên của mình trong bộ máy, cơ quan nhà nước."
+     "why": "Đúng: giáo trình khẳng định thước đo một Nhà nước vì dân là phải được lòng dân, “dân tin, dân mến, dân yêu”."
     },
     {
-     "text": "Thông qua việc trực tiếp điều hành các cơ sở kinh doanh",
+     "text": "Không có đặc quyền, đặc lợi, thực sự trong sạch, cần, kiệm, liêm, chính",
      "correct": false,
-     "why": "Giáo trình không nêu việc Đảng trực tiếp điều hành các cơ sở kinh doanh là phương thức cầm quyền."
+     "why": "Sai: đây là những phẩm chất, yêu cầu của Nhà nước vì dân, không phải thước đo được giáo trình xác định."
     },
     {
-     "text": "Thông qua các tổ chức quốc tế của mình",
+     "text": "Cán bộ vừa là đầy tớ trung thành, vừa là người lãnh đạo nhân dân",
      "correct": false,
-     "why": "Các tổ chức quốc tế không nằm trong ba phương thức cầm quyền được giáo trình nêu."
+     "why": "Sai: đây là yêu cầu với cán bộ trong Nhà nước vì dân, không phải tiêu chí đo lường."
     },
     {
-     "text": "Thông qua việc Đảng trực tiếp ban hành Hiến pháp",
+     "text": "Mọi công việc đều nhằm mục đích mưu tự do hạnh phúc cho mọi người",
      "correct": false,
-     "why": "Đảng thể chế hóa đường lối để Nhà nước ban hành pháp luật, chính sách; Đảng không trực tiếp ban hành Hiến pháp."
+     "why": "Sai: đây là mục đích hoạt động của Chính phủ nhân dân, không phải thước đo một Nhà nước vì dân."
     }
    ]
   },
@@ -1356,30 +1356,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-043",
    "section": "4.6",
    "sectionTitle": "Nhà nước dân chủ",
-   "page": 141,
-   "level": "nho",
-   "quote": "nguyên tắc tổ chức và hoạt động của nó là nguyên tắc tập trung dân chủ",
-   "question": "Theo Hồ Chí Minh, nguyên tắc tổ chức và hoạt động của Nhà nước Việt Nam là gì?",
+   "page": 140,
+   "level": "hieu",
+   "quote": "Một là, Đảng Cộng sản Việt Nam giữ vị trí và vai trò cầm quyền.",
+   "question": "Ghép đúng ba phương diện thể hiện bản chất giai cấp công nhân của Nhà nước Việt Nam với nội dung tương ứng.",
    "options": [
     {
-     "text": "Tập trung dân chủ",
+     "text": "Một là – Đảng giữ vị trí, vai trò cầm quyền; Hai là – tính định hướng xã hội chủ nghĩa; Ba là – nguyên tắc tập trung dân chủ",
      "correct": true,
-     "why": "Giáo trình nêu nguyên tắc tổ chức và hoạt động của Nhà nước là tập trung dân chủ, chú ý cả hai mặt dân chủ và tập trung."
+     "why": "Đúng: giáo trình lần lượt nêu ba phương diện theo đúng thứ tự này."
     },
     {
-     "text": "Dân chủ trực tiếp",
+     "text": "Một là – tính định hướng xã hội chủ nghĩa; Hai là – Đảng giữ vị trí, vai trò cầm quyền; Ba là – nguyên tắc tập trung dân chủ",
      "correct": false,
-     "why": "Dân chủ trực tiếp là một hình thức thực thi quyền lực của nhân dân, không phải nguyên tắc tổ chức bộ máy nhà nước."
+     "why": "Sai: hai phương diện đầu bị đảo; Đảng cầm quyền là nội dung “một là”, định hướng xã hội chủ nghĩa là “hai là”."
     },
     {
-     "text": "Thừa ủy quyền",
+     "text": "Một là – nguyên tắc tập trung dân chủ; Hai là – tính định hướng xã hội chủ nghĩa; Ba là – Đảng giữ vị trí, vai trò cầm quyền",
      "correct": false,
-     "why": "“Thừa ủy quyền” là cách Hồ Chí Minh nói về nguồn gốc quyền lực nhà nước, không phải nguyên tắc tổ chức và hoạt động."
+     "why": "Sai: tập trung dân chủ là nội dung “ba là”, còn Đảng cầm quyền là “một là”."
     },
     {
-     "text": "Công tác kiểm tra",
+     "text": "Một là – Đảng giữ vị trí, vai trò cầm quyền; Hai là – nguyên tắc tập trung dân chủ; Ba là – tính định hướng xã hội chủ nghĩa",
      "correct": false,
-     "why": "Công tác kiểm tra là một phương thức cầm quyền của Đảng, không phải nguyên tắc tổ chức của Nhà nước."
+     "why": "Sai: hai phương diện sau bị đảo; tập trung dân chủ thuộc “ba là”, định hướng xã hội chủ nghĩa thuộc “hai là”."
     }
    ]
   },
@@ -1387,30 +1387,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-044",
    "section": "4.6",
    "sectionTitle": "Nhà nước dân chủ",
-   "page": 143,
-   "level": "nho",
-   "quote": "Nguyên lý “dân là chủ” khẳng định địa vị chủ thể tối cao của mọi quyền lực là nhân dân",
-   "question": "Nguyên lý “dân là chủ” trong tư tưởng Hồ Chí Minh khẳng định điều gì?",
+   "page": 140,
+   "level": "hieu",
+   "quote": "nhà nước dân chủ, nhưng tuyệt nhiên nó không phải là “nhà nước toàn đân”, hiểu theo nghĩa là nhà nước phi giai cấp.",
+   "question": "Vì sao Hồ Chí Minh khẳng định Nhà nước Việt Nam là nhà nước dân chủ nhưng không phải là “nhà nước toàn dân”?",
    "options": [
     {
-     "text": "Địa vị chủ thể tối cao của mọi quyền lực là nhân dân",
+     "text": "Vì hiểu “toàn dân” theo nghĩa phi giai cấp là không đúng thực tế; nhà nước bao giờ cũng mang bản chất của một giai cấp nhất định",
      "correct": true,
-     "why": "Giáo trình nêu nguyên lý “dân là chủ” khẳng định địa vị chủ thể tối cao của mọi quyền lực là nhân dân."
+     "why": "Đúng: giáo trình nêu rõ nhà nước ở đâu và bao giờ cũng mang bản chất của một giai cấp nhất định, nên không có nhà nước phi giai cấp."
     },
     {
-     "text": "Quyền lực nhà nước thuộc về Quốc hội",
+     "text": "Vì Nhà nước dân chủ vẫn phải đặt lợi ích của giai cấp công nhân lên trên lợi ích của dân tộc",
      "correct": false,
-     "why": "Quốc hội là thiết chế do nhân dân lập nên; quyền lực tối cao theo Hồ Chí Minh thuộc về nhân dân."
+     "why": "Sai: giáo trình khẳng định lợi ích cơ bản của giai cấp công nhân thống nhất với lợi ích nhân dân lao động và toàn dân tộc, không đặt lên trên."
     },
     {
-     "text": "Cán bộ nhà nước nắm giữ mọi quyền lực",
+     "text": "Vì “toàn dân” chỉ đúng khi nhân dân trực tiếp nắm mọi quyền lực, không thông qua đại diện",
      "correct": false,
-     "why": "Cán bộ là công bộc của dân, quyền lực của họ do nhân dân ủy thác."
+     "why": "Sai: đây là cách hiểu lẫn giữa vấn đề bản chất giai cấp với hình thức dân chủ trực tiếp; luận điểm của giáo trình không dựa vào tiêu chí này."
     },
     {
-     "text": "Nhân dân chỉ có nghĩa vụ đối với Nhà nước",
+     "text": "Vì nhà nước dân chủ chỉ có thể ra đời khi không còn giai cấp, tầng lớp nào trong xã hội",
      "correct": false,
-     "why": "Nhân dân vừa có quyền lợi làm chủ vừa có nghĩa vụ công dân, không chỉ có nghĩa vụ."
+     "why": "Sai: giáo trình khẳng định nhà nước bao giờ cũng mang bản chất giai cấp, không gắn sự ra đời của nhà nước dân chủ với việc xóa bỏ giai cấp."
     }
    ]
   },
@@ -1418,30 +1418,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-045",
    "section": "4.6",
    "sectionTitle": "Nhà nước dân chủ",
-   "page": 144,
-   "level": "nho",
-   "quote": "Quyền lực nhà nước là “thừa ủy quyền” của nhân đân. Tự bản thân nhà nước không có quyền lực",
-   "question": "Theo Hồ Chí Minh, quyền lực của Nhà nước bắt nguồn từ đâu?",
+   "page": 141,
+   "level": "hieu",
+   "quote": "sự cần thiết phải phát huy cao độ dân chủ, đồng thời cũng nhấn mạnh phải phát huy cao độ tập trung",
+   "question": "Có ý kiến cho rằng nhấn mạnh tập trung là làm giảm dân chủ. Cách hiểu nào phù hợp với quan điểm Hồ Chí Minh trong giáo trình?",
    "options": [
     {
-     "text": "Từ sự ủy thác của nhân dân",
+     "text": "Dân chủ và tập trung là hai mặt đều phải phát huy cao độ; tập trung thống nhất quyền lực nhằm bảo đảm mọi quyền lực thuộc về nhân dân",
      "correct": true,
-     "why": "Giáo trình nêu quyền lực nhà nước là “thừa ủy quyền” của nhân dân; quyền lực của nhà nước là do nhân dân ủy thác."
+     "why": "Đúng: giáo trình nêu Người nhấn mạnh phát huy cao độ dân chủ, đồng thời phát huy cao độ tập trung, và tập trung thống nhất quyền lực để mọi quyền lực thuộc về nhân dân."
     },
     {
-     "text": "Từ bản thân bộ máy nhà nước",
+     "text": "Chỉ cần phát huy dân chủ; tập trung là tàn dư của tư tưởng quan liêu, cần loại bỏ",
      "correct": false,
-     "why": "Hồ Chí Minh khẳng định tự bản thân nhà nước không có quyền lực."
+     "why": "Sai: giáo trình khẳng định phải chú ý cả hai mặt và phát huy cao độ tập trung, không coi tập trung là tàn dư."
     },
     {
-     "text": "Từ Hiến pháp và pháp luật",
+     "text": "Dân chủ phải đặt dưới sự điều hành tập trung, vì tập trung mới là mục đích cuối cùng",
      "correct": false,
-     "why": "Hiến pháp và pháp luật là nền tảng pháp lý cho tổ chức quyền lực, không phải nguồn gốc quyền lực mà Hồ Chí Minh nhấn mạnh."
+     "why": "Sai: tập trung không phải mục đích cuối cùng; tập trung thống nhất quyền lực là để mọi quyền lực thuộc về nhân dân."
     },
     {
-     "text": "Từ sự lãnh đạo của Đảng Cộng sản",
+     "text": "Hai mặt này loại trừ nhau, tùy từng giai đoạn mà chọn một mặt để thực hiện",
      "correct": false,
-     "why": "Đảng lãnh đạo Nhà nước, nhưng quyền lực nhà nước theo Hồ Chí Minh là do nhân dân ủy thác."
+     "why": "Sai: giáo trình yêu cầu phát huy cao độ cả dân chủ và tập trung, không chọn một trong hai."
     }
    ]
   },
@@ -1451,28 +1451,28 @@ window.TTHCM_DATA.chapters[4] = {
    "sectionTitle": "Nhà nước dân chủ",
    "page": 142,
    "level": "hieu",
-   "quote": "cuộc đấu tranh lâu dài, gian khổ của nhiều thế hệ người Việt Nam, của toàn thể dân tộc",
-   "question": "Điều gì lý giải việc Nhà nước Việt Nam mới “không phải của riêng giai cấp, tầng lớp nào, mà là thuộc về nhân dân”?",
+   "quote": "quyền lợi cơ bản của giai cấp công nhân thống nhất với lợi ích của nhân dân lao động và của toàn dân tộc.",
+   "question": "Vì sao bản chất giai cấp công nhân của Nhà nước Việt Nam được xem là thống nhất với tính nhân dân và tính dân tộc?",
    "options": [
     {
-     "text": "Nhà nước ra đời từ cuộc đấu tranh lâu dài, gian khổ của nhiều thế hệ người Việt Nam, của toàn thể dân tộc",
+     "text": "Vì quyền lợi cơ bản của giai cấp công nhân thống nhất với lợi ích của nhân dân lao động và toàn dân tộc, Nhà nước đại diện và bảo vệ lợi ích đó",
      "correct": true,
-     "why": "Giáo trình giải thích Nhà nước mới là kết quả đấu tranh của nhiều thế hệ và của toàn thể dân tộc, nên thuộc về nhân dân."
+     "why": "Đúng: giáo trình nêu quyền lợi cơ bản của giai cấp công nhân thống nhất với lợi ích của nhân dân lao động và toàn dân tộc; Nhà nước đấu tranh cho cả ba loại lợi ích."
     },
     {
-     "text": "Nhà nước do riêng giai cấp công nhân lập nên sau thắng lợi của cách mạng",
+     "text": "Vì giai cấp công nhân chiếm đa số trong dân cư nên lợi ích của giai cấp trùng với lợi ích toàn dân",
      "correct": false,
-     "why": "Giáo trình khẳng định Nhà nước là kết quả đấu tranh của toàn thể dân tộc, không của riêng giai cấp nào."
+     "why": "Sai: giáo trình không lập luận bằng tỷ lệ dân cư; cơ sở là sự thống nhất về lợi ích, không phải số lượng."
     },
     {
-     "text": "Nhà nước chỉ phục vụ lợi ích của giai cấp công nhân mà thôi",
+     "text": "Vì Nhà nước do toàn dân bầu ra nên không còn mang bản chất của một giai cấp nào",
      "correct": false,
-     "why": "Nhà nước còn đại diện cho nhân dân lao động và toàn dân tộc, không chỉ giai cấp công nhân."
+     "why": "Sai: giáo trình khẳng định Nhà nước vẫn mang bản chất giai cấp công nhân, chỉ thống nhất với tính nhân dân, tính dân tộc."
     },
     {
-     "text": "Nhà nước được các thế lực ngoại bang trao lại sau khi giành độc lập",
+     "text": "Vì Nhà nước ra đời trước khi có giai cấp nên đương nhiên đại diện cho toàn thể dân tộc",
      "correct": false,
-     "why": "Nhà nước là kết quả chiến thắng ngoại xâm, giành lại độc lập, tự do của dân tộc."
+     "why": "Sai: giáo trình nói Nhà nước mới ra đời sau cuộc đấu tranh lâu dài dưới sự lãnh đạo của Đảng, không phải trước khi có giai cấp."
     }
    ]
   },
@@ -1480,30 +1480,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-047",
    "section": "4.6",
    "sectionTitle": "Nhà nước dân chủ",
-   "page": 146,
+   "page": 143,
    "level": "hieu",
-   "quote": "“dân làm chủ” nhấn mạnh quyền lợi và nghĩa vụ của nhân dân với tư cách là người chủ",
-   "question": "Theo Hồ Chí Minh, “dân làm chủ” nhấn mạnh điều gì so với “dân là chủ”?",
+   "quote": "Dân chủ trực tiếp là hình thức dân chủ trong đó nhân dân trực tiếp quyết định mọi vấn đề liên quan đến vận mệnh của quốc gia, dân tộc và quyển lợi của dân chúng.",
+   "question": "Điểm khác nhau cốt lõi giữa dân chủ trực tiếp và dân chủ gián tiếp theo giáo trình là gì?",
    "options": [
     {
-     "text": "Quyền lợi và nghĩa vụ của nhân dân với tư cách là người chủ",
+     "text": "Dân chủ trực tiếp để nhân dân tự quyết định vấn đề; dân chủ gián tiếp để nhân dân thực thi quyền lực qua đại diện được bầu và thiết chế được lập nên",
      "correct": true,
-     "why": "Giáo trình nêu “dân làm chủ” nhấn mạnh quyền lợi và nghĩa vụ của nhân dân với tư cách là người chủ."
+     "why": "Đúng: giáo trình định nghĩa dân chủ trực tiếp là nhân dân trực tiếp quyết định vấn đề, còn dân chủ gián tiếp thực hiện qua đại diện và thiết chế quyền lực."
     },
     {
-     "text": "Vị thế chủ thể tối cao của nhân dân đối với quyền lực nhà nước",
+     "text": "Dân chủ trực tiếp là nhân dân bầu đại biểu; dân chủ gián tiếp là đại biểu quyết định thay dân mọi việc",
      "correct": false,
-     "why": "Đó là nội dung mà “dân là chủ” xác định."
+     "why": "Sai: bầu đại biểu là cách thức của dân chủ gián tiếp, không phải dân chủ trực tiếp."
     },
     {
-     "text": "Quyền bãi miễn đại biểu Quốc hội của nhân dân",
+     "text": "Dân chủ trực tiếp do Đảng tổ chức; dân chủ gián tiếp do Nhà nước tổ chức",
      "correct": false,
-     "why": "Bãi miễn là một quyền cụ thể của nhân dân, không phải điều mà “dân làm chủ” nhấn mạnh so với “dân là chủ”."
+     "why": "Sai: giáo trình phân biệt hai hình thức theo cách nhân dân thực thi quyền lực, không theo chủ thể tổ chức."
     },
     {
-     "text": "Việc nhân dân trực tiếp quyết định mọi vấn đề quốc gia",
+     "text": "Dân chủ trực tiếp chỉ áp dụng ở địa phương; dân chủ gián tiếp chỉ áp dụng ở trung ương",
      "correct": false,
-     "why": "Đó là đặc trưng của dân chủ trực tiếp."
+     "why": "Sai: giáo trình không giới hạn phạm vi hai hình thức dân chủ theo cấp hành chính như vậy."
     }
    ]
   },
@@ -1511,30 +1511,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-048",
    "section": "4.6",
    "sectionTitle": "Nhà nước dân chủ",
-   "page": 147,
+   "page": 146,
    "level": "hieu",
-   "quote": "Muốn làm chủ được tốt, phải có năng lực làm chủ",
-   "question": "Vì sao Nhà nước do nhân dân cần coi trọng giáo dục nhân dân và nhân dân phải tự giác phấn đấu?",
+   "quote": "“Dân là chủ” xác định vị thế của nhân dân đối với quyền lực nhà nước, còn “dân làm chủ” nhấn mạnh quyền lợi và nghĩa vụ của nhân dân với tư cách là người chủ.",
+   "question": "Giáo trình phân biệt “dân là chủ” với “dân làm chủ” như thế nào?",
    "options": [
     {
-     "text": "Vì muốn làm chủ được tốt phải có năng lực làm chủ",
+     "text": "“Dân là chủ” xác định vị thế của nhân dân với quyền lực nhà nước; “dân làm chủ” nhấn mạnh quyền lợi và nghĩa vụ của nhân dân với tư cách người chủ",
      "correct": true,
-     "why": "Hồ Chí Minh nói: “Muốn làm chủ được tốt, phải có năng lực làm chủ”, nên cần giáo dục và tự phấn đấu."
+     "why": "Đúng: đây là cách phân biệt được giáo trình nêu khi bàn về nhà nước do nhân dân."
     },
     {
-     "text": "Vì nhân dân chưa được trao bất kỳ quyền làm chủ nào",
+     "text": "“Dân là chủ” nhấn mạnh nghĩa vụ công dân; “dân làm chủ” xác định vị thế chủ thể quyền lực",
      "correct": false,
-     "why": "Hiến pháp và pháp luật đã quy định quyền làm chủ của nhân dân; vấn đề là năng lực thực hiện."
+     "why": "Sai: hai nội dung bị đảo; “dân là chủ” nói về vị thế, “dân làm chủ” mới nhấn mạnh quyền lợi và nghĩa vụ."
     },
     {
-     "text": "Vì năng lực làm chủ đã có sẵn nơi mỗi người",
+     "text": "“Dân là chủ” nói về quyền bầu cử; “dân làm chủ” nói về quyền bãi miễn đại biểu",
      "correct": false,
-     "why": "Hồ Chí Minh cho rằng phải giáo dục và tự giác phấn đấu mới có đủ năng lực làm chủ."
+     "why": "Sai: giáo trình không gắn hai cụm từ với hai quyền cụ thể này."
     },
     {
-     "text": "Vì Nhà nước muốn hạn chế quyền tham gia của nhân dân",
+     "text": "“Dân là chủ” chỉ là quyền của nhân dân; “dân làm chủ” chỉ là nghĩa vụ của nhà nước",
      "correct": false,
-     "why": "Mục tiêu là mở rộng và phát huy quyền làm chủ, không phải hạn chế."
+     "why": "Sai: “dân làm chủ” nhấn mạnh cả quyền lợi và nghĩa vụ của nhân dân với tư cách người chủ, không phải nghĩa vụ của nhà nước."
     }
    ]
   },
@@ -1542,30 +1542,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-049",
    "section": "4.6",
    "sectionTitle": "Nhà nước dân chủ",
-   "page": 143,
+   "page": 145,
    "level": "hieu",
-   "quote": "nhân dân trực tiếp quyết định mọi vấn đề liên quan đến vận mệnh của quốc gia, dân tộc và quyển lợi của dân chúng",
-   "question": "Đặc trưng của hình thức dân chủ trực tiếp theo Hồ Chí Minh là gì?",
+   "quote": "Nhân đân có quyền kiểm soát, phê bình nhà nước, có quyền bãi miễn những đại biểu mà họ đã lựa chọn, bầu ra",
+   "question": "Theo trang 145, nhân dân có những quyền gì đối với bộ máy nhà nước?",
    "options": [
     {
-     "text": "Nhân dân trực tiếp quyết định mọi vấn đề liên quan đến vận mệnh quốc gia, dân tộc và quyền lợi của dân chúng",
+     "text": "Kiểm soát, phê bình nhà nước; bãi miễn đại biểu không còn xứng đáng; giải tán thiết chế quyền lực đã lập nên",
      "correct": true,
-     "why": "Giáo trình định nghĩa dân chủ trực tiếp là hình thức trong đó nhân dân trực tiếp quyết định các vấn đề liên quan đến vận mệnh quốc gia, dân tộc và quyền lợi dân chúng."
+     "why": "Giáo trình nêu đủ các quyền này, kể cả việc “nếu Chính phủ làm hại dân thì dân có quyền đuổi Chính phủ”."
     },
     {
-     "text": "Nhân dân thực thi quyền lực thông qua các đại diện mà mình đã bầu ra và các thiết chế quyền lực",
+     "text": "Chỉ được phê bình bằng miệng, không có quyền bãi miễn đại biểu",
      "correct": false,
-     "why": "Đó là đặc trưng của dân chủ gián tiếp (dân chủ đại diện)."
+     "why": "Trái với trang 145: nhân dân có quyền bãi miễn đại biểu mà họ đã bầu ra."
     },
     {
-     "text": "Nhân dân chỉ bầu cử đại biểu rồi giao toàn quyền quyết định mọi vấn đề",
+     "text": "Chỉ có quyền bầu cử, không có quyền kiểm soát nhà nước",
      "correct": false,
-     "why": "Dân chủ trực tiếp là nhân dân tự mình quyết định, không phải giao toàn quyền cho đại biểu."
+     "why": "Trang 145 khẳng định nhân dân có quyền kiểm soát, phê bình nhà nước chứ không chỉ bầu cử."
     },
     {
-     "text": "Cán bộ nhà nước quyết định thay nhân dân trong mọi công việc",
+     "text": "Có quyền bãi miễn đại biểu nhưng không có quyền giải tán thiết chế quyền lực",
      "correct": false,
-     "why": "Điều này trái với nguyên lý mọi quyền lực thuộc về nhân dân."
+     "why": "Giáo trình nêu cả quyền giải tán những thiết chế quyền lực mà nhân dân đã lập nên."
     }
    ]
   },
@@ -1573,30 +1573,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-050",
    "section": "4.6",
    "sectionTitle": "Nhà nước dân chủ",
-   "page": 145,
+   "page": 148,
    "level": "hieu",
-   "quote": "nhằm bảo đảm cho mọi quyền lực, trong đó có quyền lực nhà nước, luôn nằm trong tay dân chúng",
-   "question": "Việc Hồ Chí Minh kiên quyết bảo đảm nhân dân có quyền kiểm soát, bãi miễn đại biểu và giải tán thiết chế quyền lực nhằm mục đích gì?",
+   "quote": "cán bộ vừa là đày tớ, nhưng đồng thời phải vừa là người lãnh đạo nhân dân. Hai đồi hỏi này tưởng chừng như mâu thuẫn, nhưng đó là những phẩm chất cần có ở người cán bộ nhà nước vì dân.",
+   "question": "Vì sao hai đòi hỏi “làm đầy tớ” và “làm người lãnh đạo nhân dân” ở cán bộ nhà nước vì dân không mâu thuẫn?",
    "options": [
     {
-     "text": "Bảo đảm mọi quyền lực, trong đó có quyền lực nhà nước, luôn nằm trong tay dân chúng",
+     "text": "Vì đó là hai mặt phẩm chất của cùng một công việc: trung thành, tận tụy, chí công vô tư để phục vụ dân và có trí tuệ, nhìn xa trông rộng để dẫn dắt dân",
      "correct": true,
-     "why": "Giáo trình nêu quan điểm này nhằm bảo đảm mọi quyền lực, trong đó có quyền lực nhà nước, luôn nằm trong tay dân chúng."
+     "why": "Đúng: giáo trình nêu người đầy tớ phải trung thành, tận tụy, cần, kiệm, liêm, chính, chí công vô tư; người lãnh đạo phải có trí tuệ hơn người, minh mẫn, sáng suốt, nhìn xa trông rộng."
     },
     {
-     "text": "Để nhân dân giao toàn bộ quyền lực cho Quốc hội",
+     "text": "Vì cán bộ vừa phải nghe theo mọi ý muốn của dân, vừa có quyền quyết định thay dân mọi việc",
      "correct": false,
-     "why": "Quyền lực tối cao thuộc về nhân dân; Quốc hội là thiết chế do nhân dân lập nên, không phải nơi nhận toàn bộ quyền lực."
+     "why": "Sai: cán bộ phải tôn trọng quyền làm chủ của dân, không phải nghe theo mọi ý muốn trước mắt, cũng không có quyền quyết định thay dân mọi việc."
     },
     {
-     "text": "Để cán bộ nhà nước chủ động thay dân quyết định",
+     "text": "Vì “đầy tớ” chỉ là cách nói khiêm tốn, còn thực chất cán bộ đứng trên nhân dân",
      "correct": false,
-     "why": "Cán bộ là công bộc của dân, không được đứng trên dân để quyết định thay."
+     "why": "Sai: đây chính là thái độ “quan cách mạng” mà Hồ Chí Minh phê phán, trái với tinh thần phục vụ nhân dân."
     },
     {
-     "text": "Để hạn chế quyền tham gia của nhân dân",
+     "text": "Vì mỗi cán bộ chỉ cần một trong hai phẩm chất, tùy theo chức vụ được giao",
      "correct": false,
-     "why": "Đây là biện pháp mở rộng quyền của nhân dân, không phải hạn chế."
+     "why": "Sai: giáo trình yêu cầu người thay mặt nhân dân phải gồm đủ cả đức và tài, vừa hiền lại vừa minh."
     }
    ]
   },
@@ -1604,30 +1604,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-051",
    "section": "4.6",
    "sectionTitle": "Nhà nước dân chủ",
-   "page": 145,
-   "level": "hieu",
-   "quote": "là ở chỗ nó phần ánh được ý nguyện và bảo vệ quyền lợi của dân chúng",
-   "question": "Theo Hồ Chí Minh, sự khác biệt căn bản của luật pháp trong Nhà nước Việt Nam mới so với luật pháp của nhà nước tư sản, phong kiến là gì?",
+   "page": 144,
+   "level": "van-dung",
+   "quote": "Quyền lực nhà nước là “thừa ủy quyền” của nhân đân. Tự bản thân nhà nước không có quyền lực.",
+   "question": "Một đại biểu Hội đồng nhân dân nói: “Tôi do dân bầu nên trong nhiệm kỳ tôi có toàn quyền quyết định thay dân, dân không có quyền can thiệp.” Vận dụng tư tưởng Hồ Chí Minh, nhận định nào đúng?",
    "options": [
     {
-     "text": "Phản ánh được ý nguyện và bảo vệ quyền lợi của dân chúng",
+     "text": "Sai, vì quyền lực của đại biểu là thừa ủy quyền của dân; dân có quyền kiểm soát, phê bình và bãi miễn đại biểu không xứng đáng",
      "correct": true,
-     "why": "Giáo trình nêu sự khác biệt căn bản là ở chỗ luật pháp Nhà nước Việt Nam mới phản ánh ý nguyện và bảo vệ quyền lợi của dân chúng."
+     "why": "Đúng: quyền lực nhà nước là “thừa ủy quyền” của nhân dân, và nhân dân có quyền kiểm soát, phê bình, bãi miễn đại biểu, giải tán thiết chế quyền lực do mình lập nên."
     },
     {
-     "text": "Chỉ bảo vệ quyền lợi của giai cấp công nhân",
+     "text": "Đúng, vì khi đã được bầu thì đại biểu thay mặt nhân dân quyết định mọi việc trong nhiệm kỳ",
      "correct": false,
-     "why": "Luật pháp ở Nhà nước mới còn bảo vệ quyền lợi của nhân dân lao động và toàn dân tộc, không chỉ giai cấp công nhân."
+     "why": "Sai: đại biểu thay mặt dân nhưng quyền lực vẫn là của dân; dân giữ quyền kiểm soát và bãi miễn, không trao toàn quyền vĩnh viễn."
     },
     {
-     "text": "Là công cụ để cán bộ, công chức quản lý nhân dân",
+     "text": "Đúng một phần, vì dân chỉ được can thiệp khi đại biểu bị cơ quan nhà nước kết luận vi phạm",
      "correct": false,
-     "why": "Theo Hồ Chí Minh, luật pháp là của nhân dân, công cụ thực thi quyền lực của nhân dân, không phải công cụ để cán bộ đứng trên nhân dân."
+     "why": "Sai: quyền kiểm soát, phê bình, bãi miễn của nhân dân không phụ thuộc vào kết luận của cơ quan nhà nước."
     },
     {
-     "text": "Chỉ bảo vệ lợi ích của tầng lớp quan lại",
+     "text": "Sai, vì đại biểu chỉ là người làm thuê, không có quyền quyết định gì trong bộ máy nhà nước",
      "correct": false,
-     "why": "Đó là đặc điểm của luật pháp nhà nước phong kiến mà Hồ Chí Minh phê phán, không phải luật pháp Nhà nước Việt Nam mới."
+     "why": "Sai: đại biểu là công bộc của dân nhưng đồng thời có vai trò lãnh đạo, quyết định công việc chung theo pháp luật, không phải “chỉ làm thuê”."
     }
    ]
   },
@@ -1635,30 +1635,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-052",
    "section": "4.6",
    "sectionTitle": "Nhà nước dân chủ",
-   "page": 145,
+   "page": 143,
    "level": "van-dung",
-   "quote": "từ chỗ là công bộc của dân đã trở thành “quan cách mạng”, đứng trên nhân dân, coi khinh nhân dân",
-   "question": "Một cán bộ cho rằng mình được nhân dân bầu lên nên có quyền “đứng trên dân”, xem thường ý kiến của nhân dân. Theo Hồ Chí Minh, thái độ đó trái với quan điểm nào?",
+   "quote": "nhân dân thực thi quyền lực thông qua hai hình thức dân chủ trực tiếp và dân chủ gián tiếp.",
+   "question": "Tỉnh A tổ chức lấy ý kiến nhân dân trực tiếp về phương án quy hoạch và bầu đại biểu Hội đồng nhân dân khóa mới. Cách phân loại nào đúng theo giáo trình?",
    "options": [
     {
-     "text": "Cán bộ là công bộc của dân, không phải “quan cách mạng” đứng trên nhân dân",
+     "text": "Lấy ý kiến về quy hoạch là dân chủ trực tiếp; bầu đại biểu Hội đồng nhân dân là dân chủ gián tiếp",
      "correct": true,
-     "why": "Hồ Chí Minh phê phán cán bộ thoái hóa, biến chất từ công bộc của dân thành “quan cách mạng”, đứng trên và coi khinh nhân dân."
+     "why": "Đúng: nhân dân trực tiếp quyết định vấn đề là dân chủ trực tiếp; thực thi quyền lực qua đại diện được bầu là dân chủ gián tiếp."
     },
     {
-     "text": "Cán bộ là người lãnh đạo nên không cần nghe ý kiến của dân",
+     "text": "Lấy ý kiến về quy hoạch là dân chủ gián tiếp; bầu đại biểu Hội đồng nhân dân là dân chủ trực tiếp",
      "correct": false,
-     "why": "Hồ Chí Minh yêu cầu người lãnh đạo phải gần gũi nhân dân, không phải xa rời hay coi khinh dân."
+     "why": "Sai: hai hình thức bị đảo; bầu đại biểu là lựa chọn người đại diện nên thuộc dân chủ gián tiếp."
     },
     {
-     "text": "Nhân dân không có quyền bầu cử đại biểu",
+     "text": "Cả hai đều là dân chủ trực tiếp vì đều có sự tham gia trực tiếp của nhân dân",
      "correct": false,
-     "why": "Nhân dân có quyền bầu cử và bãi miễn đại biểu; đây là quyền quan trọng trong Nhà nước của dân."
+     "why": "Sai: có mặt tham gia chưa đủ để xếp vào dân chủ trực tiếp; bầu đại biểu là chuyển giao quyền lực cho người đại diện."
     },
     {
-     "text": "Cán bộ phải do trung ương bổ nhiệm thay vì do dân bầu",
+     "text": "Cả hai đều là dân chủ gián tiếp vì đều do cơ quan nhà nước tổ chức",
      "correct": false,
-     "why": "Giáo trình nhấn mạnh nhân dân “cử ra”, “tổ chức nên” nhà nước bằng trình tự dân chủ."
+     "why": "Sai: tiêu chí phân loại là cách nhân dân thực thi quyền lực, không phải cơ quan đứng ra tổ chức."
     }
    ]
   },
@@ -1666,30 +1666,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-053",
    "section": "4.6",
    "sectionTitle": "Nhà nước dân chủ",
-   "page": 148,
+   "page": 140,
    "level": "van-dung",
-   "quote": "làm những việc trực tiếp lợi cho dân, mà cũng có khi làm những việc mới xem qua như là hại đến dân",
-   "question": "Một chính quyền xã quyết định mở rộng đường làng; trước mắt việc này ảnh hưởng đến sinh hoạt của một số hộ dân, nhưng về lâu dài có lợi cho cả cộng đồng. Cách quyết định đó phù hợp với quan điểm nào của Hồ Chí Minh?",
+   "quote": "Đẳng cầm quyền bằng các phương thức: (1) Bằng đường lối, quan điểm, chủ trương để Nhà nước thể chế hóa thành",
+   "question": "Một cán bộ cho rằng: “Đảng lãnh đạo Nhà nước chủ yếu bằng việc bố trí đảng viên giữ các chức vụ chủ chốt trong bộ máy.” Đánh giá nào đúng theo giáo trình?",
    "options": [
     {
-     "text": "Có khi làm những việc mới xem qua như là hại đến dân, nhưng thực chất là vì lợi ích toàn cục, lâu dài của nhân dân",
+     "text": "Chưa đầy đủ: đó chỉ là một trong ba phương thức; Đảng còn cầm quyền bằng đường lối được thể chế hóa thành pháp luật, chính sách và bằng công tác kiểm tra",
      "correct": true,
-     "why": "Giáo trình nêu Hồ Chí Minh cho rằng có việc trông như hại trước mắt nhưng thực chất vì lợi ích toàn cục, lâu dài của nhân dân."
+     "why": "Đúng: giáo trình nêu ba phương thức cầm quyền, gồm đường lối thể chế hóa, hoạt động của tổ chức đảng và đảng viên trong bộ máy, và công tác kiểm tra."
     },
     {
-     "text": "Chính quyền chỉ được làm những việc trực tiếp có lợi trước mắt cho dân",
+     "text": "Đúng hoàn toàn, vì giữ các chức vụ chủ chốt là phương thức duy nhất bảo đảm sự lãnh đạo của Đảng",
      "correct": false,
-     "why": "Giáo trình cho thấy không phải chỉ làm việc trực tiếp có lợi trước mắt; có việc trông như hại mà vì lợi ích lâu dài."
+     "why": "Sai: giáo trình nêu ba phương thức, không coi việc giữ chức vụ là phương thức duy nhất."
     },
     {
-     "text": "Chính quyền phải chờ mọi hộ dân đồng ý mới được làm việc chung",
+     "text": "Sai hoàn toàn, vì Đảng không lãnh đạo thông qua đội ngũ đảng viên hoạt động trong bộ máy nhà nước",
      "correct": false,
-     "why": "Hồ Chí Minh không đặt điều kiện mọi hộ đồng ý; cán bộ phải vì lợi ích toàn cục, lâu dài và được lòng dân."
+     "why": "Sai: hoạt động của tổ chức đảng và đảng viên trong bộ máy, cơ quan nhà nước chính là một trong ba phương thức cầm quyền."
     },
     {
-     "text": "Chính quyền cứ làm theo ý mình, không cần giải thích cho dân",
+     "text": "Đúng một phần, vì Đảng chỉ cầm quyền bằng công tác kiểm tra, không bằng đường lối, chủ trương",
      "correct": false,
-     "why": "Cán bộ vừa là đầy tớ vừa là người lãnh đạo, phải gần gũi và giải thích để nhân dân hiểu."
+     "why": "Sai: đường lối, quan điểm, chủ trương để Nhà nước thể chế hóa thành pháp luật, chính sách, kế hoạch là phương thức thứ nhất, không thể gạt bỏ."
     }
    ]
   },
@@ -1697,30 +1697,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-054",
    "section": "4.6",
    "sectionTitle": "Nhà nước dân chủ",
-   "page": 147,
+   "page": 148,
    "level": "van-dung",
-   "quote": "nhà nước phải tạo mọi điều kiện để nhân dân được thực hiện những quyển mà Hiến pháp và pháp luật đã quy định",
-   "question": "Một cơ quan nhà nước quy định nhiều thủ tục rườm rà khiến người dân khó thực hiện quyền góp ý, phản biện và giám sát hoạt động của mình. Theo Hồ Chí Minh, việc làm đó trái với yêu cầu nào đối với Nhà nước do nhân dân?",
+   "quote": "cũng có khi làm những việc mới xem qua như là hại đến dân”, nhưng thực chất là vì lợi ích toàn cục, vì lợi ích lâu đài của nhân dân.",
+   "question": "Một huyện quyết định mở đường giao thông khiến một số hộ phải di dời; trước mắt nhiều người phản đối, nhưng công trình phục vụ lợi ích lâu dài của cả huyện. Vận dụng tư tưởng Hồ Chí Minh về Nhà nước vì dân, cách lý giải nào đúng?",
    "options": [
     {
-     "text": "Nhà nước phải tạo mọi điều kiện để nhân dân thực hiện những quyền mà Hiến pháp và pháp luật đã quy định",
+     "text": "Phù hợp nếu thực chất vì lợi ích toàn cục, lâu dài của nhân dân; cán bộ phải giải thích để dân hiểu, không chạy theo ý trước mắt",
      "correct": true,
-     "why": "Giáo trình yêu cầu Nhà nước tạo mọi điều kiện để nhân dân thực hiện các quyền đã được Hiến pháp và pháp luật quy định."
+     "why": "Đúng: giáo trình nêu có khi phải làm việc mới xem qua như hại đến dân nhưng thực chất vì lợi ích toàn cục, lâu dài; cán bộ phải vừa là đầy tớ vừa là người lãnh đạo để dân hiểu."
     },
     {
-     "text": "Nhà nước phải thay nhân dân thực hiện quyền dân chủ để tránh rườm rà",
+     "text": "Sai vì trái ý dân; Nhà nước vì dân phải làm đúng mọi điều dân muốn trước mắt",
      "correct": false,
-     "why": "Nhà nước tạo điều kiện để nhân dân tự thực hiện quyền, không làm thay."
+     "why": "Sai: “vì dân” không đồng nghĩa với chiều theo mọi ý muốn trước mắt; giáo trình nói rõ có việc trước mắt như hại nhưng thực chất vì lợi ích lâu dài."
     },
     {
-     "text": "Nhà nước phải hạn chế quyền của dân để dễ quản lý và ổn định xã hội",
+     "text": "Đúng vì cán bộ có quyền quyết định thay dân, không cần giải thích hay lắng nghe dân",
      "correct": false,
-     "why": "Quan điểm của Hồ Chí Minh là mở rộng và bảo đảm quyền làm chủ của nhân dân."
+     "why": "Sai: cán bộ phải tôn trọng quyền làm chủ của dân, được lòng dân; quyết định thay dân mà không giải thích là trái tinh thần phục vụ nhân dân."
     },
     {
-     "text": "Nhà nước chỉ cần tuyên bố quyền làm chủ của nhân dân là đủ",
+     "text": "Sai vì “việc gì có hại cho dân thì phải tránh” áp dụng cho mọi trường hợp, kể cả lợi ích lâu dài",
      "correct": false,
-     "why": "Giáo trình nêu Nhà nước không chỉ tuyên bố mà còn phải chuẩn bị, động viên nhân dân thực hiện quyền làm chủ."
+     "why": "Sai: giáo trình giải thích rõ những việc “mới xem qua như là hại đến dân” vẫn có thể làm nếu thực chất vì lợi ích toàn cục, lâu dài."
     }
    ]
   },
@@ -1731,27 +1731,27 @@ window.TTHCM_DATA.chapters[4] = {
    "page": 146,
    "level": "van-dung",
    "quote": "Nhân đân có quyển lợi làm chủ, thì phải có nghĩa vụ làm tròn bổn phận công dân, giữ đúng đạo đức công dân",
-   "question": "Một công dân cho rằng mình chỉ cần hưởng quyền làm chủ mà không phải thực hiện nghĩa vụ gì. Theo Hồ Chí Minh, quan niệm đó trái với điều gì?",
+   "question": "Một công dân nói: “Tôi là chủ nên chỉ cần hưởng quyền làm chủ, còn nộp thuế, giữ trật tự chung là việc của nhà nước.” Vận dụng quan điểm “dân làm chủ”, nhận định nào đúng?",
    "options": [
     {
-     "text": "Nhân dân có quyền lợi làm chủ thì phải có nghĩa vụ làm tròn bổn phận công dân, giữ đúng đạo đức công dân",
+     "text": "Sai: làm chủ gắn với nghĩa vụ — tuân theo pháp luật, kỷ luật lao động, giữ trật tự chung, nộp thuế đúng kỳ, đúng số, bảo vệ tài sản công",
      "correct": true,
-     "why": "Hồ Chí Minh khẳng định nhân dân có quyền lợi làm chủ thì phải có nghĩa vụ làm tròn bổn phận công dân, giữ đúng đạo đức công dân."
+     "why": "Đúng: giáo trình nêu nhân dân có quyền lợi làm chủ thì phải làm tròn bổn phận công dân, tuân theo pháp luật, kỷ luật lao động, giữ trật tự chung, nộp thuế đúng kỳ, đúng số."
     },
     {
-     "text": "Nhân dân chỉ có nghĩa vụ mà không có quyền lợi làm chủ",
+     "text": "Đúng: quyền làm chủ là quyền lợi, còn nghĩa vụ thuộc về cơ quan nhà nước",
      "correct": false,
-     "why": "Nhân dân vừa có quyền lợi làm chủ vừa có nghĩa vụ công dân."
+     "why": "Sai: nghĩa vụ làm chủ thuộc về chính nhân dân với tư cách người chủ, không phải chỉ thuộc cơ quan nhà nước."
     },
     {
-     "text": "Nhà nước phải gánh thay mọi nghĩa vụ cho nhân dân để dân an tâm",
+     "text": "Đúng một phần: dân chỉ có nghĩa vụ khi được nhà nước yêu cầu bằng văn bản",
      "correct": false,
-     "why": "Nghĩa vụ công dân là của chính nhân dân, Nhà nước tạo điều kiện chứ không gánh thay."
+     "why": "Sai: giáo trình không đặt điều kiện như vậy; nghĩa vụ công dân gắn với địa vị làm chủ."
     },
     {
-     "text": "Quyền làm chủ chỉ thuộc về cán bộ nhà nước, không thuộc về dân",
+     "text": "Sai: dân chỉ có nghĩa vụ bầu cử, còn các nghĩa vụ khác là tự nguyện",
      "correct": false,
-     "why": "Quyền làm chủ thuộc về nhân dân; cán bộ chỉ là công bộc."
+     "why": "Sai: giáo trình liệt kê nhiều nghĩa vụ cụ thể như tuân theo pháp luật, kỷ luật lao động, giữ trật tự chung, nộp thuế, bảo vệ tài sản công, bảo vệ Tổ quốc."
     }
    ]
   },
@@ -1759,154 +1759,154 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-056",
    "section": "4.6",
    "sectionTitle": "Nhà nước dân chủ",
-   "page": 148,
+   "page": 147,
    "level": "van-dung",
-   "quote": "cán bộ vừa là đày tớ, nhưng đồng thời phải vừa là người lãnh đạo nhân dân",
-   "question": "Một cán bộ nói: “Cán bộ là để phục vụ dân, dân muốn gì thì chiều nấy, không cần hướng dẫn hay phê bình dân.” Theo Hồ Chí Minh, cách hiểu đó thiếu điều gì ở người cán bộ Nhà nước vì dân?",
+   "quote": "Nhà nước do nhân dân không chỉ tuyên bố quyền làm chủ của nhân dân, cũng không chỉ đưa nhân dân tham gia công việc nhà nước, mà còn chuẩn bị và động viên nhân dân chuẩn bị tốt năng lực làm chủ",
+   "question": "Một xã tổ chức bầu cử và tuyên truyền khẩu hiệu “dân là chủ” nhưng không tập huấn, không tạo điều kiện để dân giám sát, nhiều người dân không biết quyền của mình. Vận dụng tư tưởng Hồ Chí Minh về Nhà nước do nhân dân, đánh giá nào đúng?",
    "options": [
     {
-     "text": "Cán bộ không chỉ là đầy tớ mà còn phải là người lãnh đạo nhân dân",
+     "text": "Chưa đầy đủ: Nhà nước do nhân dân còn phải tạo điều kiện và bồi dưỡng năng lực làm chủ để dân thực hiện quyền dân chủ",
      "correct": true,
-     "why": "Hồ Chí Minh yêu cầu cán bộ vừa là đầy tớ trung thành, tận tụy vừa là người lãnh đạo nhân dân."
+     "why": "Đúng: giáo trình nêu Nhà nước phải tạo mọi điều kiện để dân thực hiện quyền, đồng thời coi trọng giáo dục, chuẩn bị năng lực làm chủ cho nhân dân."
     },
     {
-     "text": "Cán bộ phải đứng trên nhân dân để ra lệnh",
+     "text": "Đầy đủ: chỉ cần tuyên bố quyền làm chủ và tổ chức bầu cử là hoàn thành nhiệm vụ",
      "correct": false,
-     "why": "Cán bộ không đứng trên dân; vai trò lãnh đạo gắn với trí tuệ, gần gũi và phục vụ nhân dân."
+     "why": "Sai: giáo trình nói rõ không chỉ tuyên bố quyền làm chủ, không chỉ đưa dân tham gia công việc nhà nước, mà còn phải chuẩn bị năng lực làm chủ."
     },
     {
-     "text": "Cán bộ chỉ cần là người lãnh đạo, không cần phục vụ dân",
+     "text": "Sai: Nhà nước không nên can thiệp vào việc dân tự tìm hiểu quyền của mình",
      "correct": false,
-     "why": "Hồ Chí Minh yêu cầu cán bộ vừa là đầy tớ trung thành, tận tụy vừa là người lãnh đạo."
+     "why": "Sai: giáo trình yêu cầu Nhà nước tạo mọi điều kiện và coi trọng việc giáo dục nhân dân, không đứng ngoài."
     },
     {
-     "text": "Cán bộ phải được hưởng đặc quyền, đặc lợi",
+     "text": "Đầy đủ nếu dân tự nguyện tham gia, vì Nhà nước không có trách nhiệm giáo dục nhân dân",
      "correct": false,
-     "why": "Nhà nước vì dân không có đặc quyền đặc lợi; cán bộ phải cần, kiệm, liêm, chính."
+     "why": "Sai: giáo trình khẳng định Nhà nước do nhân dân cần coi trọng việc giáo dục nhân dân, đồng thời nhân dân tự giác phấn đấu."
     }
    ]
   },
   {
    "id": "C4-057",
-   "section": "4.9",
-   "sectionTitle": "Xây dựng Đảng thật sự trong sạch, vững mạnh",
-   "page": 163,
+   "section": "4.7",
+   "sectionTitle": "Nhà nước pháp quyền",
+   "page": 150,
    "level": "nho",
-   "quote": "Tăng cường công tác kiểm tra, giám sát để Đảng sử dụng và phát huy tốt quyền lực do dân giao phó",
-   "question": "Theo giáo trình, tăng cường công tác kiểm tra, giám sát trong xây dựng Đảng nhằm mục đích gì?",
+   "quote": "Cuộc Tổng tuyển cử được tiến hành thắng lợi ngày 6/1/1946 với chế độ phổ thông đầu phiếu, trực tiếp và bỏ phiếu kín",
+   "question": "Cuộc Tổng tuyển cử đầu tiên được tiến hành thắng lợi ngày 6/1/1946 theo chế độ bầu cử nào?",
    "options": [
     {
-     "text": "Để Đảng sử dụng và phát huy tốt quyền lực do dân giao phó",
+     "text": "Phổ thông đầu phiếu, trực tiếp và bỏ phiếu kín",
      "correct": true,
-     "why": "Giáo trình nêu tăng cường kiểm tra, giám sát để Đảng sử dụng và phát huy tốt quyền lực do dân giao phó, phục vụ sự phát triển của dân tộc."
+     "why": "Đúng: giáo trình nêu cuộc Tổng tuyển cử ngày 6/1/1946 được tiến hành với chế độ phổ thông đầu phiếu, trực tiếp và bỏ phiếu kín."
     },
     {
-     "text": "Để Đảng thay nhân dân quyết định mọi việc",
+     "text": "Phổ thông đầu phiếu, gián tiếp và bỏ phiếu kín",
      "correct": false,
-     "why": "Quyền lực do dân giao phó phải phục vụ nhân dân, không phải để thay nhân dân quyết định mọi việc."
+     "why": "Sai: đây là bầu cử trực tiếp, cử tri tự bỏ phiếu cho đại biểu, không phải gián tiếp qua đại biểu trung gian."
     },
     {
-     "text": "Để hạn chế sự tham gia của các tổ chức trong hệ thống chính trị",
+     "text": "Phổ thông đầu phiếu, trực tiếp và bỏ phiếu công khai",
      "correct": false,
-     "why": "Giáo trình nhấn mạnh phát huy vai trò, trách nhiệm của các tổ chức, cán bộ, đảng viên, không hạn chế."
+     "why": "Sai: giáo trình nêu rõ bỏ phiếu kín, không phải bỏ phiếu công khai."
     },
     {
-     "text": "Để đảng viên khỏi phải tự phê bình",
+     "text": "Hạn chế đầu phiếu, trực tiếp và bỏ phiếu kín",
      "correct": false,
-     "why": "Giáo trình yêu cầu quán triệt thống nhất giữa nói và làm, đồng thời tăng cường kiểm tra, giám sát, không miễn trừ tự phê bình."
+     "why": "Sai: đây là chế độ phổ thông đầu phiếu, mọi người từ 18 tuổi trở lên đều có quyền bỏ phiếu, không hạn chế."
     }
    ]
   },
   {
    "id": "C4-058",
-   "section": "4.9",
-   "sectionTitle": "Xây dựng Đảng thật sự trong sạch, vững mạnh",
-   "page": 163,
-   "level": "van-dung",
-   "quote": "người đứng đầu phải nêu cao trách nhiệm làm gương tốt để mọi người noi theo",
-   "question": "Trong một chi bộ, người đứng đầu thường né tránh tự phê bình, ít gương mẫu trong sinh hoạt và học tập, khiến chi bộ thiếu sức mạnh. Vận dụng tư tưởng Hồ Chí Minh về chỉnh đốn Đảng, điều gì nên được nhấn mạnh trước hết với người đứng đầu?",
+   "section": "4.7",
+   "sectionTitle": "Nhà nước pháp quyền",
+   "page": 151,
+   "level": "nho",
+   "quote": "nhưng quan trọng nhất là quản lý bằng Hiến pháp và bằng pháp luật nói chung",
+   "question": "Theo Hồ Chí Minh, Nhà nước quản lý bằng nhiều biện pháp khác nhau nhưng quan trọng nhất là quản lý bằng gì?",
    "options": [
     {
-     "text": "Người đứng đầu phải nêu cao trách nhiệm làm gương tốt để mọi người noi theo",
+     "text": "Hiến pháp và pháp luật",
      "correct": true,
-     "why": "Giáo trình nhấn mạnh người đứng đầu phải nêu cao trách nhiệm làm gương tốt để mọi người noi theo."
+     "why": "Giáo trình nêu rõ quản lý bằng bộ máy và nhiều biện pháp, nhưng quan trọng nhất là bằng Hiến pháp và pháp luật nói chung."
     },
     {
-     "text": "Người đứng đầu chỉ cần giao việc cho cấp dưới là đủ",
+     "text": "Bộ máy nhà nước",
      "correct": false,
-     "why": "Giáo trình nhấn mạnh vai trò, trách nhiệm của người đứng đầu trong việc làm gương, không phải chỉ giao việc."
+     "why": "Bộ máy là một cách quản lý nhưng giáo trình nói quan trọng nhất là Hiến pháp và pháp luật."
     },
     {
-     "text": "Người đứng đầu nên giảm vai trò của chi bộ để tránh mâu thuẫn",
+     "text": "Đạo đức cách mạng",
      "correct": false,
-     "why": "Phải thường xuyên chỉnh đốn nội bộ, tăng cường sinh hoạt, không làm giảm vai trò chi bộ."
+     "why": "Đạo đức là nền tảng xã hội, nhưng với quản lý nhà nước, giáo trình nhấn mạnh Hiến pháp và pháp luật."
     },
     {
-     "text": "Người đứng đầu chỉ cần lo đường lối, không cần tu dưỡng đạo đức",
+     "text": "Dư luận nhân dân",
      "correct": false,
-     "why": "Giáo trình yêu cầu cán bộ, đảng viên, nhất là người đứng đầu, phát huy trách nhiệm và nêu gương, gắn với tu dưỡng."
+     "why": "Không được nêu là biện pháp quản lý quan trọng nhất; đó là Hiến pháp và pháp luật."
     }
    ]
   },
   {
    "id": "C4-059",
-   "section": "4.10",
-   "sectionTitle": "Xây dựng Nhà nước",
-   "page": 164,
-   "level": "nho",
-   "quote": "vừa là công cụ để Nhà nước quản lý xã hội, vừa là công cụ để nhân dân làm chủ, kiểm tra, giám sát",
-   "question": "Theo giáo trình, pháp luật cần được bảo đảm vừa là công cụ để Nhà nước quản lý xã hội, vừa là công cụ để làm gì?",
+   "section": "4.7",
+   "sectionTitle": "Nhà nước pháp quyền",
+   "page": 150,
+   "level": "hieu",
+   "quote": "Lần đầu tiên trong lịch sử hàng nghìn năm của dân tộc Việt Nam cũng như lần đầu tiên ở Đông Nam Á",
+   "question": "Điểm đặc biệt của cuộc Tổng tuyển cử ngày 6/1/1946 được giáo trình nhấn mạnh là gì?",
    "options": [
     {
-     "text": "Để nhân dân làm chủ, kiểm tra, giám sát quyền lực nhà nước",
+     "text": "Lần đầu tiên ở Đông Nam Á, mọi người từ 18 tuổi trở lên, không phân biệt nam nữ, giàu nghèo, tôn giáo đều được bỏ phiếu",
      "correct": true,
-     "why": "Giáo trình nêu pháp luật vừa là công cụ để Nhà nước quản lý xã hội, vừa là công cụ để nhân dân làm chủ, kiểm tra, giám sát quyền lực nhà nước."
+     "why": "Đúng: giáo trình nhấn mạnh đây là lần đầu tiên trong lịch sử dân tộc và ở Đông Nam Á, mọi người từ 18 tuổi trở lên, không phân biệt nam nữ, giàu nghèo, dân tộc, đẳng phái, tôn giáo đều có quyền bỏ phiếu."
     },
     {
-     "text": "Để cán bộ, công chức mở rộng đặc quyền",
+     "text": "Lần đầu tiên ở Đông Dương, mọi người từ 18 tuổi trở lên, không phân biệt nam nữ đều được bỏ phiếu",
      "correct": false,
-     "why": "Mục tiêu là kiểm soát quyền lực, không mở rộng đặc quyền của cán bộ."
+     "why": "Sai: phạm vi được nêu là Đông Nam Á, rộng hơn Đông Dương; giáo trình cũng nêu không phân biệt cả dân tộc, đẳng phái, tôn giáo."
     },
     {
-     "text": "Để thay thế nền tảng đạo đức xã hội",
+     "text": "Lần đầu tiên trong lịch sử dân tộc, mọi người từ 21 tuổi trở lên, không phân biệt giàu nghèo đều được bỏ phiếu",
      "correct": false,
-     "why": "Giáo trình yêu cầu quản lý đất nước theo pháp luật đồng thời coi trọng xây dựng nền tảng đạo đức xã hội, không thay thế."
+     "why": "Sai: độ tuổi được nêu là từ 18 tuổi trở lên, không phải 21 tuổi."
     },
     {
-     "text": "Để tập trung quyền lực vào một cơ quan",
+     "text": "Lần đầu tiên ở Đông Nam Á, chỉ nam giới từ 18 tuổi trở lên, không phân biệt giàu nghèo được bỏ phiếu",
      "correct": false,
-     "why": "Giáo trình yêu cầu phân công, phối hợp và kiểm soát quyền lực, không tập trung vào một cơ quan."
+     "why": "Sai: giáo trình nêu mọi người không phân biệt nam nữ đều có quyền bỏ phiếu, không chỉ nam giới."
     }
    ]
   },
   {
    "id": "C4-060",
-   "section": "4.10",
-   "sectionTitle": "Xây dựng Nhà nước",
-   "page": 164,
+   "section": "4.7",
+   "sectionTitle": "Nhà nước pháp quyền",
+   "page": 150,
    "level": "hieu",
-   "quote": "trên cơ sở quyển lực nhà nước là thống nhất; xác định rõ hơn quyển hạn và trách nhiệm của mỗi quyền",
-   "question": "Vì sao giáo trình yêu cầu xác định rõ cơ chế phân công, phối hợp và kiểm soát quyền lực giữa lập pháp, hành pháp, tư pháp?",
+   "quote": "Quốc hội khoá I nước Việt Nam Dân chủ Cộng hoà đã họp phiên đầu tiên, lập ra các tổ chức, bộ máy",
+   "question": "Sự kiện nào làm cho Chính phủ Việt Nam có đầy đủ tư cách pháp lý để giải quyết các vấn đề đối nội và đối ngoại?",
    "options": [
     {
-     "text": "Vì quyền lực nhà nước là thống nhất và cần xác định rõ quyền hạn, trách nhiệm của mỗi quyền",
+     "text": "Quốc hội khoá I họp phiên đầu tiên ngày 2/3/1946, lập ra các tổ chức, bộ máy và các chức vụ chính thức của Nhà nước",
      "correct": true,
-     "why": "Giáo trình đặt cơ chế này trên cơ sở quyền lực nhà nước là thống nhất, đồng thời xác định rõ hơn quyền hạn và trách nhiệm của mỗi quyền."
+     "why": "Đúng: sau khi Quốc hội khoá I họp phiên đầu tiên và lập ra bộ máy, các chức vụ chính thức, Chính phủ mới có đầy đủ tư cách pháp lý."
     },
     {
-     "text": "Vì ba quyền lực hoàn toàn độc lập, không liên quan đến nhau",
+     "text": "Cuộc Tổng tuyển cử thắng lợi ngày 6/1/1946 bầu ra các đại biểu Quốc hội khoá I",
      "correct": false,
-     "why": "Giáo trình đặt cơ chế này trên cơ sở quyền lực nhà nước là thống nhất, không phải sự độc lập hoàn toàn."
+     "why": "Sai: Tổng tuyển cử mới bầu ra Quốc hội; tư cách pháp lý đầy đủ của Chính phủ có được khi Quốc hội họp và lập ra bộ máy, chức vụ chính thức."
     },
     {
-     "text": "Vì muốn để các cơ quan chồng chéo trách nhiệm lên nhau",
+     "text": "Phiên họp đầu tiên của Chính phủ lâm thời ngày 3/9/1945 đề nghị tổ chức Tổng tuyển cử",
      "correct": false,
-     "why": "Mục tiêu là xác định rõ quyền hạn, trách nhiệm, tránh chồng chéo."
+     "why": "Sai: đây mới là đề nghị tổ chức Tổng tuyển cử, chưa hình thành Quốc hội và Chính phủ hợp hiến."
     },
     {
-     "text": "Vì muốn giảm vai trò của Quốc hội",
+     "text": "Bản Tuyên ngôn độc lập được công bố ngày 2/9/1945, khai sinh nước Việt Nam Dân chủ Cộng hoà",
      "correct": false,
-     "why": "Giáo trình hướng tới phân định rõ thẩm quyền, trách nhiệm giữa các cơ quan, không nhằm giảm vai trò của cơ quan nào."
+     "why": "Sai: Tuyên ngôn độc lập khai sinh Nhà nước, nhưng Chính phủ lâm thời khi đó chưa có đầy đủ tư cách pháp lý theo trình tự hợp hiến."
     }
    ]
   },
@@ -1914,30 +1914,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-061",
    "section": "4.7",
    "sectionTitle": "Nhà nước pháp quyền",
-   "page": 150,
-   "level": "nho",
-   "quote": "Cuộc Tổng tuyển cử được tiến hành thắng lợi ngày 6/1/1946 với chế độ phổ thông đầu phiếu, trực tiếp và bỏ phiếu kín.",
-   "question": "Cuộc Tổng tuyển cử đầu tiên của nước Việt Nam Dân chủ Cộng hòa được tiến hành thắng lợi vào ngày nào?",
+   "page": 152,
+   "level": "hieu",
+   "quote": "Việc thực thi pháp luật có quan hệ rất lớn đến trình độ dân trí của nhân dân",
+   "question": "Vì sao Hồ Chí Minh chú trọng nâng cao dân trí và phát huy tính tích cực chính trị của nhân dân?",
    "options": [
     {
-     "text": "Ngày 6/1/1946.",
+     "text": "Vì thực thi pháp luật phụ thuộc rất lớn vào trình độ dân trí, và nhân dân cần biết dùng quyền dân chủ, tham gia công việc của chính quyền các cấp",
      "correct": true,
-     "why": "Đúng: giáo trình ghi cuộc Tổng tuyển cử thắng lợi ngày 6/1/1946 với chế độ phổ thông đầu phiếu, trực tiếp và bỏ phiếu kín."
+     "why": "Đúng: giáo trình nêu việc thực thi pháp luật quan hệ rất lớn đến trình độ dân trí, nên phải nâng cao dân trí để nhân dân có ý thức chính trị, tham gia công việc chính quyền."
     },
     {
-     "text": "Ngày 3/9/1945.",
+     "text": "Vì trình độ dân trí quyết định trực tiếp số lượng đạo luật mà Quốc hội ban hành trong mỗi nhiệm kỳ",
      "correct": false,
-     "why": "Đây là ngày diễn ra phiên họp đầu tiên của Chính phủ lâm thời, nơi Hồ Chí Minh đề nghị tổ chức Tổng tuyển cử, không phải ngày bầu cử."
+     "why": "Sai: dân trí gắn với việc thực thi pháp luật và ý thức chính trị của nhân dân, không phải với số lượng đạo luật Quốc hội ban hành."
     },
     {
-     "text": "Ngày 2/3/1946.",
+     "text": "Vì nhân dân có dân trí cao thì không cần cơ chế giám sát việc thi hành pháp luật của Nhà nước",
      "correct": false,
-     "why": "Đây là ngày Quốc hội khóa I họp phiên đầu tiên, sau khi cuộc Tổng tuyển cử đã thắng lợi."
+     "why": "Sai: giáo trình vẫn đòi hỏi cơ chế giám sát việc thi hành pháp luật, đồng thời khuyến khích nhân dân phê bình, giám sát."
     },
     {
-     "text": "Ngày 6/1/1945.",
+     "text": "Vì giáo dục pháp luật chỉ có hiệu quả khi nhân dân đã thành thạo các nghề của ngành tư pháp",
      "correct": false,
-     "why": "Sai về năm: cuộc Tổng tuyển cử diễn ra ngày 6/1/1946, không phải năm 1945."
+     "why": "Sai: giáo dục pháp luật nhằm nâng cao hiểu biết và năng lực sử dụng luật của người dân, không đòi hỏi họ thành thạo nghề tư pháp."
     }
    ]
   },
@@ -1945,30 +1945,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-062",
    "section": "4.7",
    "sectionTitle": "Nhà nước pháp quyền",
-   "page": 151,
-   "level": "nho",
-   "quote": "hai lần tham gia vào quá trình lãnh đạo soạn thảo Hiến pháp (Hiến pháp năm 1946 và Hiến pháp năm 1959)",
-   "question": "Ở cương vị Chủ tịch nước, Hồ Chí Minh đã hai lần tham gia lãnh đạo soạn thảo những bản Hiến pháp nào?",
+   "page": 153,
+   "level": "hieu",
+   "quote": "nêu cao cái gương “phụng công, thủ pháp, chí công vô tư” cho nhân đân noi theo",
+   "question": "Trong lời dặn cán bộ tư pháp “phụng công, thủ pháp, chí công vô tư”, từ “thủ pháp” nhấn mạnh yêu cầu nào?",
    "options": [
     {
-     "text": "Hiến pháp năm 1946 và Hiến pháp năm 1959.",
+     "text": "Tuân thủ pháp luật",
      "correct": true,
-     "why": "Đúng: giáo trình nêu Người hai lần tham gia quá trình lãnh đạo soạn thảo Hiến pháp năm 1946 và Hiến pháp năm 1959."
+     "why": "“Thủ pháp” là giữ đúng pháp luật; Hồ Chí Minh dặn cán bộ tư pháp phải nêu gương này cho nhân dân noi theo."
     },
     {
-     "text": "Hiến pháp năm 1946 và Hiến pháp năm 1960.",
+     "text": "Giữ đúng nghi lễ tố tụng",
      "correct": false,
-     "why": "Bản thứ hai là Hiến pháp năm 1959, không phải năm 1960."
+     "why": "Giáo trình nói về gương phụng công, thủ pháp, chí công vô tư, không bàn nghi lễ tố tụng."
     },
     {
-     "text": "Hiến pháp năm 1959 và Hiến pháp năm 1980.",
+     "text": "Bảo vệ thân chủ trước tòa",
      "correct": false,
-     "why": "Hiến pháp năm 1980 không thuộc hai lần soạn thảo mà Hồ Chí Minh tham gia lãnh đạo."
+     "why": "Không phải nghĩa của “thủ pháp”; đây là yêu cầu giữ pháp luật."
     },
     {
-     "text": "Hiến pháp năm 1945 và Hiến pháp năm 1946.",
+     "text": "Soạn thảo luật nhanh chóng",
      "correct": false,
-     "why": "Năm 1945 mới có Tuyên ngôn độc lập, chưa có Hiến pháp; hai bản được nêu là Hiến pháp 1946 và 1959."
+     "why": "“Thủ pháp” là tuân thủ pháp luật đã có, không phải tốc độ soạn thảo."
     }
    ]
   },
@@ -1976,30 +1976,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-063",
    "section": "4.7",
    "sectionTitle": "Nhà nước pháp quyền",
-   "page": 151,
-   "level": "nho",
-   "quote": "ký lệnh công bố 16 đạo luật, 613 sắc lệnh trong đó có 343 sắc lệnh quy định về tổ chức Nhà nước",
-   "question": "Ở cương vị Chủ tịch nước, Hồ Chí Minh đã ký lệnh công bố bao nhiêu đạo luật và bao nhiêu sắc lệnh?",
+   "page": 154,
+   "level": "hieu",
+   "quote": "tính nghiêm minh nhưng khách quan và công bằng, tuyệt đối chống đối xử với con người một cách đã man",
+   "question": "Tính nhân văn của hệ thống luật pháp trong “pháp quyền nhân nghĩa” được giáo trình xác định gồm những nội dung nào?",
    "options": [
     {
-     "text": "16 đạo luật và 613 sắc lệnh.",
+     "text": "Ghi nhận đầy đủ và bảo vệ quyền con người; nghiêm minh nhưng khách quan, công bằng; tuyệt đối chống đối xử dã man với con người",
      "correct": true,
-     "why": "Đúng: giáo trình ghi Người ký lệnh công bố 16 đạo luật, 613 sắc lệnh, trong đó có 343 sắc lệnh quy định về tổ chức Nhà nước và pháp luật."
+     "why": "Đúng: giáo trình nêu tính nhân văn thể hiện ở việc ghi nhận đầy đủ và bảo vệ quyền con người, ở tính nghiêm minh nhưng khách quan, công bằng và tuyệt đối chống đối xử dã man."
     },
     {
-     "text": "16 đạo luật và 343 sắc lệnh.",
+     "text": "Ghi nhận đầy đủ quyền con người; nghiêm minh nhưng khách quan, công bằng; trừng trị nghiêm khắc cả người biết cải tà quy chính",
      "correct": false,
-     "why": "343 là số sắc lệnh quy định về tổ chức Nhà nước và pháp luật, không phải tổng số sắc lệnh."
+     "why": "Sai: pháp luật khoan hồng với người biết cải tà quy chính, không trừng trị nghiêm khắc nhóm này."
     },
     {
-     "text": "343 đạo luật và 613 sắc lệnh.",
+     "text": "Bảo vệ quyền con người; khoan hồng với mọi đối tượng phạm tội; tuyệt đối chống đối xử dã man với con người",
      "correct": false,
-     "why": "343 là số sắc lệnh, không phải số đạo luật; số đạo luật là 16."
+     "why": "Sai: khoan hồng không dành cho mọi đối tượng; pháp luật vẫn thẳng tay trừng trị những kẻ đầu sỏ bán nước buôn dân."
     },
     {
-     "text": "613 đạo luật và 16 sắc lệnh.",
+     "text": "Ghi nhận quyền của công dân nói chung; nghiêm minh và công bằng; chỉ chú trọng quyền của nhóm người cụ thể",
      "correct": false,
-     "why": "Đã đảo ngược hai con số: có 16 đạo luật và 613 sắc lệnh."
+     "why": "Sai: giáo trình nêu chú trọng cả quyền công dân nói chung và quyền của các nhóm người cụ thể, không phải chỉ một loại."
     }
    ]
   },
@@ -2007,30 +2007,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-064",
    "section": "4.7",
    "sectionTitle": "Nhà nước pháp quyền",
-   "page": 150,
-   "level": "hieu",
-   "quote": "lập nên Quốc hội rồi từ đó lập ra Chính phủ và các cơ quan, bộ máy hợp hiến",
-   "question": "Vì sao ngay sau khi đọc Tuyên ngôn độc lập, Hồ Chí Minh đã đề nghị Chính phủ tổ chức càng sớm càng hay cuộc Tổng tuyển cử?",
+   "page": 149,
+   "level": "van-dung",
+   "quote": "Thay thế chế độ ra các sắc lệnh bằng chế độ ra các đạo luật",
+   "question": "Một cơ quan đề xuất xử lý nhanh các vụ việc bằng cách ban hành sắc lệnh thay cho các đạo luật hiện hành và coi đó là cách “linh hoạt” trong quản lý. Vận dụng tư tưởng Hồ Chí Minh, nên phản hồi thế nào?",
    "options": [
     {
-     "text": "Để lập Quốc hội, từ đó lập Chính phủ và bộ máy hợp hiến, thể hiện quyền lực tối cao của nhân dân.",
+     "text": "Không đồng ý, vì Hồ Chí Minh đã yêu cầu thay chế độ ra sắc lệnh bằng chế độ ra đạo luật, quản lý xã hội bằng Hiến pháp và pháp luật",
      "correct": true,
-     "why": "Đúng: Tổng tuyển cử để lập Quốc hội rồi lập Chính phủ, cơ quan hợp hiến, thể hiện quyền lực tối cao của nhân dân, tạo cơ sở pháp lý vững chắc để làm việc với quân Đồng minh và quan hệ quốc tế bình đẳng."
+     "why": "Đúng: ngay từ Bản Yêu sách năm 1919, Người đã đòi thay chế độ ra sắc lệnh bằng chế độ ra đạo luật; về sau Người khẳng định quản lý quan trọng nhất là bằng Hiến pháp và pháp luật."
     },
     {
-     "text": "Để xóa bỏ ngay mọi luật pháp hà khắc của chính quyền thực dân phản động.",
+     "text": "Đồng ý, vì sắc lệnh cũng là văn bản pháp luật nên có thể thay thế đạo luật khi cần xử lý nhanh công việc",
      "correct": false,
-     "why": "Việc xóa bỏ luật pháp hà khắc của thực dân thuộc tư tưởng pháp quyền nhân nghĩa, không phải lý do Hồ Chí Minh đề nghị Tổng tuyển cử."
+     "why": "Sai: tư tưởng Hồ Chí Minh đi từ chế độ sắc lệnh sang chế độ đạo luật, không dùng sắc lệnh để thay thế đạo luật."
     },
     {
-     "text": "Để ký hiệp định giải giáp quân Nhật với quân Đồng minh.",
+     "text": "Đồng ý, nhưng chỉ áp dụng với các vụ việc liên quan đến cán bộ, công chức nhà nước",
      "correct": false,
-     "why": "Giáo trình nói có cơ sở pháp lý để làm việc với quân Đồng minh, không phải để ký hiệp định giải giáp."
+     "why": "Sai: việc quản lý bằng Hiến pháp và pháp luật áp dụng chung cho mọi quan hệ, không có ngoại lệ riêng cho cán bộ, công chức."
     },
     {
-     "text": "Để thay Chính phủ lâm thời bằng chính phủ do dân bầu trước kháng chiến.",
+     "text": "Không đồng ý, vì Hồ Chí Minh chủ trương quản lý xã hội bằng đạo đức thay cho pháp luật",
      "correct": false,
-     "why": "Không phải lý do được nêu; mục đích là xây dựng bộ máy hợp hiến, hợp pháp thể hiện quyền lực tối cao của nhân dân."
+     "why": "Sai: Người coi trọng đạo đức nhưng không thay thế pháp luật bằng đạo đức; pháp luật vẫn là công cụ quản lý quan trọng nhất."
     }
    ]
   },
@@ -2038,30 +2038,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-065",
    "section": "4.7",
    "sectionTitle": "Nhà nước pháp quyền",
-   "page": 151,
-   "level": "hieu",
-   "quote": "quan trọng nhất là quản lý bằng Hiến pháp và bằng pháp luật nói chung",
-   "question": "Theo Hồ Chí Minh, trong các biện pháp quản lý của Nhà nước, biện pháp nào là quan trọng nhất?",
+   "page": 153,
+   "level": "van-dung",
+   "quote": "các bạn cần phải nêu cao cái gương “phụng công, thủ pháp, chí công vô tư” cho nhân đân noi theo",
+   "question": "Một cán bộ tư pháp được người thân nhờ “linh động” giảm nhẹ hình phạt cho một bị cáo quen biết. Vận dụng tư tưởng Hồ Chí Minh, cách xử lý đúng là gì?",
    "options": [
     {
-     "text": "Quản lý bằng Hiến pháp và bằng pháp luật nói chung.",
+     "text": "Giữ đúng pháp luật, không thiên vị, nêu cao gương “phụng công, thủ pháp, chí công vô tư”",
      "correct": true,
-     "why": "Đúng: giáo trình nêu Nhà nước quản lý bằng bộ máy và nhiều biện pháp khác nhau, nhưng quan trọng nhất là quản lý bằng Hiến pháp và bằng pháp luật nói chung; muốn vậy trước hết phải làm tốt công tác lập pháp."
+     "why": "Đúng: Hồ Chí Minh yêu cầu người thi hành pháp luật phải công tâm, nêu gương “phụng công, thủ pháp, chí công vô tư” cho nhân dân noi theo."
     },
     {
-     "text": "Quản lý bằng bộ máy nhà nước.",
+     "text": "Giảm nhẹ hình phạt vì tình nghĩa, miễn sao việc đó không gây hậu quả nghiêm trọng",
      "correct": false,
-     "why": "Bộ máy chỉ là một phương tiện quản lý; giáo trình khẳng định biện pháp quan trọng nhất là Hiến pháp và pháp luật."
+     "why": "Sai: làm trái pháp luật vì tình nghĩa là thiên vị, trái với yêu cầu công tâm và nghiêm minh của người thi hành pháp luật."
     },
     {
-     "text": "Quản lý bằng giáo dục đạo đức.",
+     "text": "Trì hoãn vụ việc cho đến khi người thân rút đơn và dư luận không còn chú ý",
      "correct": false,
-     "why": "Giáo dục đạo đức có vai trò, nhưng không được nêu là biện pháp quản lý quan trọng nhất."
+     "why": "Sai: trì hoãn để né tránh là không dám chịu trách nhiệm, không phải cách xử lý nghiêm minh theo pháp luật."
     },
     {
-     "text": "Quản lý bằng mệnh lệnh hành chính.",
+     "text": "Chờ dư luận xã hội phản ứng rồi mới quyết định theo số đông",
      "correct": false,
-     "why": "Mệnh lệnh hành chính không phải biện pháp quản lý quan trọng nhất theo giáo trình; đó là Hiến pháp và pháp luật."
+     "why": "Sai: người thi hành pháp luật phải căn cứ vào pháp luật và lẽ công bằng, không quyết định theo số đông hay dư luận."
     }
    ]
   },
@@ -2070,29 +2070,29 @@ window.TTHCM_DATA.chapters[4] = {
    "section": "4.7",
    "sectionTitle": "Nhà nước pháp quyền",
    "page": 152,
-   "level": "hieu",
-   "quote": "thưởng có khi quá rộng, mà phạt thì không nghiêm",
-   "question": "Hồ Chí Minh phê phán hiện tượng nào khi nói về tính thiếu nghiêm minh của pháp luật?",
+   "level": "van-dung",
+   "quote": "giáo dục pháp luật cho mọi người, đặc biệt cho thế hệ trẻ trỏ nên cực kỳ quan trọng",
+   "question": "Một xã chỉ tổ chức tập huấn pháp luật cho cán bộ, không tuyên truyền cho người dân và không có cơ chế để dân giám sát việc thi hành pháp luật. Vận dụng tư tưởng Hồ Chí Minh, cần bổ sung điều gì?",
    "options": [
     {
-     "text": "Thưởng quá rộng, phạt không nghiêm, lẫn lộn giữa công và tội.",
+     "text": "Đưa pháp luật vào cuộc sống: giáo dục pháp luật cho mọi người, đặc biệt thế hệ trẻ; bảo đảm cơ chế giám sát việc thi hành pháp luật",
      "correct": true,
-     "why": "Đúng: Người phê phán hiện tượng “thưởng có khi quá rộng, mà phạt thì không nghiêm”, lẫn lộn giữa công và tội."
+     "why": "Đúng: Người chú trọng đưa pháp luật vào cuộc sống, giáo dục pháp luật cho mọi người, đặc biệt thế hệ trẻ và có cơ chế giám sát việc thi hành pháp luật."
     },
     {
-     "text": "Khoan hồng với những người biết cải tà quy chính.",
+     "text": "Chỉ cần tăng thêm số lượng cán bộ tư pháp để xử lý các vụ vi phạm pháp luật trong xã",
      "correct": false,
-     "why": "Đây là chủ trương của Hồ Chí Minh, không phải hiện tượng bị phê phán; Người chủ trương thẳng tay trừng trị bọn Việt gian đầu sỏ."
+     "why": "Sai: tăng cán bộ tư pháp không thay thế được việc giáo dục pháp luật cho dân và cơ chế giám sát việc thi hành pháp luật."
     },
     {
-     "text": "Thẳng tay trừng trị những tên Việt gian đầu sỏ bán nước buôn dân.",
+     "text": "Chỉ cần ban hành thêm văn bản quy định chi tiết hơn cho cán bộ thực hiện nhiệm vụ",
      "correct": false,
-     "why": "Đó là chính sách nghiêm minh của Người, không phải biểu hiện thiếu nghiêm minh."
+     "why": "Sai: ban hành thêm văn bản cho cán bộ không giải quyết yêu cầu đưa pháp luật đến với nhân dân và để dân giám sát."
     },
     {
-     "text": "Đòi hỏi pháp luật phải đúng, phải đủ và người thi hành công tâm.",
+     "text": "Chỉ cần tăng mức xử phạt để người dân sợ mà tuân thủ pháp luật",
      "correct": false,
-     "why": "Đây là những yêu cầu Hồ Chí Minh đòi hỏi pháp luật phải có, không phải hiện tượng bị phê phán."
+     "why": "Sai: tăng mức xử phạt không tạo được ý thức tôn trọng, tuân thủ pháp luật và năng lực sử dụng luật của người dân."
     }
    ]
   },
@@ -2100,216 +2100,216 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-067",
    "section": "4.7",
    "sectionTitle": "Nhà nước pháp quyền",
-   "page": 153,
-   "level": "hieu",
-   "quote": "bảo đảm thực hiện đầy đủ các quyền con người, chăm lo đến lợi ích của mọi người",
-   "question": "Theo Hồ Chí Minh, “pháp quyền nhân nghĩa” được hiểu là gì?",
+   "page": 154,
+   "level": "van-dung",
+   "quote": "Chính phủ Việt Nam sẽ tha thứ hay trừng trị họ theo luật pháp tuy theo thái độ của họ hiện nay và về sau",
+   "question": "Một dự thảo quy định chỉ tập trung trừng trị thật nặng, không tính đến việc người vi phạm biết cải tà quy chính và cho phép xử lý thô bạo với người bị tình nghi. Vận dụng tư tưởng Hồ Chí Minh về pháp quyền nhân nghĩa, nên góp ý thế nào?",
    "options": [
     {
-     "text": "Nhà nước tôn trọng, bảo đảm thực hiện đầy đủ quyền con người, chăm lo lợi ích của mọi người.",
+     "text": "Pháp luật phải có tính nhân văn, khuyến thiện: khoan hồng với người biết cải tà quy chính; nghiêm minh nhưng khách quan, công bằng, không đối xử dã man với con người",
      "correct": true,
-     "why": "Đúng: “Pháp quyền nhân nghĩa” tức là Nhà nước phải tôn trọng, bảo đảm thực hiện đầy đủ các quyền con người, chăm lo đến lợi ích của mọi người."
+     "why": "Đúng: giáo trình nêu pháp luật trong pháp quyền nhân nghĩa có tính nhân văn, khuyến thiện; khoan hồng với người biết cải tà quy chính nhưng vẫn nghiêm minh, khách quan, công bằng."
     },
     {
-     "text": "Nhà nước quản lý bằng mệnh lệnh hành chính, ưu tiên trừng trị để răn đe.",
+     "text": "Pháp luật phải nghiêm minh tuyệt đối, không cần phân biệt người cải tà quy chính với kẻ đầu sỏ bán nước buôn dân",
      "correct": false,
-     "why": "Đây là cách hiểu thiên về cưỡng chế, trái với tinh thần nhân văn, khuyến thiện của pháp quyền nhân nghĩa."
+     "why": "Sai: pháp luật Việt Nam khoan hồng với người biết cải tà quy chính, chỉ thẳng tay trừng trị những tên Việt gian đầu sỏ bán nước buôn dân."
     },
     {
-     "text": "Nhà nước chỉ bảo đảm quyền của công dân nói chung, không chú trọng nhóm người cụ thể.",
+     "text": "Pháp luật phải khoan hồng với mọi đối tượng, kể cả kẻ đầu sỏ, để tránh mọi sự đối xử dã man",
      "correct": false,
-     "why": "Hồ Chí Minh chú trọng quyền của công dân nói chung, đồng thời chú trọng quyền của những nhóm người cụ thể như phụ nữ, trẻ em, người dân tộc thiểu số."
+     "why": "Sai: khoan hồng không áp dụng cho kẻ đầu sỏ bán nước buôn dân; tính nhân văn không loại trừ sự nghiêm minh."
     },
     {
-     "text": "Nhà nước thay thế pháp luật bằng đạo đức và nghi lễ tôn giáo.",
+     "text": "Pháp luật nên giao cho cơ quan hành pháp toàn quyền quyết định hình thức xử lý để bảo đảm linh hoạt",
      "correct": false,
-     "why": "Pháp luật phải dựa trên nền tảng đạo đức xã hội chứ không bị thay thế; Nhà nước pháp quyền vẫn quản lý bằng Hiến pháp và pháp luật."
+     "why": "Sai: pháp quyền nhân nghĩa đòi xử lý theo luật pháp, khách quan, công bằng, không giao toàn quyền tùy tiện cho cơ quan hành pháp."
     }
    ]
   },
   {
    "id": "C4-068",
-   "section": "4.7",
-   "sectionTitle": "Nhà nước pháp quyền",
-   "page": 153,
-   "level": "hieu",
-   "quote": "các bạn cần phải nêu cao cái gương “phụng công, thủ pháp, chí công vô tư”",
-   "question": "Vì sao Hồ Chí Minh yêu cầu cán bộ các ngành, trước hết là cán bộ hành pháp và tư pháp, phải gương mẫu tuân thủ pháp luật?",
+   "section": "4.10",
+   "sectionTitle": "Xây dựng Nhà nước",
+   "page": 165,
+   "level": "nho",
+   "quote": "bản lĩnh chính trị, phẩm chất đạo đức, năng lực, hiệu quả thực thi nhiệm vụ để đánh giá, đề bạt, bổ nhiệm cán bộ",
+   "question": "Theo giáo trình, những tiêu chí nào được lấy làm căn cứ để đánh giá, đề bạt, bổ nhiệm cán bộ?",
    "options": [
     {
-     "text": "Vì họ phụ trách thi hành pháp luật, phải nêu gương “phụng công, thủ pháp, chí công vô tư” cho dân noi theo.",
+     "text": "Bản lĩnh chính trị, phẩm chất đạo đức, năng lực, hiệu quả thực thi nhiệm vụ",
      "correct": true,
-     "why": "Đúng: Người nhắc cán bộ phải gương mẫu tuân thủ pháp luật, trước hết là ngành hành pháp và tư pháp, vì họ là người phụ trách thi hành pháp luật, cần nêu cao cái gương “phụng công, thủ pháp, chí công vô tư”."
+     "why": "Đúng: giáo trình nêu rõ lấy bốn tiêu chí này để đánh giá, đề bạt, bổ nhiệm cán bộ."
     },
     {
-     "text": "Vì họ được hưởng đặc quyền, đặc lợi khi thực thi pháp luật.",
+     "text": "Trình độ chuyên môn, nghiệp vụ, đạo đức công vụ, hoàn thành tốt nhiệm vụ",
      "correct": false,
-     "why": "Đặc quyền, đặc lợi là tiêu cực phải tẩy trừ, không phải lý do để cán bộ được gương mẫu hay không."
+     "why": "Sai: đây là nội dung khuyến khích cán bộ, công chức nâng cao trình độ, không phải bộ tiêu chí đánh giá, đề bạt, bổ nhiệm."
     },
     {
-     "text": "Vì chỉ có họ mới có nghĩa vụ tuân thủ pháp luật, nhân dân không có nghĩa vụ này.",
+     "text": "Bản lĩnh chính trị, trình độ chuyên môn, thâm niên công tác, hiệu quả thực thi nhiệm vụ",
      "correct": false,
-     "why": "Mọi người dân đều có nghĩa vụ tuân thủ pháp luật; cán bộ thi hành pháp luật lại càng phải nêu gương."
+     "why": "Sai: thâm niên công tác không nằm trong bộ tiêu chí; tiêu chí thứ hai phải là phẩm chất đạo đức."
     },
     {
-     "text": "Vì nhân dân không có quyền giám sát việc thi hành pháp luật.",
+     "text": "Phẩm chất đạo đức, năng lực, bằng cấp, hiệu quả thực thi nhiệm vụ",
      "correct": false,
-     "why": "Trái với giáo trình: Hồ Chí Minh khuyến khích nhân dân phê bình, giám sát công việc của Nhà nước và quá trình thực thi pháp luật."
+     "why": "Sai: bằng cấp không được nêu; tiêu chí đầu tiên phải là bản lĩnh chính trị."
     }
    ]
   },
   {
    "id": "C4-069",
-   "section": "4.7",
-   "sectionTitle": "Nhà nước pháp quyền",
-   "page": 150,
-   "level": "van-dung",
-   "quote": "Đây chính là Chính phủ có đầy đủ tư cách pháp lý để giải quyết một cách có hiệu quả những vấn đề đối nội",
-   "question": "Từ việc Tổng tuyển cử lập ra Quốc hội và Chính phủ có đầy đủ tư cách pháp lý, có thể vận dụng gì vào xây dựng Nhà nước pháp quyền xã hội chủ nghĩa hiện nay?",
+   "section": "4.10",
+   "sectionTitle": "Xây dựng Nhà nước",
+   "page": 164,
+   "level": "hieu",
+   "quote": "vừa là công cụ để Nhà nước quản lý xã hội, vừa là công cụ để nhân dân làm chủ, kiểm tra, giám sát",
+   "question": "Theo giáo trình, pháp luật có vai trò kép như thế nào trong xây dựng Nhà nước?",
    "options": [
     {
-     "text": "Phải bảo đảm các cơ quan, chức vụ nhà nước được hình thành trên cơ sở pháp lý vững chắc, thể hiện quyền lực của nhân dân.",
+     "text": "Vừa là công cụ để Nhà nước quản lý xã hội, vừa là công cụ để nhân dân làm chủ, kiểm tra, giám sát quyền lực nhà nước",
      "correct": true,
-     "why": "Đúng: Tổng tuyển cử tạo ra Quốc hội và Chính phủ hợp hiến, hợp pháp; hiện nay cũng cần bảo đảm tính hợp hiến, hợp pháp và quyền lực nhân dân của bộ máy nhà nước."
+     "why": "Đúng: giáo trình nêu pháp luật vừa là công cụ quản lý của Nhà nước, vừa là công cụ để nhân dân làm chủ và kiểm soát quyền lực."
     },
     {
-     "text": "Chỉ cần bầu cử để hợp thức hóa các cơ quan đã được thành lập trước đó.",
+     "text": "Vừa là công cụ để Nhà nước quản lý xã hội, vừa là công cụ để Đảng lãnh đạo Nhà nước",
      "correct": false,
-     "why": "Bầu cử phải là cơ sở để lập ra các cơ quan hợp hiến, hợp pháp, không phải thủ tục hợp thức hóa cơ quan có sẵn."
+     "why": "Sai: giáo trình gắn vai trò thứ hai của pháp luật với nhân dân làm chủ, kiểm tra, giám sát quyền lực, không phải với sự lãnh đạo của Đảng."
     },
     {
-     "text": "Nên hạn chế tổ chức bầu cử để tiết kiệm thời gian và kinh phí.",
+     "text": "Vừa là công cụ để nhân dân làm chủ, vừa là công cụ để Chính phủ thay Quốc hội thực hiện quyền lập pháp",
      "correct": false,
-     "why": "Trái với tinh thần Tổng tuyển cử sớm nhất có thể để thể hiện quyền lực tối cao của nhân dân."
+     "why": "Sai: pháp luật không trao cho Chính phủ quyền thay Quốc hội lập pháp; vai trò kép được nêu là quản lý xã hội và để nhân dân làm chủ."
     },
     {
-     "text": "Có thể tạm gác các quy định của Hiến pháp khi đất nước gặp khó khăn.",
+     "text": "Vừa là công cụ để Nhà nước quản lý xã hội, vừa là phương tiện thay thế nền tảng đạo đức xã hội",
      "correct": false,
-     "why": "Hồ Chí Minh luôn đòi hỏi Nhà nước được tổ chức, vận hành phù hợp với pháp luật và căn cứ vào pháp luật để điều hành xã hội."
+     "why": "Sai: giáo trình yêu cầu quản lý theo pháp luật đồng thời coi trọng xây dựng nền tảng đạo đức, không dùng pháp luật thay thế đạo đức."
     }
    ]
   },
   {
    "id": "C4-070",
-   "section": "4.7",
-   "sectionTitle": "Nhà nước pháp quyền",
-   "page": 152,
-   "level": "van-dung",
-   "quote": "nâng cao dân trí, phát huy tính tích cực chính trị của nhân dân, làm cho nhân đân có ý thức chính trị",
-   "question": "Ở một địa phương, nhân dân còn e ngại, chưa tham gia giám sát hoạt động của chính quyền vì chưa hiểu rõ quyền của mình. Theo tư tưởng Hồ Chí Minh, địa phương nên làm gì?",
+   "section": "4.10",
+   "sectionTitle": "Xây dựng Nhà nước",
+   "page": 164,
+   "level": "hieu",
+   "quote": "trong việc thực hiện các quyển lập pháp, hành pháp, tư pháp trên cơ sở quyển lực nhà nước là thống nhất",
+   "question": "Theo giáo trình, cơ chế phân công, phối hợp và kiểm soát quyền lực nhà nước được xây dựng trên cơ sở nào?",
    "options": [
     {
-     "text": "Nâng cao dân trí, giáo dục pháp luật để nhân dân biết hưởng và dùng quyền dân chủ, mạnh dạn tham gia công việc chính quyền.",
+     "text": "Quyền lực nhà nước là thống nhất, có phân công, phối hợp và kiểm soát giữa lập pháp, hành pháp, tư pháp",
      "correct": true,
-     "why": "Đúng: Hồ Chí Minh chú trọng nâng cao dân trí, phát huy tính tích cực chính trị để nhân dân có ý thức tham gia công việc của chính quyền các cấp, biết dùng quyền dân chủ, dám nói, dám làm."
+     "why": "Đúng: giáo trình nêu phân công, phối hợp, kiểm soát quyền lực trên cơ sở quyền lực nhà nước là thống nhất."
     },
     {
-     "text": "Thu hẹp quyền tham gia của nhân dân để tránh phức tạp cho chính quyền.",
+     "text": "Ba quyền lập pháp, hành pháp, tư pháp độc lập tuyệt đối và kiềm chế lẫn nhau",
      "correct": false,
-     "why": "Trái với tư tưởng dân chủ của Hồ Chí Minh: Nhà nước phải tạo điều kiện để nhân dân tham gia, không thu hẹp quyền của dân."
+     "why": "Sai: giáo trình đặt các quyền trên cơ sở quyền lực nhà nước thống nhất, không phải độc lập tuyệt đối."
     },
     {
-     "text": "Chỉ cần ban hành thêm thật nhiều văn bản pháp luật là đủ để dân hiểu và tham gia.",
+     "text": "Quyền lực nhà nước tập trung vào cơ quan hành pháp để bảo đảm quản lý thống nhất",
      "correct": false,
-     "why": "Ban hành văn bản thôi không đủ; Người còn chú trọng đưa pháp luật vào cuộc sống, nâng cao dân trí để nhân dân biết dùng quyền của mình."
+     "why": "Sai: giáo trình yêu cầu phân công, phối hợp, kiểm soát giữa các cơ quan, không tập trung vào hành pháp."
     },
     {
-     "text": "Giao hết việc giám sát cho cán bộ tư pháp, nhân dân chỉ cần chấp hành.",
+     "text": "Chỉ cần phân định thẩm quyền giữa trung ương và địa phương, không cần kiểm soát giữa các cơ quan",
      "correct": false,
-     "why": "Trái với việc Hồ Chí Minh khuyến khích nhân dân phê bình, giám sát công việc của Nhà nước và quá trình thực thi pháp luật."
+     "why": "Sai: phân định trung ương - địa phương là nội dung bổ sung, không thay thế cơ chế kiểm soát quyền lực giữa các cơ quan."
     }
    ]
   },
   {
    "id": "C4-071",
-   "section": "4.7",
-   "sectionTitle": "Nhà nước pháp quyền",
-   "page": 154,
-   "level": "van-dung",
-   "quote": "Trong pháp quyển nhân nghĩa, pháp luật có tính nhân văn, khuyến thiện.",
-   "question": "Khi xử lý người vi phạm pháp luật, có ý kiến cho rằng cứ trừng phạt thật nặng là đủ. Theo tư tưởng Hồ Chí Minh về pháp quyền nhân nghĩa, nên quan niệm thế nào?",
+   "section": "4.10",
+   "sectionTitle": "Xây dựng Nhà nước",
+   "page": 165,
+   "level": "hieu",
+   "quote": "tập trung lãnh đạo về đường lối, chủ trương, xây dựng tiêu chí, tiêu chuẩn, cơ chế, chính sách về cán bộ, công chức",
+   "question": "Theo giáo trình, Đảng lãnh đạo Nhà nước chủ yếu thông qua nội dung nào?",
    "options": [
     {
-     "text": "Pháp luật phải nghiêm minh nhưng khách quan, công bằng, nhân văn, khuyến thiện, lấy giáo dục, cảm hóa làm căn bản.",
+     "text": "Tập trung lãnh đạo về đường lối, chủ trương, xây dựng tiêu chí, tiêu chuẩn, cơ chế, chính sách về cán bộ, công chức",
      "correct": true,
-     "why": "Đúng: pháp luật trong pháp quyền nhân nghĩa có tính nhân văn, khuyến thiện, nghiêm minh nhưng khách quan và công bằng, lấy mục đích giáo dục, cảm hóa, thức tỉnh con người làm căn bản."
+     "why": "Đúng: giáo trình nêu Đảng tập trung lãnh đạo về đường lối, chủ trương và xây dựng tiêu chí, tiêu chuẩn, cơ chế, chính sách về cán bộ, công chức."
     },
     {
-     "text": "Càng nặng hình phạt càng tốt, không cần giáo dục vì pháp luật chỉ để trừng trị.",
+     "text": "Trực tiếp điều hành mọi công việc quản lý của các cơ quan nhà nước",
      "correct": false,
-     "why": "Trái với tinh thần nhân văn, khuyến thiện: giáo trình nêu mục đích giáo dục, cảm hóa, thức tỉnh con người là căn bản của hệ thống luật pháp đó."
+     "why": "Sai: giáo trình xác định Đảng lãnh đạo về đường lối, chủ trương, không trực tiếp điều hành công việc quản lý của Nhà nước."
     },
     {
-     "text": "Chỉ cần khuyến khích cái tốt, không cần trừng trị hành vi phạm tội.",
+     "text": "Thay Nhà nước ban hành pháp luật và trực tiếp tổ chức thi hành pháp luật",
      "correct": false,
-     "why": "Không đúng: pháp luật vẫn nghiêm minh, Chính phủ sẽ tha thứ hay trừng trị theo luật pháp tùy thái độ của người phạm tội."
+     "why": "Sai: ban hành và tổ chức thi hành pháp luật thuộc chức năng của Nhà nước; Đảng lãnh đạo bằng đường lối, chủ trương."
     },
     {
-     "text": "Xử lý giống nhau mọi trường hợp, không xét thái độ cải tà quy chính của người phạm tội.",
+     "text": "Chỉ lãnh đạo công tác tư pháp, giao toàn bộ hành pháp cho Chính phủ tự quyết định",
      "correct": false,
-     "why": "Giáo trình ghi Chính phủ sẽ tha thứ hay trừng trị họ theo luật pháp tùy theo thái độ hiện nay và về sau, nên không phải xử lý giống nhau bất kể thái độ."
+     "why": "Sai: giáo trình yêu cầu đổi mới, tăng cường sự lãnh đạo của Đảng đối với Nhà nước nói chung, không giới hạn ở tư pháp."
     }
    ]
   },
   {
    "id": "C4-072",
-   "section": "4.8",
-   "sectionTitle": "Nhà nước trong sạch, vững mạnh",
-   "page": 158,
-   "level": "nho",
-   "quote": "tham ô, lãng phí, quan liêu là “giặc nội xâm”, “giặc ở trong lòng”, thứ giặc nguy hiểm hơn giặc ngoại xâm",
-   "question": "Hồ Chí Minh gọi tham ô, lãng phí, quan liêu là gì?",
+   "section": "4.10",
+   "sectionTitle": "Xây dựng Nhà nước",
+   "page": 164,
+   "level": "van-dung",
+   "quote": "đẩy mạnh việc hoàn thiện pháp luật gắn với tổ chức thi hành pháp luật nhằm nâng cao hiệu lực, hiệu quả của Nhà nước",
+   "question": "Một địa phương ban hành thêm nhiều quy định nhưng không tổ chức thi hành, cũng không quan tâm xây dựng nền tảng đạo đức xã hội. Vận dụng tư tưởng Hồ Chí Minh về xây dựng Nhà nước, cần điều chỉnh theo hướng nào?",
    "options": [
     {
-     "text": "Là “giặc nội xâm”, “giặc ở trong lòng”, nguy hiểm hơn giặc ngoại xâm.",
+     "text": "Hoàn thiện pháp luật gắn với tổ chức thi hành pháp luật; quản lý đất nước theo pháp luật đồng thời coi trọng xây dựng nền tảng đạo đức xã hội",
      "correct": true,
-     "why": "Đúng: giáo trình ghi Hồ Chí Minh coi tham ô, lãng phí, quan liêu là “giặc nội xâm”, “giặc ở trong lòng”, thứ giặc nguy hiểm hơn giặc ngoại xâm."
+     "why": "Đúng: giáo trình yêu cầu hoàn thiện pháp luật gắn với tổ chức thi hành nhằm nâng cao hiệu lực, hiệu quả, đồng thời quản lý đất nước theo pháp luật và coi trọng nền tảng đạo đức xã hội."
     },
     {
-     "text": "Là “bệnh mẹ” của mọi tiêu cực trong bộ máy nhà nước.",
+     "text": "Tiếp tục ban hành thêm thật nhiều quy định chi tiết để bịt mọi kẽ hở trong quản lý xã hội",
      "correct": false,
-     "why": "“Bệnh mẹ” là cách Người nói về chủ nghĩa cá nhân, không phải tên gọi tham ô, lãng phí, quan liêu."
+     "why": "Sai: giáo trình nhấn mạnh hoàn thiện pháp luật phải gắn với tổ chức thi hành, không phải chỉ tăng số lượng quy định."
     },
     {
-     "text": "Là “giặc ngoại xâm” do thực dân, phong kiến đưa vào.",
+     "text": "Giao toàn bộ việc quản lý xã hội cho cơ quan hành pháp để bảo đảm thống nhất và nhanh chóng",
      "correct": false,
-     "why": "Người gọi đây là “giặc nội xâm”, “giặc ở trong lòng” nguy hiểm hơn giặc ngoại xâm, không phải giặc ngoại xâm."
+     "why": "Sai: giáo trình yêu cầu phân công, phối hợp, kiểm soát quyền lực giữa các cơ quan nhà nước, không giao toàn bộ việc quản lý cho một cơ quan."
     },
     {
-     "text": "Là tàn dư của chế độ phong kiến, không phải tiêu cực của cán bộ.",
+     "text": "Tập trung xây dựng đạo đức xã hội, tạm gác việc hoàn thiện và thi hành pháp luật",
      "correct": false,
-     "why": "Đây là những tiêu cực gắn với cán bộ, cơ quan nhà nước; tàn dư chế độ cũ chỉ là một trong các nguyên nhân tiêu cực."
+     "why": "Sai: giáo trình yêu cầu quản lý đất nước theo pháp luật, đồng thời coi trọng đạo đức, không gác pháp luật để chỉ xây dựng đạo đức."
     }
    ]
   },
   {
    "id": "C4-073",
-   "section": "4.8",
-   "sectionTitle": "Nhà nước trong sạch, vững mạnh",
-   "page": 156,
-   "level": "nho",
-   "quote": "hai cách kiểm soát là từ trên xuống và từ dưới lên. Người nhấn mạnh, phải “khéo kiểm soát”.",
-   "question": "Theo Hồ Chí Minh, kiểm soát quyền lực nhà nước được thực hiện theo hai cách nào?",
+   "section": "4.10",
+   "sectionTitle": "Xây dựng Nhà nước",
+   "page": 165,
+   "level": "van-dung",
+   "quote": "Đẩy mạnh hơn nữa cuộc đấu tranh phòng, chống tham nhũng, lãng phí, quan liêu, hách địch, cửa quyền",
+   "question": "Một cơ quan nhà nước có biểu hiện hách dịch, cửa quyền, gây phiền hà cho người dân và lãng phí ngân sách. Vận dụng tư tưởng Hồ Chí Minh về xây dựng Nhà nước, biện pháp nào phù hợp?",
    "options": [
     {
-     "text": "Từ trên xuống và từ dưới lên.",
+     "text": "Đẩy mạnh đấu tranh phòng, chống tham nhũng, lãng phí, quan liêu, hách dịch, cửa quyền; thực hành tiết kiệm trong cơ quan và đội ngũ cán bộ, công chức",
      "correct": true,
-     "why": "Đúng: giáo trình nêu Người chỉ rõ hai cách kiểm soát là từ trên xuống và từ dưới lên, và phải “khéo kiểm soát”."
+     "why": "Đúng: giáo trình yêu cầu đẩy mạnh cuộc đấu tranh này và thực hành tiết kiệm trong các cơ quan nhà nước và đội ngũ cán bộ, công chức."
     },
     {
-     "text": "Có hệ thống và người kiểm soát có uy tín.",
+     "text": "Chỉ xử lý khi có kết luận của cơ quan thanh tra cấp trên, không cần phòng ngừa từ trong cơ quan",
      "correct": false,
-     "why": "Đây là hai điều kiện để kiểm soát có kết quả tốt, không phải hai cách kiểm soát."
+     "why": "Sai: giáo trình yêu cầu đẩy mạnh đấu tranh phòng, chống, tức là phải chủ động phòng ngừa, không chờ kết luận thanh tra."
     },
     {
-     "text": "Bằng pháp luật và bằng đạo đức.",
+     "text": "Tăng thêm phụ cấp và đãi ngộ để cán bộ tự giác chấm dứt các biểu hiện tiêu cực",
      "correct": false,
-     "why": "Giáo trình không nêu đây là hai cách kiểm soát quyền lực nhà nước."
+     "why": "Sai: đãi ngộ là một chính sách riêng, không thay thế cuộc đấu tranh phòng, chống tham nhũng, lãng phí, quan liêu, cửa quyền."
     },
     {
-     "text": "Do Quốc hội và do Tòa án thực hiện.",
+     "text": "Chuyển những cán bộ có biểu hiện tiêu cực sang cơ quan khác để giữ hòa khí nội bộ",
      "correct": false,
-     "why": "Giáo trình nêu hai cách là từ trên xuống và từ dưới lên, không phải theo hai cơ quan này."
+     "why": "Sai: làm như vậy là né tránh, không đấu tranh chống tiêu cực và không bảo đảm kỷ luật, trách nhiệm công vụ."
     }
    ]
   },
@@ -2317,30 +2317,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-074",
    "section": "4.8",
    "sectionTitle": "Nhà nước trong sạch, vững mạnh",
-   "page": 155,
-   "level": "hieu",
-   "quote": "một khi đã nấm giữ quyền lực, cơ quan nhà nước hay cán bộ nhà nước đều có thể trở nên lạm quyền",
-   "question": "Vì sao theo Hồ Chí Minh, kiểm soát quyền lực nhà nước là tất yếu?",
+   "page": 158,
+   "level": "nho",
+   "quote": "Sắc lệnh ấn định hình phạt tội đưa và nhận hối lộ với mức từ 5 năm đến 20 năm tù khổ sai",
+   "question": "Sắc lệnh ngày 27/11/1946 quy định hình phạt đối với tội đưa và nhận hối lộ như thế nào?",
    "options": [
     {
-     "text": "Vì cơ quan, cán bộ nhà nước nắm quyền lực do nhân dân ủy thác và có thể trở nên lạm quyền.",
+     "text": "Từ 5 năm đến 20 năm tù khổ sai và nộp phạt gấp đôi số tiền nhận hối lộ.",
      "correct": true,
-     "why": "Đúng: quyền lực của cơ quan, cán bộ nhà nước là do nhân dân ủy thác, nhưng một khi đã nắm giữ quyền lực thì họ đều có thể trở nên lạm quyền, nên phải kiểm soát."
+     "why": "Đúng: giáo trình ghi rõ mức từ 5 năm đến 20 năm tù khổ sai và phải nộp phạt gấp đôi số tiền nhận hối lộ."
     },
     {
-     "text": "Vì mọi cán bộ nhà nước đều đã thoái hóa, biến chất.",
+     "text": "Từ 5 năm đến 20 năm tù khổ sai và nộp phạt gấp ba số tiền nhận hối lộ.",
      "correct": false,
-     "why": "Giáo trình nói họ “có thể” trở nên lạm quyền, không khẳng định mọi cán bộ đều đã thoái hóa, biến chất."
+     "why": "Sai: mức tù đúng nhưng hệ số nộp phạt là gấp đôi, không phải gấp ba số tiền nhận hối lộ."
     },
     {
-     "text": "Vì nhân dân không có khả năng phân biệt đúng sai.",
+     "text": "Từ 10 năm đến 20 năm tù khổ sai và nộp phạt gấp đôi số tiền nhận hối lộ.",
      "correct": false,
-     "why": "Không đúng: chính nhân dân là chủ thể tối cao của quyền lực và có quyền kiểm soát; vấn đề là người nắm quyền có thể lạm quyền."
+     "why": "Sai: mức khởi điểm là 5 năm, không phải 10 năm tù khổ sai."
     },
     {
-     "text": "Vì quyền lực nhà nước thuộc về riêng Đảng, không thuộc về nhân dân.",
+     "text": "Từ 5 năm đến 15 năm tù khổ sai và nộp phạt gấp đôi số tiền nhận hối lộ.",
      "correct": false,
-     "why": "Trái với giáo trình: quyền lực nhà nước do nhân dân ủy thác, mục đích kiểm soát là bảo đảm mọi quyền lực thuộc về nhân dân."
+     "why": "Sai: mức cao nhất là 20 năm, không phải 15 năm tù khổ sai."
     }
    ]
   },
@@ -2349,29 +2349,29 @@ window.TTHCM_DATA.chapters[4] = {
    "section": "4.8",
    "sectionTitle": "Nhà nước trong sạch, vững mạnh",
    "page": 156,
-   "level": "hieu",
-   "quote": "Đảng là đội tiên phong của giai cấp công nhân, của nhân dân lao động và của dân tộc, là Đảng cầm quyền",
-   "question": "Vì sao Hồ Chí Minh cho rằng kiểm soát quyền lực nhà nước trước hết cần phát huy vai trò, trách nhiệm của Đảng Cộng sản Việt Nam?",
+   "level": "nho",
+   "quote": "hai điều kiện là việc kiểm soát phải có hệ thống và người đi kiểm soát phải là những người rất có uy tín",
+   "question": "Theo Hồ Chí Minh, để kiểm soát có kết quả tốt cần hội đủ hai điều kiện nào?",
    "options": [
     {
-     "text": "Vì Đảng là đội tiên phong, là Đảng cầm quyền lãnh đạo Nhà nước và xã hội nên có quyền và trách nhiệm kiểm soát quyền lực.",
+     "text": "Việc kiểm soát phải có hệ thống và người đi kiểm soát phải là những người rất có uy tín.",
      "correct": true,
-     "why": "Đúng: Đảng là đội tiên phong của giai cấp công nhân, nhân dân lao động và dân tộc, là Đảng cầm quyền, lãnh đạo Nhà nước và xã hội, vì vậy có quyền và trách nhiệm kiểm soát quyền lực nhà nước."
+     "why": "Đúng: giáo trình nêu hai điều kiện là kiểm soát phải có hệ thống và người đi kiểm soát phải rất có uy tín."
     },
     {
-     "text": "Vì Đảng là cơ quan duy nhất được Hiến pháp giao quyền kiểm soát toàn bộ bộ máy nhà nước.",
+     "text": "Việc kiểm soát phải thường xuyên và người đi kiểm soát phải có chức vụ cao nhất.",
      "correct": false,
-     "why": "Giáo trình không nêu điều này; kiểm soát còn được thực hiện trong bộ máy nhà nước và bởi nhân dân."
+     "why": "Sai: điều kiện thứ hai là có uy tín, không phải có chức vụ cao nhất; tính thường xuyên không phải điều kiện được nêu ở đây."
     },
     {
-     "text": "Vì Đảng thay mặt nhân dân nắm toàn bộ quyền lực nhà nước trong mọi lĩnh vực.",
+     "text": "Việc kiểm soát phải có trọng tâm và người đi kiểm soát phải độc lập với cấp trên.",
      "correct": false,
-     "why": "Nhân dân là chủ thể tối cao của quyền lực nhà nước; Đảng lãnh đạo, không thay mặt nhân dân nắm toàn bộ quyền lực."
+     "why": "Sai: giáo trình yêu cầu kiểm soát có hệ thống và người kiểm soát có uy tín, không nêu tính trọng tâm hay sự độc lập với cấp trên."
     },
     {
-     "text": "Vì chỉ có Đảng mới được phép phê bình cán bộ nhà nước, nhân dân không có quyền này.",
+     "text": "Việc kiểm soát phải công khai và người đi kiểm soát phải do nhân dân bầu trực tiếp.",
      "correct": false,
-     "why": "Hồ Chí Minh còn khuyến khích nhân dân phê bình, giám sát cán bộ và công việc của Nhà nước."
+     "why": "Sai: đây là hai điều kiện khác, không trùng với yêu cầu có hệ thống và người kiểm soát có uy tín."
     }
    ]
   },
@@ -2379,30 +2379,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-076",
    "section": "4.8",
    "sectionTitle": "Nhà nước trong sạch, vững mạnh",
-   "page": 157,
+   "page": 155,
    "level": "hieu",
-   "quote": "Nhân dân là chủ thể tối cao của quyền lực nhà nước, vì thế, nhân đân có quyển kiểm soát quyển lực nhà nước.",
-   "question": "Theo Hồ Chí Minh, vì sao nhân dân có quyền kiểm soát quyền lực nhà nước?",
+   "quote": "dân ghét các ông chủ tịch, các ông ủy viên vì cái tật ngông nghênh, cậy thế, cậy quyền",
+   "question": "Trang 155 dẫn lời Hồ Chí Minh phê phán “cái tật” nào của các ông chủ tịch, các ông ủy viên khi nắm quyền?",
    "options": [
     {
-     "text": "Vì nhân dân là chủ thể tối cao của quyền lực nhà nước; không có nhân dân giúp sức, Đảng không làm được việc gì.",
+     "text": "Ngông nghênh, cậy thế, cậy quyền",
      "correct": true,
-     "why": "Đúng: nhân dân là chủ thể tối cao của quyền lực nhà nước nên có quyền kiểm soát; số đảng viên chỉ là tối thiểu so với nhân dân, không có nhân dân giúp sức thì Đảng không làm được việc gì."
+     "why": "Đúng nguyên văn lời Người: dân ghét vì cái tật ngông nghênh, cậy thế, cậy quyền của những người nắm chút quyền trong tay."
     },
     {
-     "text": "Vì nhân dân trực tiếp thực hiện mọi công việc của bộ máy nhà nước.",
+     "text": "Thiếu trình độ quản lý khi được bổ nhiệm",
      "correct": false,
-     "why": "Nhân dân kiểm soát qua hình thức dân chủ, còn bộ máy nhà nước do các cơ quan, cán bộ thực hiện; giáo trình không nói nhân dân trực tiếp làm mọi việc."
+     "why": "Giáo trình không nêu “cái tật” này; vấn đề là lạm quyền khi nắm quyền lực."
     },
     {
-     "text": "Vì số đảng viên đông hơn số nhân dân.",
+     "text": "Không được nhân dân tín nhiệm",
      "correct": false,
-     "why": "Ngược lại: so với số nhân dân, số đảng viên chỉ là tối thiểu, hàng trăm người dân mới có một đảng viên."
+     "why": "Quyền lực của họ vốn do nhân dân ủy thác; cái bị phê phán là tật ngông nghênh, cậy quyền."
     },
     {
-     "text": "Vì Hiến pháp năm 1946 quy định nhân dân thay thế Nghị viện nhân dân.",
+     "text": "Quá tin vào dân nên buông lỏng kiểm soát",
      "correct": false,
-     "why": "Hiến pháp năm 1946 ghi nhận kiểm soát của Nghị viện nhân dân đối với Chính phủ, không phải quy định nhân dân thay thế Nghị viện."
+     "why": "Trái với nội dung trang 155: kiểm soát quyền lực là để phòng chống thoái hóa, biến chất."
     }
    ]
   },
@@ -2410,30 +2410,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-077",
    "section": "4.8",
    "sectionTitle": "Nhà nước trong sạch, vững mạnh",
-   "page": 159,
+   "page": 157,
    "level": "hieu",
-   "quote": "bệnh quan liêu đã ấp ù, dung túng, che chở cho nạn tham ô, lãng phí",
-   "question": "Vì sao Hồ Chí Minh coi bệnh quan liêu là “bệnh gốc” sinh ra các bệnh tham ô, lãng phí?",
+   "quote": "“Kiểm soát và phê bình Chính phử”, “Bộ trưởng nào không được Nghị viện tín nhiệm thì phải từ chức”",
+   "question": "Quy định của Hiến pháp 1946 về việc Nghị viện nhân dân được kiểm soát, phê bình Chính phủ và bộ trưởng không được tín nhiệm phải từ chức thể hiện điều gì?",
    "options": [
     {
-     "text": "Vì quan liêu ấp ủ, dung túng, che chở cho tham ô, lãng phí; muốn trừ sạch chúng trước hết phải tẩy sạch quan liêu.",
+     "text": "Kiểm soát quyền lực bên trong Nhà nước, giữa Nghị viện nhân dân với Chính phủ.",
      "correct": true,
-     "why": "Đúng: giáo trình nêu bệnh quan liêu đã ấp ủ, dung túng, che chở cho nạn tham ô, lãng phí, nên là bệnh gốc; muốn trừ sạch tham ô, lãng phí trước hết phải tẩy sạch quan liêu."
+     "why": "Đúng: đây là hình thức kiểm soát bên trong Nhà nước, nổi bật là kiểm soát của Nghị viện nhân dân đối với Chính phủ."
     },
     {
-     "text": "Vì quan liêu là một loại tham ô có mức độ nguy hiểm nhất.",
+     "text": "Kiểm soát quyền lực từ dưới lên của nhân dân đối với toàn bộ bộ máy nhà nước.",
      "correct": false,
-     "why": "Quan liêu là một căn bệnh trong bộ máy nhà nước, không phải một loại tham ô; nó dung túng cho tham ô, lãng phí."
+     "why": "Sai: quan hệ Nghị viện với Chính phủ là kiểm soát bên trong bộ máy, không phải kiểm soát trực tiếp từ nhân dân."
     },
     {
-     "text": "Vì tham ô, lãng phí là nguyên nhân trực tiếp sinh ra bệnh quan liêu.",
+     "text": "Sự lãnh đạo trực tiếp của Đảng đối với toàn bộ hoạt động của Chính phủ.",
      "correct": false,
-     "why": "Giáo trình nói ngược lại: quan liêu là bệnh gốc sinh ra tham ô, lãng phí."
+     "why": "Sai: điều khoản này nói về quyền của Nghị viện nhân dân, không phải về sự lãnh đạo của Đảng."
     },
     {
-     "text": "Vì quan liêu chỉ tồn tại ở cấp trung ương, nơi dễ phát sinh tham ô.",
+     "text": "Cơ chế phân công, phối hợp giữa cơ quan lập pháp và cơ quan tư pháp.",
      "correct": false,
-     "why": "Giáo trình nêu bệnh quan liêu có ở cả cấp trung ương, cấp tỉnh, cấp huyện và cả cấp cơ sở."
+     "why": "Sai: đây là quan hệ giữa Nghị viện (lập pháp) với Chính phủ (hành pháp), không phải với cơ quan tư pháp."
     }
    ]
   },
@@ -2441,30 +2441,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-078",
    "section": "4.8",
    "sectionTitle": "Nhà nước trong sạch, vững mạnh",
-   "page": 160,
+   "page": 157,
    "level": "hieu",
-   "quote": "nguyên nhân chủ quan, bắt nguồn từ căn “bệnh mẹ” là chủ nghĩa cá nhân, từ sự thiếu tu dưỡng, rèn luyện của bản thân cần bộ.",
-   "question": "Theo Hồ Chí Minh, nguyên nhân chủ quan của tiêu cực trong bộ máy nhà nước bắt nguồn từ đâu?",
+   "quote": "so với số nhân dân thì số đẳng viên chỉ là tối thiểu, hàng trăm người đân mới có một đảng viên",
+   "question": "Theo Hồ Chí Minh, vì sao Đảng cầm quyền phải đặc biệt chú ý phát huy vai trò kiểm soát quyền lực của nhân dân?",
    "options": [
     {
-     "text": "Từ “bệnh mẹ” là chủ nghĩa cá nhân và sự thiếu tu dưỡng, rèn luyện của bản thân cán bộ.",
+     "text": "Vì số đảng viên chỉ là tối thiểu so với nhân dân; không có nhân dân giúp sức, Đảng không làm được việc gì.",
      "correct": true,
-     "why": "Đúng: giáo trình xác định nguyên nhân chủ quan bắt nguồn từ căn “bệnh mẹ” là chủ nghĩa cá nhân, từ sự thiếu tu dưỡng, rèn luyện của bản thân cán bộ."
+     "why": "Đúng: giáo trình so sánh số đảng viên chỉ là tối thiểu so với nhân dân và khẳng định không có nhân dân giúp sức thì Đảng không làm được việc gì."
     },
     {
-     "text": "Từ công tác cán bộ của Đảng và Nhà nước chưa tốt.",
+     "text": "Vì nhân dân là cơ quan ban hành pháp luật và trực tiếp quản lý toàn bộ bộ máy nhà nước các cấp.",
      "correct": false,
-     "why": "Đây là nguyên nhân khách quan, không phải nguyên nhân chủ quan thuộc về bản thân cán bộ."
+     "why": "Sai: nhân dân là chủ thể tối cao của quyền lực, không phải cơ quan ban hành pháp luật hay cơ quan trực tiếp quản lý bộ máy."
     },
     {
-     "text": "Từ trình độ phát triển còn thấp của đời sống xã hội.",
+     "text": "Vì nhân dân có quyền thay thế Đảng trong việc lãnh đạo Nhà nước mỗi khi Đảng không hoàn thành nhiệm vụ.",
      "correct": false,
-     "why": "Đây là nguyên nhân khách quan được giáo trình liệt kê bên cạnh nguyên nhân chủ quan."
+     "why": "Sai: giáo trình không nêu quyền thay thế Đảng; vai trò của nhân dân là kiểm soát, giúp sức cho Đảng và Nhà nước."
     },
     {
-     "text": "Từ tàn dư chế độ thực dân, phong kiến và âm mưu chống phá của lực lượng phản động.",
+     "text": "Vì nhân dân là lực lượng duy nhất có đủ uy tín để kiểm soát đội ngũ cán bộ lãnh đạo cấp cao.",
      "correct": false,
-     "why": "Đây là những nguyên nhân khách quan, không phải nguyên nhân chủ quan bắt nguồn từ bản thân cán bộ."
+     "why": "Sai: uy tín là điều kiện đối với người đi kiểm soát nói chung, không phải lý do khiến nhân dân thành lực lượng duy nhất."
     }
    ]
   },
@@ -2472,30 +2472,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-079",
    "section": "4.8",
    "sectionTitle": "Nhà nước trong sạch, vững mạnh",
-   "page": 158,
-   "level": "van-dung",
-   "quote": "cậy mình là người trong cơ quan chính quyển để cửa quyển, hách dịch với dân, lạm quyền, đồng thời để vơ vét tiền của",
-   "question": "Một cán bộ lợi dụng chức vụ nhận quà biếu, ưu ái người thân và hách dịch với dân. Theo tư tưởng Hồ Chí Minh, hiện tượng này thuộc tiêu cực nào và cần khắc phục ra sao?",
+   "page": 159,
+   "level": "hieu",
+   "quote": "bệnh quan liêu đã ấp ù, dung túng, che chở cho nạn tham ô, lãng phí",
+   "question": "Hồ Chí Minh gọi tham ô, lãng phí, quan liêu là “giặc nội xâm”. Theo Người, vì sao muốn trừ sạch tham ô, lãng phí thì trước hết phải tẩy sạch bệnh quan liêu?",
    "options": [
     {
-     "text": "Đặc quyền, đặc lợi - biểu hiện sa vào chủ nghĩa cá nhân; phải tẩy trừ thói cửa quyền, hách dịch, lạm quyền, vơ vét tiền của.",
+     "text": "Vì quan liêu ấp ủ, dung túng, che chở cho tham ô, lãng phí và là bệnh gốc sinh ra các bệnh ấy.",
      "correct": true,
-     "why": "Đúng: đây là thói cậy mình là người trong cơ quan chính quyền để cửa quyền, hách dịch, lạm quyền, vơ vét tiền của, tức đặc quyền, đặc lợi và sa vào chủ nghĩa cá nhân; xây dựng Nhà nước trong sạch, vững mạnh đòi hỏi phải tẩy trừ."
+     "why": "Đúng: giáo trình nói bệnh quan liêu ấp ủ, dung túng, che chở cho tham ô, lãng phí; đây là bệnh gốc nên phải tẩy sạch trước."
     },
     {
-     "text": "Tư túng, chia rẽ, kiêu ngạo; chỉ cần kiểm điểm trong nội bộ là đủ để khắc phục.",
+     "text": "Vì quan liêu là thứ giặc nguy hiểm hơn giặc ngoại xâm, còn tham ô, lãng phí chỉ là hậu quả phụ.",
      "correct": false,
-     "why": "Hành vi nêu trên là lợi dụng chức quyền để vơ vét, hách dịch - thuộc đặc quyền, đặc lợi; giáo trình không coi kiểm điểm nội bộ là đủ để khắc phục."
+     "why": "Sai: cả ba đều được coi là “giặc nội xâm”; quan liêu là bệnh gốc, không phải tham ô, lãng phí chỉ là hậu quả phụ."
     },
     {
-     "text": "Lãng phí sức lao động; nên giao việc cho người khác làm thay.",
+     "text": "Vì quan liêu chỉ có ở cấp trung ương, nơi mọi khoản tham ô, lãng phí phát sinh.",
      "correct": false,
-     "why": "Không đúng: hành vi là lạm dụng chức quyền để làm lợi cá nhân, không phải lãng phí sức lao động."
+     "why": "Sai: giáo trình nói bệnh quan liêu có ở cấp trung ương, cấp tỉnh, cấp huyện và cả cấp cơ sở."
     },
     {
-     "text": "Giặc ngoại xâm; cần nhờ quân Đồng minh giải quyết mọi việc.",
+     "text": "Vì quan liêu là nguyên nhân khách quan duy nhất, còn tham ô, lãng phí là nguyên nhân chủ quan.",
      "correct": false,
-     "why": "Đây là tiêu cực bên trong bộ máy nhà nước, thuộc “giặc nội xâm”, không phải giặc ngoại xâm."
+     "why": "Sai: cách phân loại này không đúng; quan liêu là một căn bệnh, còn nguyên nhân chủ quan được giáo trình xác định là chủ nghĩa cá nhân, thiếu tu dưỡng."
     }
    ]
   },
@@ -2503,30 +2503,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-080",
    "section": "4.8",
    "sectionTitle": "Nhà nước trong sạch, vững mạnh",
-   "page": 159,
-   "level": "van-dung",
-   "quote": "“Tư túng”, “chia rể”, “kiêu ngạo” là những căn bệnh gây mất đoàn kết, gây rối cho công tác.",
-   "question": "Một người đứng đầu đơn vị chỉ kéo bà con, bạn hữu vào các chức vụ và đẩy người có tài đức ra ngoài. Theo Hồ Chí Minh, đây là căn bệnh nào, hậu quả ra sao?",
+   "page": 160,
+   "level": "hieu",
+   "quote": "bắt nguồn từ căn “bệnh mẹ” là chủ nghĩa cá nhân, từ sự thiếu tu dưỡng, rèn luyện của bản thân cần bộ",
+   "question": "Cách ghép nào đúng giữa loại nguyên nhân và nội dung tương ứng theo giáo trình?",
    "options": [
     {
-     "text": "Tư túng, chia rẽ, kiêu ngạo - những căn bệnh gây mất đoàn kết, gây rối cho công tác.",
+     "text": "Chủ quan – chủ nghĩa cá nhân, thiếu tu dưỡng; khách quan – công tác cán bộ, tổ chức vận hành chưa tốt.",
      "correct": true,
-     "why": "Đúng: kéo bè, kéo cánh, đưa bà con bạn hữu không tài năng vào chức vụ và đẩy người tài đức ra ngoài là biểu hiện của tư túng, chia rẽ, kiêu ngạo, gây mất đoàn kết và rối cho công tác."
+     "why": "Đúng: giáo trình xếp chủ nghĩa cá nhân, thiếu tu dưỡng vào nguyên nhân chủ quan; công tác cán bộ chưa tốt, cách tổ chức vận hành chưa khoa học vào nguyên nhân khách quan."
     },
     {
-     "text": "Lãng phí tiền của, thời gian - chỉ làm giảm hiệu quả kinh tế.",
+     "text": "Chủ quan – công tác cán bộ chưa tốt; khách quan – chủ nghĩa cá nhân, thiếu tu dưỡng của cán bộ.",
      "correct": false,
-     "why": "Hậu quả được giáo trình nêu là mất đoàn kết, gây rối cho công tác, không chỉ là lãng phí hay hiệu quả kinh tế."
+     "why": "Sai: hai nội dung bị đảo ngược; công tác cán bộ là nguyên nhân khách quan, còn chủ nghĩa cá nhân là nguyên nhân chủ quan."
     },
     {
-     "text": "Đặc quyền, đặc lợi - chỉ ảnh hưởng đến uy tín của người đứng đầu.",
+     "text": "Chủ quan – tàn dư chế độ thực dân, phong kiến; khách quan – chủ nghĩa cá nhân, thiếu tu dưỡng.",
      "correct": false,
-     "why": "Hành vi nêu là tư túng, chia rẽ, kiêu ngạo, hậu quả ảnh hưởng đến đoàn kết của cả đơn vị chứ không chỉ uy tín người đứng đầu."
+     "why": "Sai: tàn dư chế độ thực dân, phong kiến là nguyên nhân khách quan; chủ nghĩa cá nhân là nguyên nhân chủ quan."
     },
     {
-     "text": "Giặc nội xâm - chỉ cần tăng hình phạt là đủ.",
+     "text": "Chủ quan – trình độ phát triển xã hội còn thấp; khách quan – thiếu tu dưỡng, rèn luyện của cán bộ.",
      "correct": false,
-     "why": "Đây là căn bệnh trong nội bộ, nhưng giáo trình nêu hậu quả là mất đoàn kết, gây rối cho công tác; không có nhận định chỉ cần tăng hình phạt là đủ."
+     "why": "Sai: trình độ phát triển xã hội còn thấp thuộc nguyên nhân khách quan; thiếu tu dưỡng thuộc nguyên nhân chủ quan."
     }
    ]
   },
@@ -2534,30 +2534,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-081",
    "section": "4.8",
    "sectionTitle": "Nhà nước trong sạch, vững mạnh",
-   "page": 161,
-   "level": "nho",
-   "quote": "thực hành dân chủ rộng rãi, phát huy quyền làm chủ của nhân dân là giải pháp căn bản và có ý nghĩa lâu dài.",
-   "question": "Theo Hồ Chí Minh, giải pháp căn bản và có ý nghĩa lâu dài để phòng, chống tiêu cực trong bộ máy nhà nước là gì?",
+   "page": 156,
+   "level": "van-dung",
+   "quote": "Người còn nêu rõ hai cách kiểm soát là từ trên xuống và từ dưới lên.",
+   "question": "Một địa phương chỉ giao cấp trên kiểm tra, giám sát cán bộ, không tổ chức để nhân dân góp ý, phản biện. Theo Hồ Chí Minh, cách làm này thiếu điều gì?",
    "options": [
     {
-     "text": "Nâng cao trình độ dân chủ trong xã hội, thực hành dân chủ rộng rãi, phát huy quyền làm chủ của nhân dân",
+     "text": "Thiếu kiểm soát từ dưới lên, trong khi phải kết hợp cả từ trên xuống và từ dưới lên.",
      "correct": true,
-     "why": "Đây là biện pháp thứ nhất Hồ Chí Minh nêu, được Người xem là giải pháp căn bản và có ý nghĩa lâu dài trong phòng, chống tiêu cực."
+     "why": "Đúng: Hồ Chí Minh nêu hai cách kiểm soát là từ trên xuống và từ dưới lên; chỉ làm một chiều là thiếu sự kiểm soát của nhân dân từ dưới lên."
     },
     {
-     "text": "Pháp luật của Nhà nước và kỷ luật của Đảng phải nghiêm minh",
+     "text": "Thiếu kiểm soát từ trên xuống, vì cấp trên chưa đủ uy tín để kiểm tra cán bộ.",
      "correct": false,
-     "why": "Đây là biện pháp thứ hai, rất cần thiết nhưng không được nêu là giải pháp căn bản và lâu dài."
+     "why": "Sai: địa phương đã giao cấp trên kiểm tra, nên không thiếu kiểm soát từ trên xuống; vấn đề là thiếu chiều từ dưới lên."
     },
     {
-     "text": "Coi trọng giáo dục, cảm hóa thay vì xử phạt",
+     "text": "Thiếu việc xử phạt nghiêm minh, vì chỉ xử phạt mới ngăn được tiêu cực trong bộ máy.",
      "correct": false,
-     "why": "Đây là nội dung biện pháp thứ ba về giáo dục đạo đức, không phải giải pháp được gọi là căn bản, lâu dài."
+     "why": "Sai: tình huống nói về kênh kiểm soát, không phải về xử phạt; giáo trình cũng không coi xử phạt là cách duy nhất."
     },
     {
-     "text": "Huy động sức mạnh của chủ nghĩa yêu nước vào cuộc chiến chống tiêu cực",
+     "text": "Thiếu việc thay thế cán bộ, vì nhân dân phải trực tiếp bổ nhiệm cán bộ lãnh đạo.",
      "correct": false,
-     "why": "Đây là biện pháp thứ năm; tuy quan trọng nhưng không phải giải pháp căn bản và có ý nghĩa lâu dài."
+     "why": "Sai: giáo trình không nêu nhân dân trực tiếp bổ nhiệm cán bộ; nội dung cần bổ sung là kiểm soát từ dưới lên."
     }
    ]
   },
@@ -2566,29 +2566,29 @@ window.TTHCM_DATA.chapters[4] = {
    "section": "4.8",
    "sectionTitle": "Nhà nước trong sạch, vững mạnh",
    "page": 161,
-   "level": "hieu",
-   "quote": "song việc gì cũng xử phạt thì lại không đúng. Cần coi trọng giáo dục, lấy giáo dục, cảm hóa làm chủ yếu.",
-   "question": "Vì sao Hồ Chí Minh cho rằng phòng, chống tiêu cực không thể chỉ dựa vào việc xử phạt?",
+   "level": "van-dung",
+   "quote": "song việc gì cũng xử phạt thì lại không đúng. Cần coi trọng giáo dục, lấy giáo dục, cảm hóa làm chủ yếu",
+   "question": "Một cơ quan đề xuất “cứ có sai phạm là xử phạt thật nặng để răn đe”, ít quan tâm giáo dục, cảm hóa. Theo Hồ Chí Minh, đề xuất đó cần điều chỉnh thế nào?",
    "options": [
     {
-     "text": "Vì cần coi trọng giáo dục, cảm hóa để cái tốt trong mỗi người được phát huy và cái xấu mất dần",
+     "text": "Vẫn xử phạt nghiêm minh, đúng người đúng tội; song coi trọng giáo dục, cảm hóa là chủ yếu.",
      "correct": true,
-     "why": "Giáo dục, cảm hóa được Hồ Chí Minh coi là chủ yếu; xử phạt nghiêm minh là cần thiết nhưng không thể thay thế giáo dục."
+     "why": "Đúng: giáo trình nói phạt nghiêm minh, đúng người đúng tội là cần thiết, song cần coi trọng giáo dục, cảm hóa làm chủ yếu."
     },
     {
-     "text": "Vì xử phạt chỉ áp dụng được với cán bộ giữ chức vụ thấp",
+     "text": "Bỏ xử phạt, chỉ dùng giáo dục và cảm hóa vì xử phạt không có tác dụng răn đe cán bộ.",
      "correct": false,
-     "why": "Giáo trình khẳng định pháp luật phải áp dụng với mọi người, bất kể địa vị hay nghề nghiệp, không có quy định phân biệt như vậy."
+     "why": "Sai: giáo trình vẫn coi xử phạt nghiêm minh, đúng người đúng tội là cần thiết, chỉ không được lạm dụng xử phạt."
     },
     {
-     "text": "Vì pháp luật của Nhà nước và kỷ luật của Đảng đã hoàn toàn nghiêm minh",
+     "text": "Chỉ xử phạt khi sai phạm gây hậu quả lớn, còn lại để cán bộ tự giác sửa chữa sai phạm.",
      "correct": false,
-     "why": "Giáo trình vẫn yêu cầu pháp luật, kỷ luật phải nghiêm minh và kiểm tra thường xuyên, không nói rằng đã đủ."
+     "why": "Sai: giáo trình không đặt tiêu chí chỉ xử phạt khi hậu quả lớn; yêu cầu là coi trọng giáo dục, cảm hóa chứ không buông lỏng."
     },
     {
-     "text": "Vì nhân dân chưa được thực hành dân chủ rộng rãi",
+     "text": "Tăng mức xử phạt lên mức cao nhất cho mọi sai phạm để bảo đảm răn đe mạnh mẽ cán bộ.",
      "correct": false,
-     "why": "Mở rộng dân chủ là một biện pháp riêng; đây không phải lý do Hồ Chí Minh nêu cho việc không nên 'việc gì cũng xử phạt'."
+     "why": "Sai: đây chính là cách làm “việc gì cũng xử phạt” mà Hồ Chí Minh cho là không đúng."
     }
    ]
   },
@@ -2596,61 +2596,61 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-083",
    "section": "4.8",
    "sectionTitle": "Nhà nước trong sạch, vững mạnh",
-   "page": 161,
+   "page": 158,
    "level": "van-dung",
-   "quote": "cán bộ phải đi trước làm gương, cấn bộ giữ chức vụ càng cao, trách nhiệm nêu gương càng lớn.",
-   "question": "Trong một cơ quan, người đứng đầu thường vi phạm nội quy nhưng lại chỉ đòi hỏi xử phạt nhân viên. Vận dụng biện pháp phòng, chống tiêu cực của Hồ Chí Minh, cách khắc phục nên nhấn mạnh nhất là gì?",
+   "quote": "tẩy trừ những thói cậy mình là người trong cơ quan chính quyển để cửa quyển, hách dịch với dân, lạm quyền",
+   "question": "Một cán bộ thường tỏ thái độ hách dịch với người đến làm thủ tục, tự cho mình có quyền ưu tiên và dùng chức vụ để thu lợi riêng. Hành vi này thuộc loại tiêu cực nào mà Hồ Chí Minh đã nêu?",
    "options": [
     {
-     "text": "Người đứng đầu phải tự tu dưỡng, đi trước làm gương; chức vụ càng cao trách nhiệm nêu gương càng lớn",
+     "text": "Đặc quyền, đặc lợi.",
      "correct": true,
-     "why": "Đúng với biện pháp thứ tư: tấm gương của cán bộ, nhất là người đứng đầu, tác động mạnh mẽ đến cấp dưới và nhân dân."
+     "why": "Đúng: hành vi cậy mình là người trong cơ quan chính quyền để cửa quyền, hách dịch, lạm quyền và lợi dụng chức quyền làm lợi cho cá nhân chính là đặc quyền, đặc lợi."
     },
     {
-     "text": "Chỉ cần tăng mức xử phạt đối với nhân viên để răn đe là đủ",
+     "text": "Tham ô, lãng phí.",
      "correct": false,
-     "why": "Chỉ dựa vào xử phạt là không đúng theo Hồ Chí Minh; hơn nữa người đề ra hình phạt lại chính là người vi phạm."
+     "why": "Sai: tham ô, lãng phí là lấy của công dùng vào việc tư hoặc để thất thoát, còn tình huống nhấn mạnh việc cậy chức quyền để hưởng ưu đãi."
     },
     {
-     "text": "Thay toàn bộ đội ngũ nhân viên để lập lại kỷ cương trong cơ quan",
+     "text": "Quan liêu, xa rời quần chúng.",
      "correct": false,
-     "why": "Tư tưởng Hồ Chí Minh hướng tới tu dưỡng, nêu gương của cán bộ và giáo dục con người, không phải thay cả đội ngũ."
+     "why": "Sai: quan liêu là không sát thực tế, không gần gũi quần chúng; tình huống mô tả việc lợi dụng chức vụ để có đặc quyền, đặc lợi."
     },
     {
-     "text": "Tạm thời bỏ nội quy để tránh xung đột trong cơ quan đang xảy ra",
+     "text": "Tư túng, chia rẽ, kiêu ngạo.",
      "correct": false,
-     "why": "Trái với yêu cầu pháp luật, kỷ luật nghiêm minh; bỏ nội quy không giải quyết được gốc của tiêu cực."
+     "why": "Sai: nhóm bệnh này gắn với kéo bè, gạt người tài, gây mất đoàn kết; còn hành vi trong tình huống là cậy chức quyền để hưởng ưu đãi và thu lợi riêng."
     }
    ]
   },
   {
    "id": "C4-084",
-   "section": "4.9",
-   "sectionTitle": "Xây dựng Đảng thật sự trong sạch, vững mạnh",
-   "page": 162,
-   "level": "nho",
-   "quote": "Đường lối, chủ trương phải dựa trên nền tảng chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh",
-   "question": "Theo mục 4.9, đường lối, chủ trương của Đảng phải dựa trên nền tảng nào?",
+   "section": "4.8",
+   "sectionTitle": "Nhà nước trong sạch, vững mạnh",
+   "page": 159,
+   "level": "van-dung",
+   "quote": "“Tư túng”, “chia rể”, “kiêu ngạo” là những căn bệnh gây mất đoàn kết, gây rối cho công tác.",
+   "question": "Một lãnh đạo chỉ kéo người thân, bạn hữu vào chức vụ dù không đủ năng lực, đồng thời gạt người có tài nhưng không cùng phe ra ngoài. Theo Hồ Chí Minh, đây là biểu hiện của nhóm bệnh nào và gây hậu quả gì?",
    "options": [
     {
-     "text": "Chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh",
+     "text": "Tư túng, chia rẽ, kiêu ngạo – gây mất đoàn kết, gây rối cho công tác.",
      "correct": true,
-     "why": "Giáo trình nêu rõ nền tảng là chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh, đồng thời phải vận dụng và phát triển sáng tạo cho phù hợp hoàn cảnh từng giai đoạn."
+     "why": "Đúng: giáo trình gọi tư túng, chia rẽ, kiêu ngạo là những căn bệnh gây mất đoàn kết, gây rối cho công tác; tình huống kéo bè, gạt người tài đúng với biểu hiện này."
     },
     {
-     "text": "Hiến pháp và hệ thống pháp luật của Nhà nước",
+     "text": "Tham ô, lãng phí, quan liêu – gây thất thoát ngân sách và xa rời quần chúng.",
      "correct": false,
-     "why": "Hiến pháp, pháp luật là cơ sở cho tổ chức và hoạt động của bộ máy nhà nước, không phải nền tảng tư tưởng của đường lối Đảng được nêu ở mục này."
+     "why": "Sai: tình huống không nói đến chiếm đoạt, thất thoát tiền của hay xa rời thực tế, mà nói đến kéo bè, gạt người tài."
     },
     {
-     "text": "Kinh nghiệm thực tiễn của các nước xã hội chủ nghĩa",
+     "text": "Đặc quyền, đặc lợi – gây lạm quyền, cửa quyền và vơ vét tiền của của dân.",
      "correct": false,
-     "why": "Giáo trình nhấn mạnh vận dụng, phát triển sáng tạo phù hợp hoàn cảnh đất nước, không lấy kinh nghiệm nước khác làm nền tảng."
+     "why": "Sai: đặc quyền, đặc lợi gắn với cậy chức quyền để hưởng ưu đãi, vơ vét tiền của; tình huống tập trung vào việc dùng người theo phe cánh."
     },
     {
-     "text": "Nguyện vọng của đội ngũ cán bộ chiến lược",
+     "text": "Chủ nghĩa cá nhân – gây tha hóa đạo đức của người lãnh đạo và cán bộ.",
      "correct": false,
-     "why": "Đây không phải nền tảng được nêu; vai trò của đội ngũ cán bộ chiến lược thuộc khâu tổ chức thực hiện đường lối."
+     "why": "Sai: chủ nghĩa cá nhân là căn bệnh gốc sâu xa, còn nhóm bệnh và hậu quả được giáo trình nêu trực tiếp cho hành vi kéo bè, gạt người tài là tư túng, chia rẽ, kiêu ngạo."
     }
    ]
   },
@@ -2658,30 +2658,30 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-085",
    "section": "4.9",
    "sectionTitle": "Xây dựng Đảng thật sự trong sạch, vững mạnh",
-   "page": 162,
-   "level": "hieu",
-   "quote": "Phải thể chế hóa và phải biến thành hành động tích cực nhất của tất cả các tổ chức của hệ thống chính trị",
-   "question": "Theo mục 4.9, sau khi đã đề ra đường lối, chủ trương đúng đắn, Đảng phải làm gì để đường lối đi vào thực tiễn?",
+   "page": 163,
+   "level": "nho",
+   "quote": "quán triệt sâu sắc hơn nữa trong Đảng tư tưởng và hành động của Hồ Chí Minh về thống nhất giữa nói và làm.",
+   "question": "Trong công tác chỉnh đốn Đảng, giáo trình yêu cầu phải quán triệt sâu sắc hơn nữa tư tưởng và hành động của Hồ Chí Minh về điều gì?",
    "options": [
     {
-     "text": "Tổ chức thực hiện thật tốt: thể chế hóa và biến thành hành động của tất cả các tổ chức trong hệ thống chính trị",
+     "text": "Thống nhất giữa nói và làm.",
      "correct": true,
-     "why": "Đúng: giáo trình yêu cầu phải tổ chức thực hiện thật tốt đường lối, chủ trương, phải thể chế hóa và biến thành hành động tích cực nhất của tất cả các tổ chức của hệ thống chính trị."
+     "why": "Đúng: giáo trình yêu cầu quán triệt sâu sắc hơn nữa trong Đảng tư tưởng và hành động của Hồ Chí Minh về thống nhất giữa nói và làm."
     },
     {
-     "text": "Chỉ cần tuyên truyền đường lối trong nội bộ Đảng là đủ, không cần hành động",
+     "text": "Thống nhất giữa đức và tài.",
      "correct": false,
-     "why": "Sai: đường lối phải được thể chế hóa và thực hiện trong toàn hệ thống chính trị, không chỉ tuyên truyền nội bộ."
+     "why": "Sai: đức và tài là yêu cầu đối với cán bộ ở phần khác, không phải nội dung được nêu trong đoạn về chỉnh đốn Đảng này."
     },
     {
-     "text": "Giao toàn bộ việc thực hiện cho cơ quan hành chính nhà nước ở trung ương",
+     "text": "Kết hợp giữa học và hành.",
      "correct": false,
-     "why": "Sai: thực hiện đường lối là việc của tất cả các tổ chức trong hệ thống chính trị, không riêng cơ quan hành chính."
+     "why": "Sai: đây là cách diễn đạt gần nghĩa nhưng không phải cụm từ giáo trình dùng cho yêu cầu chỉnh đốn Đảng."
     },
     {
-     "text": "Chờ điều kiện kinh tế phát triển hơn rồi mới thực hiện đường lối",
+     "text": "Gắn bó giữa lý luận và thực tiễn.",
      "correct": false,
-     "why": "Sai: phải vận dụng đường lối phù hợp với hoàn cảnh đất nước từng giai đoạn và tổ chức thực hiện ngay, không chờ đợi."
+     "why": "Sai: gắn lý luận với thực tiễn là yêu cầu chung, còn đoạn này nhấn mạnh thống nhất giữa nói và làm."
     }
    ]
   },
@@ -2689,154 +2689,154 @@ window.TTHCM_DATA.chapters[4] = {
    "id": "C4-086",
    "section": "4.9",
    "sectionTitle": "Xây dựng Đảng thật sự trong sạch, vững mạnh",
-   "page": 163,
-   "level": "van-dung",
-   "quote": "nghiên cứu, học tập thật tốt tư tưởng Hồ Chí Minh, phấn đấu trở thành đảng viên hoặc người tích cực ủng hộ Đảng",
-   "question": "Trong một buổi thảo luận, có ý kiến cho rằng chỉnh đốn Đảng là việc của cán bộ, đảng viên nên sinh viên không cần quan tâm. Vận dụng mục 4.9, cách phản hồi đúng nhất là gì?",
+   "page": 162,
+   "level": "hieu",
+   "quote": "Sai một ly thì đi một dặm, đó là tầm quan trọng của đường lối, chủ trương của Đảng.",
+   "question": "Câu “Sai một ly thì đi một dặm” được dùng trong nội dung xây dựng Đảng nhằm nhấn mạnh điều gì?",
    "options": [
     {
-     "text": "Sinh viên chưa là đảng viên vẫn cần nghiên cứu, học tập tốt tư tưởng Hồ Chí Minh, phấn đấu trở thành đảng viên hoặc người tích cực ủng hộ Đảng",
+     "text": "Đường lối, chủ trương có tầm quan trọng đặc biệt; sai lệch nhỏ gây hậu quả lớn.",
      "correct": true,
-     "why": "Giáo trình nêu rõ trách nhiệm của sinh viên chưa là đảng viên: học tập tốt tư tưởng Hồ Chí Minh, phấn đấu và ủng hộ Đảng, góp phần xây dựng Đảng."
+     "why": "Đúng: giáo trình dùng câu này ngay sau yêu cầu phải đề ra đường lối, chủ trương đúng đắn, nhằm nói lên tầm quan trọng của đường lối và hậu quả lớn của sai lệch nhỏ."
     },
     {
-     "text": "Sinh viên chỉ cần quan tâm sau khi đã trở thành cán bộ nhà nước, không cần bây giờ",
+     "text": "Công tác tổ chức thực hiện đường lối quan trọng hơn việc đề ra đường lối đúng đắn.",
      "correct": false,
-     "why": "Trách nhiệm được nêu ngay từ khi còn học, không phải chờ đến khi làm cán bộ."
+     "why": "Sai: câu này gắn với việc đề ra đường lối đúng đắn, không nhằm so sánh xem khâu nào quan trọng hơn."
     },
     {
-     "text": "Sinh viên nên tránh các hoạt động chính trị để tập trung học chuyên môn cho tốt",
+     "text": "Chỉnh đốn Đảng phải tiến hành thường xuyên, liên tục và không được phép gián đoạn.",
      "correct": false,
-     "why": "Không đúng; sinh viên là đảng viên phải gương mẫu, chưa là đảng viên thì học tập tư tưởng Hồ Chí Minh, phấn đấu và ủng hộ Đảng."
+     "why": "Sai: đây là một yêu cầu khác trong mục 4.9, không phải ý nghĩa của câu “sai một ly thì đi một dặm”."
     },
     {
-     "text": "Sinh viên đã là đảng viên mới có trách nhiệm, còn lại thì không liên quan gì",
+     "text": "Cán bộ, đảng viên phải nêu gương trước nhân dân trong mọi việc làm và lối sống.",
      "correct": false,
-     "why": "Giáo trình phân biệt hai nhóm với yêu cầu khác nhau nhưng cả hai đều có trách nhiệm góp phần xây dựng Đảng."
+     "why": "Sai: nêu gương là yêu cầu được nêu ở đoạn sau, không phải điều mà câu nói về đường lối muốn nhấn mạnh."
     }
    ]
   },
   {
    "id": "C4-087",
-   "section": "4.10",
-   "sectionTitle": "Xây dựng Nhà nước",
-   "page": 164,
-   "level": "nho",
-   "quote": "Quản lý đất nước theo pháp luật, đồng thời coi trọng xây dựng nền tảng đạo đức xã hội.",
-   "question": "Theo mục 4.10, cùng với việc quản lý đất nước theo pháp luật, cần coi trọng điều gì?",
+   "section": "4.9",
+   "sectionTitle": "Xây dựng Đảng thật sự trong sạch, vững mạnh",
+   "page": 162,
+   "level": "hieu",
+   "quote": "dựa trên nền tảng chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh; phải vận dụng và phát triển sáng tạo",
+   "question": "Yêu cầu nào đúng về nền tảng và cách vận dụng đường lối, chủ trương của Đảng?",
    "options": [
     {
-     "text": "Xây dựng nền tảng đạo đức xã hội",
+     "text": "Dựa trên chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh; vận dụng, phát triển sáng tạo phù hợp thực tiễn.",
      "correct": true,
-     "why": "Đúng: giáo trình yêu cầu quản lý đất nước theo pháp luật, đồng thời coi trọng xây dựng nền tảng đạo đức xã hội."
+     "why": "Đúng: đường lối, chủ trương phải dựa trên nền tảng chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh và phải vận dụng, phát triển sáng tạo phù hợp hoàn cảnh đất nước từng giai đoạn."
     },
     {
-     "text": "Mở rộng đặc quyền, đặc lợi cho cán bộ, công chức",
+     "text": "Dựa trên chủ nghĩa Mác – Lênin; giữ nguyên mọi luận điểm cho mọi giai đoạn, thời kỳ lịch sử.",
      "correct": false,
-     "why": "Sai: đặc quyền, đặc lợi là tiêu cực phải tẩy trừ, không phải điều cần coi trọng."
+     "why": "Sai: giáo trình yêu cầu vận dụng và phát triển sáng tạo phù hợp hoàn cảnh từng giai đoạn, không phải giữ nguyên mọi luận điểm."
     },
     {
-     "text": "Thay thế pháp luật bằng các quy tắc đạo đức",
+     "text": "Dựa trên tư tưởng Hồ Chí Minh; không cần chủ nghĩa Mác – Lênin trong đường lối, chủ trương.",
      "correct": false,
-     "why": "Sai: đạo đức là nền tảng đi cùng pháp luật, không thay thế việc quản lý đất nước theo pháp luật."
+     "why": "Sai: giáo trình xác định nền tảng gồm cả chủ nghĩa Mác – Lênin và tư tưởng Hồ Chí Minh, không loại trừ một trong hai."
     },
     {
-     "text": "Thu hẹp quyền làm chủ của nhân dân",
+     "text": "Dựa trên kinh nghiệm của các nước; chỉ điều chỉnh đường lối khi thực tiễn đã thất bại.",
      "correct": false,
-     "why": "Sai: Nhà nước của nhân dân phải mở rộng và phát huy quyền làm chủ của nhân dân."
+     "why": "Sai: nền tảng được nêu là chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh, không phải kinh nghiệm nước ngoài hay chỉ điều chỉnh khi thất bại."
     }
    ]
   },
   {
    "id": "C4-088",
-   "section": "4.10",
-   "sectionTitle": "Xây dựng Nhà nước",
-   "page": 164,
+   "section": "4.9",
+   "sectionTitle": "Xây dựng Đảng thật sự trong sạch, vững mạnh",
+   "page": 163,
    "level": "hieu",
-   "quote": "Cần tiếp tục hoàn thiện hệ thống pháp luật, tôn trọng, bảo đảm, bảo vệ quyền con người, quyển và nghĩa vụ của công dân.",
-   "question": "Vì sao mục 4.10 yêu cầu tiếp tục hoàn thiện hệ thống pháp luật?",
+   "quote": "để đẳng viên luôn xứng đáng vừa là người lãnh đạo, vừa là người đày tớ thật trung thành của nhân dân",
+   "question": "Theo giáo trình, việc thường xuyên chỉnh đốn nội bộ Đảng nhằm mục đích gì?",
    "options": [
     {
-     "text": "Để tôn trọng, bảo đảm, bảo vệ quyền con người, quyền và nghĩa vụ của công dân",
+     "text": "Để Đảng xứng đáng là người cầm quyền; đảng viên vừa là người lãnh đạo, vừa là đầy tớ trung thành của dân.",
      "correct": true,
-     "why": "Đúng: giáo trình yêu cầu hoàn thiện hệ thống pháp luật nhằm tôn trọng, bảo đảm, bảo vệ quyền con người, quyền và nghĩa vụ của công dân."
+     "why": "Đúng: giáo trình nêu thường xuyên chỉnh đốn nội bộ để Đảng xứng đáng là người cầm quyền, để đảng viên vừa là người lãnh đạo, vừa là người đầy tớ thật trung thành của nhân dân."
     },
     {
-     "text": "Để mở rộng đặc quyền của cơ quan hành pháp",
+     "text": "Để Đảng xứng đáng là đội tiên phong; đảng viên vừa là người lãnh đạo, vừa là người kiểm soát nhân dân.",
      "correct": false,
-     "why": "Sai: mục 4.10 hướng tới kiểm soát quyền lực, không mở rộng đặc quyền cho cơ quan nào."
+     "why": "Sai: “kiểm soát nhân dân” làm đảo ngược quan hệ; giáo trình nói đảng viên là người đầy tớ thật trung thành của nhân dân."
     },
     {
-     "text": "Để bảo đảm quyền tự do tuyệt đối của cán bộ, công chức",
+     "text": "Để Đảng xứng đáng là người cầm quyền; đảng viên vừa là người quản lý, vừa là người phục vụ cấp trên.",
      "correct": false,
-     "why": "Sai: cán bộ, công chức cũng phải tuân thủ pháp luật và chịu sự kiểm tra, giám sát."
+     "why": "Sai: “phục vụ cấp trên” không phải nội dung giáo trình nêu; yêu cầu là phục vụ nhân dân với tư cách người đầy tớ trung thành."
     },
     {
-     "text": "Để bảo vệ lợi ích riêng của các cơ quan nhà nước",
+     "text": "Để Đảng xứng đáng là tổ chức quần chúng; đảng viên vừa là người lãnh đạo, vừa là người đại diện cho dân.",
      "correct": false,
-     "why": "Sai: pháp luật phục vụ quyền con người và quyền, nghĩa vụ của công dân, không phải lợi ích riêng của cơ quan."
+     "why": "Sai: Đảng là đội tiên phong, người cầm quyền, không phải “tổ chức quần chúng”; cách diễn đạt này không đúng với giáo trình."
     }
    ]
   },
   {
    "id": "C4-089",
-   "section": "4.10",
-   "sectionTitle": "Xây dựng Nhà nước",
-   "page": 164,
+   "section": "4.9",
+   "sectionTitle": "Xây dựng Đảng thật sự trong sạch, vững mạnh",
+   "page": 163,
    "level": "van-dung",
-   "quote": "phân định rõ thẩm quyển và trách nhiệm giữa các cơ quan nhà nước ở Trung ương và địa phương",
-   "question": "Một địa phương tự ý quyết định việc vốn thuộc thẩm quyền trung ương, trong khi trung ương lại ôm đồm nhiều việc cụ thể của địa phương. Vận dụng mục 4.10, hướng khắc phục đúng là gì?",
+   "quote": "đặc biệt quan trọng nữa là người đứng đầu phải nêu cao trách nhiệm làm gương tốt để mọi người noi theo.",
+   "question": "Một chi bộ yêu cầu đảng viên giữ gìn phẩm chất, nhưng bí thư chi bộ lại vi phạm điều lệ và không tự phê bình. Theo tư tưởng Hồ Chí Minh về xây dựng Đảng, cách xử lý nào phù hợp?",
    "options": [
     {
-     "text": "Tiếp tục phân định rõ thẩm quyền, trách nhiệm giữa các cơ quan nhà nước ở trung ương và địa phương, giữa các cấp chính quyền địa phương",
+     "text": "Bí thư phải nêu gương trước, tự phê bình và chịu sự kiểm tra, giám sát của tập thể.",
      "correct": true,
-     "why": "Giáo trình yêu cầu phân định rõ thẩm quyền và trách nhiệm giữa trung ương với địa phương và của mỗi cấp chính quyền địa phương."
+     "why": "Đúng: giáo trình nhấn mạnh người đứng đầu phải nêu cao trách nhiệm làm gương tốt để mọi người noi theo, nên bí thư phải tự phê bình và chịu kiểm tra, giám sát."
     },
     {
-     "text": "Giao toàn bộ công việc cho địa phương tự quyết để trung ương rảnh tay làm việc lớn",
+     "text": "Chỉ xử lý đảng viên cấp dưới để giữ uy tín của bí thư chi bộ trước tập thể và nhân dân.",
      "correct": false,
-     "why": "Đây là cực đoan ngược lại; giáo trình yêu cầu phân định rõ ràng chứ không dồn hết việc cho một cấp."
+     "why": "Sai: làm vậy là bao che cho người đứng đầu, trái với yêu cầu người đứng đầu phải nêu gương và chịu trách nhiệm."
     },
     {
-     "text": "Chỉ để trung ương quản lý mọi việc, bỏ hẳn cấp chính quyền địa phương",
+     "text": "Tách trách nhiệm của bí thư khỏi trách nhiệm của tập thể chi bộ trong chỉnh đốn.",
      "correct": false,
-     "why": "Không đúng; giáo trình vẫn xác định trách nhiệm của mỗi cấp chính quyền địa phương, không xóa bỏ cấp địa phương."
+     "why": "Sai: giáo trình nhấn mạnh trách nhiệm nêu gương của người đứng đầu, không tách rời trách nhiệm cá nhân với tập thể."
     },
     {
-     "text": "Để các cơ quan tự thỏa thuận từng vụ việc, không cần quy định thẩm quyền rõ ràng",
+     "text": "Chờ đợt chỉnh đốn Đảng tiếp theo mới xem xét hành vi sai phạm của bí thư chi bộ.",
      "correct": false,
-     "why": "Trái yêu cầu xác định rõ thẩm quyền, trách nhiệm; làm vậy dễ dẫn đến lạm quyền hoặc đùn đẩy."
+     "why": "Sai: giáo trình yêu cầu thường xuyên chỉnh đốn và tăng cường kiểm tra, giám sát, không chờ đến đợt sau mới xử lý."
     }
    ]
   },
   {
    "id": "C4-090",
-   "section": "4.10",
-   "sectionTitle": "Xây dựng Nhà nước",
-   "page": 165,
+   "section": "4.9",
+   "sectionTitle": "Xây dựng Đảng thật sự trong sạch, vững mạnh",
+   "page": 163,
    "level": "van-dung",
-   "quote": "lấy bản lĩnh chính trị, phẩm chất đạo đức, năng lực, hiệu quả thực thi nhiệm vụ để đánh giá, đề bạt",
-   "question": "Một cơ quan sắp bổ nhiệm cán bộ và chỉ dựa vào thâm niên công tác. Vận dụng mục 4.10, căn cứ đánh giá, đề bạt đúng nên là gì?",
+   "quote": "nghiên cứu, học tập thật tốt tư tưởng Hồ Chí Minh, phấn đấu trở thành đảng viên hoặc người tích cực ủng hộ Đảng",
+   "question": "Một sinh viên chưa là đảng viên cho rằng “việc xây dựng Đảng là của cán bộ, đảng viên, sinh viên không có trách nhiệm”. Theo nội dung liên hệ cuối bài, hướng phấn đấu nào phù hợp?",
    "options": [
     {
-     "text": "Bản lĩnh chính trị, phẩm chất đạo đức, năng lực và hiệu quả thực thi nhiệm vụ",
+     "text": "Nghiên cứu, học tập tư tưởng Hồ Chí Minh; phấn đấu trở thành đảng viên hoặc người ủng hộ Đảng.",
      "correct": true,
-     "why": "Giáo trình yêu cầu lấy các tiêu chí này để đánh giá, đề bạt, bổ nhiệm cán bộ."
+     "why": "Đúng: giáo trình nêu sinh viên chưa là đảng viên cần nghiên cứu, học tập thật tốt tư tưởng Hồ Chí Minh, phấn đấu trở thành đảng viên hoặc người tích cực ủng hộ Đảng."
     },
     {
-     "text": "Số năm công tác và tuổi đời",
+     "text": "Chỉ cần hoàn thành tốt việc học chuyên môn, không cần tìm hiểu về Đảng và tư tưởng Hồ Chí Minh.",
      "correct": false,
-     "why": "Giáo trình không lấy thâm niên làm tiêu chí chính; đề bạt dựa trên bản lĩnh, đạo đức, năng lực và hiệu quả công việc."
+     "why": "Sai: giáo trình yêu cầu sinh viên chưa là đảng viên phải học tập tư tưởng Hồ Chí Minh và phấn đấu, ủng hộ Đảng, không chỉ học chuyên môn."
     },
     {
-     "text": "Bằng cấp và quan hệ quen biết với lãnh đạo",
+     "text": "Tham gia phê bình cán bộ, đảng viên nhưng không cần học tập tư tưởng Hồ Chí Minh và đường lối.",
      "correct": false,
-     "why": "Không có trong giáo trình; dựa vào quan hệ là biểu hiện tiêu cực trong công tác cán bộ."
+     "why": "Sai: học tập tư tưởng Hồ Chí Minh là nội dung được giáo trình yêu cầu trực tiếp đối với sinh viên chưa là đảng viên."
     },
     {
-     "text": "Số phiếu tín nhiệm của đồng nghiệp là căn cứ duy nhất",
+     "text": "Đợi khi trở thành đảng viên mới cần thực hiện đường lối, chủ trương của Đảng và điều lệ.",
      "correct": false,
-     "why": "Không được nêu là căn cứ duy nhất; giáo trình nhấn mạnh tiêu chí đức - tài và hiệu quả thực thi nhiệm vụ."
+     "why": "Sai: giáo trình phân biệt hai nhóm sinh viên nhưng đều có trách nhiệm; người chưa là đảng viên vẫn phải phấn đấu, ủng hộ Đảng."
     }
    ]
   }

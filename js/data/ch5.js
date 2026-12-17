@@ -63,29 +63,29 @@ window.TTHCM_DATA.chapters[5] = {
    "section": "5.1",
    "sectionTitle": "A. Mục tiêu",
    "page": 167,
-   "level": "nho",
-   "quote": "Trang bị cho sinh viên những quan điểm cơ bản của tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc",
-   "question": "Mục tiêu về kiến thức của chương 5 được nêu là gì?",
+   "level": "hieu",
+   "quote": "quan điểm cơ bản của tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc, đoàn kết quốc tế",
+   "question": "Sự tương ứng nào giữa mục tiêu và nội dung trong phần A. Mục tiêu của chương 5 là đúng?",
    "options": [
     {
-     "text": "Nắm những quan điểm cơ bản về đại đoàn kết toàn dân tộc, đoàn kết quốc tế, kết hợp sức mạnh dân tộc với sức mạnh thời đại và sự vận dụng của Đảng",
+     "text": "Kiến thức – nắm quan điểm cơ bản về đại đoàn kết toàn dân tộc và đoàn kết quốc tế; Kỹ năng – vận dụng tư tưởng đó vào cuộc sống giai đoạn hiện nay",
      "correct": true,
-     "why": "Đây đúng là nội dung mục 1 \"Về kiến thức\": nắm quan điểm cơ bản của tư tưởng Hồ Chí Minh và sự vận dụng của Đảng vào sự nghiệp đổi mới."
+     "why": "Đúng: mục tiêu kiến thức là trang bị các quan điểm cơ bản, còn mục tiêu kỹ năng là rèn luyện việc vận dụng tư tưởng đó vào cuộc sống giai đoạn hiện nay."
     },
     {
-     "text": "Rèn luyện kỹ năng vận dụng tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế vào trong cuộc sống giai đoạn hiện nay",
+     "text": "Kiến thức – vận dụng tư tưởng đó vào cuộc sống giai đoạn hiện nay; Kỹ năng – nắm quan điểm cơ bản về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
      "correct": false,
-     "why": "Đây là mục tiêu \"Về kỹ năng\", không phải mục tiêu về kiến thức."
+     "why": "Sai: hai nội dung bị hoán đổi; vận dụng vào cuộc sống là mục tiêu kỹ năng, không phải mục tiêu kiến thức."
     },
     {
-     "text": "Củng cố niềm tin của sinh viên vào khối đại đoàn kết toàn dân tộc, đoàn kết quốc tế và sự nghiệp đổi mới theo tư tưởng Hồ Chí Minh",
+     "text": "Kỹ năng – củng cố niềm tin vào khối đại đoàn kết; Tư tưởng – vận dụng tư tưởng đó vào cuộc sống giai đoạn hiện nay",
      "correct": false,
-     "why": "Đây là mục tiêu \"Về tư tưởng\" (củng cố niềm tin), không phải kiến thức."
+     "why": "Sai: củng cố niềm tin thuộc mục tiêu tư tưởng, còn vận dụng vào cuộc sống thuộc mục tiêu kỹ năng; hai nội dung đã bị đảo cho nhau."
     },
     {
-     "text": "Ghi nhớ tên gọi của Mặt trận dân tộc thống nhất qua các thời kỳ lịch sử và các mốc thành lập tổ chức",
+     "text": "Kiến thức – củng cố niềm tin vào khối đại đoàn kết; Tư tưởng – nắm quan điểm cơ bản về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
      "correct": false,
-     "why": "Mục tiêu kiến thức là các quan điểm cơ bản, không phải các mốc hay tên gọi lịch sử của Mặt trận."
+     "why": "Sai: củng cố niềm tin là mục tiêu tư tưởng, còn nắm các quan điểm cơ bản là mục tiêu kiến thức; hai nội dung bị đặt ngược vị trí."
     }
    ]
   },
@@ -94,29 +94,29 @@ window.TTHCM_DATA.chapters[5] = {
    "section": "5.1",
    "sectionTitle": "A. Mục tiêu",
    "page": 167,
-   "level": "hieu",
-   "quote": "Củng cố niềm tin của sinh viên vào khối đại đoàn kết toàn dân tộc đoàn kết quốc tế",
-   "question": "Điểm nào phân biệt mục tiêu \"về tư tưởng\" với mục tiêu \"về kiến thức\" của chương 5?",
+   "level": "van-dung",
+   "quote": "tư tưởng Hồ Chí Minh về đại đoàn kết toàn đân tộc và đoàn kết quốc tế vào trong cuộc sống giai đoạn hiện nay",
+   "question": "Một sinh viên nói: “Chỉ cần tin vào sức mạnh của khối đại đoàn kết toàn dân tộc là đủ, không cần quan tâm đến sự kết hợp với sức mạnh thời đại.” Căn cứ vào mục tiêu về tư tưởng của chương 5, nhận xét nào đúng?",
    "options": [
     {
-     "text": "Nhằm trang bị những quan điểm cơ bản về đại đoàn kết toàn dân tộc và đoàn kết quốc tế",
-     "correct": false,
-     "why": "Đây chính là mục tiêu về kiến thức, không phải về tư tưởng."
-    },
-    {
-     "text": "Nhằm củng cố niềm tin của sinh viên vào khối đại đoàn kết toàn dân tộc, đoàn kết quốc tế và sự nghiệp đổi mới theo tư tưởng Hồ Chí Minh",
+     "text": "Chưa đủ, vì mục tiêu tư tưởng còn đòi hỏi củng cố niềm tin vào đoàn kết quốc tế và sự kết hợp sức mạnh dân tộc Việt Nam với sức mạnh thời đại",
      "correct": true,
-     "why": "Mục tiêu về tư tưởng hướng đến niềm tin, còn mục tiêu kiến thức là trang bị quan điểm cơ bản."
+     "why": "Đúng: mục tiêu tư tưởng là củng cố niềm tin vào khối đại đoàn kết toàn dân tộc, đoàn kết quốc tế và sự kết hợp sức mạnh dân tộc Việt Nam với sức mạnh thời đại."
     },
     {
-     "text": "Nhằm rèn luyện kỹ năng vận dụng vào cuộc sống giai đoạn hiện nay",
+     "text": "Chưa đủ, vì mục tiêu tư tưởng còn đòi hỏi củng cố niềm tin vào sự nghiệp công nghiệp hóa, hiện đại hóa đất nước",
      "correct": false,
-     "why": "Đây là mục tiêu về kỹ năng, một mục tiêu khác nữa của chương."
+     "why": "Sai: nội dung được nêu trong mục tiêu tư tưởng là khối đại đoàn kết, đoàn kết quốc tế và sự kết hợp sức mạnh dân tộc với sức mạnh thời đại, không phải công nghiệp hóa, hiện đại hóa."
     },
     {
-     "text": "Nhằm hệ thống các tác phẩm của Hồ Chí Minh về đoàn kết",
+     "text": "Đúng, vì đoàn kết quốc tế chỉ là điều kiện bên ngoài, không thuộc nội dung mục tiêu tư tưởng của chương",
      "correct": false,
-     "why": "Chương không nêu mục tiêu hệ thống tác phẩm; mục tiêu tư tưởng là củng cố niềm tin."
+     "why": "Sai: đoàn kết quốc tế nằm ngay trong nội dung mục tiêu tư tưởng mà chương 5 yêu cầu củng cố niềm tin."
+    },
+    {
+     "text": "Đúng, vì sự kết hợp sức mạnh dân tộc với sức mạnh thời đại chỉ thuộc mục tiêu kiến thức, không thuộc mục tiêu tư tưởng",
+     "correct": false,
+     "why": "Sai: sự kết hợp sức mạnh dân tộc với sức mạnh thời đại vừa thuộc nội dung kiến thức, vừa là đối tượng củng cố niềm tin của mục tiêu tư tưởng."
     }
    ]
   },
@@ -124,30 +124,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-003",
    "section": "5.2",
    "sectionTitle": "1. Vai trò của đại đoàn kết toàn dân tộc",
-   "page": 168,
+   "page": 170,
    "level": "nho",
-   "quote": "đại đoàn kết toàn dân tộc là chiến lược lâu dài, nhất quán của cách mạng Việt Nam",
-   "question": "Theo Hồ Chí Minh, đại đoàn kết toàn dân tộc giữ vị trí nào trong cách mạng Việt Nam?",
+   "quote": "Lao động Việt Nam có thể gồm trong 8 chữ là: ĐOÀN KẾT TOÀN DÂN, PHỤNG SỰ TỔ QUỐC",
+   "question": "Hồ Chí Minh đúc kết mục đích của Đảng Lao động Việt Nam trong 8 chữ nào?",
    "options": [
     {
-     "text": "Là chiến lược lâu dài, nhất quán, không bao giờ được thay đổi chủ trương",
+     "text": "Đoàn kết toàn dân, phụng sự Tổ quốc",
      "correct": true,
-     "why": "Giáo trình nêu rõ đại đoàn kết là chiến lược lâu dài, nhất quán; chính sách tập hợp có thể điều chỉnh nhưng chủ trương không thay đổi."
+     "why": "Đúng: giáo trình chép nguyên văn “ĐOÀN KẾT TOÀN DÂN, PHỤNG SỰ TỔ QUỐC”."
     },
     {
-     "text": "Là sách lược ngắn hạn chỉ dùng trong kháng chiến chống ngoại xâm",
+     "text": "Đoàn kết toàn dân, phục vụ nhân dân",
      "correct": false,
-     "why": "Chiến lược được duy trì cả trong cách mạng dân tộc dân chủ nhân dân và cách mạng xã hội chủ nghĩa, không chỉ thời chiến."
+     "why": "Sai: vế sau là “phụng sự Tổ quốc”, không phải “phục vụ nhân dân”."
     },
     {
-     "text": "Là khẩu hiệu tuyên truyền mà không phải chủ trương của Đảng",
+     "text": "Đại đoàn kết toàn dân, phụng sự Tổ quốc",
      "correct": false,
-     "why": "Giáo trình khẳng định đại đoàn kết không chỉ là khẩu hiệu chiến lược mà còn là mục tiêu lâu dài, là chủ trương không thay đổi."
+     "why": "Sai: thêm chữ “Đại” nên thành 9 chữ, không đúng câu 8 chữ của Hồ Chí Minh."
     },
     {
-     "text": "Là mục tiêu trước mắt, sẽ kết thúc khi giành được độc lập",
+     "text": "Đoàn kết dân tộc, phụng sự Tổ quốc",
      "correct": false,
-     "why": "Đại đoàn kết là chiến lược lâu dài, tiếp tục cả trong cách mạng xã hội chủ nghĩa."
+     "why": "Sai: vế đầu là “đoàn kết toàn dân”, không phải “đoàn kết dân tộc”."
     }
    ]
   },
@@ -155,30 +155,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-004",
    "section": "5.2",
    "sectionTitle": "1. Vai trò của đại đoàn kết toàn dân tộc",
-   "page": 169,
-   "level": "nho",
-   "quote": "Đoàn kết, đoàn kết, đại đoàn kết Thành công, thành công, đại thành công",
-   "question": "Hồ Chí Minh đã kết luận về sức mạnh của đoàn kết bằng hai câu nào?",
+   "page": 168,
+   "level": "hieu",
+   "quote": "phù hợp với từng đối tượng khác nhau song không bao giờ được thay đổi chủ trương đại đoàn kết toàn dân tộc",
+   "question": "Phát biểu nào đúng về sự thay đổi của đại đoàn kết toàn dân tộc qua các giai đoạn cách mạng?",
    "options": [
     {
-     "text": "Đoàn kết là sức mạnh, là then chốt của thành công",
-     "correct": false,
-     "why": "Đây là một luận điểm Hồ Chí Minh nêu trước đó, không phải câu kết luận hai vế \"đoàn kết - thành công\"."
-    },
-    {
-     "text": "Lúc nào dân ta đoàn kết muôn người như một thì nước ta độc lập, tự do",
-     "correct": false,
-     "why": "Đây là bài học lịch sử Người dẫn lại ở trang trước, không phải câu kết luận."
-    },
-    {
-     "text": "Đoàn kết, đoàn kết, đại đoàn kết / Thành công, thành công, đại thành công",
+     "text": "Chính sách và phương pháp tập hợp có thể điều chỉnh, nhưng chủ trương đại đoàn kết toàn dân tộc không bao giờ được thay đổi",
      "correct": true,
-     "why": "Đây là kết luận của Người sau khi khái quát các luận điểm về vai trò và sức mạnh của khối đại đoàn kết."
+     "why": "Đúng: giáo trình nêu chính sách, phương pháp tập hợp đại đoàn kết có thể và cần thiết phải điều chỉnh cho phù hợp từng đối tượng, song không bao giờ được thay đổi chủ trương."
     },
     {
-     "text": "Đoàn kết là một lực lượng vô địch để khắc phục khó khăn, giành lấy thắng lợi",
+     "text": "Chủ trương đại đoàn kết có thể thay đổi theo từng giai đoạn, còn chính sách tập hợp thì giữ nguyên",
      "correct": false,
-     "why": "Đây là một luận điểm về sức mạnh đoàn kết, không phải câu kết luận của Người."
+     "why": "Sai: đúng ra chủ trương là cái không đổi, còn chính sách tập hợp mới là cái có thể điều chỉnh."
+    },
+    {
+     "text": "Cả chủ trương, chính sách và phương pháp tập hợp đều phải thay đổi khi nhiệm vụ cách mạng thay đổi",
+     "correct": false,
+     "why": "Sai: chỉ chính sách và phương pháp tập hợp được điều chỉnh, chủ trương đại đoàn kết thì không."
+    },
+    {
+     "text": "Chỉ đối tượng tập hợp thay đổi, còn chính sách và phương pháp tập hợp giữ nguyên",
+     "correct": false,
+     "why": "Sai: giáo trình nói chính sách và phương pháp tập hợp cần điều chỉnh cho phù hợp với đối tượng, không phải giữ nguyên."
     }
    ]
   },
@@ -186,30 +186,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-005",
    "section": "5.2",
    "sectionTitle": "1. Vai trò của đại đoàn kết toàn dân tộc",
-   "page": 168,
+   "page": 169,
    "level": "hieu",
-   "quote": "chiến lược này được duy trì cả trong cách mạng dân tộc dân chủ nhân dân và cách mạng xã hội chủ nghĩa",
-   "question": "Theo Hồ Chí Minh, vì sao chiến lược đại đoàn kết được duy trì trong cả cách mạng dân tộc dân chủ nhân dân và cách mạng xã hội chủ nghĩa?",
+   "quote": "đại đoàn kết toàn đân tộc phải được xác định là nhiệm vụ hàng đầu của Đẳng",
+   "question": "Phát biểu nào KHÔNG đúng với quan điểm của Hồ Chí Minh về đại đoàn kết toàn dân tộc?",
    "options": [
     {
-     "text": "Vì hai giai đoạn cách mạng có yêu cầu và nhiệm vụ giống hệt nhau",
+     "text": "Đại đoàn kết toàn dân tộc là mục tiêu lâu dài của cách mạng, không chỉ là khẩu hiệu chiến lược",
      "correct": false,
-     "why": "Giáo trình nêu rõ mỗi giai đoạn có yêu cầu và nhiệm vụ khác nhau, nên chính sách tập hợp phải điều chỉnh."
+     "why": "Đây là phát biểu đúng: giáo trình khẳng định đại đoàn kết không chỉ là khẩu hiệu chiến lược mà còn là mục tiêu lâu dài của cách mạng."
     },
     {
-     "text": "Vì đại đoàn kết là vấn đề sống còn của dân tộc Việt Nam",
+     "text": "Đại đoàn kết toàn dân tộc phải được quán triệt từ đường lối, chủ trương, chính sách tới hoạt động thực tiễn của Đảng",
+     "correct": false,
+     "why": "Đây là phát biểu đúng: nhiệm vụ đại đoàn kết phải được quán triệt trong tất cả mọi lĩnh vực, từ đường lối, chủ trương, chính sách tới hoạt động thực tiễn."
+    },
+    {
+     "text": "Đại đoàn kết toàn dân tộc là nhiệm vụ hàng đầu của Đảng vì Đảng là lực lượng lãnh đạo cách mạng Việt Nam",
+     "correct": false,
+     "why": "Đây là phát biểu đúng: giáo trình lý giải chính vì Đảng lãnh đạo cách mạng nên đại đoàn kết phải là nhiệm vụ hàng đầu của Đảng."
+    },
+    {
+     "text": "Đại đoàn kết toàn dân tộc là nhiệm vụ hàng đầu của Nhà nước, còn Đảng chỉ có trách nhiệm tuyên truyền, vận động",
      "correct": true,
-     "why": "Giáo trình giải thích: đại đoàn kết mang tính sống còn nên chiến lược được duy trì trong cả hai giai đoạn cách mạng."
-    },
-    {
-     "text": "Vì chính sách và phương pháp tập hợp không bao giờ phải điều chỉnh",
-     "correct": false,
-     "why": "Giáo trình nói chính sách, phương pháp có thể và cần thiết phải điều chỉnh cho phù hợp từng đối tượng."
-    },
-    {
-     "text": "Vì đại đoàn kết chỉ phát huy tác dụng trong cách mạng dân tộc dân chủ nhân dân",
-     "correct": false,
-     "why": "Chiến lược được duy trì cả trong cách mạng xã hội chủ nghĩa, không chỉ giai đoạn trước."
+     "why": "Đây là phát biểu sai: giáo trình xác định đại đoàn kết là nhiệm vụ hàng đầu của Đảng, gắn với vai trò lãnh đạo cách mạng của Đảng, không phải chỉ là việc tuyên truyền, vận động."
     }
    ]
   },
@@ -219,28 +219,28 @@ window.TTHCM_DATA.chapters[5] = {
    "sectionTitle": "1. Vai trò của đại đoàn kết toàn dân tộc",
    "page": 170,
    "level": "hieu",
-   "quote": "Đảng Cộng sản phải có sứ mệnh thức tỉnh, tập hợp, hướng dẫn quần chúng",
-   "question": "Theo Hồ Chí Minh, Đảng Cộng sản có sứ mệnh gì trong sự nghiệp cách mạng của quần chúng?",
+   "quote": "Đại đoàn kết là yêu cầu khách quan của sự nghiệp cách mạng và là đòi hỏi khách quan của quần chúng nhân dân",
+   "question": "Giáo trình lý giải tính khách quan của đại đoàn kết toàn dân tộc dựa trên căn cứ nào?",
    "options": [
     {
-     "text": "Thức tỉnh, tập hợp, hướng dẫn quần chúng, chuyển nhu cầu tự phát thành đòi hỏi tự giác, thành hiện thực có tổ chức trong khối đại đoàn kết",
+     "text": "Cách mạng là sự nghiệp của quần chúng; nếu không đoàn kết thì chính quần chúng sẽ thất bại trong cuộc đấu tranh vì lợi ích của mình",
      "correct": true,
-     "why": "Đúng nội dung trang 170: Đảng thức tỉnh, tập hợp, hướng dẫn quần chúng, chuyển nhu cầu tự phát thành tự giác và tổ chức thành sức mạnh tổng hợp."
+     "why": "Đúng: giáo trình nêu cách mạng là sự nghiệp của quần chúng và đại đoàn kết là đòi hỏi khách quan của quần chúng, vì không đoàn kết thì chính họ thất bại trong cuộc đấu tranh vì lợi ích của chính mình."
     },
     {
-     "text": "Đứng ngoài khối đại đoàn kết để làm trọng tài phân xử giữa các giai cấp",
+     "text": "Cách mạng là sự nghiệp của quần chúng, nhưng quần chúng chỉ đoàn kết được khi đã có đầy đủ lợi ích vật chất",
      "correct": false,
-     "why": "Đảng là hạt nhân lãnh đạo khối đại đoàn kết, không đứng ngoài để phân xử."
+     "why": "Sai: giáo trình không đặt điều kiện phải có đầy đủ lợi ích vật chất; đại đoàn kết là đòi hỏi khách quan ngay trong cuộc đấu tranh tự giải phóng của quần chúng."
     },
     {
-     "text": "Chỉ tập hợp giai cấp công nhân, không tập hợp các tầng lớp khác",
+     "text": "Đại đoàn kết là yêu cầu khách quan của cách mạng, song chỉ đặt ra trong giai đoạn giành chính quyền",
      "correct": false,
-     "why": "Khối đại đoàn kết gồm toàn thể nhân dân, không phân biệt giai cấp, tầng lớp."
+     "why": "Sai: đại đoàn kết là vấn đề sống còn và được duy trì cả trong cách mạng dân tộc dân chủ nhân dân lẫn cách mạng xã hội chủ nghĩa, không chỉ ở giai đoạn giành chính quyền."
     },
     {
-     "text": "Biến mọi nhu cầu của quần chúng thành khẩu hiệu tuyên truyền",
+     "text": "Đại đoàn kết là đòi hỏi tự phát của quần chúng, nên Đảng không cần thức tỉnh, tập hợp, hướng dẫn",
      "correct": false,
-     "why": "Đảng chuyển nhu cầu tự phát thành đòi hỏi tự giác và hiện thực có tổ chức, không chỉ thành khẩu hiệu."
+     "why": "Sai: giáo trình khẳng định Đảng phải có sứ mệnh thức tỉnh, tập hợp, hướng dẫn quần chúng, chuyển đòi hỏi tự phát thành tự giác."
     }
    ]
   },
@@ -250,28 +250,28 @@ window.TTHCM_DATA.chapters[5] = {
    "sectionTitle": "1. Vai trò của đại đoàn kết toàn dân tộc",
    "page": 168,
    "level": "van-dung",
-   "quote": "chính sách và phương pháp tập hợp đại đoàn kết có thể và cần thiết phải điều chỉnh cho phù hợp với từng đối tượng",
-   "question": "Trong một đợt vận động quần chúng, đối tượng tham gia thay đổi theo từng giai đoạn nên cách tập hợp cũ không còn hiệu quả; có ý kiến đề nghị từ bỏ chủ trương đại đoàn kết. Vận dụng tư tưởng Hồ Chí Minh, cách xử lý đúng là gì?",
+   "quote": "chiến lược này được duy trì cả trong cách mạng dân tộc dân chủ nhân dân và cách mạng xã hội chủ nghĩa",
+   "question": "Sau khi đất nước giành được độc lập, một cán bộ đề nghị “tạm gác” chủ trương đại đoàn kết toàn dân tộc để tập trung xây dựng kinh tế. Vận dụng tư tưởng Hồ Chí Minh, ý kiến nào đúng?",
    "options": [
     {
-     "text": "Giữ nguyên cả chính sách lẫn phương pháp tập hợp cũ cho mọi đối tượng",
-     "correct": false,
-     "why": "Ngược với yêu cầu điều chỉnh chính sách, phương pháp cho phù hợp với từng đối tượng."
-    },
-    {
-     "text": "Từ bỏ chủ trương đại đoàn kết vì đối tượng đã thay đổi",
-     "correct": false,
-     "why": "Giáo trình khẳng định không bao giờ được thay đổi chủ trương đại đoàn kết toàn dân tộc."
-    },
-    {
-     "text": "Điều chỉnh chính sách và phương pháp tập hợp cho phù hợp đối tượng mới, nhưng giữ nguyên chủ trương đại đoàn kết",
+     "text": "Không nên, vì đây là chiến lược lâu dài, nhất quán, được duy trì cả trong cách mạng dân tộc dân chủ nhân dân và cách mạng xã hội chủ nghĩa",
      "correct": true,
-     "why": "Đúng như giáo trình: chính sách, phương pháp có thể điều chỉnh theo đối tượng, nhưng chủ trương đại đoàn kết không thay đổi."
+     "why": "Đúng: đại đoàn kết là vấn đề sống còn của dân tộc nên chiến lược này được duy trì trong cả hai thời kỳ cách mạng, không thể tạm gác khi chuyển sang xây dựng đất nước."
     },
     {
-     "text": "Chỉ tập hợp những đối tượng đã từng tham gia giai đoạn trước",
+     "text": "Nên, vì đại đoàn kết chỉ là chiến lược của thời kỳ cách mạng dân tộc dân chủ nhân dân, sang thời kỳ xã hội chủ nghĩa phải thay bằng chiến lược khác",
      "correct": false,
-     "why": "Khối đại đoàn kết hướng tới mọi người dân; không có quy định chỉ tập hợp đối tượng cũ."
+     "why": "Sai: giáo trình khẳng định chiến lược đại đoàn kết được duy trì cả trong cách mạng xã hội chủ nghĩa, không dừng lại ở thời kỳ dân tộc dân chủ nhân dân."
+    },
+    {
+     "text": "Nên, nhưng chỉ tạm gác việc đoàn kết toàn dân, còn đoàn kết trong Đảng vẫn phải được duy trì chặt chẽ như trước để giữ vai trò hạt nhân",
+     "correct": false,
+     "why": "Sai: tách rời đoàn kết trong Đảng với đoàn kết toàn dân là trái quan điểm coi đoàn kết trong Đảng là hạt nhân, điều kiện cho đoàn kết ngoài xã hội; cả hai đều phải duy trì."
+    },
+    {
+     "text": "Không nên, vì đại đoàn kết là mục tiêu duy nhất của cách mạng xã hội chủ nghĩa, còn các nhiệm vụ khác không cần đặt ra",
+     "correct": false,
+     "why": "Sai: đại đoàn kết là mục tiêu, nhiệm vụ hàng đầu chứ không phải mục tiêu duy nhất; cách mạng xã hội chủ nghĩa còn nhiều nhiệm vụ khác."
     }
    ]
   },
@@ -279,30 +279,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-008",
    "section": "5.2",
    "sectionTitle": "1. Vai trò của đại đoàn kết toàn dân tộc",
-   "page": 169,
+   "page": 168,
    "level": "van-dung",
-   "quote": "quán triệt trong tất cả mọi lĩnh vực, từ đường lối, chủ trương, chính sách, tới hoạt động thực tiễn của Đẳng",
-   "question": "Một cán bộ cho rằng đại đoàn kết chỉ cần tuyên truyền trong các buổi họp, không cần thể hiện trong chính sách và công việc hằng ngày. Vận dụng tư tưởng Hồ Chí Minh về vai trò của đại đoàn kết, nên góp ý thế nào?",
+   "quote": "chủ trương đại đoàn kết toàn dân tộc, vì đó là nhân tố quyết định sự thành bại của cách mạng",
+   "question": "Một bài tiểu luận viết: “Đoàn kết chỉ là truyền thống tốt đẹp của dân tộc, không phải nhân tố quyết định thắng lợi của cách mạng.” Cần sửa luận điểm này thế nào cho đúng với tư tưởng Hồ Chí Minh?",
    "options": [
     {
-     "text": "Đại đoàn kết phải được quán triệt trong mọi lĩnh vực: đường lối, chủ trương, chính sách và cả hoạt động thực tiễn",
+     "text": "Đoàn kết không chỉ là truyền thống mà còn là chiến lược lâu dài, nhất quán và là nhân tố quyết định sự thành bại của cách mạng",
      "correct": true,
-     "why": "Giáo trình yêu cầu nhiệm vụ đại đoàn kết được quán triệt từ đường lối, chính sách tới thực tiễn, không chỉ tuyên truyền."
+     "why": "Đúng: giáo trình khẳng định đại đoàn kết là chiến lược lâu dài, nhất quán và là nhân tố quyết định sự thành bại của cách mạng, không chỉ là truyền thống."
     },
     {
-     "text": "Chỉ cần tuyên truyền là đủ vì đại đoàn kết chỉ là khẩu hiệu chiến lược",
+     "text": "Đoàn kết là truyền thống tốt đẹp, nhưng chỉ quyết định thắng lợi trong kháng chiến chống ngoại xâm",
      "correct": false,
-     "why": "Đại đoàn kết không chỉ là khẩu hiệu mà còn là mục tiêu lâu dài, nhiệm vụ hàng đầu, phải đi vào chính sách và thực tiễn."
+     "why": "Sai: vai trò quyết định của đại đoàn kết được xác định cho toàn bộ sự nghiệp cách mạng, không giới hạn ở kháng chiến chống ngoại xâm."
     },
     {
-     "text": "Nên giao đại đoàn kết cho một cơ quan chuyên trách, cán bộ khác không cần tham gia",
+     "text": "Đoàn kết là một trong nhiều nhân tố, không giữ vai trò quyết định đối với thắng lợi của cách mạng",
      "correct": false,
-     "why": "Nhiệm vụ này quán triệt trong tất cả mọi lĩnh vực hoạt động của Đảng, không của riêng một cơ quan."
+     "why": "Sai: giáo trình xem đại đoàn kết là nhân tố quyết định sự thành bại của cách mạng, không chỉ là một nhân tố ngang hàng với các nhân tố khác."
     },
     {
-     "text": "Chỉ cần thực hiện ở giai đoạn cách mạng xã hội chủ nghĩa",
+     "text": "Đoàn kết là nhân tố quyết định thắng lợi, nhưng không phải là chiến lược lâu dài của cách mạng",
      "correct": false,
-     "why": "Đại đoàn kết được duy trì xuyên suốt cả cách mạng dân tộc dân chủ nhân dân và cách mạng xã hội chủ nghĩa."
+     "why": "Sai: đại đoàn kết vừa có ý nghĩa quyết định, vừa là chiến lược lâu dài, nhất quán của cách mạng Việt Nam."
     }
    ]
   },
@@ -310,30 +310,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-009",
    "section": "5.3",
    "sectionTitle": "2. Lực lượng của khối đại đoàn kết toàn dân tộc",
-   "page": 172,
+   "page": 170,
    "level": "nho",
-   "quote": "nền tảng cho khối đại đoàn kết toàn dân tộc theo quan điểm của Hồ Chí Minh là công nhân, nông dân và trí thức",
-   "question": "Theo Hồ Chí Minh, nền tảng của khối đại đoàn kết toàn dân tộc là những lực lượng nào?",
+   "quote": "được hiểu với nghĩa vừa là con người Việt Nam cụ thể, vừa là một tập hợp đông đảo quần chúng nhân dân",
+   "question": "Theo giáo trình, “Nhân dân” trong tư tưởng Hồ Chí Minh được hiểu với hai nghĩa nào?",
    "options": [
     {
-     "text": "Công nhân và nông dân",
-     "correct": false,
-     "why": "Còn thiếu trí thức - một thành phần của nền tảng theo giáo trình."
-    },
-    {
-     "text": "Công nhân, nông dân và trí thức",
+     "text": "Vừa là con người Việt Nam cụ thể, vừa là tập hợp đông đảo quần chúng nhân dân",
      "correct": true,
-     "why": "Giáo trình kết luận rõ nền tảng là công nhân, nông dân và trí thức, tức đại đa số nhân dân lao động."
+     "why": "Đúng: giáo trình nêu “Nhân dân” vừa là con người Việt Nam cụ thể, vừa là một tập hợp đông đảo quần chúng nhân dân, cả hai đều là chủ thể của khối đại đoàn kết."
     },
     {
-     "text": "Toàn thể nhân dân Việt Nam yêu nước",
+     "text": "Vừa là giai cấp công nhân, vừa là giai cấp nông dân",
      "correct": false,
-     "why": "Đây là chủ thể của khối đại đoàn kết, còn nền tảng là công nhân, nông dân, trí thức."
+     "why": "Sai: công nhân và nông dân là bộ phận của lực lượng nền tảng, không phải hai nghĩa của khái niệm “Nhân dân”."
     },
     {
-     "text": "Các đảng phái, tôn giáo và tầng lớp trí thức",
+     "text": "Vừa là nhân dân trong nước, vừa là kiều bào ở nước ngoài",
      "correct": false,
-     "why": "Đảng phái, tôn giáo là lực lượng tham gia khối đại đoàn kết, không phải nền tảng của khối."
+     "why": "Sai: đây là phạm vi địa bàn của chủ thể, không phải hai nghĩa của khái niệm “Nhân dân” mà giáo trình nêu."
+    },
+    {
+     "text": "Vừa là người lao động chân tay, vừa là tầng lớp trí thức",
+     "correct": false,
+     "why": "Sai: đây là cách phân chia theo lao động và tầng lớp, không phải hai nghĩa của “Nhân dân” trong tư tưởng Hồ Chí Minh."
     }
    ]
   },
@@ -343,28 +343,28 @@ window.TTHCM_DATA.chapters[5] = {
    "sectionTitle": "2. Lực lượng của khối đại đoàn kết toàn dân tộc",
    "page": 171,
    "level": "hieu",
-   "quote": "tập hợp, đoàn kết được tất cả mọi người dân vào một khối thống nhất, không phân biệt dân tộc, giai cấp, tầng lớp",
-   "question": "Cách hiểu nào đúng nhất về chủ thể của khối đại đoàn kết toàn dân tộc theo Hồ Chí Minh?",
+   "quote": "phải đứng vững trên lập trường giai cấp công nhân, giải quyết hài hòa mối quan hệ giữa giai cấp, dân tộc",
+   "question": "Yêu cầu “không bỏ sót một lực lượng nào” trong xây dựng khối đại đoàn kết được giáo trình gắn với cách giải quyết quan hệ nào?",
    "options": [
     {
-     "text": "Là toàn thể nhân dân Việt Nam yêu nước, không phân biệt dân tộc, giai cấp, tầng lớp, đảng phái, tôn giáo, lứa tuổi, giới tính, nghề nghiệp, trong nước hay ngoài nước",
+     "text": "Đứng vững trên lập trường giai cấp công nhân, giải quyết hài hòa quan hệ giữa giai cấp và dân tộc",
      "correct": true,
-     "why": "Đúng theo giáo trình: chủ thể gồm toàn thể nhân dân, mọi người Việt Nam yêu nước, không phân biệt các khác biệt xã hội."
+     "why": "Đúng: giáo trình yêu cầu đứng vững trên lập trường giai cấp công nhân, giải quyết hài hòa mối quan hệ giai cấp – dân tộc để tập hợp lực lượng, không bỏ sót lực lượng nào."
     },
     {
-     "text": "Chỉ gồm công nhân, nông dân và trí thức",
+     "text": "Đứng trên lập trường của giai cấp nông dân, giải quyết hài hòa quan hệ giữa nông dân và trí thức",
      "correct": false,
-     "why": "Đó là nền tảng của khối đại đoàn kết, không phải toàn bộ chủ thể."
+     "why": "Sai: lập trường được xác định là lập trường giai cấp công nhân, không phải lập trường giai cấp nông dân."
     },
     {
-     "text": "Chỉ gồm những người sinh sống trong nước",
+     "text": "Đứng trên lập trường của toàn dân tộc, gác lại quan hệ giai cấp để dễ tập hợp lực lượng",
      "correct": false,
-     "why": "Giáo trình gồm cả người trong nước hay ở ngoài nước."
+     "why": "Sai: giáo trình không yêu cầu gác lại quan hệ giai cấp mà phải đứng vững trên lập trường giai cấp công nhân và giải quyết hài hòa quan hệ giai cấp – dân tộc."
     },
     {
-     "text": "Chỉ gồm cán bộ, đảng viên của Đảng Cộng sản",
+     "text": "Đứng vững trên lập trường giai cấp công nhân, chỉ tập hợp những người đã giác ngộ giai cấp",
      "correct": false,
-     "why": "Chủ thể là toàn thể nhân dân; từ \"ta\" vừa là Đảng nói riêng vừa là mọi người dân nói chung."
+     "why": "Sai: yêu cầu là không bỏ sót lực lượng nào miễn có lòng trung thành và sẵn sàng phục vụ Tổ quốc, không phải chỉ tập hợp người đã giác ngộ giai cấp."
     }
    ]
   },
@@ -372,30 +372,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-011",
    "section": "5.3",
    "sectionTitle": "2. Lực lượng của khối đại đoàn kết toàn dân tộc",
-   "page": 171,
+   "page": 172,
    "level": "hieu",
-   "quote": "phải đứng vững trên lập trường giai cấp công nhân, giải quyết hài hòa mối quan hệ giữa giai cấp, dân tộc",
-   "question": "Vì sao khi xây dựng khối đại đoàn kết, Hồ Chí Minh yêu cầu đứng vững trên lập trường giai cấp công nhân?",
+   "quote": "Nó cũng như cái nền của nhà, gốc của cây",
+   "question": "Hình ảnh “cái nền của nhà, gốc của cây” được Hồ Chí Minh dùng để nói lên điều gì về lực lượng nền tảng của khối đại đoàn kết?",
    "options": [
     {
-     "text": "Để chỉ kết nạp công nhân vào khối đại đoàn kết",
-     "correct": false,
-     "why": "Khối đại đoàn kết gồm toàn thể nhân dân, không chỉ công nhân."
-    },
-    {
-     "text": "Để loại trừ các tầng lớp không thuộc lao động chân tay",
-     "correct": false,
-     "why": "Giáo trình không loại trừ ai, còn phải đoàn kết các tầng lớp nhân dân khác."
-    },
-    {
-     "text": "Để đặt lợi ích giai cấp lên trên lợi ích dân tộc",
-     "correct": false,
-     "why": "Yêu cầu là giải quyết hài hòa quan hệ giai cấp - dân tộc, không đặt cái này lên trên cái kia."
-    },
-    {
-     "text": "Để giải quyết hài hòa quan hệ giai cấp - dân tộc, tập hợp lực lượng mà không bỏ sót ai trung thành và sẵn sàng phục vụ Tổ quốc",
+     "text": "Đó là nền gốc của đại đoàn kết; có nền vững, gốc tốt mới đoàn kết được các tầng lớp nhân dân khác",
      "correct": true,
-     "why": "Giáo trình nêu mục đích: giải quyết hài hòa mối quan hệ giai cấp, dân tộc để tập hợp lực lượng, không bỏ sót lực lượng nào."
+     "why": "Đúng: công nhân, nông dân, trí thức là nền gốc của đại đoàn kết, ví như nền của nhà, gốc của cây; nền vững, gốc tốt thì mới mở rộng đoàn kết các tầng lớp khác."
+    },
+    {
+     "text": "Đó là lực lượng duy nhất cần đoàn kết, còn các tầng lớp khác chỉ là phần ngọn không quan trọng",
+     "correct": false,
+     "why": "Sai: sau khi có nền vững, gốc tốt, giáo trình vẫn yêu cầu phải đoàn kết các tầng lớp nhân dân khác, không phải chỉ đoàn kết nền tảng."
+    },
+    {
+     "text": "Đó là lực lượng giữ vai trò quyết định, thay thế cho toàn bộ khối đại đoàn kết toàn dân tộc",
+     "correct": false,
+     "why": "Sai: nền tảng không thay thế khối đại đoàn kết mà là cơ sở để khối đó được củng cố và mở rộng."
+    },
+    {
+     "text": "Đó là lực lượng chỉ cần thiết khi cách mạng gặp khó khăn, thử thách",
+     "correct": false,
+     "why": "Sai: nền tảng được xác định thường xuyên, có vai trò bảo đảm cho khối đại đoàn kết không bị suy yếu, không chỉ trong lúc khó khăn."
     }
    ]
   },
@@ -406,27 +406,27 @@ window.TTHCM_DATA.chapters[5] = {
    "page": 172,
    "level": "van-dung",
    "quote": "Nhưng đã có nền vững, gốc tốt, còn phải đoàn kết các tầng lớp nhân dân khác",
-   "question": "Trong một hội nghị, có ý kiến cho rằng khối đại đoàn kết chỉ cần tập hợp công nhân, nông dân, trí thức vì đó là nền tảng, không cần mời các tầng lớp khác. Vận dụng tư tưởng Hồ Chí Minh, nên phản hồi thế nào?",
+   "question": "Một cán bộ Mặt trận cho rằng: “Chỉ cần xây dựng khối đoàn kết trong công nhân, nông dân, trí thức; các tầng lớp khác không quan trọng.” Vận dụng quan điểm Hồ Chí Minh, nhận xét nào đúng?",
    "options": [
     {
-     "text": "Đồng ý, chỉ cần nền tảng là đủ để khối đại đoàn kết mạnh",
-     "correct": false,
-     "why": "Ngược với yêu cầu vẫn phải đoàn kết các tầng lớp nhân dân khác."
-    },
-    {
-     "text": "Nền tảng phải vững nhưng vẫn phải đoàn kết các tầng lớp nhân dân khác; có nền vững thì khối đại đoàn kết mới mở rộng",
+     "text": "Sai, vì công – nông – trí thức là nền tảng, nhưng sau khi có nền vững còn phải đoàn kết các tầng lớp nhân dân khác",
      "correct": true,
-     "why": "Đúng: nền tảng càng được củng cố vững chắc thì khối đại đoàn kết càng có thể mở rộng, và vẫn phải đoàn kết các tầng lớp khác."
+     "why": "Đúng: giáo trình nêu rõ đã có nền vững, gốc tốt vẫn còn phải đoàn kết các tầng lớp nhân dân khác; thu hẹp như vậy là bỏ sót lực lượng."
     },
     {
-     "text": "Đồng ý, vì mở rộng sang tầng lớp khác sẽ làm suy yếu nền tảng",
+     "text": "Đúng, vì ba lực lượng này là nền tảng và đã bao gồm toàn thể nhân dân",
      "correct": false,
-     "why": "Giáo trình khẳng định nền tảng vững giúp khối đại đoàn kết mở rộng, không bị suy yếu."
+     "why": "Sai: công nhân, nông dân, trí thức là nền tảng, không đồng nghĩa với toàn thể nhân dân; còn nhiều tầng lớp khác cần được đoàn kết."
     },
     {
-     "text": "Chỉ mời các tầng lớp khác sau khi đã loại trí thức khỏi khối đoàn kết",
+     "text": "Đúng, vì các tầng lớp khác sẽ tự nguyện đi theo khi nền tảng đã vững",
      "correct": false,
-     "why": "Trí thức là một bộ phận của nền tảng, không thể loại trừ."
+     "why": "Sai: giáo trình yêu cầu phải đoàn kết các tầng lớp khác chứ không thụ động chờ họ tự nguyện đi theo."
+    },
+    {
+     "text": "Sai, vì phải đoàn kết các tầng lớp khác trước rồi mới xây dựng nền tảng công – nông – trí thức",
+     "correct": false,
+     "why": "Sai: trật tự bị đảo ngược; nền tảng công – nông – trí thức phải được xây dựng vững chắc trước, làm cơ sở mở rộng đoàn kết."
     }
    ]
   },
@@ -436,28 +436,28 @@ window.TTHCM_DATA.chapters[5] = {
    "sectionTitle": "2. Lực lượng của khối đại đoàn kết toàn dân tộc",
    "page": 172,
    "level": "van-dung",
-   "quote": "yếu tố “hạt nhân” là sự đoàn kết và thống nhất trong Đẳng vì đó là điều kiện cho sự đoàn kết ngoài xã hội",
-   "question": "Chi bộ của một xã có mâu thuẫn nội bộ, các cán bộ chia phe, kéo theo sự rạn nứt trong các đoàn thể nhân dân. Vận dụng quan điểm của Hồ Chí Minh về khối đại đoàn kết, việc cần làm trước hết là gì?",
+   "quote": "yếu tố hạt nhân là sự đoàn kết và thống nhất trong Đẳng vì đó là điều kiện cho sự đoàn kết ngoài xã hội",
+   "question": "Một chi bộ để xảy ra mất đoàn kết nội bộ và cho rằng đó chỉ là chuyện riêng trong Đảng, không ảnh hưởng đến khối đại đoàn kết toàn dân tộc. Vận dụng tư tưởng Hồ Chí Minh, nhận xét nào đúng?",
    "options": [
     {
-     "text": "Củng cố sự đoàn kết, thống nhất trong Đảng (chi bộ) vì đó là điều kiện cho sự đoàn kết ngoài xã hội",
+     "text": "Sai, vì đoàn kết thống nhất trong Đảng là hạt nhân và là điều kiện cho sự đoàn kết ngoài xã hội",
      "correct": true,
-     "why": "Đúng: sự đoàn kết và thống nhất trong Đảng là \"hạt nhân\", là điều kiện cho đoàn kết ngoài xã hội."
+     "why": "Đúng: giáo trình xác định sự đoàn kết, thống nhất trong Đảng là yếu tố hạt nhân, là điều kiện cho sự đoàn kết ngoài xã hội."
     },
     {
-     "text": "Giải tán các đoàn thể đang rạn nứt để lập đoàn thể mới",
+     "text": "Đúng, vì đoàn kết trong Đảng và đoàn kết toàn dân tộc là hai lĩnh vực độc lập, không tác động nhau",
      "correct": false,
-     "why": "Không giải quyết được hạt nhân, lại làm mất lực lượng đoàn kết ngoài xã hội."
+     "why": "Sai: giáo trình khẳng định sự đoàn kết của Đảng càng được củng cố thì sự đoàn kết toàn dân tộc càng được tăng cường."
     },
     {
-     "text": "Chờ các đoàn thể tự ổn định rồi mới bàn đến nội bộ chi bộ",
+     "text": "Đúng, vì hạt nhân của khối đại đoàn kết là liên minh công – nông – trí thức, không phải Đảng",
      "correct": false,
-     "why": "Đảo ngược thứ tự: đoàn kết trong Đảng là điều kiện cho đoàn kết ngoài xã hội."
+     "why": "Sai: liên minh công – nông – trí thức là nền tảng, còn hạt nhân của khối đại đoàn kết là sự đoàn kết, thống nhất trong Đảng."
     },
     {
-     "text": "Quy trách nhiệm mâu thuẫn cho nhân dân và các đoàn thể",
+     "text": "Sai, nhưng chỉ vì mất đoàn kết nội bộ sẽ ảnh hưởng đến uy tín của người đứng đầu chi bộ",
      "correct": false,
-     "why": "Mâu thuẫn xuất phát từ nội bộ chi bộ; Đảng đoàn kết thì dân tộc mới đoàn kết, gắn bó máu thịt với nhân dân."
+     "why": "Sai: lý do không phải là uy tín cá nhân, mà là đoàn kết trong Đảng là hạt nhân, điều kiện cho đoàn kết ngoài xã hội."
     }
    ]
   },
@@ -467,28 +467,28 @@ window.TTHCM_DATA.chapters[5] = {
    "sectionTitle": "3. Điều kiện để xây dựng khối đại đoàn kết toàn dân tộc",
    "page": 173,
    "level": "nho",
-   "quote": "Một là, phải lấy lợi ích chung làm điểm quy tụ, đồng thời tôn trọng các lợi ích khác biệt chính đáng",
-   "question": "Theo Hồ Chí Minh, yêu cầu nào được đặt ra khi xử lý quan hệ lợi ích để xây dựng khối đại đoàn kết?",
+   "quote": "Mục đích chung của Mặt trận được Hồ Chí Minh xác định cụ thể, phù hợp với từng giai đoạn cách mạng",
+   "question": "Theo giáo trình, mục đích chung của Mặt trận được Hồ Chí Minh xác định như thế nào?",
    "options": [
     {
-     "text": "Chỉ giữ lợi ích chung, gạt bỏ mọi lợi ích riêng",
-     "correct": false,
-     "why": "Giáo trình yêu cầu tôn trọng cả các lợi ích khác biệt chính đáng, không gạt bỏ."
-    },
-    {
-     "text": "Đặt lợi ích cá nhân lên trên lợi ích dân tộc",
-     "correct": false,
-     "why": "Đoàn kết lấy lợi ích tối cao của dân tộc, lợi ích căn bản của nhân dân lao động làm mục tiêu."
-    },
-    {
-     "text": "Không cần xử lý quan hệ lợi ích vì tự khắc sẽ đoàn kết",
-     "correct": false,
-     "why": "Giáo trình nhấn mạnh chỉ xử lý tốt quan hệ lợi ích mới đoàn kết được lực lượng."
-    },
-    {
-     "text": "Lấy lợi ích chung làm điểm quy tụ, đồng thời tôn trọng các lợi ích khác biệt chính đáng",
+     "text": "Cụ thể, phù hợp với từng giai đoạn cách mạng, nhằm tập hợp cao nhất lực lượng dân tộc",
      "correct": true,
-     "why": "Đây là điều kiện \"Một là\" trong bốn điều kiện xây dựng khối đại đoàn kết."
+     "why": "Đúng: mục đích chung của Mặt trận được xác định cụ thể, phù hợp với từng giai đoạn cách mạng, nhằm tập hợp tới mức cao nhất lực lượng dân tộc."
+    },
+    {
+     "text": "Cố định, không thay đổi qua các giai đoạn cách mạng",
+     "correct": false,
+     "why": "Sai: mục đích chung được xác định phù hợp với từng giai đoạn cách mạng; cái không thay đổi là chủ trương đại đoàn kết, không phải mục đích chung của Mặt trận."
+    },
+    {
+     "text": "Chung chung, chỉ cần nêu một lần khi thành lập Mặt trận",
+     "correct": false,
+     "why": "Sai: giáo trình nhấn mạnh việc xác định cụ thể mục đích chung gắn với từng giai đoạn, không phải nêu chung chung một lần."
+    },
+    {
+     "text": "Theo từng địa phương, không cần thống nhất trong cả nước",
+     "correct": false,
+     "why": "Sai: mục đích chung của Mặt trận gắn với giai đoạn cách mạng và việc tập hợp lực lượng dân tộc, không phải chia theo địa phương."
     }
    ]
   },
@@ -496,30 +496,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-015",
    "section": "5.4",
    "sectionTitle": "3. Điều kiện để xây dựng khối đại đoàn kết toàn dân tộc",
-   "page": 174,
-   "level": "hieu",
-   "quote": "Năm ngón tay cũng có ngón vấn ngón đài. Nhưng vắn dài đều họp nhau lại nơi bàn tay",
-   "question": "Hình ảnh \"Năm ngón tay cũng có ngón vấn ngón đài. Nhưng vắn dài đều họp nhau lại nơi bàn tay\" được Hồ Chí Minh dùng để nói về điều gì?",
+   "page": 175,
+   "level": "nho",
+   "quote": "mácxít Cách mạng là sự nghiệp của quần chúng",
+   "question": "Điều kiện “phải có niềm tin vào nhân dân” được giáo trình lý giải là sự quán triệt nguyên lý mácxít nào?",
    "options": [
     {
-     "text": "Lòng khoan dung, độ lượng, trân trọng phần thiện dù nhỏ nhất ở mỗi người để tập hợp, quy tụ rộng rãi mọi lực lượng",
+     "text": "Cách mạng là sự nghiệp của quần chúng",
      "correct": true,
-     "why": "Giáo trình dùng hình ảnh này khi nói điều kiện thứ ba: khoan dung, độ lượng, trân trọng phần thiện ở mỗi người."
+     "why": "Đúng: giáo trình nêu việc yêu dân, tin dân, dựa vào dân là sự quán triệt sâu sắc nguyên lý mácxít “Cách mạng là sự nghiệp của quần chúng”."
     },
     {
-     "text": "Sự cần thiết của nền tảng công nhân - nông dân - trí thức",
+     "text": "Nước lấy dân làm gốc",
      "correct": false,
-     "why": "Nền tảng được ví như \"nền của nhà, gốc của cây\", không phải hình ảnh bàn tay."
+     "why": "Sai: “Nước lấy dân làm gốc” là truyền thống dân tộc được giáo trình nhắc tới, không phải nguyên lý mácxít."
     },
     {
-     "text": "Vai trò hạt nhân của sự đoàn kết trong Đảng",
+     "text": "Chở thuyền và lật thuyền cũng là dân",
      "correct": false,
-     "why": "Hạt nhân được nói bằng khái niệm \"hạt nhân\", không dùng hình ảnh năm ngón tay."
+     "why": "Sai: đây là câu nói thuộc truyền thống dân tộc, được dẫn để nói về niềm tin vào dân, không phải nguyên lý mácxít."
     },
     {
-     "text": "Việc phân biệt đối tượng để điều chỉnh chính sách tập hợp",
+     "text": "Đoàn kết là sức mạnh",
      "correct": false,
-     "why": "Hình ảnh nhấn mạnh việc chấp nhận khác biệt để quy tụ, không phải điều chỉnh chính sách."
+     "why": "Sai: “Đoàn kết là sức mạnh” là luận điểm của Hồ Chí Minh về vai trò của đoàn kết, không phải nguyên lý mácxít về quần chúng."
     }
    ]
   },
@@ -529,28 +529,28 @@ window.TTHCM_DATA.chapters[5] = {
    "sectionTitle": "3. Điều kiện để xây dựng khối đại đoàn kết toàn dân tộc",
    "page": 173,
    "level": "hieu",
-   "quote": "nếu nước được độc lập mà dân không được hưởng hạnh phúc, tự do thì độc lập cũng chẳng có ý nghĩa gì",
-   "question": "Câu nói \"nếu nước được độc lập mà dân không được hưởng hạnh phúc, tự do thì độc lập cũng chẳng có ý nghĩa gì\" thể hiện quan điểm nào trong tư tưởng đại đoàn kết của Hồ Chí Minh?",
+   "quote": "phải lấy lợi ích chung làm điểm quy tụ, đồng thời tôn trọng các lợi ích khác biệt chính đáng",
+   "question": "Vì sao điều kiện đầu tiên vừa phải “lấy lợi ích chung làm điểm quy tụ” vừa phải “tôn trọng các lợi ích khác biệt chính đáng”?",
    "options": [
     {
-     "text": "Độc lập dân tộc là mục tiêu duy nhất, không cần chú ý đời sống nhân dân",
-     "correct": false,
-     "why": "Câu nói khẳng định độc lập mất ý nghĩa nếu dân không được hưởng hạnh phúc, tự do."
-    },
-    {
-     "text": "Hạnh phúc của nhân dân là việc riêng của từng cá nhân, không liên quan đoàn kết",
-     "correct": false,
-     "why": "Giáo trình gắn hạnh phúc nhân dân với mục tiêu đoàn kết vì nước, vì dân."
-    },
-    {
-     "text": "Đoàn kết phải xuất phát từ mục tiêu vì nước, vì dân, lấy lợi ích tối cao của dân tộc và lợi ích căn bản của nhân dân lao động làm mục tiêu phấn đấu",
+     "text": "Vì quan hệ lợi ích trong xã hội rất đa dạng; chỉ tìm được điểm tương đồng trên cơ sở tôn trọng khác biệt mới đoàn kết được lực lượng",
      "correct": true,
-     "why": "Giáo trình dẫn câu nói này để lý giải vì sao đoàn kết phải dựa trên mục tiêu vì nước, vì dân và lợi ích tối cao của dân tộc."
+     "why": "Đúng: giáo trình yêu cầu chú trọng xử lý các quan hệ lợi ích đa dạng, tìm điểm tương đồng, lợi ích chung thì mới đoàn kết được lực lượng, đồng thời không gạt bỏ lợi ích khác biệt chính đáng."
     },
     {
-     "text": "Chỉ cần đoàn kết để giành độc lập, không cần quan tâm lợi ích kinh tế",
+     "text": "Vì lợi ích chung và lợi ích khác biệt luôn đối lập, không thể cùng tồn tại trong một khối đoàn kết",
      "correct": false,
-     "why": "Đoàn kết nhằm chống áp bức, bóc lột, nghèo nàn, lạc hậu và bảo đảm hạnh phúc, tự do cho dân."
+     "why": "Sai: giáo trình đặt lợi ích chung làm điểm quy tụ nhưng vẫn tôn trọng lợi ích khác biệt chính đáng, không coi hai loại lợi ích là đối lập tuyệt đối."
+    },
+    {
+     "text": "Vì lợi ích chung chỉ là lợi ích của giai cấp công nhân, các lợi ích khác phải phục tùng",
+     "correct": false,
+     "why": "Sai: lợi ích chung được xác định trên lợi ích tối cao của dân tộc và lợi ích căn bản của nhân dân lao động, không phải chỉ của giai cấp công nhân."
+    },
+    {
+     "text": "Vì tôn trọng lợi ích khác biệt chỉ là bước đầu, sau đó phải xóa bỏ để chỉ còn lợi ích chung",
+     "correct": false,
+     "why": "Sai: giáo trình yêu cầu tôn trọng các lợi ích khác biệt chính đáng, không chủ trương xóa bỏ chúng."
     }
    ]
   },
@@ -561,27 +561,27 @@ window.TTHCM_DATA.chapters[5] = {
    "page": 173,
    "level": "hieu",
    "quote": "Truyền thống đó là cội nguồn sức mạnh vô địch để cả dân tộc chiến đấu và chiến thắng thiên tai địch",
-   "question": "Vì sao Hồ Chí Minh cho rằng xây dựng khối đại đoàn kết phải kế thừa truyền thống yêu nước, nhân nghĩa, đoàn kết của dân tộc?",
+   "question": "Giáo trình lý giải truyền thống yêu nước, nhân nghĩa, đoàn kết có vai trò gì đối với việc xây dựng khối đại đoàn kết?",
    "options": [
     {
-     "text": "Vì truyền thống đó là cội nguồn sức mạnh vô địch để cả dân tộc chiến đấu và chiến thắng thiên tai địch họa",
+     "text": "Là cội nguồn sức mạnh vô địch để dân tộc chiến đấu, chiến thắng thiên tai địch họa và giữ vững bản sắc",
      "correct": true,
-     "why": "Đúng: truyền thống hình thành qua hàng ngàn năm dựng nước, giữ nước, là cội nguồn sức mạnh vô địch của dân tộc."
+     "why": "Đúng: giáo trình nêu truyền thống đó là cội nguồn sức mạnh vô địch để cả dân tộc chiến đấu, chiến thắng thiên tai địch họa, làm đất nước trường tồn, bản sắc dân tộc được giữ vững."
     },
     {
-     "text": "Vì truyền thống đó thay thế cho lợi ích chung của dân tộc",
+     "text": "Là yếu tố chỉ có ý nghĩa trong thời kỳ dựng nước, không còn tác dụng khi giữ nước",
      "correct": false,
-     "why": "Truyền thống là một điều kiện để đoàn kết, không thay thế việc lấy lợi ích chung làm điểm quy tụ."
+     "why": "Sai: truyền thống được hình thành, củng cố và phát triển trong suốt quá trình dựng nước và giữ nước, có giá trị bền vững chứ không chỉ ở thời kỳ dựng nước."
     },
     {
-     "text": "Vì truyền thống đó chỉ có ý nghĩa trong quá khứ, không cần cho hiện tại",
+     "text": "Là truyền thống cần kế thừa nhưng không liên quan đến sức mạnh của khối đại đoàn kết",
      "correct": false,
-     "why": "Giáo trình coi đó là giá trị bền vững, lưu truyền qua nhiều thế hệ và vẫn cần kế thừa."
+     "why": "Sai: giáo trình coi truyền thống đó là cội nguồn sức mạnh vô địch, gắn trực tiếp với sức mạnh của khối đại đoàn kết."
     },
     {
-     "text": "Vì truyền thống đó loại bỏ được nhu cầu khoan dung với con người",
+     "text": "Là truyền thống của riêng giai cấp nông dân, không phải của toàn dân tộc",
      "correct": false,
-     "why": "Khoan dung, độ lượng là điều kiện riêng, bổ sung chứ không bị thay thế."
+     "why": "Sai: truyền thống yêu nước, nhân nghĩa, đoàn kết thấm sâu vào tư tưởng, tình cảm của mỗi con người Việt Nam, là của toàn dân tộc."
     }
    ]
   },
@@ -590,29 +590,29 @@ window.TTHCM_DATA.chapters[5] = {
    "section": "5.4",
    "sectionTitle": "3. Điều kiện để xây dựng khối đại đoàn kết toàn dân tộc",
    "page": 174,
-   "level": "van-dung",
-   "quote": "Đối với những đồng bào lạc lối lầm đường, ta phải lấy tình thân ái mà cảm hóa họ",
-   "question": "Một số thanh niên từng lạc lối, có hành vi sai trái, nay muốn tham gia hoạt động cộng đồng. Vận dụng điều kiện về lòng khoan dung, độ lượng của Hồ Chí Minh, cách ứng xử phù hợp là gì?",
+   "level": "hieu",
+   "quote": "trong mỗi cá nhân cũng như mỗi cộng đồng đều có những ưu điểm, khuyết điểm, mặt tốt, mặt xấu",
+   "question": "Căn cứ nào được giáo trình dùng để lý giải yêu cầu “có lòng khoan dung, độ lượng với con người”?",
    "options": [
     {
-     "text": "Loại trừ vĩnh viễn vì họ đã từng sai trái",
-     "correct": false,
-     "why": "Trái với khoan dung, độ lượng và việc cảm hóa đồng bào lạc lối lầm đường."
-    },
-    {
-     "text": "Lấy tình thân ái mà cảm hóa, trân trọng phần thiện dù nhỏ nhất để họ được quy tụ và tiến bộ",
+     "text": "Mỗi cá nhân, cộng đồng đều có ưu điểm và khuyết điểm; trân trọng phần thiện dù nhỏ nhất mới quy tụ rộng rãi lực lượng",
      "correct": true,
-     "why": "Đúng với giáo trình: với đồng bào lạc lối lầm đường phải lấy tình thân ái cảm hóa; khoan dung để quy tụ rộng rãi."
+     "why": "Đúng: giáo trình nêu mỗi cá nhân, cộng đồng đều có ưu điểm, khuyết điểm, mặt tốt, mặt xấu; vì lợi ích cách mạng phải khoan dung, trân trọng phần thiện dù nhỏ nhất để tập hợp rộng rãi lực lượng."
     },
     {
-     "text": "Chỉ tiếp nhận khi họ đã hoàn toàn hoàn hảo",
+     "text": "Vì mọi người Việt Nam đều chỉ có mặt tốt, nên không cần đấu tranh với cái xấu",
      "correct": false,
-     "why": "Giáo trình thừa nhận mỗi người đều có ưu điểm, khuyết điểm và trân trọng phần thiện dù nhỏ nhất."
+     "why": "Sai: giáo trình khẳng định mỗi người đều có cả ưu điểm và khuyết điểm, mặt tốt và mặt xấu, không phải chỉ có mặt tốt."
     },
     {
-     "text": "Giao việc nặng nhất để thử thách trước khi cho tham gia",
+     "text": "Vì khoan dung là truyền thống có sẵn nên chỉ cần kế thừa, không cần giáo dục, rèn luyện",
      "correct": false,
-     "why": "Đây không phải cách khoan dung, cảm hóa mà giáo trình nêu."
+     "why": "Sai: giáo trình đặt khoan dung như một điều kiện phải thực hiện trong xây dựng khối đại đoàn kết, không phải thứ có sẵn khỏi cần rèn luyện."
+    },
+    {
+     "text": "Vì khoan dung nhằm tránh mọi cuộc đấu tranh tư tưởng trong nội bộ khối đại đoàn kết",
+     "correct": false,
+     "why": "Sai: khoan dung, độ lượng nhằm cảm hóa, quy tụ lực lượng chứ không phải để tránh mọi cuộc đấu tranh tư tưởng."
     }
    ]
   },
@@ -622,59 +622,59 @@ window.TTHCM_DATA.chapters[5] = {
    "sectionTitle": "3. Điều kiện để xây dựng khối đại đoàn kết toàn dân tộc",
    "page": 174,
    "level": "van-dung",
-   "quote": "yêu dân, tin dân, dựa vào dân, sống, phấn đấu vì hạnh phúc của nhân dân là nguyên tắc tối cao trong cuộc sống",
-   "question": "Một cán bộ huyện cho rằng dân địa phương chưa hiểu biết nên chỉ cần ra quyết định rồi thông báo, không cần lắng nghe ý kiến. Vận dụng điều kiện về niềm tin vào nhân dân của Hồ Chí Minh, nên khuyên gì?",
+   "quote": "Đối với những đồng bào lạc lối lầm đường, ta phải lấy tình thân ái mà cảm hóa họ",
+   "question": "Trong một khu dân cư, có hộ từng chống đối việc hiến đất làm đường, nay đã hối cải. Một số người đề nghị “loại hộ đó ra khỏi mọi phong trào”. Vận dụng tư tưởng Hồ Chí Minh, nên xử lý thế nào?",
    "options": [
     {
-     "text": "Chỉ cần thông báo là đủ vì dân không thể tham gia quản lý",
-     "correct": false,
-     "why": "Trái với nguyên tắc yêu dân, tin dân, dựa vào dân; dân là chủ thể của khối đại đoàn kết."
-    },
-    {
-     "text": "Cán bộ có trình độ cao hơn dân nên không cần đối thoại",
-     "correct": false,
-     "why": "Giáo trình nhấn mạnh nguyên tắc tối cao là phục vụ hạnh phúc nhân dân, không dựa vào tự đánh giá trình độ."
-    },
-    {
-     "text": "Chỉ lắng nghe khi dân đề nghị, còn việc quyết định giao hết cho cấp trên",
-     "correct": false,
-     "why": "Không thể hiện việc dựa vào dân; giáo trình yêu cầu dựa vào dân một cách chủ động."
-    },
-    {
-     "text": "Phải yêu dân, tin dân, dựa vào dân, vì hạnh phúc nhân dân là nguyên tắc tối cao; cần lắng nghe khi hoạch định và thực thi",
+     "text": "Lấy tình thân ái mà cảm hóa, trân trọng phần thiện để tiếp tục quy tụ họ vào khối đoàn kết",
      "correct": true,
-     "why": "Đúng: niềm tin vào nhân dân là điều kiện để thực hiện đại đoàn kết; dân là chỗ dựa vững chắc và nguồn sức mạnh."
+     "why": "Đúng: với người lạc lối lầm đường, Hồ Chí Minh yêu cầu lấy tình thân ái cảm hóa, trân trọng phần thiện dù nhỏ nhất để mở rộng khối đại đoàn kết."
+    },
+    {
+     "text": "Loại trừ họ để giữ khối đoàn kết trong sạch, chỉ kết nạp người chưa từng sai phạm",
+     "correct": false,
+     "why": "Sai: loại trừ người đã hối cải là trái yêu cầu khoan dung, độ lượng và làm thu hẹp khối đại đoàn kết."
+    },
+    {
+     "text": "Chờ họ tự nguyện tham gia, không cần vận động vì trước đây họ đã có lỗi",
+     "correct": false,
+     "why": "Sai: giáo trình yêu cầu chủ động cảm hóa, tập hợp rộng rãi lực lượng, không thụ động chờ đợi hay trừng phạt vì lỗi cũ."
+    },
+    {
+     "text": "Chỉ khoan dung với người có công, còn người từng chống đối thì không cần đoàn kết",
+     "correct": false,
+     "why": "Sai: khoan dung, độ lượng được đặt ra với con người nói chung, nhất là với đồng bào lạc lối lầm đường, không phân biệt chỉ người có công."
     }
    ]
   },
   {
    "id": "C5-020",
-   "section": "5.5",
-   "sectionTitle": "4. Hình thức, nguyên tắc tổ chức của khối đại đoàn kết toàn dân tộc - Mặt trận dân tộc thống nhất",
+   "section": "5.4",
+   "sectionTitle": "3. Điều kiện để xây dựng khối đại đoàn kết toàn dân tộc",
    "page": 175,
-   "level": "nho",
-   "quote": "mặt trận dân tộc thống nhất đã có những tên gọi khác nhau: Hội Phản đế đồng minh (năm 1930)",
-   "question": "Năm 1930, Mặt trận dân tộc thống nhất ở nước ta mang tên gọi là gì?",
+   "level": "van-dung",
+   "quote": "Dân là chỗ dựa vững chắc đồng thời cũng là nguồn sức mạnh vô địch của khối đại đoàn kết toàn đân tộc",
+   "question": "Một địa phương muốn vận động đồng bào các dân tộc, tôn giáo cùng xây dựng nông thôn mới, nhưng có nhiều nhóm lợi ích khác nhau và một số người từng sai phạm. Cách làm nào phù hợp nhất với các điều kiện xây dựng khối đại đoàn kết?",
    "options": [
     {
-     "text": "Hội Phản đế đồng minh",
+     "text": "Lấy lợi ích chung làm điểm quy tụ, tôn trọng lợi ích khác biệt chính đáng, khoan dung với người từng sai phạm và tin vào nhân dân",
      "correct": true,
-     "why": "Giáo trình nêu Hội Phản đế đồng minh là tên gọi của Mặt trận dân tộc thống nhất vào năm 1930."
+     "why": "Đúng: cách làm hội đủ các điều kiện về lợi ích, khoan dung và niềm tin vào nhân dân, phù hợp với tư tưởng Hồ Chí Minh về xây dựng khối đại đoàn kết."
     },
     {
-     "text": "Mặt trận Việt Minh",
+     "text": "Chỉ lấy lợi ích chung của địa phương làm điểm quy tụ, không cần quan tâm đến lợi ích khác biệt của từng nhóm dân cư",
      "correct": false,
-     "why": "Mặt trận Việt Minh ra đời năm 1941, sau Hội Phản đế đồng minh mười một năm."
+     "why": "Sai: bên cạnh lợi ích chung phải tôn trọng các lợi ích khác biệt chính đáng, nếu không sẽ khó quy tụ lực lượng."
     },
     {
-     "text": "Mặt trận Liên Việt",
+     "text": "Ưu tiên nhóm có lợi ích lớn nhất, còn các nhóm khác phải tự điều chỉnh theo lợi ích chung của địa phương",
      "correct": false,
-     "why": "Mặt trận Liên Việt là tên gọi được nêu vào năm 1951, không phải năm 1930."
+     "why": "Sai: cách làm này tạo bất bình đẳng về lợi ích, trái yêu cầu tìm điểm tương đồng và tôn trọng lợi ích chính đáng của các nhóm."
     },
     {
-     "text": "Mặt trận Tổ quốc Việt Nam",
+     "text": "Loại trừ những người từng sai phạm để bảo đảm khối đoàn kết thuần nhất trước khi mở rộng vận động",
      "correct": false,
-     "why": "Mặt trận Tổ quốc Việt Nam gắn với các năm 1955, 1976, rất lâu sau năm 1930."
+     "why": "Sai: phải khoan dung, độ lượng, trân trọng phần thiện và cảm hóa người lầm đường, không loại trừ họ khỏi khối đoàn kết."
     }
    ]
   },
@@ -682,30 +682,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-021",
    "section": "5.5",
    "sectionTitle": "4. Hình thức, nguyên tắc tổ chức của khối đại đoàn kết toàn dân tộc - Mặt trận dân tộc thống nhất",
-   "page": 175,
+   "page": 176,
    "level": "nho",
-   "quote": "Mặt trận dân tộc thống nhất là nơi quy tụ mọi tổ chức và cá nhân yêu nước",
-   "question": "Theo Hồ Chí Minh, Mặt trận dân tộc thống nhất là nơi quy tụ những ai?",
+   "quote": "Mặt trận Việt Minh (năm 1941), Mặt trận Liên. .Việt (năm 1951), Mặt trận dân tộc giải phóng",
+   "question": "Theo giáo trình, hai tên gọi Mặt trận Việt Minh và Mặt trận Liên Việt gắn với cặp năm nào?",
    "options": [
     {
-     "text": "Mọi tổ chức và cá nhân yêu nước, mọi người dân Việt, cả trong nước và kiều bào",
+     "text": "1941 và 1951",
      "correct": true,
-     "why": "Giáo trình nói rõ Mặt trận quy tụ mọi tổ chức, cá nhân yêu nước và tập hợp mọi người dân nước Việt, cả trong nước và kiều bào sinh sống ở nước ngoài."
+     "why": "Đúng: giáo trình ghi Mặt trận Việt Minh (năm 1941) và Mặt trận Liên Việt (năm 1951)."
     },
     {
-     "text": "Chỉ công nhân, nông dân và trí thức",
+     "text": "1939 và 1960",
      "correct": false,
-     "why": "Công - nông - trí thức là nền tảng của Mặt trận, nhưng Mặt trận còn quy tụ nhiều giai cấp, tầng lớp khác."
+     "why": "Sai: năm 1939 gắn với Mặt trận Nhân dân phản đế Đông Dương, còn năm 1960 gắn với Mặt trận dân tộc giải phóng miền Nam Việt Nam."
     },
     {
-     "text": "Chỉ các đảng phái chính trị và đoàn thể quần chúng",
+     "text": "1951 và 1968",
      "correct": false,
-     "why": "Ngoài đảng phái và đoàn thể, Mặt trận còn tập hợp các cá nhân yêu nước và kiều bào."
+     "why": "Sai: năm 1951 gắn với Mặt trận Liên Việt, còn năm 1968 gắn với Liên minh các lực lượng dân tộc, dân chủ và hòa bình Việt Nam; Mặt trận Việt Minh ra đời năm 1941."
     },
     {
-     "text": "Chỉ những người đang sinh sống trong nước",
+     "text": "1941 và 1976",
      "correct": false,
-     "why": "Giáo trình nhấn mạnh kiều bào sinh sống ở nước ngoài cũng được tập hợp vào Mặt trận."
+     "why": "Sai: năm 1941 đúng với Mặt trận Việt Minh, nhưng năm 1976 gắn với Mặt trận Tổ quốc Việt Nam, không phải Mặt trận Liên Việt."
     }
    ]
   },
@@ -713,30 +713,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-022",
    "section": "5.5",
    "sectionTitle": "4. Hình thức, nguyên tắc tổ chức của khối đại đoàn kết toàn dân tộc - Mặt trận dân tộc thống nhất",
-   "page": 176,
-   "level": "hieu",
-   "quote": "thực chất chỉ là một tổ chức chính trị - xã hội nhằm tập hợp đông đảo các giai cấp, tầng lớp",
-   "question": "Mặt trận dân tộc thống nhất có nhiều tên gọi qua các thời kỳ, nhưng vì sao giáo trình khẳng định đó thực chất chỉ là một tổ chức?",
+   "page": 177,
+   "level": "nho",
+   "quote": "Đảng Cộng sản Việt Nam vừa là thành viên, vừa là lực lượng lãnh đạo, Đảng không có lợi ích riêng",
+   "question": "Giáo trình xác định vị thế của Đảng Cộng sản Việt Nam trong Mặt trận dân tộc thống nhất như thế nào?",
    "options": [
     {
-     "text": "Vì đó là một tổ chức chính trị - xã hội nhằm tập hợp đông đảo các giai cấp, tầng lớp cùng phấn đấu vì mục tiêu chung",
+     "text": "Vừa là thành viên, vừa là lực lượng lãnh đạo",
      "correct": true,
-     "why": "Giáo trình nêu dù nhiều tên gọi, đó là một tổ chức chính trị - xã hội tập hợp đông đảo giai cấp, tầng lớp, dân tộc, tôn giáo, đảng phái, cá nhân yêu nước vì độc lập, thống nhất Tổ quốc và tự do, hạnh phúc của nhân dân."
+     "why": "Đúng: giáo trình viết Đảng Cộng sản Việt Nam vừa là thành viên, vừa là lực lượng lãnh đạo, không có lợi ích riêng mà gắn liền với lợi ích toàn xã hội, toàn dân tộc."
     },
     {
-     "text": "Vì tên gọi chỉ thay đổi một lần khi nước ta giành được độc lập",
+     "text": "Là lực lượng lãnh đạo nhưng đứng ngoài tổ chức Mặt trận",
      "correct": false,
-     "why": "Tên gọi thay đổi theo yêu cầu và nhiệm vụ của từng chặng đường lịch sử, không chỉ một lần khi giành độc lập."
+     "why": "Sai: Đảng vừa là thành viên của Mặt trận, không đứng ngoài tổ chức này."
     },
     {
-     "text": "Vì mỗi thời kỳ lập ra một tổ chức mới hoàn toàn, không liên quan tới tổ chức cũ",
+     "text": "Là thành viên bình đẳng như mọi thành viên khác, không giữ vai trò lãnh đạo",
      "correct": false,
-     "why": "Giáo trình khẳng định ngược lại: tuy nhiều tên gọi nhưng thực chất chỉ là một tổ chức."
+     "why": "Sai: Đảng vừa là thành viên vừa là lực lượng lãnh đạo Mặt trận, không chỉ là thành viên bình đẳng."
     },
     {
-     "text": "Vì các tên gọi đều do một đảng phái duy nhất đặt ra và lãnh đạo",
+     "text": "Là cơ quan cấp trên trực tiếp, thay Mặt trận quyết định mọi công việc",
      "correct": false,
-     "why": "Mặt trận bao gồm nhiều đảng phái, tầng lớp; giáo trình không nói tên gọi do một đảng phái duy nhất đặt ra."
+     "why": "Sai: giáo trình nêu Đảng là thành viên và lực lượng lãnh đạo, không phải cơ quan cấp trên đứng ngoài hay thay Mặt trận quyết định mọi việc."
     }
    ]
   },
@@ -746,28 +746,28 @@ window.TTHCM_DATA.chapters[5] = {
    "sectionTitle": "4. Hình thức, nguyên tắc tổ chức của khối đại đoàn kết toàn dân tộc - Mặt trận dân tộc thống nhất",
    "page": 177,
    "level": "hieu",
-   "quote": "vì họ là người trực tiếp sản xuất tất cả mọi tài phú làm cho xã hội sống",
-   "question": "Vì sao Hồ Chí Minh lấy liên minh công nhân - nông dân - trí thức làm nền tảng của Mặt trận dân tộc thống nhất?",
+   "quote": "mà còn phải thấy vai trò và sự cần thiết phải liên minh với các giai cấp khác, nhất là với đội ngũ trí thức",
+   "question": "Hồ Chí Minh căn dặn không nên chỉ nhấn mạnh vai trò của công nông. Yêu cầu nào sau đây diễn đạt đúng ý Người?",
    "options": [
     {
-     "text": "Vì công nông trực tiếp sản xuất tài phú, đông nhất, bị áp bức nặng nề nhất và chí khí cách mạng bền bỉ hơn các tầng lớp khác",
+     "text": "Phải thấy vai trò và sự cần thiết liên minh với các giai cấp khác, nhất là đội ngũ trí thức",
      "correct": true,
-     "why": "Giáo trình dẫn lý do của Người: họ trực tiếp sản xuất mọi tài phú, đông hơn hết, bị áp bức bóc lột nặng nề hơn hết, chí khí cách mạng chắc chắn, bền bỉ hơn mọi tầng lớp khác."
+     "why": "Đúng: bên cạnh việc lấy liên minh công nông làm nền tảng, Người căn dặn phải thấy vai trò và sự cần thiết phải liên minh với các giai cấp khác, nhất là với đội ngũ trí thức."
     },
     {
-     "text": "Vì họ chiếm đa số ghế trong quốc hội và bộ máy nhà nước",
+     "text": "Phải thay liên minh công nông bằng liên minh công nhân – trí thức làm nền tảng",
      "correct": false,
-     "why": "Giáo trình không dựa vào số ghế trong quốc hội; đây không phải lý do Hồ Chí Minh nêu."
+     "why": "Sai: Người vẫn xác định liên minh công nông là nền tảng của Mặt trận, không thay thế bằng liên minh khác."
     },
     {
-     "text": "Vì họ có học vấn cao nhất và nắm toàn bộ khoa học kỹ thuật",
+     "text": "Phải coi trí thức là lực lượng chủ yếu, còn công nông chỉ là lực lượng bổ sung",
      "correct": false,
-     "why": "Lý do của Người là vai trò sản xuất, sự đông đảo, mức độ bị áp bức và chí khí cách mạng, không phải học vấn."
+     "why": "Sai: Người nói lực lượng chủ yếu trong khối đoàn kết dân tộc là công nông; trí thức là lực lượng cần liên minh, không thay vị trí chủ yếu."
     },
     {
-     "text": "Vì các giai cấp khác không có chí khí cách mạng và không cần đoàn kết",
+     "text": "Phải mở rộng Mặt trận tới mọi tầng lớp nhưng không cần lấy liên minh công nông làm nền tảng",
      "correct": false,
-     "why": "Giáo trình nói Người căn dặn không nên chỉ nhấn mạnh vai trò công nông mà còn phải thấy sự cần thiết liên minh với các giai cấp khác, nhất là trí thức."
+     "why": "Sai: mở rộng Mặt trận phải dựa trên nền tảng liên minh công nhân – nông dân – trí thức."
     }
    ]
   },
@@ -775,30 +775,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-024",
    "section": "5.5",
    "sectionTitle": "4. Hình thức, nguyên tắc tổ chức của khối đại đoàn kết toàn dân tộc - Mặt trận dân tộc thống nhất",
-   "page": 177,
+   "page": 178,
    "level": "hieu",
-   "quote": "khả năng nắm bắt thực tiễn, phát hiện ra quy luật khách quan sự vận động của lịch sử để vạch đường lối",
-   "question": "Theo Hồ Chí Minh, vai trò lãnh đạo của Đảng đối với Mặt trận dân tộc thống nhất được thể hiện chủ yếu ở đâu?",
+   "quote": "cùng nhau bàn bạc công khai, để đi đến nhất trí, loại trừ mọi sự áp đặt hoặc dân chủ hình thức",
+   "question": "Nội dung nào sau đây đúng với nguyên tắc hiệp thương dân chủ trong hoạt động của Mặt trận?",
    "options": [
     {
-     "text": "Ở khả năng nắm bắt thực tiễn, phát hiện quy luật khách quan của lịch sử để vạch ra đường lối và phương pháp cách mạng phù hợp",
+     "text": "Mọi vấn đề được đưa ra để các thành viên bàn bạc công khai, đi đến nhất trí, không áp đặt",
      "correct": true,
-     "why": "Giáo trình nêu đúng như vậy: Đảng lãnh đạo bằng việc nắm thực tiễn, phát hiện quy luật khách quan và vạch đường lối, phương pháp cách mạng phù hợp."
+     "why": "Đúng: hiệp thương dân chủ đòi hỏi mọi vấn đề của Mặt trận được đem ra để tất cả thành viên cùng bàn bạc công khai, đi đến nhất trí, loại trừ áp đặt và dân chủ hình thức."
     },
     {
-     "text": "Ở việc nắm giữ mọi chức vụ trong bộ máy của Mặt trận",
+     "text": "Mọi vấn đề được quyết theo đa số phiếu, không cần bàn bạc công khai",
      "correct": false,
-     "why": "Giáo trình nói Đảng vừa là thành viên, vừa là lực lượng lãnh đạo, không nói Đảng nắm mọi chức vụ."
+     "why": "Sai: nguyên tắc hiệp thương dân chủ là bàn bạc công khai để đi đến nhất trí, không phải biểu quyết theo đa số một cách hình thức."
     },
     {
-     "text": "Ở việc áp đặt ý kiến của mình trong mọi cuộc họp của Mặt trận",
+     "text": "Ban lãnh đạo quyết định trước, hội nghị biểu quyết để hợp thức hóa",
      "correct": false,
-     "why": "Ngược lại, hoạt động của Mặt trận phải theo hiệp thương dân chủ, loại trừ mọi sự áp đặt."
+     "why": "Sai: làm như vậy là áp đặt và dân chủ hình thức, điều mà nguyên tắc hiệp thương dân chủ loại trừ."
     },
     {
-     "text": "Ở việc bao cấp kinh phí hoạt động cho các đoàn thể thành viên",
+     "text": "Chỉ các tổ chức lớn mới có quyền phát biểu, tổ chức nhỏ chỉ nghe và tán thành",
      "correct": false,
-     "why": "Giáo trình không nói Đảng lãnh đạo bằng kinh phí; đây là phương diện không được đề cập."
+     "why": "Sai: hiệp thương dân chủ dành quyền bàn bạc công khai cho tất cả các thành viên, không phân biệt tổ chức lớn hay nhỏ."
     }
    ]
   },
@@ -807,29 +807,29 @@ window.TTHCM_DATA.chapters[5] = {
    "section": "5.5",
    "sectionTitle": "4. Hình thức, nguyên tắc tổ chức của khối đại đoàn kết toàn dân tộc - Mặt trận dân tộc thống nhất",
    "page": 178,
-   "level": "van-dung",
-   "quote": "Mọi vấn đề của Mặt trận đều phải được đem ra để tất cả các thành viên cùng nhau bàn bạc công khai",
-   "question": "Trong một hội nghị của Mặt trận, một nhóm đại biểu cho rằng cứ đưa ý kiến của nhóm mình ra là đủ, không cần nghe nhóm khác. Vận dụng nguyên tắc tổ chức của Mặt trận, cách xử lý đúng nhất là gì?",
+   "level": "hieu",
+   "quote": "Đoàn kết thực sự nghĩa là mục đích phải nhất trí và lập trường cũng phải nhất trí",
+   "question": "Theo Hồ Chí Minh, “đoàn kết thực sự” trong Mặt trận đòi hỏi điều gì?",
    "options": [
     {
-     "text": "Đưa vấn đề cho tất cả thành viên bàn bạc công khai để đi đến nhất trí, tôn trọng lợi ích riêng chính đáng của từng nhóm",
+     "text": "Mục đích phải nhất trí và lập trường cũng phải nhất trí",
      "correct": true,
-     "why": "Đó là nguyên tắc hiệp thương dân chủ: bàn bạc công khai, đi đến nhất trí, loại trừ áp đặt và dân chủ hình thức; lợi ích riêng chính đáng được tôn trọng."
+     "why": "Đúng: Người nêu rõ đoàn kết thực sự nghĩa là mục đích phải nhất trí và lập trường cũng phải nhất trí."
     },
     {
-     "text": "Bỏ phiếu theo đa số và buộc nhóm thiểu số chấp hành ngay",
+     "text": "Chỉ cần thống nhất hành động, không cần thống nhất mục đích và lập trường",
      "correct": false,
-     "why": "Giáo trình nhấn mạnh bàn bạc để đi đến nhất trí và loại trừ áp đặt, không mô tả việc buộc thiểu số chấp hành."
+     "why": "Sai: Người yêu cầu nhất trí cả về mục đích lẫn lập trường, không chỉ thống nhất hành động."
     },
     {
-     "text": "Cho nhóm có nhiều thành viên hơn quyết định thay các nhóm còn lại",
+     "text": "Mọi thành viên phải có cùng lợi ích, cùng giai cấp và cùng tôn giáo",
      "correct": false,
-     "why": "Mặt trận gồm nhiều giai cấp, tầng lớp, đảng phái với lợi ích khác nhau; nguyên tắc là hiệp thương dân chủ, không lấy thế đông áp đảo."
+     "why": "Sai: Mặt trận gồm nhiều giai cấp, tầng lớp, dân tộc, tôn giáo với lợi ích khác nhau, nên không thể đòi hỏi cùng lợi ích, giai cấp hay tôn giáo."
     },
     {
-     "text": "Tách nhóm không đồng ý ra khỏi Mặt trận cho khỏi mất thời gian",
+     "text": "Phải gạt ra ngoài những thành viên có ý kiến khác về lập trường",
      "correct": false,
-     "why": "Giáo trình chủ trương đoàn kết lâu dài, chặt chẽ, chân thành, giúp nhau cùng tiến bộ, không loại trừ thành viên vì bất đồng."
+     "why": "Sai: đoàn kết thực sự là vừa đoàn kết vừa đấu tranh, phê bình trên lập trường thân ái để cùng tiến bộ, không phải gạt người khác ra ngoài."
     }
    ]
   },
@@ -837,123 +837,123 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-026",
    "section": "5.5",
    "sectionTitle": "4. Hình thức, nguyên tắc tổ chức của khối đại đoàn kết toàn dân tộc - Mặt trận dân tộc thống nhất",
-   "page": 178,
-   "level": "van-dung",
-   "quote": "Đoàn kết thực sự nghĩa là vừa đoàn kết, vừa đấu tranh",
-   "question": "Một tập thể chỉ khen ngợi nhau, giấu hết khuyết điểm vì “sợ mất đoàn kết”. Vận dụng nguyên tắc hoạt động của Mặt trận, nhận xét nào đúng nhất?",
+   "page": 175,
+   "level": "hieu",
+   "quote": "tập hợp mọi người dân nước Việt, cả trong nước và kiều bào sinh sống ở nước ngoài",
+   "question": "Vì sao Mặt trận dân tộc thống nhất được coi là hình thức tổ chức quy tụ của khối đại đoàn kết toàn dân tộc?",
    "options": [
     {
-     "text": "Đó chưa phải đoàn kết thực sự, vì đoàn kết thực sự là vừa đoàn kết, vừa đấu tranh, phê bình trên lập trường thân ái, vì nước vì dân",
+     "text": "Vì Mặt trận tập hợp mọi người dân nước Việt, cả trong nước và kiều bào sinh sống ở nước ngoài",
      "correct": true,
-     "why": "Hồ Chí Minh nêu đoàn kết thực sự nghĩa là vừa đoàn kết, vừa đấu tranh, học cái tốt của nhau, phê bình cái sai trên lập trường thân ái, vì nước, vì dân."
+     "why": "Đúng: giáo trình nêu Mặt trận là nơi quy tụ mọi tổ chức và cá nhân yêu nước, tập hợp mọi người dân nước Việt, cả trong nước và kiều bào sinh sống ở nước ngoài."
     },
     {
-     "text": "Đó là đoàn kết tốt nhất vì không ai mất lòng ai",
+     "text": "Vì Mặt trận chỉ gồm các đoàn thể do Đảng thành lập ở trong nước",
      "correct": false,
-     "why": "Giáo trình cho rằng đoàn kết thật sự cần phê bình, góp ý; im lặng né tránh không phải là đoàn kết thật sự."
+     "why": "Sai: Mặt trận gồm mọi tổ chức và cá nhân yêu nước, cả trong nước và kiều bào ở nước ngoài, không chỉ các đoàn thể do Đảng thành lập."
     },
     {
-     "text": "Đó là đoàn kết hình thức, nên giải tán tập thể để lập tổ chức khác",
+     "text": "Vì Mặt trận là tổ chức hành chính có thẩm quyền quản lý toàn dân",
      "correct": false,
-     "why": "Giáo trình hướng tới xây dựng và mở rộng khối đoàn kết, không chủ trương giải tán khi có hạn chế."
+     "why": "Sai: Mặt trận là tổ chức chính trị – xã hội quy tụ lực lượng yêu nước, không phải cơ quan hành chính quản lý dân."
     },
     {
-     "text": "Đó là đoàn kết tốt vì mục đích chung đã được nhất trí",
+     "text": "Vì Mặt trận chỉ tập hợp những người có cùng giai cấp, tôn giáo và đảng phái",
      "correct": false,
-     "why": "Mục đích nhất trí là điều kiện cần, nhưng đoàn kết thực sự còn cần lập trường nhất trí và đấu tranh, phê bình thân ái vì nước vì dân."
+     "why": "Sai: Mặt trận tập hợp đông đảo các giai cấp, tầng lớp, dân tộc, tôn giáo, đảng phái khác nhau."
     }
    ]
   },
   {
    "id": "C5-027",
-   "section": "5.6",
-   "sectionTitle": "5. Phương thức xây dựng khối đại đoàn kết dân tộc",
-   "page": 179,
-   "level": "nho",
-   "quote": "Để thực hiện mục tiêu đó thì phải làm tốt công tác vận động quần chúng",
-   "question": "Theo Hồ Chí Minh, để thực hiện mục tiêu đoàn kết, đại đoàn kết, trước hết phải làm tốt công tác gì?",
+   "section": "5.5",
+   "sectionTitle": "4. Hình thức, nguyên tắc tổ chức của khối đại đoàn kết toàn dân tộc - Mặt trận dân tộc thống nhất",
+   "page": 175,
+   "level": "van-dung",
+   "quote": "Mặt trận dân tộc thống nhất là nơi quy tụ mọi tổ chức và cá nhân yêu nước",
+   "question": "Một hội nghị Mặt trận cấp huyện chỉ mời các đoàn thể có đông hội viên; các tổ chức tôn giáo nhỏ và hội phụ lão bị gạch khỏi danh sách vì “ít người”. Muốn sửa cách làm này cho đúng tinh thần Hồ Chí Minh, cần làm gì?",
    "options": [
     {
-     "text": "Công tác vận động quần chúng (dân vận)",
+     "text": "Mời đầy đủ mọi tổ chức và cá nhân yêu nước, kể cả các tổ chức nhỏ, tôn giáo và phụ lão",
      "correct": true,
-     "why": "Giáo trình nêu “Một là, làm tốt công tác vận động quần chúng (dân vận)” như phương thức đầu tiên."
+     "why": "Đúng: Mặt trận là nơi quy tụ mọi tổ chức và cá nhân yêu nước, tập hợp mọi người dân Việt Nam, không loại trừ vì quy mô hay thành phần."
     },
     {
-     "text": "Công tác phát triển kinh tế",
+     "text": "Giữ danh sách cũ nhưng tăng thêm đại biểu cho các đoàn thể có đông hội viên",
      "correct": false,
-     "why": "Phát triển kinh tế - xã hội là động lực mà vận động quần chúng hướng tới, không phải công tác được nêu đầu tiên."
+     "why": "Sai: chỉ tăng đại biểu cho đoàn thể lớn vẫn là loại trừ các tổ chức, cá nhân yêu nước khác khỏi Mặt trận."
     },
     {
-     "text": "Công tác xây dựng pháp luật",
+     "text": "Chỉ mời thêm các tổ chức tôn giáo, còn hội phụ lão thì không cần",
      "correct": false,
-     "why": "Giáo trình nói cán bộ, đảng viên tuyên truyền pháp luật của Nhà nước, nhưng phương thức đầu tiên là dân vận."
+     "why": "Sai: hội phụ lão cũng là tổ chức yêu nước cần được quy tụ, không thể thay nhóm này bằng nhóm khác."
     },
     {
-     "text": "Công tác đấu tranh giai cấp",
+     "text": "Để các tổ chức bị loại tự lập mặt trận riêng, không cần tham gia Mặt trận chung",
      "correct": false,
-     "why": "Giáo trình nói về đoàn kết các giai cấp, tầng lớp chứ không nêu đấu tranh giai cấp là công tác đầu tiên."
+     "why": "Sai: làm vậy sẽ phá vỡ Mặt trận dân tộc thống nhất – nơi quy tụ mọi tổ chức, cá nhân yêu nước."
     }
    ]
   },
   {
    "id": "C5-028",
-   "section": "5.6",
-   "sectionTitle": "5. Phương thức xây dựng khối đại đoàn kết dân tộc",
-   "page": 181,
-   "level": "nho",
-   "quote": "các đoàn thể, tổ chức quần chúng được tập hợp và đoàn kết trong mặt trận dân tộc thống nhất",
-   "question": "Các đoàn thể, tổ chức quần chúng được Hồ Chí Minh yêu cầu tập hợp và đoàn kết trong tổ chức nào?",
+   "section": "5.5",
+   "sectionTitle": "4. Hình thức, nguyên tắc tổ chức của khối đại đoàn kết toàn dân tộc - Mặt trận dân tộc thống nhất",
+   "page": 179,
+   "level": "van-dung",
+   "quote": "lập trường thân ái vì nước vì dân để tạo nên sự đoàn kết gắn bó chặt chẽ",
+   "question": "Một cán bộ nói: “Muốn giữ khối đoàn kết thì trong Mặt trận không nên phê bình nhau.” Cần phản hồi thế nào cho đúng tư tưởng Hồ Chí Minh?",
    "options": [
     {
-     "text": "Mặt trận dân tộc thống nhất",
+     "text": "Không thể tránh phê bình, vì đoàn kết thực sự là vừa đoàn kết vừa đấu tranh, phê bình cái sai trên lập trường thân ái, vì nước, vì dân",
      "correct": true,
-     "why": "Giáo trình nêu các đoàn thể, tổ chức quần chúng được tập hợp và đoàn kết trong Mặt trận dân tộc thống nhất."
+     "why": "Đúng: Người dạy đoàn kết thực sự là vừa đoàn kết, vừa đấu tranh, học cái tốt của nhau, phê bình cái sai của nhau trên lập trường thân ái, vì nước, vì dân."
     },
     {
-     "text": "Quốc hội Việt Nam",
+     "text": "Nên tránh phê bình, vì phê bình sẽ phá vỡ hòa khí và làm Mặt trận chia rẽ",
      "correct": false,
-     "why": "Quốc hội là cơ quan nhà nước; giáo trình nói đoàn thể được tập hợp trong Mặt trận."
+     "why": "Sai: giáo trình khẳng định đoàn kết thực sự phải gắn với đấu tranh, phê bình cái sai chứ không phải tránh né."
     },
     {
-     "text": "Các hội ái hữu và tương trợ",
+     "text": "Chỉ nên phê bình khi người bị phê bình đồng ý trước",
      "correct": false,
-     "why": "Hội ái hữu, tương trợ là một loại tổ chức yêu nước, nằm trong Mặt trận chứ không phải tổ chức bao trùm."
+     "why": "Sai: phê bình phải đặt trên lập trường thân ái, vì nước, vì dân để tạo sự đoàn kết gắn bó, không đặt điều kiện đồng ý trước."
     },
     {
-     "text": "Công đoàn và Hội Nông dân",
+     "text": "Cần đấu tranh để loại những người có ý kiến khác khỏi Mặt trận",
      "correct": false,
-     "why": "Công đoàn, Hội Nông dân là những đoàn thể cụ thể, cũng được tập hợp trong Mặt trận."
+     "why": "Sai: đấu tranh trong đoàn kết là phê bình cái sai để cùng tiến bộ, không phải loại trừ người có ý kiến khác."
     }
    ]
   },
   {
    "id": "C5-029",
-   "section": "5.6",
-   "sectionTitle": "5. Phương thức xây dựng khối đại đoàn kết dân tộc",
-   "page": 179,
-   "level": "hieu",
-   "quote": "Vận động quần chúng để thu hút quần chúng chính là để đoàn kết mọi người",
-   "question": "Theo Hồ Chí Minh, vận động quần chúng nhằm mục đích gì?",
+   "section": "5.5",
+   "sectionTitle": "4. Hình thức, nguyên tắc tổ chức của khối đại đoàn kết toàn dân tộc - Mặt trận dân tộc thống nhất",
+   "page": 178,
+   "level": "van-dung",
+   "quote": "Những lợi ích riêng chính đáng, phù hợp với lợi ích chung của đất nước, của dân tộc cần được tôn trọng",
+   "question": "Một tổ chức thành viên đề nghị Mặt trận chấp nhận mọi yêu cầu riêng, kể cả yêu cầu không phù hợp lợi ích chung. Theo nguyên tắc hiệp thương dân chủ, nên xử lý thế nào?",
    "options": [
     {
-     "text": "Để đoàn kết mọi người, tạo ra động lực phát triển kinh tế - xã hội và văn hóa",
+     "text": "Tôn trọng lợi ích riêng chính đáng, phù hợp lợi ích chung; kiên trì bàn bạc để đi đến nhận thức đúng về quan hệ chung – riêng",
      "correct": true,
-     "why": "Giáo trình nói vận động quần chúng chính là để đoàn kết mọi người, tạo ra động lực phát triển kinh tế - xã hội và văn hóa."
+     "why": "Đúng: giáo trình nêu lợi ích riêng chính đáng, phù hợp lợi ích chung cần được tôn trọng; phần riêng biệt không phù hợp sẽ dần được giải quyết bằng lợi ích chung và nhận thức ngày càng đúng đắn hơn."
     },
     {
-     "text": "Để thành lập chính quyền mới ở mỗi địa phương",
+     "text": "Chấp nhận mọi yêu cầu riêng vì Mặt trận là tổ chức rộng rãi, tự nguyện",
      "correct": false,
-     "why": "Giáo trình không nêu mục đích đó; nó nói về thu hút, đoàn kết và tạo động lực phát triển."
+     "why": "Sai: Mặt trận chỉ tôn trọng lợi ích riêng chính đáng, phù hợp lợi ích chung, không chấp nhận mọi yêu cầu riêng."
     },
     {
-     "text": "Để buộc nhân dân thực hiện mệnh lệnh của cán bộ",
+     "text": "Loại ngay tổ chức đó khỏi Mặt trận vì có yêu cầu riêng không phù hợp",
      "correct": false,
-     "why": "Giáo trình nhấn mạnh giải thích cho dân hiểu vì ích lợi của họ, không phải cưỡng bức."
+     "why": "Sai: giáo trình nói phần riêng biệt không phù hợp sẽ dần được giải quyết bằng bàn bạc, nhận thức đúng đắn hơn, không phải loại trừ ngay."
     },
     {
-     "text": "Để chuyển toàn bộ cán bộ về cơ sở sinh sống",
+     "text": "Đưa ra biểu quyết theo đa số để áp đặt lợi ích chung lên tổ chức đó",
      "correct": false,
-     "why": "Giáo trình không nêu việc chuyển cán bộ về cơ sở sinh sống; vận động quần chúng là để thu hút, đoàn kết nhân dân và tạo động lực phát triển"
+     "why": "Sai: hiệp thương dân chủ loại trừ sự áp đặt và dân chủ hình thức; phải bàn bạc công khai để đi đến nhất trí."
     }
    ]
   },
@@ -961,30 +961,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-030",
    "section": "5.6",
    "sectionTitle": "5. Phương thức xây dựng khối đại đoàn kết dân tộc",
-   "page": 181,
-   "level": "hieu",
-   "quote": "Các đoàn thể, tổ chức quần chúng và Mặt trận dân tộc thống nhất là sợi dây gắn kết Đảng với nhân dân",
-   "question": "Vì sao Hồ Chí Minh cho rằng các đoàn thể, tổ chức quần chúng phải được tập hợp trong Mặt trận dân tộc thống nhất?",
+   "page": 179,
+   "level": "nho",
+   "quote": "công tác giáo dục, tuyên truyền, hướng dẫn, giúp đỡ và vận động quần chúng nhân dân",
+   "question": "Theo giáo trình, Đảng, Nhà nước cũng như mọi cán bộ, đảng viên phải làm tốt những công tác nào trong vận động quần chúng?",
    "options": [
     {
-     "text": "Vì đoàn thể và Mặt trận là sợi dây gắn kết Đảng với nhân dân, Mặt trận càng rộng rãi, chặt chẽ thì khối đại đoàn kết càng mạnh bền",
+     "text": "Giáo dục, tuyên truyền, hướng dẫn, giúp đỡ và vận động quần chúng nhân dân",
      "correct": true,
-     "why": "Giáo trình nói đúng như vậy: các đoàn thể và Mặt trận là sợi dây gắn kết Đảng với nhân dân; Mặt trận càng rộng rãi, chặt chẽ, thống nhất thì khối đại đoàn kết càng mạnh mẽ, bền vững."
+     "why": "Đúng: giáo trình nêu Đảng, Nhà nước và mọi cán bộ, đảng viên phải biết làm tốt công tác giáo dục, tuyên truyền, hướng dẫn, giúp đỡ và vận động quần chúng nhân dân."
     },
     {
-     "text": "Vì Mặt trận là cơ quan hành chính cấp trên của các đoàn thể",
+     "text": "Giáo dục, tuyên truyền, kiểm tra, xử lý và cưỡng chế quần chúng nhân dân",
      "correct": false,
-     "why": "Mặt trận là tổ chức chính trị - xã hội, không phải cơ quan hành chính cấp trên."
+     "why": "Sai: kiểm tra, xử lý, cưỡng chế không thuộc các công tác vận động quần chúng mà giáo trình nêu."
     },
     {
-     "text": "Vì đoàn thể nào không vào Mặt trận sẽ bị giải thể",
+     "text": "Tuyên truyền, tổ chức, quản lý, giám sát và điều hành quần chúng nhân dân",
      "correct": false,
-     "why": "Giáo trình không nói vậy; nó nhấn mạnh sự tập hợp, đoàn kết chứ không cưỡng bức."
+     "why": "Sai: đây là cách diễn đạt theo hướng quản lý, điều hành, không đúng bộ từ giáo trình nêu là giáo dục, tuyên truyền, hướng dẫn, giúp đỡ, vận động."
     },
     {
-     "text": "Vì Mặt trận trả toàn bộ kinh phí hoạt động cho đoàn thể",
+     "text": "Giáo dục, đào tạo, bồi dưỡng, bổ nhiệm và sử dụng quần chúng nhân dân",
      "correct": false,
-     "why": "Giáo trình không đề cập kinh phí; đây là lý do không có căn cứ."
+     "why": "Sai: đào tạo, bổ nhiệm, sử dụng là những công tác cán bộ, không phải nội dung vận động quần chúng được nêu."
     }
    ]
   },
@@ -992,30 +992,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-031",
    "section": "5.6",
    "sectionTitle": "5. Phương thức xây dựng khối đại đoàn kết dân tộc",
-   "page": 180,
-   "level": "van-dung",
-   "quote": "mọi phương pháp tiếp cận và vận động quần chúng đều phải phù hợp với tâm tư, nguyện vọng của quần chúng",
-   "question": "Một cán bộ tuyên truyền chính sách hỗ trợ cho đồng bào vùng cao nhưng dùng nhiều từ ngữ khó hiểu, nói theo văn phong đô thị nên dân không hiểu và không hưởng ứng. Vận dụng tư tưởng Hồ Chí Minh về vận động quần chúng, cán bộ đó nên làm gì?",
+   "page": 179,
+   "level": "hieu",
+   "quote": "chính là để đoàn kết mọi người, tạo ra động lực phát triển kinh tế - xã hội và văn hoá",
+   "question": "Theo giáo trình, việc vận động quần chúng để thu hút quần chúng nhằm tạo ra điều gì?",
    "options": [
     {
-     "text": "Điều chỉnh cách tiếp cận cho phù hợp tâm tư, nguyện vọng và trình độ dân trí, văn hóa, phong tục của từng địa phương, từng đối tượng",
+     "text": "Đoàn kết mọi người, tạo ra động lực phát triển kinh tế – xã hội và văn hoá",
      "correct": true,
-     "why": "Giáo trình nêu mọi phương pháp tiếp cận, vận động phải phù hợp tâm tư, nguyện vọng của quần chúng, xuất phát từ trình độ dân trí và văn hóa, phong tục, tập quán, từng địa phương, từng đối tượng."
+     "why": "Đúng: giáo trình viết vận động quần chúng để thu hút quần chúng chính là để đoàn kết mọi người, tạo ra động lực phát triển kinh tế – xã hội và văn hoá."
     },
     {
-     "text": "Tăng cường phổ biến bằng văn bản hành chính dài và chi tiết hơn",
+     "text": "Sự phục tùng của quần chúng đối với mọi chủ trương của cấp trên",
      "correct": false,
-     "why": "Văn bản hành chính khó hiểu càng làm khoảng cách với dân lớn hơn, trái với yêu cầu phù hợp trình độ dân trí."
+     "why": "Sai: vận động quần chúng nhằm đoàn kết và phát huy vai trò, trí tuệ, khả năng của họ, không phải để buộc họ phục tùng."
     },
     {
-     "text": "Yêu cầu chính quyền địa phương bắt buộc dân phải tham gia",
+     "text": "Động lực phát triển kinh tế – xã hội, không bao gồm lĩnh vực văn hoá",
      "correct": false,
-     "why": "Giáo trình chủ trương giải thích để dân tự giác, chứ không phải cưỡng bức."
+     "why": "Sai: giáo trình nêu rõ động lực phát triển kinh tế – xã hội và văn hoá, không tách bỏ văn hoá."
     },
     {
-     "text": "Chỉ làm việc với cán bộ địa phương, không cần tiếp xúc dân",
+     "text": "Nguồn lực tổ chức bộ máy hành chính và kinh phí hoạt động của các đoàn thể",
      "correct": false,
-     "why": "Công tác vận động quần chúng chính là để thu hút, đoàn kết mọi người; bỏ qua dân thì không thể thực hiện được."
+     "why": "Sai: mục tiêu được nêu là đoàn kết mọi người, tạo động lực phát triển kinh tế – xã hội và văn hoá, không phải bộ máy hay kinh phí."
     }
    ]
   },
@@ -1024,184 +1024,184 @@ window.TTHCM_DATA.chapters[5] = {
    "section": "5.6",
    "sectionTitle": "5. Phương thức xây dựng khối đại đoàn kết dân tộc",
    "page": 180,
-   "level": "van-dung",
-   "quote": "tập hợp, giáo dục, rèn luyện quần chúng cho phù hợp từng giai cấp, dân tộc, tôn giáo, lứa tuổi, giới tính, vùng miền",
-   "question": "Một địa phương muốn tập hợp thanh niên, phụ nữ, nông dân và đồng bào dân tộc vào hoạt động cách mạng nhưng chỉ lập một hội chung chung nên ít người tham gia. Vận dụng tư tưởng Hồ Chí Minh, nên thay đổi thế nào?",
+   "level": "hieu",
+   "quote": "tập hợp, giáo dục, rèn luyện quần chúng cho phù hợp từng giai cấp, dân tộc, tôn giáo, lứa tuổi, giới tính",
+   "question": "Vì sao Hồ Chí Minh yêu cầu thành lập đoàn thể, tổ chức quần chúng phù hợp với từng đối tượng?",
    "options": [
     {
-     "text": "Thành lập các đoàn thể phù hợp với từng đối tượng như Đoàn Thanh niên, Hội Phụ nữ, Hội Nông dân để tập hợp, giáo dục, rèn luyện quần chúng",
+     "text": "Để tập hợp, giáo dục, rèn luyện quần chúng theo từng giai cấp, dân tộc, tôn giáo, lứa tuổi, giới tính, vùng miền",
      "correct": true,
-     "why": "Giáo trình nêu cần tổ chức đoàn thể phù hợp từng giai cấp, dân tộc, tôn giáo, lứa tuổi, giới tính, vùng miền như Công đoàn, Hội Nông dân, Đoàn Thanh niên, Hội Phụ nữ."
+     "why": "Đúng: giáo trình nêu đây là những tổ chức để tập hợp, giáo dục, rèn luyện quần chúng cho phù hợp từng giai cấp, dân tộc, tôn giáo, lứa tuổi, giới tính, vùng miền."
     },
     {
-     "text": "Giữ nguyên hội chung nhưng tăng hình thức phạt những người không tham gia",
+     "text": "Để mỗi đoàn thể hoạt động độc lập, không cần đặt trong Mặt trận dân tộc thống nhất",
      "correct": false,
-     "why": "Trái với tinh thần vận động, giáo dục, giúp đỡ và phù hợp từng đối tượng."
+     "why": "Sai: giáo trình khẳng định các đoàn thể được tập hợp và đoàn kết trong Mặt trận dân tộc thống nhất."
     },
     {
-     "text": "Chỉ vận động những người đã sẵn sàng tham gia từ trước",
+     "text": "Để phân biệt các đối tượng với nhau và hạn chế sự tham gia của các nhóm khác",
      "correct": false,
-     "why": "Giáo trình hướng tới tập hợp đông đảo quần chúng, không bỏ mặc các đối tượng còn lại."
+     "why": "Sai: mục đích là tập hợp, giáo dục, rèn luyện quần chúng, không phải phân biệt hay hạn chế."
     },
     {
-     "text": "Chuyển toàn bộ hoạt động cho chính quyền cấp trên làm thay",
+     "text": "Để giao chỉ tiêu hành chính cho từng nhóm đối tượng dễ dàng hơn",
      "correct": false,
-     "why": "Các đoàn thể do quần chúng tổ chức dưới sự lãnh đạo của Đảng, đóng vai trò tập hợp, giáo dục nhân dân; không phải làm thay."
+     "why": "Sai: giáo trình không nêu mục đích giao chỉ tiêu hành chính mà nhấn mạnh tập hợp, giáo dục, rèn luyện quần chúng."
     }
    ]
   },
   {
    "id": "C5-033",
-   "section": "5.7",
-   "sectionTitle": "1. Sự cần thiết phải đoàn kết quốc tế",
-   "page": 182,
-   "level": "nho",
-   "quote": "Thực hiện đoàn kết quốc tế nhằm kết hợp sức mạnh dân tộc với sức mạnh thời đại, tạo sức mạnh tổng hợp cho cách mạng",
-   "question": "Theo Hồ Chí Minh, thực hiện đoàn kết quốc tế nhằm mục đích gì?",
+   "section": "5.6",
+   "sectionTitle": "5. Phương thức xây dựng khối đại đoàn kết dân tộc",
+   "page": 181,
+   "level": "hieu",
+   "quote": "Những đoàn thể ấy là tổ chức của dân, phấn đấu cho dân, bênh vực quyền của dân",
+   "question": "Giáo trình khẳng định bản chất của đoàn thể nhân dân, tổ chức quần chúng là gì?",
    "options": [
     {
-     "text": "Kết hợp sức mạnh dân tộc với sức mạnh thời đại, tạo sức mạnh tổng hợp cho cách mạng",
+     "text": "Tổ chức của dân, phấn đấu cho dân, bênh vực quyền của dân",
      "correct": true,
-     "why": "Giáo trình nêu rõ đoàn kết quốc tế nhằm kết hợp sức mạnh dân tộc với sức mạnh thời đại, tạo sức mạnh tổng hợp cho cách mạng Việt Nam."
+     "why": "Đúng: Người khẳng định “Những đoàn thể ấy là tổ chức của dân, phấn đấu cho dân, bênh vực quyền của dân, liên lạc mật thiết nhân dân với Chính phủ”."
     },
     {
-     "text": "Tranh thủ viện trợ vật chất là chính để xây dựng đất nước",
+     "text": "Tổ chức của Nhà nước, thay Nhà nước quản lý quần chúng nhân dân",
      "correct": false,
-     "why": "Giáo trình nói tranh thủ sự đồng tình, ủng hộ, giúp đỡ của bạn bè quốc tế, nhưng mục đích được nêu là kết hợp sức mạnh, không phải viện trợ là chính."
+     "why": "Sai: bản chất được nêu là tổ chức của dân, không phải tổ chức của Nhà nước đứng ra quản lý dân."
     },
     {
-     "text": "Tránh phải dựa vào sức mạnh của chính dân tộc mình",
+     "text": "Tổ chức kinh tế, hoạt động vì lợi nhuận của hội viên",
      "correct": false,
-     "why": "Ngược lại, sức mạnh dân tộc - nhất là chủ nghĩa yêu nước, ý thức tự lực, tự cường - là một thành tố của sức mạnh tổng hợp."
+     "why": "Sai: đoàn thể nhân dân là tổ chức của dân, phấn đấu và bênh vực quyền lợi của dân, không phải tổ chức kinh tế vì lợi nhuận."
     },
     {
-     "text": "Mở rộng lãnh thổ và ảnh hưởng của cách mạng Việt Nam ra thế giới",
+     "text": "Tổ chức chính trị của Đảng, do Đảng trực tiếp điều hành mọi công việc",
      "correct": false,
-     "why": "Giáo trình không nói mục đích đó; đoàn kết quốc tế là để tạo sức mạnh tổng hợp cho cách mạng."
+     "why": "Sai: giáo trình nói đoàn thể ra đời dưới sự lãnh đạo của Đảng, nhưng bản chất là tổ chức của dân, không phải tổ chức của Đảng."
     }
    ]
   },
   {
    "id": "C5-034",
-   "section": "5.7",
-   "sectionTitle": "1. Sự cần thiết phải đoàn kết quốc tế",
-   "page": 183,
-   "level": "nho",
-   "quote": "sức mạnh của chủ nghĩa Mác - Lênin được xác lập bởi thắng lợi của Cách mạng Tháng Mười Nga năm 1917",
-   "question": "Theo giáo trình, sức mạnh thời đại trong tư tưởng Hồ Chí Minh gắn với thắng lợi của sự kiện nào?",
+   "section": "5.6",
+   "sectionTitle": "5. Phương thức xây dựng khối đại đoàn kết dân tộc",
+   "page": 181,
+   "level": "hieu",
+   "quote": "càng rộng rãi, càng chặt chế, thống nhất bao nhiêu thì khối đại đoàn kết toàn dân tộc càng mạnh mẽ, bền vững bấy nhiêu",
+   "question": "Phát biểu nào sau đây đúng về quan hệ giữa Mặt trận dân tộc thống nhất và khối đại đoàn kết toàn dân tộc?",
    "options": [
     {
-     "text": "Cách mạng Tháng Mười Nga năm 1917",
+     "text": "Mặt trận càng rộng rãi, chặt chẽ, thống nhất thì khối đại đoàn kết càng mạnh mẽ, bền vững",
      "correct": true,
-     "why": "Giáo trình nói sức mạnh thời đại là sức mạnh phong trào cách mạng thế giới, còn là sức mạnh của chủ nghĩa Mác - Lênin được xác lập bởi thắng lợi của Cách mạng Tháng Mười Nga năm 1917."
+     "why": "Đúng: giáo trình nêu Mặt trận dân tộc thống nhất càng rộng rãi, càng chặt chẽ, thống nhất bao nhiêu thì khối đại đoàn kết toàn dân tộc càng mạnh mẽ, bền vững bấy nhiêu."
     },
     {
-     "text": "Sự ra đời của chủ nghĩa Mác - Lênin",
+     "text": "Mặt trận càng mở rộng thì khối đại đoàn kết càng dễ lỏng lẻo và phân tán",
      "correct": false,
-     "why": "Chủ nghĩa Mác - Lênin là nội dung của sức mạnh thời đại, nhưng giáo trình nói nó được xác lập bởi thắng lợi của Cách mạng Tháng Mười Nga năm 1917."
+     "why": "Sai: giáo trình nêu quan hệ tỷ lệ thuận, Mặt trận càng rộng rãi, chặt chẽ thì khối đại đoàn kết càng mạnh mẽ, bền vững."
     },
     {
-     "text": "Thắng lợi của phong trào cách mạng thế giới",
+     "text": "Khối đại đoàn kết mạnh hay yếu không phụ thuộc vào sự rộng rãi, chặt chẽ của Mặt trận",
      "correct": false,
-     "why": "Phong trào cách mạng thế giới là bộ phận của sức mạnh thời đại nói chung, không phải sự kiện được nêu là xác lập nó."
+     "why": "Sai: giáo trình khẳng định độ rộng rãi, chặt chẽ, thống nhất của Mặt trận quyết định trực tiếp đến sức mạnh, sự bền vững của khối đại đoàn kết."
     },
     {
-     "text": "Thắng lợi của Cách mạng tháng Tám năm 1945 ở Việt Nam",
+     "text": "Mặt trận chỉ là hình thức tổ chức, còn sức mạnh của khối đại đoàn kết do từng đoàn thể tự quyết định",
      "correct": false,
-     "why": "Đây là thắng lợi của cách mạng Việt Nam, không phải sự kiện xác lập sức mạnh thời đại theo giáo trình."
+     "why": "Sai: các đoàn thể hợp thành Mặt trận; chính Mặt trận rộng rãi, chặt chẽ, thống nhất làm cho khối đại đoàn kết mạnh mẽ, bền vững."
     }
    ]
   },
   {
    "id": "C5-035",
-   "section": "5.7",
-   "sectionTitle": "1. Sự cần thiết phải đoàn kết quốc tế",
-   "page": 184,
-   "level": "hieu",
-   "quote": "đại đoàn kết toàn dân tộc là cơ sở cho việc thực hiện đoàn kết quốc tế",
-   "question": "Vì sao Hồ Chí Minh cho rằng thực hiện đại đoàn kết toàn dân tộc phải gắn liền với đoàn kết quốc tế?",
+   "section": "5.6",
+   "sectionTitle": "5. Phương thức xây dựng khối đại đoàn kết dân tộc",
+   "page": 180,
+   "level": "van-dung",
+   "quote": "cần phải chịu khó tìm đủ cách giải thích cho họ hiểu rằng: những việc đó là vì ích lợi của họ mà phải làm",
+   "question": "Một xã giao chỉ tiêu mỗi hộ phải tham gia một hội; hộ nào không tham gia thì không được xét thi đua. Cán bộ chỉ thông báo chỉ tiêu, không giải thích vì sao. Theo tư tưởng Hồ Chí Minh, cách làm này thiếu điều gì?",
    "options": [
     {
-     "text": "Vì cách mạng Việt Nam chỉ có thể thành công khi đoàn kết chặt chẽ với phong trào cách mạng thế giới, và đại đoàn kết dân tộc là cơ sở cho đoàn kết quốc tế",
+     "text": "Sự giải thích để nhân dân hiểu việc làm là vì ích lợi của họ, phù hợp tâm tư, nguyện vọng và trình độ dân trí",
      "correct": true,
-     "why": "Giáo trình nêu hai ý liền nhau: cách mạng Việt Nam chỉ có thể thành công khi đoàn kết chặt chẽ với phong trào cách mạng thế giới; đại đoàn kết dân tộc là cơ sở cho đoàn kết quốc tế."
+     "why": "Đúng: Người căn dặn phải chịu khó tìm đủ cách giải thích cho dân hiểu những việc đó là vì ích lợi của họ mà phải làm; phương pháp vận động phải phù hợp tâm tư, nguyện vọng, trình độ dân trí."
     },
     {
-     "text": "Vì đoàn kết quốc tế sẽ thay thế cho đoàn kết dân tộc khi cách mạng phát triển",
+     "text": "Sự cưỡng chế đủ mạnh để bảo đảm chỉ tiêu đề ra",
      "correct": false,
-     "why": "Giáo trình nói đại đoàn kết dân tộc gắn liền và là cơ sở cho đoàn kết quốc tế, không nói đoàn kết quốc tế thay thế"
+     "why": "Sai: Hồ Chí Minh yêu cầu giải thích để dân hiểu và tự giác, không dùng cưỡng chế để ép tham gia."
     },
     {
-     "text": "Vì các nước trên thế giới đều có cùng chế độ chính trị với Việt Nam",
+     "text": "Sự thay thế các đoàn thể hiện có bằng tổ chức mới của xã",
      "correct": false,
-     "why": "Giáo trình không dựa vào việc có cùng chế độ; đoàn kết gắn với vận mệnh chung của nhân loại."
+     "why": "Sai: vấn đề nằm ở cách vận động, giải thích; việc thay tổ chức không giải quyết được căn nguyên."
     },
     {
-     "text": "Vì đoàn kết quốc tế được thực hiện trước, rồi mới làm đoàn kết dân tộc",
+     "text": "Sự tăng thêm số lượng hội, đoàn thể ở cơ sở",
      "correct": false,
-     "why": "Giáo trình coi đoàn kết dân tộc là cơ sở cho đoàn kết quốc tế, không phải làm sau."
+     "why": "Sai: thành lập thêm đoàn thể không thay thế được việc giải thích cho nhân dân hiểu ích lợi và trách nhiệm của họ."
     }
    ]
   },
   {
    "id": "C5-036",
-   "section": "5.7",
-   "sectionTitle": "1. Sự cần thiết phải đoàn kết quốc tế",
-   "page": 184,
-   "level": "hieu",
-   "quote": "mở ra các quan hệ quốc tế ngày càng sâu rộng",
-   "question": "Hồ Chí Minh cho rằng vận mệnh của mỗi dân tộc không thể tách rời vận mệnh chung của cả loài người, vì đặc điểm nào của thời đại?",
+   "section": "5.6",
+   "sectionTitle": "5. Phương thức xây dựng khối đại đoàn kết dân tộc",
+   "page": 180,
+   "level": "van-dung",
+   "quote": "phải phù hợp với tâm tư, nguyện vọng của quần chúng; phải xuất phát từ thực tế trình độ dân trí và văn hoá",
+   "question": "Một huyện vùng cao dùng tờ rơi tiếng Việt, nhiều chữ, phát cho đồng bào dân tộc thiểu số và người lớn tuổi để tuyên truyền chủ trương mới; hiệu quả thấp. Theo giáo trình, cần điều chỉnh theo hướng nào?",
    "options": [
     {
-     "text": "Thời đại đã chấm dứt thời kỳ tồn tại biệt lập giữa các quốc gia, mở ra các quan hệ quốc tế ngày càng sâu rộng",
+     "text": "Làm phương pháp tiếp cận phù hợp tâm tư, nguyện vọng, trình độ dân trí, văn hoá, phong tục và từng địa phương, đối tượng",
      "correct": true,
-     "why": "Giáo trình nêu chính đặc điểm này: thời kỳ tồn tại biệt lập chấm dứt, quan hệ quốc tế mở rộng, làm vận mệnh mỗi dân tộc gắn với vận mệnh loài người."
+     "why": "Đúng: giáo trình yêu cầu mọi phương pháp tiếp cận, vận động quần chúng phải phù hợp tâm tư, nguyện vọng của quần chúng, xuất phát từ trình độ dân trí và văn hoá, bao gồm phong tục, tập quán, cụ thể với từng địa phương, đối tượng."
     },
     {
-     "text": "Các dân tộc đều đã giành được độc lập hoàn toàn",
+     "text": "Tăng số lượng tờ rơi và giao chỉ tiêu đọc cho từng hộ gia đình",
      "correct": false,
-     "why": "Giáo trình không khẳng định vậy; nhân dân nhiều nước còn đấu tranh chống chủ nghĩa đế quốc."
+     "why": "Sai: tăng số lượng tờ rơi vẫn giữ nguyên cách làm không phù hợp trình độ dân trí, văn hoá và phong tục của đối tượng."
     },
     {
-     "text": "Mọi quốc gia đã thống nhất thành một nhà nước chung",
+     "text": "Dùng một bản tin phát thanh chung cho tất cả các xã trong huyện",
      "correct": false,
-     "why": "Giáo trình nói quan hệ quốc tế mở rộng, không nói hợp nhất thành một nhà nước."
+     "why": "Sai: một bản tin chung cho mọi xã vẫn chưa cụ thể với từng địa phương, từng đối tượng như giáo trình yêu cầu."
     },
     {
-     "text": "Các nước đều có trình độ kinh tế và văn hóa giống nhau",
+     "text": "Giao các đoàn thể tự tìm cách riêng, không cần hướng dẫn thống nhất",
      "correct": false,
-     "why": "Điều này không có trong giáo trình và cũng không phải lý do Người nêu."
+     "why": "Sai: Đảng, Nhà nước, cán bộ, đảng viên phải làm tốt công tác giáo dục, tuyên truyền, hướng dẫn, giúp đỡ quần chúng, không thể buông lỏng hướng dẫn."
     }
    ]
   },
   {
    "id": "C5-037",
-   "section": "5.7",
-   "sectionTitle": "1. Sự cần thiết phải đoàn kết quốc tế",
-   "page": 184,
-   "level": "hieu",
-   "quote": "không vì thắng lợi của cách mạng mỗi nước mà còn vì sự nghiệp chung của nhân loại tiến bộ",
-   "question": "Theo Hồ Chí Minh, thực hiện đoàn kết quốc tế không chỉ vì thắng lợi của cách mạng mỗi nước mà còn vì điều gì?",
+   "section": "5.6",
+   "sectionTitle": "5. Phương thức xây dựng khối đại đoàn kết dân tộc",
+   "page": 181,
+   "level": "van-dung",
+   "quote": "Các đoàn thể, tổ chức quần chúng và Mặt trận dân tộc thống nhất là sợi dây gắn kết Đảng với nhân dân",
+   "question": "Một cấp ủy trực tiếp vận động từng người dân, coi nhẹ vai trò của Mặt trận và các đoàn thể vì cho rằng “làm qua tổ chức sẽ chậm”. Theo tư tưởng Hồ Chí Minh, cần điều chỉnh như thế nào?",
    "options": [
     {
-     "text": "Vì sự nghiệp chung của nhân loại tiến bộ trong cuộc đấu tranh chống chủ nghĩa đế quốc và các thế lực phản động quốc tế",
+     "text": "Phát huy vai trò của các đoàn thể và Mặt trận – sợi dây gắn kết Đảng với nhân dân – trong vận động quần chúng",
      "correct": true,
-     "why": "Giáo trình nêu đúng như vậy, gắn việc đoàn kết quốc tế với các mục tiêu cách mạng của thời đại."
+     "why": "Đúng: giáo trình khẳng định các đoàn thể, tổ chức quần chúng và Mặt trận dân tộc thống nhất là sợi dây gắn kết Đảng với nhân dân, nên cần phát huy vai trò của chúng."
     },
     {
-     "text": "Vì muốn mở rộng ảnh hưởng của từng đảng cộng sản ra toàn thế giới",
+     "text": "Bỏ qua các đoàn thể để cấp ủy vận động trực tiếp cho nhanh",
      "correct": false,
-     "why": "Giáo trình nói vì sự nghiệp chung của nhân loại tiến bộ, không phải mở rộng ảnh hưởng của từng đảng."
+     "why": "Sai: làm vậy sẽ làm mất sợi dây gắn kết Đảng với nhân dân, trái với tư tưởng Hồ Chí Minh về vai trò của đoàn thể và Mặt trận."
     },
     {
-     "text": "Vì các nước lớn yêu cầu các nước nhỏ phải tham gia",
+     "text": "Giao toàn bộ việc vận động cho chính quyền, Đảng chỉ lãnh đạo chung",
      "correct": false,
-     "why": "Không có trong giáo trình; đoàn kết quốc tế xuất phát từ vận mệnh chung, không phải sự áp đặt của nước lớn."
+     "why": "Sai: Đảng, Nhà nước, cán bộ, đảng viên đều phải làm tốt công tác vận động quần chúng, không thể khoán trắng cho chính quyền."
     },
     {
-     "text": "Vì đoàn kết quốc tế mang lại viện trợ kinh tế trực tiếp",
+     "text": "Chỉ dùng Mặt trận, giải thể các đoàn thể để tránh chồng chéo",
      "correct": false,
-     "why": "Giáo trình không nêu động cơ viện trợ kinh tế; đó cũng không phải ý nghĩa cao cả của đoàn kết quốc tế."
+     "why": "Sai: các đoàn thể hợp thành Mặt trận và có vai trò tập hợp, giáo dục, rèn luyện quần chúng, không thể giải thể."
     }
    ]
   },
@@ -1209,30 +1209,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-038",
    "section": "5.7",
    "sectionTitle": "1. Sự cần thiết phải đoàn kết quốc tế",
-   "page": 185,
-   "level": "van-dung",
-   "quote": "chống lại mọi khuynh hướng sai lầm của chủ nghĩa cơ hội, chủ nghĩa vị kỷ dân tộc, chủ nghĩa sôvanh",
-   "question": "Có bạn sinh viên nói: “Mỗi người chỉ cần lo cho đất nước mình, việc của các dân tộc khác mặc kệ”. Vận dụng tư tưởng Hồ Chí Minh về đoàn kết quốc tế, cách phê bình hợp lý nhất là gì?",
+   "page": 183,
+   "level": "nho",
+   "quote": "trước hết là sức mạnh của chủ nghĩa yêu nước và ý thức tự lực, tự cường đân tộc",
+   "question": "Theo Hồ Chí Minh, sức mạnh dân tộc là sự tổng hợp của các yếu tố vật chất và tinh thần, nhưng trước hết là sức mạnh của yếu tố nào?",
    "options": [
     {
-     "text": "Đó là biểu hiện của chủ nghĩa vị kỷ dân tộc, cần khắc phục bằng việc giáo dục chủ nghĩa yêu nước chân chính kết hợp với chủ nghĩa quốc tế vô sản",
+     "text": "Chủ nghĩa yêu nước và ý thức tự lực, tự cường dân tộc",
      "correct": true,
-     "why": "Giáo trình nêu các đảng cộng sản phải kiên trì chống chủ nghĩa cơ hội, vị kỷ dân tộc, sôvanh và giáo dục lòng yêu nước chân chính kết hợp với chủ nghĩa quốc tế vô sản cho nhân dân."
+     "why": "Đây chính là yếu tố được Hồ Chí Minh đặt lên trước hết khi nói về sức mạnh dân tộc."
     },
     {
-     "text": "Đó là cách giữ gìn bản sắc dân tộc nên cần khuyến khích phát huy",
+     "text": "Tinh thần đoàn kết toàn dân",
      "correct": false,
-     "why": "Giữ gìn bản sắc là việc khác; thái độ “mặc kệ” các dân tộc khác là biểu hiện vị kỷ dân tộc mà giáo trình phản đối."
+     "why": "Tinh thần đoàn kết là một thành phần của sức mạnh dân tộc nhưng không phải yếu tố được đặt trước hết."
     },
     {
-     "text": "Đó là lập trường đúng vì trước hết phải lo độc lập cho nước mình",
+     "text": "Ý chí đấu tranh anh dũng, bất khuất cho độc lập, tự do",
      "correct": false,
-     "why": "Lo độc lập cho nước mình là đúng, nhưng yêu nước chân chính phải gắn với quốc tế vô sản, không phải “mặc kệ” các dân tộc khác."
+     "why": "Đây cũng là thành phần của sức mạnh dân tộc nhưng đứng sau chủ nghĩa yêu nước và ý thức tự lực, tự cường."
     },
     {
-     "text": "Đó là ý kiến trung lập, không liên quan đến đoàn kết quốc tế",
+     "text": "Sự đồng tình, ủng hộ của phong trào cách mạng thế giới",
      "correct": false,
-     "why": "Ý kiến đó trực tiếp phủ nhận đoàn kết quốc tế, nên không thể coi là trung lập."
+     "why": "Đó là sức mạnh thời đại từ bên ngoài, không phải sức mạnh dân tộc."
     }
    ]
   },
@@ -1240,30 +1240,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-039",
    "section": "5.7",
    "sectionTitle": "1. Sự cần thiết phải đoàn kết quốc tế",
-   "page": 185,
-   "level": "van-dung",
-   "quote": "đấu tranh cho mục tiêu chung, hoà bình, độc lập dân tộc, dân chủ và tiến bộ xã hội",
-   "question": "Một câu lạc bộ sinh viên muốn vận động các bạn tham gia diễn đàn kêu gọi hòa bình và ủng hộ nhân dân các nước bị chiến tranh. Vận dụng tư tưởng Hồ Chí Minh, nên giải thích hoạt động này thế nào?",
+   "page": 184,
+   "level": "hieu",
+   "quote": "đại đoàn kết toàn dân tộc là cơ sở cho việc thực hiện đoàn kết quốc tế",
+   "question": "Theo Hồ Chí Minh, quan hệ giữa đại đoàn kết toàn dân tộc và đoàn kết quốc tế được xác định như thế nào?",
    "options": [
     {
-     "text": "Đây là việc đấu tranh cho mục tiêu chung của thời đại: hòa bình, độc lập dân tộc, dân chủ và tiến bộ xã hội",
+     "text": "Đại đoàn kết toàn dân tộc là cơ sở cho việc thực hiện đoàn kết quốc tế, hai việc phải gắn liền nhau",
      "correct": true,
-     "why": "Giáo trình nói Hồ Chí Minh kiên trì đấu tranh củng cố đoàn kết giữa các lực lượng cách mạng thế giới cho mục tiêu chung hòa bình, độc lập dân tộc, dân chủ và tiến bộ xã hội."
+     "why": "Giáo trình nêu rõ: thực hiện đại đoàn kết toàn dân tộc phải gắn liền với đoàn kết quốc tế; đại đoàn kết toàn dân tộc là cơ sở cho việc thực hiện đoàn kết quốc tế."
     },
     {
-     "text": "Đây là việc làm thay nhiệm vụ của chính phủ nên sinh viên không nên tham gia",
+     "text": "Đoàn kết quốc tế là cơ sở để xây dựng khối đại đoàn kết toàn dân tộc",
      "correct": false,
-     "why": "Giáo trình khuyến khích mở rộng quan hệ quốc tế và đoàn kết nhân dân; việc tham gia của sinh viên không phải là làm thay chính phủ."
+     "why": "Đây là chiều quan hệ bị đảo ngược: giáo trình đặt đại đoàn kết dân tộc làm cơ sở, không phải ngược lại."
     },
     {
-     "text": "Đây chỉ là hoạt động ngoại khóa, không liên quan đến tư tưởng Hồ Chí Minh",
+     "text": "Hai việc độc lập hoàn toàn, làm tốt việc này không cần đến việc kia",
      "correct": false,
-     "why": "Hoạt động này đúng với tư tưởng đoàn kết quốc tế vì mục tiêu chung của thời đại mà Người đã nêu."
+     "why": "Giáo trình yêu cầu gắn liền hai việc chứ không tách rời."
     },
     {
-     "text": "Đây là cách để tranh thủ viện trợ kinh tế cho hoạt động của câu lạc bộ sinh viên",
+     "text": "Đoàn kết quốc tế chỉ được đặt ra sau khi đã hoàn thành sự nghiệp giải phóng dân tộc",
      "correct": false,
-     "why": "Giáo trình đặt mục tiêu ở sự nghiệp chung của nhân loại tiến bộ, không phải lợi ích kinh tế cho một câu lạc bộ."
+     "why": "Hồ Chí Minh đã xác định cách mạng Việt Nam là bộ phận của cách mạng thế giới ngay từ khi tìm thấy con đường cứu nước, không chờ giải phóng xong."
     }
    ]
   },
@@ -1271,154 +1271,154 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-040",
    "section": "5.7",
    "sectionTitle": "1. Sự cần thiết phải đoàn kết quốc tế",
-   "page": 186,
+   "page": 184,
    "level": "hieu",
-   "quote": "không chỉ bảo vệ lợi ích sống còn của dân tộc mình mà còn vì những mục tiêu cao cả của thời đại",
-   "question": "Theo Hồ Chí Minh, ngoài độc lập, tự do của đất nước mình, nhân dân Việt Nam còn chiến đấu vì điều gì?",
+   "quote": "chủ nghĩa yêu nước chân chính phải được gắn liển với chủ nghĩa quốc tế vô sản",
+   "question": "Phát biểu nào SAI so với quan điểm của Hồ Chí Minh về chủ nghĩa yêu nước chân chính và đoàn kết quốc tế?",
    "options": [
     {
-     "text": "Vì độc lập, tự do của các nước khác và những mục tiêu cao cả của thời đại: hòa bình, độc lập dân tộc, dân chủ và chủ nghĩa xã hội",
+     "text": "Chủ nghĩa yêu nước chân chính phải gắn liền với chủ nghĩa quốc tế vô sản",
+     "correct": false,
+     "why": "Đây là khẳng định trực tiếp của Hồ Chí Minh, được giáo trình ghi lại, nên phát biểu này đúng."
+    },
+    {
+     "text": "Đại đoàn kết dân tộc phải gắn liền với đoàn kết quốc tế",
+     "correct": false,
+     "why": "Nội dung này cũng được giáo trình nhấn mạnh, nên phát biểu này đúng."
+    },
+    {
+     "text": "Yêu nước chân chính trước hết là bảo vệ lợi ích riêng của dân tộc mình, không cần quan tâm sự nghiệp chung của nhân loại tiến bộ",
      "correct": true,
-     "why": "Giáo trình nêu nhân dân Việt Nam không chỉ chiến đấu vì độc lập, tự do của đất nước mình mà còn vì độc lập, tự do của các nước khác, vì những mục tiêu cao cả của thời đại là hoà bình, độc lập dân tộc, dân chủ và chủ nghĩa xã hội"
+     "why": "Sai vì giáo trình nói đoàn kết quốc tế không chỉ vì thắng lợi của cách mạng mỗi nước mà còn vì sự nghiệp chung của nhân loại tiến bộ; đây cũng là biểu hiện của chủ nghĩa vị kỷ dân tộc mà Hồ Chí Minh phê phán."
     },
     {
-     "text": "Vì muốn mở rộng ảnh hưởng của cách mạng Việt Nam ra các nước khác",
+     "text": "Cách mạng Việt Nam chỉ có thể thành công khi đoàn kết chặt chẽ với phong trào cách mạng thế giới",
      "correct": false,
-     "why": "Giáo trình nói vì độc lập, tự do của các nước khác và mục tiêu chung của thời đại, không phải mở rộng ảnh hưởng"
-    },
-    {
-     "text": "Vì Việt Nam đã hoàn thành xong việc giải phóng dân tộc mình nên chỉ còn lo cho các nước khác",
-     "correct": false,
-     "why": "Không đúng: nhân dân Việt Nam vẫn đang đấu tranh vì độc lập, tự do của chính mình, đồng thời ủng hộ các dân tộc khác"
-    },
-    {
-     "text": "Vì chỉ nhân dân các nước khác mới bị chủ nghĩa đế quốc áp bức còn Việt Nam thì không",
-     "correct": false,
-     "why": "Không đúng: chính nhân dân Việt Nam đang đấu tranh chống chủ nghĩa đế quốc xâm lược để giành độc lập, tự do cho đất nước mình"
+     "why": "Đây là nhận định đúng của Hồ Chí Minh được ghi ở trang này."
     }
    ]
   },
   {
    "id": "C5-041",
-   "section": "5.8",
-   "sectionTitle": "2. Lực lượng đoàn kết quốc tế và hình thức tổ chức",
-   "page": 186,
-   "level": "nho",
-   "quote": "trước hết là phong trào chống chiến tranh của nhân dân các nước đang xâm lược Việt Nam",
-   "question": "Trong các lực lượng đoàn kết quốc tế, Hồ Chí Minh đặt sự đoàn kết với phong trào nào lên trước hết?",
+   "section": "5.7",
+   "sectionTitle": "1. Sự cần thiết phải đoàn kết quốc tế",
+   "page": 185,
+   "level": "hieu",
+   "quote": "kiên trì chống lại mọi khuynh hướng sai lầm của chủ nghĩa cơ hội, chủ nghĩa vị kỷ dân tộc, chủ nghĩa sôvanh",
+   "question": "Theo Hồ Chí Minh, vì sao các đảng cộng sản trên thế giới phải kiên trì chống chủ nghĩa cơ hội, chủ nghĩa vị kỷ dân tộc và chủ nghĩa sôvanh?",
    "options": [
     {
-     "text": "Phong trào chống chiến tranh của nhân dân các nước đang xâm lược Việt Nam",
+     "text": "Vì đó là những khuynh hướng làm suy yếu sức mạnh đoàn kết, thống nhất các lực lượng cách mạng thế giới",
      "correct": true,
-     "why": "Giáo trình nêu phong trào hòa bình, dân chủ thế giới, trước hết là phong trào chống chiến tranh của nhân dân các nước đang xâm lược Việt Nam."
+     "why": "Giáo trình nêu đúng tác hại này của các khuynh hướng đó."
     },
     {
-     "text": "Phong trào cộng sản và công nhân quốc tế",
+     "text": "Vì đó là những khuynh hướng đòi giữ độc lập, bình đẳng giữa các đảng",
      "correct": false,
-     "why": "Đây là một lực lượng đoàn kết quốc tế quan trọng, nhưng giáo trình không đặt nó ở vị trí “trước hết”."
+     "why": "Độc lập, bình đẳng giữa các đảng là nguyên tắc chính đáng Hồ Chí Minh khẳng định ở mục nguyên tắc, không phải khuynh hướng bị chống."
     },
     {
-     "text": "Phong trào đấu tranh giải phóng dân tộc",
+     "text": "Vì đó là những khuynh hướng gắn chủ nghĩa yêu nước với chủ nghĩa quốc tế vô sản",
      "correct": false,
-     "why": "Đây cũng là lực lượng được nêu, nhưng “trước hết” trong giáo trình dành cho phong trào chống chiến tranh xâm lược Việt Nam."
+     "why": "Đây là điều Hồ Chí Minh mong muốn giáo dục cho nhân dân, nên không phải lý do để chống."
     },
     {
-     "text": "Phong trào hòa bình, dân chủ thế giới nói chung",
+     "text": "Vì đó là những khuynh hướng thúc đẩy sự tiếp xúc giữa lao động thuộc địa và vô sản phương Tây",
      "correct": false,
-     "why": "Đây là phong trào rộng hơn; giáo trình đặt trước hết là bộ phận cụ thể của nó: phong trào chống chiến tranh của nhân dân các nước đang xâm lược Việt Nam."
+     "why": "Hồ Chí Minh lại đề nghị Quốc tế Cộng sản thúc đẩy sự tiếp xúc ấy, nên nó không phải khuynh hướng sai lầm."
     }
    ]
   },
   {
    "id": "C5-042",
-   "section": "5.8",
-   "sectionTitle": "2. Lực lượng đoàn kết quốc tế và hình thức tổ chức",
-   "page": 189,
-   "level": "nho",
-   "quote": "quan điểm về thành lập “Mặt trận thống nhất của nhân dân chính quốc và thuộc địa” chống chủ nghĩa đế quốc",
-   "question": "Từ năm 1924, Hồ Chí Minh đã đưa ra quan điểm về thành lập tổ chức mặt trận nào?",
+   "section": "5.7",
+   "sectionTitle": "1. Sự cần thiết phải đoàn kết quốc tế",
+   "page": 183,
+   "level": "hieu",
+   "quote": "Sức mạnh thời đại là sức mạnh của phong trào cách mạng thế giới, đó còn là sức mạnh của chủ nghĩa Mác - Lênin",
+   "question": "Cặp khái niệm – nội dung nào phản ánh ĐÚNG quan điểm của Hồ Chí Minh về sức mạnh dân tộc và sức mạnh thời đại?",
    "options": [
     {
-     "text": "Mặt trận thống nhất của nhân dân chính quốc và thuộc địa",
+     "text": "Sức mạnh dân tộc – chủ nghĩa yêu nước, ý thức tự lực tự cường, tinh thần đoàn kết, ý chí đấu tranh bất khuất",
      "correct": true,
-     "why": "Giáo trình ghi: từ năm 1924, Hồ Chí Minh đưa ra quan điểm thành lập “Mặt trận thống nhất của nhân dân chính quốc và thuộc địa” chống chủ nghĩa đế quốc."
+     "why": "Đây đúng là các yếu tố Hồ Chí Minh gộp vào sức mạnh dân tộc."
     },
     {
-     "text": "Mặt trận Việt Nam Độc lập đồng minh (Việt Minh)",
+     "text": "Sức mạnh thời đại – truyền thống dựng nước và giữ nước của dân tộc Việt Nam",
      "correct": false,
-     "why": "Việt Minh được thành lập năm 1941, không phải quan điểm được Hồ Chí Minh nêu năm 1924."
+     "why": "Truyền thống dân tộc thuộc sức mạnh dân tộc, không phải sức mạnh thời đại."
     },
     {
-     "text": "Mặt trận nhân dân Á - Phi đoàn kết với Việt Nam",
+     "text": "Sức mạnh dân tộc – phong trào cách mạng thế giới và chủ nghĩa Mác – Lênin",
      "correct": false,
-     "why": "Đây là một tầng mặt trận hình thành về sau, có cơ sở từ các tổ chức mà Hồ Chí Minh tham gia sáng lập, không phải quan điểm năm 1924."
+     "why": "Đây lại là nội dung Hồ Chí Minh xếp vào sức mạnh thời đại."
     },
     {
-     "text": "Mặt trận nhân dân ba nước Đông Dương",
+     "text": "Sức mạnh thời đại – ý chí đấu tranh anh dũng, bất khuất cho độc lập, tự do của nhân dân Việt Nam",
      "correct": false,
-     "why": "Mặt trận này hình thành trong hai cuộc kháng chiến chống thực dân Pháp và đế quốc Mỹ, không phải năm 1924."
+     "why": "Ý chí đó là thành phần sức mạnh tinh thần của dân tộc Việt Nam."
     }
    ]
   },
   {
    "id": "C5-043",
-   "section": "5.8",
-   "sectionTitle": "2. Lực lượng đoàn kết quốc tế và hình thức tổ chức",
-   "page": 187,
-   "level": "hieu",
-   "quote": "chủ nghĩa tư bản là một lực lượng phản động quốc tế, là kẻ thù chung của nhân dân lao động toàn thế giới",
-   "question": "Vì sao Hồ Chí Minh chủ trương đoàn kết giai cấp công nhân quốc tế và đoàn kết giữa các đảng cộng sản?",
+   "section": "5.7",
+   "sectionTitle": "1. Sự cần thiết phải đoàn kết quốc tế",
+   "page": 186,
+   "level": "van-dung",
+   "quote": "không chỉ chiến đấu vì độc lập, tự do của đất nước mình mà còn vì độc lập, tự do của các nước khác",
+   "question": "Một sinh viên nhận xét: “Cuộc kháng chiến chống Pháp và Mỹ chỉ nhằm giành độc lập cho riêng Việt Nam, nên không gắn với phong trào chung của thế giới.” Vận dụng tư tưởng Hồ Chí Minh, cách trả lời nào đúng nhất?",
    "options": [
     {
-     "text": "Vì chủ nghĩa tư bản là lực lượng phản động quốc tế, kẻ thù chung của nhân dân lao động toàn thế giới",
+     "text": "Nhận xét sai: nhân dân Việt Nam chiến đấu không chỉ vì độc lập, tự do của đất nước mình mà còn vì độc lập, tự do của các nước khác và vì mục tiêu chung của thời đại",
      "correct": true,
-     "why": "Giáo trình giải thích: chủ nghĩa tư bản là kẻ thù chung của nhân dân lao động toàn thế giới, nên chỉ có sức mạnh đoàn kết của lao động quốc tế mới chống lại được âm mưu của chủ nghĩa đế quốc thực dân."
+     "why": "Giáo trình khẳng định chính điều này, nên không thể nói kháng chiến chỉ vì Việt Nam."
     },
     {
-     "text": "Vì chủ nghĩa tư bản chỉ là kẻ thù của giai cấp công nhân ở các nước châu Âu",
+     "text": "Nhận xét đúng một phần: kháng chiến chỉ nhằm độc lập cho Việt Nam, còn ủng hộ quốc tế chỉ là viện trợ vật chất",
      "correct": false,
-     "why": "Giáo trình nói chủ nghĩa tư bản là kẻ thù chung của nhân dân lao động toàn thế giới, không chỉ ở châu Âu."
+     "why": "Sai: kháng chiến còn vì độc lập, tự do của các nước khác, và sự ủng hộ quốc tế là đoàn kết chính trị – tinh thần chứ không chỉ là viện trợ."
     },
     {
-     "text": "Vì các đảng cộng sản đều phải phục tùng một đảng lớn nhất",
+     "text": "Kháng chiến có hợp tác quốc tế nhưng chỉ để tranh thủ viện trợ của các nước lớn, không đóng góp gì cho thế giới",
      "correct": false,
-     "why": "Điều này trái với quan điểm được nêu ở mục nguyên tắc: các đảng dù lớn dù nhỏ đều độc lập và bình đẳng, đoàn kết giúp đỡ lẫn nhau."
+     "why": "Đây đúng là biểu hiện của chủ nghĩa vị kỷ dân tộc mà Hồ Chí Minh phê phán."
     },
     {
-     "text": "Vì giai cấp công nhân các nước có cùng trình độ phát triển kinh tế",
+     "text": "Nhận xét đúng, vì Hồ Chí Minh cho rằng vận mệnh mỗi dân tộc có thể tách rời vận mệnh chung của loài người",
      "correct": false,
-     "why": "Giáo trình không nêu trình độ phát triển kinh tế làm cơ sở đoàn kết; cơ sở là vai trò của giai cấp công nhân trong thời đại và kẻ thù chung."
+     "why": "Sai: Hồ Chí Minh nói vận mệnh mỗi dân tộc không thể tách rời vận mệnh chung của cả loài người."
     }
    ]
   },
   {
    "id": "C5-044",
-   "section": "5.8",
-   "sectionTitle": "2. Lực lượng đoàn kết quốc tế và hình thức tổ chức",
-   "page": 187,
-   "level": "hieu",
-   "quote": "sự đồng tình và ủng hộ lẫn nhau của lao động toàn thế giới theo tỉnh thần “bốn phương vô sản đều là anh em”",
-   "question": "Tinh thần “bốn phương vô sản đều là anh em” thể hiện điều gì trong tư tưởng Hồ Chí Minh?",
+   "section": "5.7",
+   "sectionTitle": "1. Sự cần thiết phải đoàn kết quốc tế",
+   "page": 186,
+   "level": "van-dung",
+   "quote": "sức mạnh dân tộc được nhân lên gấp bội, chiến thắng được những kể thù có sức mạnh to lớn hơn mình",
+   "question": "Theo Hồ Chí Minh, vì sao Việt Nam có thể chiến thắng những kẻ thù mạnh hơn mình về nhiều mặt?",
    "options": [
     {
-     "text": "Sự đoàn kết, đồng tình và ủng hộ lẫn nhau giữa lao động toàn thế giới, không phân biệt phương Đông hay phương Tây",
+     "text": "Vì đã kết hợp giải phóng dân tộc với giải phóng giai cấp, giương cao ngọn cờ chủ nghĩa xã hội để tranh thủ ủng hộ quốc tế, làm sức mạnh dân tộc nhân lên gấp bội",
      "correct": true,
-     "why": "Giáo trình gắn câu nói với sức mạnh đoàn kết, nhất trí, đồng tình và ủng hộ lẫn nhau của lao động toàn thế giới."
+     "why": "Giáo trình giải thích đúng chuỗi nguyên nhân này ở trang này."
     },
     {
-     "text": "Sự ưu tiên đoàn kết với lao động ở các nước phương Đông",
+     "text": "Vì kẻ thù không có ưu thế về vũ khí và phương tiện chiến tranh",
      "correct": false,
-     "why": "“Bốn phương” hàm ý mọi phương, không ưu tiên phương Đông; đây là tinh thần đoàn kết rộng khắp của lao động toàn thế giới."
+     "why": "Trái với giáo trình, vốn nói kẻ thù mạnh hơn về nhiều mặt."
     },
     {
-     "text": "Việc giai cấp công nhân chỉ đoàn kết với các nước có cùng chế độ chính trị",
+     "text": "Vì Việt Nam đã chờ các nước xã hội chủ nghĩa làm thay cuộc kháng chiến",
      "correct": false,
-     "why": "Tinh thần “bốn phương vô sản” hướng tới lao động toàn thế giới, không giới hạn theo chế độ chính trị của từng nước."
+     "why": "Trái với quan điểm “tự lực cánh sinh, dựa vào sức mình là chính” ở mục nguyên tắc."
     },
     {
-     "text": "Sự phân biệt giữa lao động ở thuộc địa và lao động ở chính quốc",
+     "text": "Vì Việt Nam giữ được thế biệt lập, không lệ thuộc phong trào cách mạng thế giới",
      "correct": false,
-     "why": "Ngược lại với ý nghĩa câu nói: mọi người lao động đều là anh em, không phân biệt thuộc địa hay chính quốc."
+     "why": "Hồ Chí Minh chủ trương phá thế đơn độc, gắn cách mạng Việt Nam với cách mạng thế giới."
     }
    ]
   },
@@ -1426,30 +1426,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-045",
    "section": "5.8",
    "sectionTitle": "2. Lực lượng đoàn kết quốc tế và hình thức tổ chức",
-   "page": 188,
-   "level": "hieu",
-   "quote": "Đoàn kết quốc tế trong tư tưởng Hồ Chí Minh không phải là vấn đề sách lược, một thủ đoạn chính trị nhất thời",
-   "question": "Theo Hồ Chí Minh, đoàn kết quốc tế không phải là vấn đề sách lược, một thủ đoạn chính trị nhất thời mà là gì?",
+   "page": 186,
+   "level": "nho",
+   "quote": "phong trào cộng sản và công nhân quốc tế; phong trào đấu tranh giải phóng đân tộc",
+   "question": "Lực lượng đoàn kết quốc tế trong tư tưởng Hồ Chí Minh gồm những phong trào nào?",
    "options": [
     {
-     "text": "Là vấn đề có tính nguyên tắc, một đòi hỏi khách quan của cách mạng Việt Nam",
+     "text": "Phong trào cộng sản và công nhân quốc tế; phong trào đấu tranh giải phóng dân tộc; phong trào hòa bình, dân chủ thế giới",
      "correct": true,
-     "why": "Giáo trình tiếp nối câu trên: đó là vấn đề có tính nguyên tắc, một đòi hỏi khách quan của cách mạng Việt Nam."
+     "why": "Đúng theo danh sách ba lực lượng giáo trình nêu."
     },
     {
-     "text": "Là nhiệm vụ nhất thời chỉ đặt ra khi đất nước có chiến tranh",
+     "text": "Phong trào cộng sản và công nhân quốc tế; phong trào giải phóng dân tộc; phong trào không liên kết",
      "correct": false,
-     "why": "Giáo trình bác bỏ cách hiểu coi đó là thủ đoạn nhất thời; đoàn kết quốc tế mang tính nguyên tắc lâu dài."
+     "why": "Phong trào không liên kết không có trong danh sách của giáo trình, đồng thời thiếu phong trào hòa bình, dân chủ thế giới."
     },
     {
-     "text": "Là sự thỏa hiệp tạm thời giữa các đảng cộng sản",
+     "text": "Phong trào công nhân quốc tế; phong trào hòa bình, dân chủ thế giới; phong trào thanh niên các nước thuộc địa",
      "correct": false,
-     "why": "Giáo trình không nói tới thỏa hiệp tạm thời; đoàn kết quốc tế gắn với mục tiêu chung và lợi ích của các dân tộc."
+     "why": "Thiếu phong trào giải phóng dân tộc và thêm phong trào thanh niên thuộc địa không được nêu."
     },
     {
-     "text": "Là hình thức ngoại giao chỉ dành cho các nước lớn",
+     "text": "Phong trào giải phóng dân tộc; phong trào hòa bình thế giới; phong trào hợp tác Á – Âu",
      "correct": false,
-     "why": "Giáo trình coi đó là đòi hỏi khách quan của cách mạng Việt Nam, không phải hình thức ngoại giao chỉ dành cho các nước lớn"
+     "why": "Thiếu phong trào cộng sản và công nhân quốc tế; “hợp tác Á – Âu” không có trong giáo trình."
     }
    ]
   },
@@ -1457,30 +1457,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-046",
    "section": "5.8",
    "sectionTitle": "2. Lực lượng đoàn kết quốc tế và hình thức tổ chức",
-   "page": 190,
-   "level": "hieu",
-   "quote": "Vận mệnh dân tộc châu Á có quan hệ mật thiết với vận mệnh dân tộc Việt Nam",
-   "question": "Vì sao Hồ Chí Minh chủ trương đoàn kết với các dân tộc châu Á đấu tranh giành độc lập?",
+   "page": 189,
+   "level": "nho",
+   "quote": "để khơi đậy sức mạnh và quyền tự quyết của mỗi đân tộc, theo đúng quan điểm của Hồ Chí Minh về tập hợp lực lượng cách mạng",
+   "question": "Năm 1941, Đảng quyết định thành lập Mặt trận Việt Nam Độc lập đồng minh (Việt Minh) nhằm mục đích gì theo quan điểm Hồ Chí Minh?",
    "options": [
     {
-     "text": "Vì vận mệnh dân tộc châu Á gắn mật thiết với vận mệnh Việt Nam; châu Á độc lập thì hòa bình thế giới mới thực hiện được",
+     "text": "Khơi dậy sức mạnh và quyền tự quyết của mỗi dân tộc",
      "correct": true,
-     "why": "Giáo trình nêu các dân tộc châu Á có độc lập thì nền hòa bình thế giới mới thực hiện, và vận mệnh dân tộc châu Á có quan hệ mật thiết với vận mệnh dân tộc Việt Nam."
+     "why": "Giáo trình nêu rõ đây là mục đích của việc thành lập Việt Minh, theo đúng quan điểm của Hồ Chí Minh về tập hợp lực lượng cách mạng."
     },
     {
-     "text": "Vì các dân tộc châu Á có tiềm lực kinh tế mạnh hơn Việt Nam",
+     "text": "Tập trung toàn bộ lực lượng để chống quân Tưởng",
      "correct": false,
-     "why": "Giáo trình không nêu lý do tiềm lực kinh tế; cơ sở đoàn kết là vận mệnh chung và mục tiêu hòa bình."
+     "why": "Không phải mục đích được nêu; quân Tưởng chỉ là một tình huống cụ thể sau này ở miền Bắc."
     },
     {
-     "text": "Vì Việt Nam muốn đứng đầu phong trào giải phóng dân tộc châu Á",
+     "text": "Thay thế Mặt trận Liên Việt sau kháng chiến chống Pháp",
      "correct": false,
-     "why": "Giáo trình nói đoàn kết, ủng hộ lẫn nhau, không nói tới việc đứng đầu phong trào."
+     "why": "Không đúng thời điểm: Việt Minh thành lập năm 1941, Mặt trận Liên Việt thuộc giai đoạn sau."
     },
     {
-     "text": "Vì các nước châu Á đều đã xây dựng được chế độ xã hội chủ nghĩa",
+     "text": "Mở rộng quan hệ với nhân dân Pháp ở chính quốc",
      "correct": false,
-     "why": "Không đúng với thực tế được giáo trình phản ánh: nhiều dân tộc châu Á đang đấu tranh giành độc lập, chưa xây dựng chế độ xã hội chủ nghĩa."
+     "why": "Giáo trình nêu mục đích là khơi dậy sức mạnh và quyền tự quyết của mỗi dân tộc, không phải quan hệ với nhân dân Pháp."
     }
    ]
   },
@@ -1488,30 +1488,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-047",
    "section": "5.8",
    "sectionTitle": "2. Lực lượng đoàn kết quốc tế và hình thức tổ chức",
-   "page": 188,
-   "level": "van-dung",
-   "quote": "gắn cuộc đấu tranh vì độc lập ở Việt Nam với mục tiêu bảo vệ hòa bình, tự do, công lý và bình đẳng",
-   "question": "Từ cách Hồ Chí Minh gắn cuộc đấu tranh vì độc lập của Việt Nam với mục tiêu hòa bình, tự do, công lý và bình đẳng, có thể rút ra bài học gì cho công tác vận động quốc tế hiện nay?",
+   "page": 187,
+   "level": "hieu",
+   "quote": "hiểu biết nhau hơn và đoàn kết lại để đặt cơ sở cho một Liên mình phương Đông tương lai",
+   "question": "Trang 187 nêu Hồ Chí Minh đã lưu ý Quốc tế Cộng sản về biện pháp gì nhằm đối phó âm mưu chia rẽ dân tộc của các nước đế quốc?",
    "options": [
     {
-     "text": "Kết hợp lợi ích dân tộc với những giá trị chung của nhân loại để tranh thủ sự đồng tình, ủng hộ của các lực lượng tiến bộ",
+     "text": "Làm cho các dân tộc thuộc địa hiểu biết nhau hơn và đoàn kết lại, đặt cơ sở cho một Liên minh phương Đông tương lai",
      "correct": true,
-     "why": "Giáo trình cho thấy nhờ gắn lợi ích dân tộc với mục tiêu chung về hòa bình, tự do, công lý, bình đẳng mà Hồ Chí Minh đã khơi gợi được sự ủng hộ rộng rãi của các lực lượng tiến bộ trên thế giới."
+     "why": "Đúng như trang 187: Người lưu ý Quốc tế Cộng sản về những biện pháp làm các dân tộc thuộc địa hiểu biết nhau hơn và đoàn kết lại."
     },
     {
-     "text": "Chỉ tuyên truyền về truyền thống văn hóa, không cần nêu lợi ích dân tộc",
+     "text": "Tăng cường tuyên truyền tư tưởng đại đoàn kết của giai cấp vô sản châu Âu",
      "correct": false,
-     "why": "Giáo trình nhấn mạnh việc gắn mục tiêu dân tộc với mục tiêu chung, không loại bỏ lợi ích dân tộc."
+     "why": "Trong khi Hồ Chí Minh nhấn mạnh sự hiểu biết và đoàn kết giữa các dân tộc thuộc địa; không phải giai cấp vô sản châu Âu là đối tượng của biện pháp chia rẽ."
     },
     {
-     "text": "Tránh mọi tiếp xúc với các lực lượng có quan điểm khác biệt",
+     "text": "Phát động phong trào cách mạng vũ trang ngay tại các thuộc địa",
      "correct": false,
-     "why": "Hồ Chí Minh tìm mọi cách để thực hiện đoàn kết với các lực lượng tiến bộ, kể cả những người yêu chuộng hòa bình ở các nước khác chế độ."
+     "why": "Không phải nội dung được nêu ở trang 187 cho vấn đề này."
     },
     {
-     "text": "Chỉ dựa vào đàm phán với các nước lớn, không cần vận động quần chúng",
+     "text": "Thành lập một quốc tế của các đảng cộng sản thuộc địa tách khỏi Quốc tế Cộng sản",
      "correct": false,
-     "why": "Giáo trình nhấn mạnh sự cảm hóa, lôi kéo các lực lượng tiến bộ và tổ chức quần chúng, không chỉ đàm phán với nước lớn."
+     "why": "Hồ Chí Minh làm việc trong Quốc tế Cộng sản và đề nghị Quốc tế có biện pháp, không đề nghị tách ra."
     }
    ]
   },
@@ -1519,154 +1519,154 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-048",
    "section": "5.8",
    "sectionTitle": "2. Lực lượng đoàn kết quốc tế và hình thức tổ chức",
-   "page": 189,
-   "level": "van-dung",
-   "quote": "Cả ba dân tộc đều là láng giểng gần gũi của nhau, có nhiều điểm tương đồng về lịch sử, văn hoá",
-   "question": "Từ việc Hồ Chí Minh chăm lo xây dựng Mặt trận nhân dân ba nước Đông Dương, có thể vận dụng gì vào quan hệ với các nước láng giềng hiện nay?",
+   "page": 187,
+   "level": "hieu",
+   "quote": "làm cho đội quân tiên phong của lao động thuộc địa tiếp xúc mật thiết với giai cấp vô sản phương Tây",
+   "question": "Để tăng cường đoàn kết giữa cách mạng thuộc địa và cách mạng vô sản chính quốc, Hồ Chí Minh đề nghị Quốc tế Cộng sản điều gì?",
    "options": [
     {
-     "text": "Tôn trọng quyền tự quyết của mỗi dân tộc gắn với tăng cường đoàn kết, hợp tác vì tương đồng lịch sử - văn hóa và lợi ích chung",
+     "text": "Làm cho đội quân tiên phong của lao động thuộc địa tiếp xúc mật thiết với giai cấp vô sản phương Tây",
      "correct": true,
-     "why": "Giáo trình cho thấy Hồ Chí Minh vừa khơi dậy quyền tự quyết của mỗi dân tộc, vừa hợp tác vì điểm tương đồng lịch sử, văn hóa và kẻ thù chung; bài học đó vẫn phù hợp với quan hệ láng giềng hiện nay."
+     "why": "Đây là đề nghị được giáo trình ghi lại, nhằm dọn đường cho sự hợp tác thật sự sau này."
     },
     {
-     "text": "Chỉ dựa vào quan hệ lịch sử, không cần tính đến lợi ích hiện tại của mỗi nước",
+     "text": "Làm cho các dân tộc thuộc địa hiểu biết nhau hơn và đoàn kết lại",
      "correct": false,
-     "why": "Giáo trình cho thấy đoàn kết dựa trên lợi ích chung và quyền tự quyết của mỗi dân tộc, không chỉ dựa vào quá khứ."
+     "why": "Đó là biện pháp Hồ Chí Minh lưu ý nhằm đặt cơ sở cho Liên minh phương Đông, không phải nội dung đề nghị về tiếp xúc với vô sản phương Tây."
     },
     {
-     "text": "Xóa bỏ biên giới quốc gia để hợp nhất thành một mặt trận chung",
+     "text": "Đặt các đảng ở thuộc địa dưới quyền lãnh đạo trực tiếp của các đảng chính quốc",
      "correct": false,
-     "why": "Giáo trình nói tôn trọng quyền tự quyết của mỗi dân tộc, không đặt vấn đề xóa bỏ biên giới hay hợp nhất quốc gia."
+     "why": "Đi ngược nguyên tắc độc lập, bình đẳng giữa các đảng."
     },
     {
-     "text": "Chỉ hợp tác khi các nước có chung một kẻ thù bên ngoài",
+     "text": "Chuyển trọng tâm hoạt động của Quốc tế Cộng sản về các nước thuộc địa",
      "correct": false,
-     "why": "Hợp tác còn dựa trên tương đồng lịch sử, văn hóa và lợi ích chung, không chỉ khi có kẻ thù chung."
+     "why": "Giáo trình không nêu điều này; nội dung đề nghị là tạo sự tiếp xúc, hợp tác thật sự giữa lao động thuộc địa và vô sản phương Tây."
     }
    ]
   },
   {
    "id": "C5-049",
-   "section": "5.9",
-   "sectionTitle": "3. Nguyên tắc đoàn kết quốc tế",
-   "page": 192,
-   "level": "nho",
-   "quote": "đoàn kết thống nhất trên nền tảng của chủ nghĩa Mác - Lênin và chủ nghĩa quốc tế vô sản, có lý, có tình",
-   "question": "Trong đoàn kết với phong trào cộng sản và công nhân quốc tế, Hồ Chí Minh thực hiện đoàn kết thống nhất trên nền tảng nào?",
+   "section": "5.8",
+   "sectionTitle": "2. Lực lượng đoàn kết quốc tế và hình thức tổ chức",
+   "page": 188,
+   "level": "hieu",
+   "quote": "kết hợp phong trào cách mạng nước ta với phong trào cách mạng của giai cấp công nhân",
+   "question": "Theo Hồ Chí Minh, nhờ đâu Đảng đã vượt qua mọi khó khăn, đưa giai cấp công nhân và nhân dân ta đến những thắng lợi vẻ vang?",
    "options": [
     {
-     "text": "Chủ nghĩa Mác - Lênin và chủ nghĩa quốc tế vô sản, có lý, có tình",
+     "text": "Nhờ biết kết hợp phong trào cách mạng nước ta với phong trào cách mạng của giai cấp công nhân và các dân tộc bị áp bức",
      "correct": true,
-     "why": "Giáo trình ghi rõ Hồ Chí Minh thực hiện đoàn kết thống nhất trên nền tảng của chủ nghĩa Mác - Lênin và chủ nghĩa quốc tế vô sản, có lý, có tình."
+     "why": "Đây chính là lý do Hồ Chí Minh nhiều lần khẳng định, được ghi ở trang này."
     },
     {
-     "text": "Chủ nghĩa yêu nước truyền thống Việt Nam đơn thuần",
+     "text": "Nhờ nhận được viện trợ kinh tế của các nước lớn",
      "correct": false,
-     "why": "Chủ nghĩa yêu nước chân chính là điểm xuất phát, nhưng với phong trào cộng sản và công nhân quốc tế, giáo trình nêu nền tảng Mác - Lênin và chủ nghĩa quốc tế vô sản."
+     "why": "Giáo trình nói đến sự kết hợp phong trào cách mạng, không phải viện trợ kinh tế."
     },
     {
-     "text": "Sự nhân nhượng vô nguyên tắc để giữ quan hệ",
+     "text": "Nhờ giữ được sự độc lập hoàn toàn khỏi phong trào cách mạng thế giới",
      "correct": false,
-     "why": "“Có lý, có tình” không phải nhân nhượng vô nguyên tắc; đoàn kết đặt trên nền tảng lý luận và mục tiêu chung."
+     "why": "Ngược lại: chính sự gắn bó với phong trào cách mạng thế giới là lý do được nêu."
     },
     {
-     "text": "Thỏa thuận phân chia phạm vi ảnh hưởng giữa các đảng",
+     "text": "Nhờ sớm thành lập Mặt trận nhân dân thế giới đoàn kết với Việt Nam",
      "correct": false,
-     "why": "Giáo trình nêu các đảng lớn nhỏ đều độc lập, bình đẳng, đoàn kết, giúp đỡ lẫn nhau, không phải phân chia ảnh hưởng."
+     "why": "Mặt trận này hình thành về sau, trong kháng chiến chống Pháp và Mỹ, không phải lý do cho thắng lợi chung được nêu ở đây."
     }
    ]
   },
   {
    "id": "C5-050",
-   "section": "5.9",
-   "sectionTitle": "3. Nguyên tắc đoàn kết quốc tế",
-   "page": 192,
-   "level": "nho",
-   "quote": "làm bạn với tất cả mọi nước dân chủ",
-   "question": "Tháng 9/1947, trả lời nhà báo Mỹ, Hồ Chí Minh tuyên bố chính sách đối ngoại của Việt Nam là gì?",
+   "section": "5.8",
+   "sectionTitle": "2. Lực lượng đoàn kết quốc tế và hình thức tổ chức",
+   "page": 190,
+   "level": "van-dung",
+   "quote": "có cả nhân đân yêu chuộng hoà bình Pháp trong kháng chiến chống Pháp và cả nhân dân yêu chuộng hoà bình Mỹ",
+   "question": "Trong bốn tầng mặt trận được hình thành theo tư tưởng đoàn kết của Hồ Chí Minh, tầng nào có sự ủng hộ của cả nhân dân yêu chuộng hòa bình Pháp và Mỹ?",
    "options": [
     {
-     "text": "Làm bạn với tất cả mọi nước dân chủ và không gây thù oán với một ai",
+     "text": "Mặt trận nhân dân thế giới đoàn kết với Việt Nam chống đế quốc xâm lược",
      "correct": true,
-     "why": "Giáo trình dẫn lời tuyên bố tháng 9/1947: chính sách đối ngoại của nước Việt Nam là làm bạn với tất cả mọi nước dân chủ và không gây thù oán với một ai."
+     "why": "Giáo trình nói rõ tầng này có cả nhân dân yêu chuộng hòa bình Pháp và Mỹ."
     },
     {
-     "text": "Chỉ quan hệ với các nước xã hội chủ nghĩa",
+     "text": "Mặt trận đại đoàn kết dân tộc",
      "correct": false,
-     "why": "Tuyên bố nói tới “tất cả mọi nước dân chủ”, không thu hẹp vào các nước xã hội chủ nghĩa."
+     "why": "Đây là tầng mặt trận trong nước, tập hợp nhân dân Việt Nam, không gồm nhân dân Pháp và Mỹ."
     },
     {
-     "text": "Sẵn sàng là bạn với mọi nước, trừ các nước đế quốc lớn",
+     "text": "Mặt trận đoàn kết Việt Nam – Lào – Campuchia",
      "correct": false,
-     "why": "Câu tuyên bố nhấn mạnh không gây thù oán với một ai; “sẵn sàng là bạn” lại là mốc ở Đại hội VIII sau này."
+     "why": "Tầng này chỉ gồm ba dân tộc trên bán đảo Đông Dương."
     },
     {
-     "text": "Trung lập tuyệt đối, không đặt quan hệ với bất kỳ nước nào",
+     "text": "Mặt trận nhân dân Á – Phi đoàn kết với Việt Nam",
      "correct": false,
-     "why": "Không đúng: chính sách được nêu là làm bạn với tất cả mọi nước dân chủ, tức có quan hệ, chứ không phải trung lập tuyệt đối."
+     "why": "Tầng này gồm nhân dân châu Á và châu Phi, không phải nhân dân Pháp, Mỹ."
     }
    ]
   },
   {
    "id": "C5-051",
-   "section": "5.9",
-   "sectionTitle": "3. Nguyên tắc đoàn kết quốc tế",
-   "page": 191,
-   "level": "hieu",
-   "quote": "những điểm tương đồng về mục tiêu và lợi ích giữa các dân tộc, các lực lượng tiến bộ",
-   "question": "Vì sao khi thực hiện đoàn kết quốc tế phải tìm ra những điểm tương đồng về mục tiêu và lợi ích?",
+   "section": "5.8",
+   "sectionTitle": "2. Lực lượng đoàn kết quốc tế và hình thức tổ chức",
+   "page": 189,
+   "level": "van-dung",
+   "quote": "mà là vấn đề có tính nguyên tắc, một đòi hỏi khách quan của cách mạng Việt Nam",
+   "question": "Có ý kiến cho rằng đoàn kết quốc tế trong tư tưởng Hồ Chí Minh chỉ là thủ đoạn ngoại giao nhất thời. Theo giáo trình, ý kiến đó sai ở điểm nào?",
    "options": [
     {
-     "text": "Vì đó là cơ sở để tập hợp các dân tộc, lực lượng tiến bộ và phong trào cách mạng thế giới cùng đấu tranh chống chủ nghĩa đế quốc và các lực lượng phản động quốc tế",
+     "text": "Vì đoàn kết quốc tế là vấn đề có tính nguyên tắc, một đòi hỏi khách quan của cách mạng Việt Nam",
      "correct": true,
-     "why": "Giáo trình nêu muốn đoàn kết quốc tế trong đấu tranh chống chủ nghĩa đế quốc và các lực lượng phản động quốc tế thì phải tìm ra điểm tương đồng về mục tiêu, lợi ích giữa các dân tộc và lực lượng tiến bộ."
+     "why": "Giáo trình khẳng định đoàn kết quốc tế không phải vấn đề sách lược, thủ đoạn chính trị nhất thời mà là vấn đề có tính nguyên tắc."
     },
     {
-     "text": "Vì các dân tộc có chung một trình độ phát triển kinh tế",
+     "text": "Vì đoàn kết quốc tế chỉ áp dụng trong kháng chiến chống Pháp rồi kết thúc",
      "correct": false,
-     "why": "Giáo trình không nêu trình độ phát triển kinh tế là cơ sở của đoàn kết."
+     "why": "Giáo trình không giới hạn ở một giai đoạn; đó là đòi hỏi khách quan của cách mạng."
     },
     {
-     "text": "Vì mục tiêu và lợi ích của các dân tộc vốn hoàn toàn giống nhau",
+     "text": "Vì đoàn kết quốc tế tuy là sách lược nhưng là sách lược lâu dài nên không phải thủ đoạn",
      "correct": false,
-     "why": "Giáo trình nói phải tìm ra điểm tương đồng, hàm ý cần nhận diện cái chung chứ không phải mọi thứ vốn giống nhau."
+     "why": "Giáo trình phủ định hẳn cách gọi “sách lược”, khẳng định đó là nguyên tắc."
     },
     {
-     "text": "Vì đoàn kết quốc tế chỉ có nghĩa khi các bên cùng chế độ chính trị",
+     "text": "Vì đoàn kết quốc tế chỉ dành riêng cho các nước xã hội chủ nghĩa",
      "correct": false,
-     "why": "Hồ Chí Minh đoàn kết với nhiều lực lượng tiến bộ khác nhau, kể cả nhân dân yêu chuộng hòa bình ở các nước có chế độ khác, nên chế độ chính trị không phải điều kiện duy nhất."
+     "why": "Đoàn kết quốc tế hướng tới các lực lượng rộng rãi: cộng sản, công nhân, giải phóng dân tộc, hòa bình dân chủ."
     }
    ]
   },
   {
    "id": "C5-052",
-   "section": "5.9",
-   "sectionTitle": "3. Nguyên tắc đoàn kết quốc tế",
-   "page": 195,
-   "level": "hieu",
-   "quote": "phải có thực lực, thực lực là cái chiêng, ngoại giao là cái tiếng, chiêng có to tiếng mới lớn",
-   "question": "Câu “thực lực là cái chiêng, ngoại giao là cái tiếng” nhấn mạnh điều gì?",
+   "section": "5.8",
+   "sectionTitle": "2. Lực lượng đoàn kết quốc tế và hình thức tổ chức",
+   "page": 190,
+   "level": "van-dung",
+   "quote": "góp phần đặt cơ sở cho sự ra đời của Mặt trận nhân dân Á - Phi đoàn kết với Việt Nam",
+   "question": "Việc Hồ Chí Minh sáng lập Hội Liên hiệp thuộc địa tại Pháp và tham gia sáng lập Hội Liên hiệp các dân tộc bị áp bức tại Trung Quốc có ý nghĩa gì với Mặt trận nhân dân Á – Phi đoàn kết với Việt Nam?",
    "options": [
     {
-     "text": "Thực lực của đất nước quyết định hiệu quả và tiếng nói ngoại giao; muốn tranh thủ ủng hộ quốc tế phải có nội lực",
+     "text": "Đặt cơ sở cho sự ra đời của Mặt trận nhân dân Á – Phi đoàn kết với Việt Nam",
      "correct": true,
-     "why": "Giáo trình nêu trong quan hệ quốc tế phải có thực lực; chiêng có to thì tiếng mới lớn, nghĩa là nội lực quyết định tiếng nói bên ngoài."
+     "why": "Giáo trình nói các hội này là hình thức sơ khai của mặt trận thống nhất các dân tộc bị áp bức theo xu hướng vô sản và góp phần đặt cơ sở cho mặt trận đó."
     },
     {
-     "text": "Ngoại giao quan trọng hơn thực lực nên cần đầu tư trước",
+     "text": "Trực tiếp thành lập Mặt trận Việt Nam – Lào – Campuchia",
      "correct": false,
-     "why": "Câu nói so sánh chiêng với tiếng: tiếng chỉ có thể lớn khi chiêng to, tức thực lực là gốc."
+     "why": "Mặt trận Đông Dương được chỉ đạo hình thành trong kháng chiến chống Pháp và Mỹ."
     },
     {
-     "text": "Chỉ cần ngoại giao khéo léo là có thể bù đắp mọi thiếu hụt thực lực",
+     "text": "Đặt cơ sở cho Mặt trận nhân dân thế giới đoàn kết với Việt Nam chống đế quốc xâm lược",
      "correct": false,
-     "why": "Trái với ý câu nói: nếu thực lực yếu thì tiếng nói khó có thể lớn."
+     "why": "Mặt trận đó hình thành trong kháng chiến chống Pháp và chống Mỹ, không trực tiếp từ các hội này."
     },
     {
-     "text": "Thực lực chỉ là yếu tố phụ, tiếng nói trên diễn đàn quốc tế mới quyết định",
+     "text": "Đánh dấu việc hoàn thành đầy đủ bốn tầng mặt trận",
      "correct": false,
-     "why": "Câu nói khẳng định ngược lại: thực lực là cái chiêng, là cơ sở của tiếng nói ngoại giao."
+     "why": "Bốn tầng mặt trận hình thành về sau, gắn với các giai đoạn kháng chiến."
     }
    ]
   },
@@ -1674,30 +1674,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-053",
    "section": "5.9",
    "sectionTitle": "3. Nguyên tắc đoàn kết quốc tế",
-   "page": 195,
-   "level": "hieu",
-   "quote": "Độc lập nghĩa là chúng tôi điều khiến lấy mọi công việc của chúng tôi, không có sự can thiệp ở ngoài vào",
-   "question": "Quan điểm trên của Hồ Chí Minh nhấn mạnh yêu cầu gì trong quan hệ quốc tế?",
+   "page": 192,
+   "level": "nho",
+   "quote": "tôn trọng độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thể và quyền tự quyết của tất cả các quốc gia - dân tộc trên thế giới",
+   "question": "Trong quan hệ giữa Việt Nam với các nước trên thế giới, Hồ Chí Minh thực hiện nhất quán quan điểm có tính nguyên tắc nào?",
    "options": [
     {
-     "text": "Phải giữ vững độc lập, tự chủ, không để nước ngoài can thiệp vào công việc nội bộ của Việt Nam",
+     "text": "Tôn trọng độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ và quyền tự quyết của tất cả các quốc gia - dân tộc",
      "correct": true,
-     "why": "Giáo trình nêu độc lập là Việt Nam tự điều khiển mọi công việc của mình, không có sự can thiệp từ bên ngoài."
+     "why": "Giáo trình nêu đúng quan điểm nguyên tắc này, đồng thời mong muốn các nước quan hệ hợp tác, hữu nghị với Việt Nam trên cơ sở đó."
     },
     {
-     "text": "Phải tránh mọi quan hệ hợp tác với nước ngoài",
+     "text": "Chỉ hợp tác với các nước cùng chế độ xã hội chủ nghĩa",
      "correct": false,
-     "why": "Không đúng: Hồ Chí Minh chủ trương hợp tác, hữu nghị với các nước, chỉ không chấp nhận can thiệp vào công việc nội bộ."
+     "why": "Trái với quan điểm được nêu: tôn trọng quyền của tất cả các quốc gia - dân tộc, không phân biệt chế độ."
     },
     {
-     "text": "Phải để các nước lớn hướng dẫn đường lối cách mạng",
+     "text": "Đặt quan hệ hữu nghị trên cơ sở đổi chủ quyền lấy viện trợ",
      "correct": false,
-     "why": "Trái với yêu cầu tự chủ: đường lối phải độc lập, tự chủ và đúng đắn."
+     "why": "Giáo trình nhấn mạnh tôn trọng độc lập, chủ quyền, không phải đánh đổi chủ quyền."
     },
     {
-     "text": "Phải từ bỏ quyền tự quyết để đổi lấy viện trợ",
+     "text": "Ưu tiên tuyệt đối cho lợi ích của nước lớn trong khu vực",
      "correct": false,
-     "why": "Trái với quan điểm: độc lập và quyền tự quyết của dân tộc không thể đánh đổi."
+     "why": "Không đúng: Người giương cao ngọn cờ độc lập, tự do và bình đẳng giữa các dân tộc."
     }
    ]
   },
@@ -1705,30 +1705,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-054",
    "section": "5.9",
    "sectionTitle": "3. Nguyên tắc đoàn kết quốc tế",
-   "page": 194,
-   "level": "van-dung",
-   "quote": "Tự lực cánh sinh, dựa vào sức mình là chính",
-   "question": "Một địa phương muốn thu hút vốn, công nghệ nước ngoài để phát triển nhưng có nguy cơ ỷ lại vào bên ngoài. Vận dụng tư tưởng Hồ Chí Minh, địa phương nên làm gì?",
+   "page": 191,
+   "level": "hieu",
+   "quote": "tìm ra được những điểm tương đồng về mục tiêu và lợi ích giữa các dân tộc",
+   "question": "Theo Hồ Chí Minh, muốn thực hiện được đoàn kết quốc tế trong cuộc đấu tranh chống chủ nghĩa đế quốc và các lực lượng phản động quốc tế, trước hết phải làm gì?",
    "options": [
     {
-     "text": "Xây dựng nội lực (con người, thể chế, hạ tầng) vững mạnh, dựa vào sức mình là chính rồi mới tranh thủ vốn, công nghệ bên ngoài",
+     "text": "Tìm ra những điểm tương đồng về mục tiêu và lợi ích giữa các dân tộc, các lực lượng tiến bộ và phong trào cách mạng thế giới",
      "correct": true,
-     "why": "Giáo trình nêu nội lực là nhân tố quyết định, nguồn lực ngoại sinh chỉ phát huy tác dụng thông qua nguồn lực nội sinh, nên phải tự lực cánh sinh trước khi tranh thủ bên ngoài."
+     "why": "Đây chính là yêu cầu Hồ Chí Minh đặt ra để đoàn kết trên cơ sở thống nhất mục tiêu, lợi ích, “có lý, có tình”."
     },
     {
-     "text": "Dựa hoàn toàn vào vốn và công nghệ nước ngoài vì nguồn lực bên ngoài quyết định",
+     "text": "Xóa bỏ sự khác biệt về thể chế chính trị giữa các quốc gia",
      "correct": false,
-     "why": "Trái với quan điểm nội lực là nhân tố quyết định; ngoại sinh chỉ phát huy qua nội sinh."
+     "why": "Giáo trình không đòi xóa thể chế; cái cần tìm là tương đồng về mục tiêu, lợi ích."
     },
     {
-     "text": "Từ chối mọi khoản đầu tư nước ngoài để giữ độc lập tuyệt đối",
+     "text": "Thống nhất đường lối cách mạng của tất cả các đảng cộng sản",
      "correct": false,
-     "why": "Hồ Chí Minh chủ trương tranh thủ sự giúp đỡ quốc tế để tăng thêm nội lực, không đóng cửa hoàn toàn."
+     "why": "Đi ngược nguyên tắc độc lập, bình đẳng giữa các đảng."
     },
     {
-     "text": "Chỉ chờ đợi sự giúp đỡ của các nước lớn, không cần phát huy nguồn lực địa phương",
+     "text": "Đặt lợi ích trước mắt của từng dân tộc lên trên mục tiêu chung",
      "correct": false,
-     "why": "Giáo trình phê phán thái độ ngồi chờ dân tộc khác giúp đỡ và đề cao việc dựa vào sức mình là chính."
+     "why": "Giáo trình nói phải kết hợp lợi ích cách mạng Việt Nam với trào lưu cách mạng thế giới và nhận thức nghĩa vụ với sự nghiệp chung, không đặt lợi ích riêng lên trước."
     }
    ]
   },
@@ -1736,92 +1736,92 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-055",
    "section": "5.9",
    "sectionTitle": "3. Nguyên tắc đoàn kết quốc tế",
-   "page": 192,
-   "level": "van-dung",
-   "quote": "độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thể và quyền tự quyết của tất cả các quốc gia - dân tộc",
-   "question": "Vận dụng quan điểm Hồ Chí Minh về tôn trọng độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ và quyền tự quyết của các dân tộc vào quan hệ quốc tế hiện nay, Việt Nam nên xử lý thế nào với các khác biệt, tranh chấp với các nước?",
+   "page": 194,
+   "level": "hieu",
+   "quote": "Nội lực là nhân tố quyết định, còn nguồn lực ngoại sinh chỉ có thể phát huy tác dụng thông qua nguồn lực nội sinh",
+   "question": "Theo Hồ Chí Minh, mối quan hệ giữa nội lực và nguồn lực ngoại sinh trong đoàn kết quốc tế là gì?",
    "options": [
     {
-     "text": "Tôn trọng chủ quyền và quyền tự quyết của bên kia, đồng thời kiên trì đối thoại, hợp tác hữu nghị trên cơ sở các nguyên tắc đó",
+     "text": "Nội lực là nhân tố quyết định; nguồn lực ngoại sinh chỉ phát huy tác dụng thông qua nguồn lực nội sinh",
      "correct": true,
-     "why": "Giáo trình nêu Hồ Chí Minh tôn trọng chủ quyền, toàn vẹn lãnh thổ và quyền tự quyết của mọi quốc gia - dân tộc, đồng thời mong muốn hợp tác, hữu nghị trên cơ sở những nguyên tắc đó."
+     "why": "Đây chính là quan điểm Hồ Chí Minh nêu khi bàn về đoàn kết trên cơ sở độc lập, tự chủ."
     },
     {
-     "text": "Dùng sức mạnh quân sự hoặc áp đặt để giải quyết mọi khác biệt",
+     "text": "Hai nguồn lực có vai trò ngang nhau vì đoàn kết quốc tế là nguyên tắc",
      "correct": false,
-     "why": "Trái với quan điểm tôn trọng độc lập, chủ quyền và quyền tự quyết của các quốc gia - dân tộc."
+     "why": "Giáo trình xác định rõ tính quyết định của nội lực."
     },
     {
-     "text": "Cắt đứt mọi quan hệ với các nước có khác biệt về lợi ích",
+     "text": "Nguồn lực ngoại sinh là nhân tố quyết định khi đất nước còn khó khăn",
      "correct": false,
-     "why": "Hồ Chí Minh mong muốn hợp tác, hữu nghị với các nước ngay cả khi còn khác biệt, trên cơ sở tôn trọng lẫn nhau."
+     "why": "Ngược với quan điểm “để đoàn kết tốt phải có nội lực tốt”."
     },
     {
-     "text": "Xóa bỏ quyền tự quyết của bên kia để bảo vệ lợi ích của mình",
+     "text": "Nội lực chỉ có ý nghĩa tinh thần, còn thắng lợi chủ yếu nhờ sự giúp đỡ quốc tế",
      "correct": false,
-     "why": "Trái trực tiếp với nguyên tắc quyền tự quyết của tất cả các quốc gia - dân tộc."
+     "why": "Giáo trình khẳng định nội lực là nhân tố quyết định, không chỉ là yếu tố tinh thần."
     }
    ]
   },
   {
    "id": "C5-056",
-   "section": "5.10",
-   "sectionTitle": "1. Quán triệt tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế trong hoạch định chủ trương, đường lối của Đảng",
-   "page": 196,
-   "level": "nho",
-   "quote": "Nghị quyết số 07-NQ/TW “Về đại đoàn kết dân tộc và tăng cường Mặt trận dân tộc thống nhất”",
-   "question": "Ngày 2/11/1993, Bộ Chính trị Trung ương Đảng khóa VII đã ra Nghị quyết số 07-NQ/TW về vấn đề gì?",
+   "section": "5.9",
+   "sectionTitle": "3. Nguyên tắc đoàn kết quốc tế",
+   "page": 195,
+   "level": "van-dung",
+   "quote": "phải có thực lực, thực lực là cái chiêng, ngoại giao là cái tiếng, chiêng có to tiếng mới lớn",
+   "question": "Trong đàm phán quốc tế, một quốc gia tập trung tuyên truyền và vận động ngoại giao nhưng tiềm lực kinh tế, quốc phòng còn yếu. Vận dụng tư tưởng Hồ Chí Minh, lời khuyên nào đúng nhất?",
    "options": [
     {
-     "text": "Về đại đoàn kết dân tộc và tăng cường Mặt trận dân tộc thống nhất",
+     "text": "Phải xây dựng thực lực làm nền: chiêng có to thì tiếng mới lớn, ngoại giao mới có sức mạnh",
      "correct": true,
-     "why": "Giáo trình ghi rõ Nghị quyết 07-NQ/TW là “Về đại đoàn kết dân tộc và tăng cường Mặt trận dân tộc thống nhất”."
+     "why": "Đúng theo hình ảnh “thực lực là cái chiêng, ngoại giao là cái tiếng”."
     },
     {
-     "text": "Về đường lối đối ngoại độc lập, tự chủ, hòa bình, hợp tác và phát triển",
+     "text": "Chỉ cần ngoại giao khéo vì tiếng chiêng giúp thế giới biết đến trước",
      "correct": false,
-     "why": "Nghị quyết 07-NQ/TW là về đại đoàn kết dân tộc và tăng cường Mặt trận dân tộc thống nhất, không phải về đường lối đối ngoại"
+     "why": "Hồ Chí Minh đặt thực lực làm gốc; tiếng không thể thay cho chiêng."
     },
     {
-     "text": "Về phát huy sức mạnh đại đoàn kết toàn dân tộc, dân chủ xã hội chủ nghĩa",
+     "text": "Có thể bù đắp thực lực yếu bằng cách dựa vào các nước lớn",
      "correct": false,
-     "why": "Đây là nội dung trong Văn kiện Đại hội XIII được giáo trình trích dẫn, không phải Nghị quyết 07-NQ/TW."
+     "why": "Đi ngược “tự lực cánh sinh, dựa vào sức mình là chính”."
     },
     {
-     "text": "Về công nghiệp hóa, hiện đại hóa đất nước",
+     "text": "Phải chờ đến khi thực lực tuyệt đối mạnh rồi mới làm ngoại giao",
      "correct": false,
-     "why": "Công nghiệp hóa, hiện đại hóa là bối cảnh gắn với Đại hội VIII (1996), không phải nội dung Nghị quyết 07-NQ/TW."
+     "why": "Cực đoan: giáo trình không đòi chờ đủ mạnh mới ngoại giao; phải vừa tranh thủ đoàn kết quốc tế, vừa tăng nội lực."
     }
    ]
   },
   {
    "id": "C5-057",
-   "section": "5.10",
-   "sectionTitle": "1. Quán triệt tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế trong hoạch định chủ trương, đường lối của Đảng",
-   "page": 198,
-   "level": "nho",
-   "quote": "Từ tuyên bố “muốn là bạn” (Đại hội đại biểu toàn quốc lần thứ VII của Đảng)",
-   "question": "Tuyên bố “muốn là bạn” trong đường lối đối ngoại gắn với Đại hội đại biểu toàn quốc lần thứ mấy của Đảng?",
+   "section": "5.9",
+   "sectionTitle": "3. Nguyên tắc đoàn kết quốc tế",
+   "page": 195,
+   "level": "van-dung",
+   "quote": "các đẳng dù lớn dù nhỏ đều độc lập và bình đẳng",
+   "question": "Tại một hội nghị quốc tế, một đảng lớn đề nghị các đảng nhỏ phải theo đường lối của mình để bảo đảm thống nhất. Vận dụng tư tưởng Hồ Chí Minh, cách phản hồi nào đúng nhất?",
    "options": [
     {
-     "text": "Đại hội VII",
+     "text": "Không đồng ý: các đảng dù lớn dù nhỏ đều độc lập, bình đẳng, đồng thời đoàn kết nhất trí giúp đỡ lẫn nhau",
      "correct": true,
-     "why": "Giáo trình ghi tuyên bố “muốn là bạn” gắn với Đại hội đại biểu toàn quốc lần thứ VII của Đảng."
+     "why": "Đúng nguyên tắc Hồ Chí Minh xác định trong quan hệ giữa các đảng."
     },
     {
-     "text": "Đại hội VI",
+     "text": "Đồng ý: đảng lớn đã chứng minh đường lối đúng nên đảng nhỏ phải phục tùng",
      "correct": false,
-     "why": "Giáo trình không gắn tuyên bố này với Đại hội VI; các mốc đối ngoại được nêu bắt đầu từ Đại hội VII."
+     "why": "Trái nguyên tắc độc lập, bình đẳng giữa các đảng."
     },
     {
-     "text": "Đại hội VIII",
+     "text": "Không đồng ý: các đảng hoàn toàn tách biệt, không cần đoàn kết với nhau",
      "correct": false,
-     "why": "Đại hội VIII gắn với tuyên bố “sẵn sàng là bạn”."
+     "why": "Cực đoan ngược lại: Hồ Chí Minh vẫn đòi đoàn kết nhất trí, giúp đỡ lẫn nhau."
     },
     {
-     "text": "Đại hội IX",
+     "text": "Đồng ý một phần: đảng nhỏ giữ độc lập về tổ chức nhưng phải theo đường lối của đảng lớn",
      "correct": false,
-     "why": "Đại hội IX gắn với tuyên bố “là bạn và đối tác tin cậy”."
+     "why": "Vẫn vi phạm nguyên tắc bình đẳng vì áp đặt đường lối của đảng lớn."
     }
    ]
   },
@@ -1830,29 +1830,29 @@ window.TTHCM_DATA.chapters[5] = {
    "section": "5.10",
    "sectionTitle": "1. Quán triệt tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế trong hoạch định chủ trương, đường lối của Đảng",
    "page": 196,
-   "level": "hieu",
-   "quote": "đặt ở một tầm cao mới, nhằm phát huy sức mạnh của toàn dân trong thời kỳ công nghiệp hóa, hiện đại hóa đất nước",
-   "question": "Tại Đại hội VIII (tháng 6/1996), vấn đề đại đoàn kết toàn dân tộc được đặt ở tầm cao mới nhằm mục đích gì?",
+   "level": "nho",
+   "quote": "ngày 2/11/1993, Bộ Chính trị Trung ương Đảng khóa VII đã ra Nghị quyết số 07-NQ/TW",
+   "question": "Phương án nào nêu đúng chủ thể, thời điểm và tên gọi của Nghị quyết số 07-NQ/TW về đại đoàn kết dân tộc?",
    "options": [
     {
-     "text": "Nhằm phát huy sức mạnh của toàn dân trong thời kỳ công nghiệp hóa, hiện đại hóa đất nước",
+     "text": "Bộ Chính trị Trung ương Đảng khóa VII, ngày 2/11/1993, “Về đại đoàn kết dân tộc và tăng cường Mặt trận dân tộc thống nhất”",
      "correct": true,
-     "why": "Giáo trình nêu vấn đề đại đoàn kết toàn dân tộc được đặt ở tầm cao mới nhằm phát huy sức mạnh của toàn dân trong thời kỳ công nghiệp hóa, hiện đại hóa đất nước."
+     "why": "Giáo trình ghi rõ ngày 2/11/1993, Bộ Chính trị Trung ương Đảng khóa VII ra Nghị quyết số 07-NQ/TW “Về đại đoàn kết dân tộc và tăng cường Mặt trận dân tộc thống nhất”."
     },
     {
-     "text": "Nhằm kế thừa và phát triển tư tưởng Hồ Chí Minh về đại đoàn kết trong sự nghiệp đổi mới",
+     "text": "Ban Chấp hành Trung ương Đảng khóa VII, ngày 2/11/1993, “Về đại đoàn kết dân tộc và tăng cường Mặt trận dân tộc thống nhất”",
      "correct": false,
-     "why": "Đó là nội dung giáo trình gắn với Nghị quyết 07-NQ/TW năm 1993, không phải mục đích được nêu cho Đại hội VIII."
+     "why": "Sai chủ thể ban hành: giáo trình nêu Bộ Chính trị Trung ương Đảng khóa VII, không phải Ban Chấp hành Trung ương Đảng khóa VII."
     },
     {
-     "text": "Nhằm xây dựng khối đại đoàn kết trên nền tảng liên minh công - nông - trí do Đảng lãnh đạo",
+     "text": "Bộ Chính trị Trung ương Đảng khóa VII, ngày 2/11/1993, “Về đại đoàn kết toàn dân tộc và tăng cường Mặt trận Tổ quốc Việt Nam”",
      "correct": false,
-     "why": "Đây là phương hướng, nhiệm vụ được Đại hội XII đề ra, không phải nội dung gắn với Đại hội VIII năm 1996."
+     "why": "Sai tên gọi: tên đúng của Nghị quyết là “Về đại đoàn kết dân tộc và tăng cường Mặt trận dân tộc thống nhất”."
     },
     {
-     "text": "Nhằm phát huy sức mạnh đại đoàn kết trong cuộc kháng chiến chống đế quốc Mỹ",
+     "text": "Bộ Chính trị Trung ương Đảng khóa VIII, ngày 2/11/1996, “Về đại đoàn kết dân tộc và tăng cường Mặt trận dân tộc thống nhất”",
      "correct": false,
-     "why": "Năm 1996 là thời kỳ xây dựng đất nước sau đổi mới, không phải cuộc kháng chiến chống Mỹ."
+     "why": "Sai khóa và thời điểm: Nghị quyết do khóa VII ban hành ngày 2/11/1993; tháng 6/1996 gắn với Đại hội đại biểu toàn quốc lần thứ VIII."
     }
    ]
   },
@@ -1861,29 +1861,29 @@ window.TTHCM_DATA.chapters[5] = {
    "section": "5.10",
    "sectionTitle": "1. Quán triệt tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế trong hoạch định chủ trương, đường lối của Đảng",
    "page": 196,
-   "level": "van-dung",
-   "quote": "khơi đậy và phát huy đến mức cao nhất sức mạnh dân tộc, và sức mạnh quốc tế",
-   "question": "Vận dụng chủ trương khơi dậy sức mạnh dân tộc và quốc tế, một địa phương đang xây dựng chương trình phát triển kinh tế - xã hội nên đặt yêu cầu gì lên hàng đầu?",
+   "level": "hieu",
+   "quote": "Hiện nay, sức mạnh ấy phải là sức mạnh để chiến thắng nghèo nàn và lạc hậu.",
+   "question": "Theo tư tưởng Hồ Chí Minh được quán triệt trong hoạch định chủ trương, chính sách, nhận định nào đúng về sức mạnh của khối đại đoàn kết toàn dân tộc trong giai đoạn hiện nay?",
    "options": [
     {
-     "text": "Đặt lợi ích dân tộc lên hàng đầu làm cơ sở hoạch định chính sách, đồng thời mở rộng hợp tác quốc tế để tranh thủ mọi khả năng phát triển",
+     "text": "Phải được khơi dậy và phát huy đến mức cao nhất, cùng với sức mạnh quốc tế, trở thành sức mạnh để chiến thắng nghèo nàn và lạc hậu, trên cơ sở đặt lợi ích dân tộc lên hàng đầu.",
      "correct": true,
-     "why": "Giáo trình nêu phải đặt lợi ích dân tộc, của đất nước lên hàng đầu làm cơ sở xây dựng chủ trương, chính sách, đồng thời xuất phát từ lợi ích dân tộc mà mở rộng hợp tác quốc tế để tranh thủ mọi khả năng."
+     "why": "Giáo trình yêu cầu khơi dậy và phát huy đến mức cao nhất sức mạnh dân tộc và sức mạnh quốc tế, đặt lợi ích dân tộc lên hàng đầu; sức mạnh đoàn kết hiện nay phải dùng để chiến thắng nghèo nàn và lạc hậu."
     },
     {
-     "text": "Đặt lợi ích của đối tác nước ngoài lên trước để thu hút vốn đầu tư",
+     "text": "Trước đây là sức mạnh chiến thắng nghèo nàn và lạc hậu, còn hiện nay là sức mạnh chiến thắng giặc ngoại xâm.",
      "correct": false,
-     "why": "Trái với chủ trương đặt lợi ích dân tộc, của đất nước lên hàng đầu."
+     "why": "Đảo ngược nhiệm vụ của hai giai đoạn: trước đây sức mạnh đại đoàn kết dùng để chiến thắng giặc ngoại xâm, còn hiện nay dùng để chiến thắng nghèo nàn và lạc hậu."
     },
     {
-     "text": "Chỉ khai thác nguồn lực bên ngoài, không cần phát huy nội lực",
+     "text": "Chỉ cần phát huy sức mạnh dân tộc, không cần khơi dậy sức mạnh quốc tế vì lợi ích dân tộc phải đặt lên hàng đầu.",
      "correct": false,
-     "why": "Trái với tư tưởng nội lực là nhân tố quyết định và chủ trương khơi dậy sức mạnh dân tộc bên cạnh sức mạnh quốc tế."
+     "why": "Giáo trình yêu cầu khơi dậy và phát huy đến mức cao nhất cả sức mạnh dân tộc lẫn sức mạnh quốc tế; đặt lợi ích dân tộc lên hàng đầu không có nghĩa là gạt bỏ sức mạnh quốc tế."
     },
     {
-     "text": "Ưu tiên lợi ích ngắn hạn của một nhóm dân cư trước lợi ích chung",
+     "text": "Chỉ trở thành sức mạnh chiến thắng giặc ngoại xâm khi nhận được sự ủng hộ của cộng đồng quốc tế.",
      "correct": false,
-     "why": "Trái với yêu cầu đặt lợi ích dân tộc, của đất nước lên hàng đầu."
+     "why": "Sai vì trước đây sức mạnh ấy dùng để chống giặc ngoại xâm, còn nhiệm vụ hiện nay đã chuyển sang chiến thắng nghèo nàn và lạc hậu."
     }
    ]
   },
@@ -1892,60 +1892,60 @@ window.TTHCM_DATA.chapters[5] = {
    "section": "5.10",
    "sectionTitle": "1. Quán triệt tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế trong hoạch định chủ trương, đường lối của Đảng",
    "page": 198,
-   "level": "van-dung",
-   "quote": "tư tưởng đoàn kết quốc tế của Chủ tịch Hồ Chí Minh, đã được Đẳng ta vận dụng một cách sáng tạo",
-   "question": "Trong một buổi thuyết trình, một nhóm khẳng định: “Việt Nam mở rộng quan hệ với nhiều đối tác nên đã từ bỏ tư tưởng đoàn kết quốc tế của Hồ Chí Minh”. Dựa vào các mốc phát triển đường lối đối ngoại ở mục 5.10, cách phản bác thuyết phục nhất là gì?",
+   "level": "hieu",
+   "quote": "đất nước ta chưa bao giờ có được cơ đồ, tiềm lực, vị thế và uy tín quốc tế như hiện nay",
+   "question": "Sắp xếp nào đúng trình tự các tuyên bố, đánh giá của Đảng về đường lối đối ngoại từ sau đổi mới: (a) “sẵn sàng là bạn”; (b) “muốn là bạn”; (c) “là bạn và đối tác tin cậy”; (d) đất nước ta chưa bao giờ có được cơ đồ, tiềm lực, vị thế và uy tín quốc tế như hiện nay?",
    "options": [
     {
-     "text": "Qua 35 năm đổi mới, Đảng ta vận dụng sáng tạo tư tưởng đoàn kết quốc tế của Người; từ “muốn là bạn” đến “bạn và đối tác tin cậy” là sự mở rộng, không phải từ bỏ.",
+     "text": "(b) → (a) → (c) → (d)",
      "correct": true,
-     "why": "Đúng với nội dung mục 5.10: tư tưởng đoàn kết quốc tế của Hồ Chí Minh được Đảng vận dụng sáng tạo trong hoạch định chủ trương, đường lối, và đường lối đối ngoại mở rộng dần qua các đại hội."
+     "why": "Đúng trình tự: “muốn là bạn” tại Đại hội VII, “sẵn sàng là bạn” tại Đại hội VIII, “là bạn và đối tác tin cậy” tại Đại hội IX, đến đánh giá về cơ đồ, tiềm lực, vị thế, uy tín tại Đại hội XIII."
     },
     {
-     "text": "Đại hội XIII khẳng định đất nước ta chưa bao giờ có được cơ đồ, tiềm lực, vị thế và uy tín quốc tế như hiện nay.",
+     "text": "(a) → (b) → (c) → (d)",
      "correct": false,
-     "why": "Đây là đánh giá về thành tựu đã đạt được, không phải căn cứ cho thấy việc mở rộng quan hệ là vận dụng chứ không từ bỏ tư tưởng đoàn kết quốc tế."
+     "why": "Đảo ngược hai tuyên bố đầu: “muốn là bạn” gắn với Đại hội VII, “sẵn sàng là bạn” mới gắn với Đại hội VIII."
     },
     {
-     "text": "Các nước trên thế giới buộc Việt Nam phải mở rộng quan hệ bằng mọi giá nên đường lối hiện nay không còn theo tư tưởng Hồ Chí Minh.",
+     "text": "(b) → (c) → (a) → (d)",
      "correct": false,
-     "why": "Giáo trình nói đường lối được Đảng vận dụng sáng tạo từ tư tưởng đoàn kết quốc tế của Hồ Chí Minh, không có chuyện bị buộc phải mở rộng bằng mọi giá."
+     "why": "Sai thứ tự giữa Đại hội VIII và IX: “sẵn sàng là bạn” thuộc Đại hội VIII, còn “là bạn và đối tác tin cậy” thuộc Đại hội IX."
     },
     {
-     "text": "Đoàn kết quốc tế chỉ là khẩu hiệu thời chiến; ngày nay hội nhập kinh tế đã thay thế hoàn toàn nội dung ấy.",
+     "text": "(b) → (a) → (d) → (c)",
      "correct": false,
-     "why": "Trái với mục 5.10: tư tưởng đoàn kết quốc tế của Người vẫn đang được vận dụng trong hoạch định chủ trương, đường lối, không bị hội nhập kinh tế thay thế."
+     "why": "Đặt đánh giá của Đại hội XIII trước tuyên bố của Đại hội IX là không đúng tiến trình được giáo trình nêu."
     }
    ]
   },
   {
    "id": "C5-061",
-   "section": "5.11",
-   "sectionTitle": "2. Xây dựng khối đại đoàn kết toàn dân tộc trên nền tảng liên minh công - nông - trí dưới sự lãnh đạo của Đảng",
-   "page": 200,
-   "level": "nho",
-   "quote": "làm tốt vai trò cầu nối giữa Đảng, Nhà nước và nhân dân",
-   "question": "Theo Đại hội XI của Đảng, Mặt trận Tổ quốc và các đoàn thể nhân dân cần làm tốt vai trò gì giữa Đảng, Nhà nước và nhân dân?",
+   "section": "5.10",
+   "sectionTitle": "1. Quán triệt tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc và đoàn kết quốc tế trong hoạch định chủ trương, đường lối của Đảng",
+   "page": 197,
+   "level": "van-dung",
+   "quote": "Phát huy mạnh mẽ mọi nguồn lực, mọi tiểm năng sáng tạo của nhân dân để xây dựng và bảo vệ Tổ quốc",
+   "question": "Trong thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa, một cán bộ cho rằng: “Giặc ngoại xâm không còn, nay chỉ cần tranh thủ vốn và công nghệ nước ngoài, không cần xây dựng khối đại đoàn kết toàn dân tộc.” Căn cứ vào sự quán triệt tư tưởng Hồ Chí Minh trong hoạch định chủ trương, đường lối, đánh giá nào sau đây đúng?",
    "options": [
     {
-     "text": "Vai trò cầu nối giữa Đảng, Nhà nước và nhân dân",
+     "text": "Sai, vì Đảng chủ trương phát huy mạnh mẽ mọi nguồn lực, tiềm năng sáng tạo của nhân dân; tăng cường khối đại đoàn kết trên nền tảng liên minh công - nông - trí thức do Đảng lãnh đạo, lấy mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh làm điểm tương đồng.",
      "correct": true,
-     "why": "Đại hội XI yêu cầu Mặt trận Tổ quốc và các đoàn thể “làm tốt vai trò cầu nối giữa Đảng, Nhà nước và nhân dân”."
+     "why": "Giáo trình khẳng định Đại hội XII đề ra phương hướng phát huy mạnh mẽ mọi nguồn lực, tiềm năng sáng tạo của nhân dân, tăng cường khối đại đoàn kết trên nền tảng liên minh công - nông - trí thức do Đảng lãnh đạo và lấy mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh làm điểm tương đồng."
     },
     {
-     "text": "Vai trò đại diện quyền và lợi ích hợp pháp, chính đáng của đoàn viên, hội viên",
+     "text": "Đúng, vì khi hết giặc ngoại xâm thì khối đại đoàn kết toàn dân tộc không còn là động lực và nguồn lực to lớn của cách mạng.",
      "correct": false,
-     "why": "Đây là một nhiệm vụ khác cũng được Đại hội XI nêu, nhưng không phải vai trò được nói tới trong quan hệ giữa Đảng, Nhà nước và nhân dân."
+     "why": "Trái với giáo trình: Đại hội XII vẫn khẳng định đại đoàn kết dân tộc là đường lối chiến lược, là động lực và nguồn lực to lớn trong xây dựng và bảo vệ Tổ quốc."
     },
     {
-     "text": "Vai trò giám sát và phản biện xã hội đối với các cơ quan nhà nước",
+     "text": "Sai, vì chỉ cần chú trọng liên minh công - nông - trí thức, không cần tập hợp các lực lượng khác trong xã hội.",
      "correct": false,
-     "why": "Đại hội XI nêu việc “chủ động tham gia giám sát và phản biện xã hội”, đó là nhiệm vụ riêng, không phải vai trò cầu nối được hỏi."
+     "why": "Sai vì đại đoàn kết toàn dân tộc phải tập hợp mọi người Việt Nam ở trong và ngoài nước trên nền tảng liên minh, không chỉ dừng ở liên minh."
     },
     {
-     "text": "Vai trò xây dựng Đảng, Nhà nước và hệ thống chính trị",
+     "text": "Đúng, vì vốn và công nghệ nước ngoài có thể thay thế sức mạnh của khối đại đoàn kết toàn dân tộc.",
      "correct": false,
-     "why": "Đây cũng là nhiệm vụ Đại hội XI nêu, nhưng không phải vai trò gắn với việc kết nối Đảng, Nhà nước với nhân dân."
+     "why": "Tranh thủ hợp tác quốc tế phải dựa trên phát huy nội lực và sức mạnh toàn dân, không thể thay thế khối đại đoàn kết toàn dân tộc."
     }
    ]
   },
@@ -1953,30 +1953,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-062",
    "section": "5.11",
    "sectionTitle": "2. Xây dựng khối đại đoàn kết toàn dân tộc trên nền tảng liên minh công - nông - trí dưới sự lãnh đạo của Đảng",
-   "page": 199,
-   "level": "hieu",
-   "quote": "Đông thời, khối liên minh này càng được củng cố, sự lãnh đạo của Đáng càng được tăng cường",
-   "question": "Từ mối quan hệ hai chiều giữa Mặt trận dân tộc thống nhất, liên minh công - nông - trí và sự lãnh đạo của Đảng, có thể khái quát như thế nào?",
+   "page": 200,
+   "level": "nho",
+   "quote": "chủ động tham gia giám sát và phản biện xã hội; làm tốt vai trò cầu nối giữa Đảng, Nhà nước và nhân dân",
+   "question": "Theo giáo trình, Đại hội XI của Đảng khẳng định Mặt trận Tổ quốc và các đoàn thể nhân dân phải làm tốt những vai trò nào sau đây?",
    "options": [
     {
-     "text": "Ba yếu tố tác động lẫn nhau: Mặt trận càng rộng rãi thì liên minh càng mạnh và sự lãnh đạo của Đảng càng vững; ngược lại, liên minh và sự lãnh đạo càng vững thì Mặt trận càng mở rộng, sức mạnh đại đoàn kết càng được nhân lên.",
+     "text": "Chủ động tham gia giám sát và phản biện xã hội; làm tốt vai trò cầu nối giữa Đảng, Nhà nước và nhân dân.",
      "correct": true,
-     "why": "Đúng với hai câu liên tiếp trong giáo trình: Mặt trận rộng rãi thì liên minh mạnh, sự lãnh đạo vững; đồng thời liên minh củng cố, sự lãnh đạo tăng cường thì Mặt trận mở rộng và sức mạnh khối đại đoàn kết được nhân lên."
+     "why": "Văn kiện Đại hội XI được giáo trình trích dẫn nêu rõ Mặt trận Tổ quốc và các đoàn thể nhân dân chủ động tham gia giám sát và phản biện xã hội, làm tốt vai trò cầu nối giữa Đảng, Nhà nước và nhân dân."
     },
     {
-     "text": "Mặt trận càng rộng rãi thì vai trò của khối liên minh càng giảm, Đảng chỉ còn điều hành các đoàn thể.",
+     "text": "Chủ động tham gia giám sát và phản biện xã hội; làm tốt vai trò cầu nối giữa Quốc hội và nhân dân.",
      "correct": false,
-     "why": "Sai vì giáo trình khẳng định Mặt trận càng rộng rãi thì liên minh công - nông - trí càng mạnh, không phải càng giảm."
+     "why": "Sai chủ thể được nối: giáo trình nêu vai trò cầu nối giữa Đảng, Nhà nước và nhân dân, không phải giữa Quốc hội và nhân dân."
     },
     {
-     "text": "Sự lãnh đạo của Đảng tỉ lệ nghịch với mức độ rộng rãi của Mặt trận dân tộc thống nhất.",
+     "text": "Chủ động tham gia kiểm tra và xử lý vi phạm; làm tốt vai trò cầu nối giữa Đảng, Nhà nước và nhân dân.",
      "correct": false,
-     "why": "Sai vì giáo trình nói sự lãnh đạo của Đảng càng vững khi Mặt trận càng rộng rãi và liên minh càng được củng cố, tức cùng tăng cường chứ không tỉ lệ nghịch."
+     "why": "Sai nội dung tham gia: Đại hội XI nêu chủ động tham gia giám sát và phản biện xã hội, không phải kiểm tra và xử lý vi phạm."
     },
     {
-     "text": "Liên minh công - nông - trí chỉ được củng cố sau khi Mặt trận đã mở rộng đến mức tối đa.",
+     "text": "Chủ động tham gia giám sát và phản biện xã hội; làm tốt vai trò trung tâm đoàn kết quốc tế.",
      "correct": false,
-     "why": "Sai vì giáo trình mô tả hai chiều cùng lúc: liên minh được củng cố lại làm Mặt trận mở rộng tiếp, không có giai đoạn “sau khi đã tối đa”."
+     "why": "Sai vai trò thứ hai: Đại hội XI nhấn mạnh vai trò cầu nối giữa Đảng, Nhà nước và nhân dân, không phải trung tâm đoàn kết quốc tế."
     }
    ]
   },
@@ -1984,30 +1984,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-063",
    "section": "5.11",
    "sectionTitle": "2. Xây dựng khối đại đoàn kết toàn dân tộc trên nền tảng liên minh công - nông - trí dưới sự lãnh đạo của Đảng",
-   "page": 200,
+   "page": 199,
    "level": "hieu",
-   "quote": "tăng cường quan hệ mật thiết giữa nhân dân với Đảng, Nhà nước, tạo sinh lực mới của khối đại đoàn kết toàn dân tộc",
-   "question": "Trong năm vấn đề cơ bản để tăng cường khối đại đoàn kết toàn dân tộc, việc tăng cường quan hệ mật thiết giữa nhân dân với Đảng, Nhà nước nhằm mục đích trực tiếp nào?",
+   "quote": "Mặt trận dân tộc thống nhất càng rộng rãi thì liên minh công - nông - trí càng mạnh",
+   "question": "Nhận định của giáo trình “Mặt trận dân tộc thống nhất càng rộng rãi thì liên minh công - nông - trí càng mạnh, sự lãnh đạo của Đảng càng vững” cần được hiểu đầy đủ như thế nào?",
    "options": [
     {
-     "text": "Tạo sinh lực mới của khối đại đoàn kết toàn dân tộc",
+     "text": "Quan hệ hai chiều: Mặt trận rộng rãi làm liên minh mạnh và Đảng vững; ngược lại liên minh được củng cố, Đảng lãnh đạo tăng cường thì Mặt trận càng mở rộng và khối đại đoàn kết càng được nhân lên.",
      "correct": true,
-     "why": "Giáo trình nêu: “tăng cường quan hệ mật thiết giữa nhân dân với Đảng, Nhà nước, tạo sinh lực mới của khối đại đoàn kết toàn dân tộc”."
+     "why": "Giáo trình nêu rõ mối quan hệ tác động qua lại: Mặt trận rộng rãi thì liên minh mạnh, Đảng vững; đồng thời liên minh củng cố, Đảng lãnh đạo tăng cường thì Mặt trận càng mở rộng và sức mạnh đại đoàn kết càng lớn hơn."
     },
     {
-     "text": "Thể chế hóa các quan điểm, đường lối, chính sách của Đảng về đại đoàn kết",
+     "text": "Quan hệ một chiều: chỉ khi Mặt trận rộng rãi mới làm liên minh công - nông - trí mạnh lên, còn liên minh và vai trò của Đảng không tác động trở lại Mặt trận.",
      "correct": false,
-     "why": "Đây là nội dung của vấn đề thứ hai (tăng cường lãnh đạo của Đảng, quản lý của Nhà nước), không phải mục đích của việc tăng cường quan hệ mật thiết với nhân dân."
+     "why": "Sai vì bỏ qua chiều thứ hai mà giáo trình nêu: khối liên minh càng củng cố, sự lãnh đạo của Đảng càng tăng cường thì Mặt trận dân tộc thống nhất càng được mở rộng."
     },
     {
-     "text": "Kết hợp hài hòa lợi ích cá nhân, lợi ích tập thể và toàn xã hội",
+     "text": "Quan hệ thay thế: khi Mặt trận đã rộng rãi thì liên minh công - nông - trí không còn cần củng cố, vai trò lãnh đạo của Đảng tự được bảo đảm.",
      "correct": false,
-     "why": "Đây là nội dung của vấn đề thứ ba về giải quyết quan hệ lợi ích, không phải mục đích trực tiếp của vấn đề thứ tư."
+     "why": "Trái với giáo trình: liên minh công - nông - trí và sự lãnh đạo của Đảng vẫn phải được củng cố, tăng cường, không thể thay thế bằng độ rộng của Mặt trận."
     },
     {
-     "text": "Đẩy mạnh tuyên truyền để các cấp, ngành, lực lượng nhận thức sâu sắc",
+     "text": "Quan hệ đối lập: Mặt trận càng mở rộng thì vai trò lãnh đạo của Đảng và liên minh công - nông - trí càng bị thu hẹp.",
      "correct": false,
-     "why": "Đây là vấn đề thứ nhất, không phải mục đích của việc tăng cường quan hệ mật thiết giữa nhân dân với Đảng, Nhà nước."
+     "why": "Ngược với kết luận của giáo trình: Mặt trận càng rộng rãi thì liên minh công - nông - trí càng mạnh và sự lãnh đạo của Đảng càng vững."
     }
    ]
   },
@@ -2015,61 +2015,61 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-064",
    "section": "5.11",
    "sectionTitle": "2. Xây dựng khối đại đoàn kết toàn dân tộc trên nền tảng liên minh công - nông - trí dưới sự lãnh đạo của Đảng",
-   "page": 200,
-   "level": "van-dung",
-   "quote": "trong thời gian tới, cần thực hiện tốt một số vấn để cơ bản sau",
-   "question": "Trong buổi sinh hoạt câu lạc bộ, có ý kiến: “Chỉ cần tuyên truyền cho mọi người nhận thức về đại đoàn kết là đủ”. Vận dụng năm vấn đề cơ bản ở mục 5.11, góp ý đúng nhất là gì?",
+   "page": 199,
+   "level": "hieu",
+   "quote": "Tư tưởng đó cần thấm sâu trong tư tưởng, tình cảm của tất cả những người Việt Nam yêu nước",
+   "question": "Từ thực tiễn lịch sử cách mạng Việt Nam, giáo trình khẳng định đại đoàn kết toàn dân tộc “từ chỗ là tư tưởng của lãnh tụ đã trở thành quan điểm xuyên suốt đường lối chiến lược của Đảng Cộng sản Việt Nam”. Nhận định nào đúng nhất về ý nghĩa của bước chuyển này?",
    "options": [
     {
-     "text": "Nhận thức chỉ là một việc; còn phải tăng cường lãnh đạo của Đảng và thể chế hóa chủ trương, giải quyết tốt quan hệ lợi ích, giữ quan hệ mật thiết với nhân dân và đấu tranh với quan điểm chia rẽ.",
+     "text": "Tư tưởng Hồ Chí Minh về đại đoàn kết được Đảng vận dụng xuyên suốt cả cách mạng dân tộc dân chủ nhân dân và cách mạng xã hội chủ nghĩa; muốn phát huy phải thấm sâu vào tư tưởng, tình cảm và biến thành hành động cách mạng của hàng triệu người.",
      "correct": true,
-     "why": "Giáo trình nêu năm vấn đề cơ bản cùng thực hiện, không chỉ tuyên truyền: nhận thức, lãnh đạo - thể chế hóa, quan hệ lợi ích, quan hệ mật thiết với nhân dân, đấu tranh với quan điểm chia rẽ."
+     "why": "Giáo trình nêu tư tưởng đại đoàn kết trở thành quan điểm xuyên suốt đường lối chiến lược của Đảng trong cả hai thời kỳ cách mạng, đồng thời phải thấm sâu trong tư tưởng, tình cảm và biến thành hành động cách mạng của hàng triệu con người."
     },
     {
-     "text": "Chỉ cần thay tuyên truyền bằng đấu tranh với các quan điểm sai trái là khối đại đoàn kết tự được tăng cường.",
+     "text": "Tư tưởng Hồ Chí Minh chỉ được Đảng vận dụng trong cách mạng dân tộc dân chủ nhân dân, còn trong cách mạng xã hội chủ nghĩa chỉ dừng ở tư tưởng của lãnh tụ.",
      "correct": false,
-     "why": "Sai vì đấu tranh với quan điểm sai trái chỉ là vấn đề thứ năm, không thay thế được tuyên truyền và các vấn đề khác."
+     "why": "Giáo trình khẳng định tư tưởng đó là quan điểm xuyên suốt trong cách mạng dân tộc dân chủ nhân dân cũng như trong cách mạng xã hội chủ nghĩa, không dừng lại ở một thời kỳ."
     },
     {
-     "text": "Nên bỏ tuyên truyền và chỉ tập trung giải quyết lợi ích kinh tế vì đó là vấn đề cơ bản duy nhất.",
+     "text": "Bước chuyển cho thấy đường lối của Đảng thay thế hoàn toàn tư tưởng của lãnh tụ bằng biện pháp hành chính, không cần tình cảm và nhận thức của nhân dân.",
      "correct": false,
-     "why": "Sai vì giải quyết quan hệ lợi ích cũng chỉ là một trong năm vấn đề, không phải duy nhất."
+     "why": "Trái với yêu cầu của giáo trình: tư tưởng đó phải thấm sâu trong tư tưởng, tình cảm của mọi người Việt Nam yêu nước chứ không chỉ bằng biện pháp hành chính."
     },
     {
-     "text": "Chỉ Đảng và Nhà nước có trách nhiệm xây dựng khối đại đoàn kết, nhân dân chỉ cần hưởng thụ.",
+     "text": "Bước chuyển chứng minh đại đoàn kết chỉ là tư tưởng của lãnh tụ và Đảng, không cần trở thành hành động của đông đảo quần chúng nhân dân.",
      "correct": false,
-     "why": "Sai vì vấn đề thứ tư đòi hỏi tăng cường quan hệ mật thiết giữa nhân dân với Đảng, Nhà nước, nghĩa là phải có sự tham gia và gắn bó hai chiều từ phía nhân dân."
+     "why": "Giáo trình nhấn mạnh phải biến tư tưởng đó thành hành động cách mạng của hàng triệu, hàng triệu con người, tạo thành sức mạnh vô địch."
     }
    ]
   },
   {
    "id": "C5-065",
-   "section": "5.12",
-   "sectionTitle": "3. Đại đoàn kết toàn dân tộc phải kết hợp với đoàn kết quốc tế",
-   "page": 201,
-   "level": "nho",
-   "quote": "chủ nghĩa yêu nước với chủ nghĩa quốc tế, lợi ích đân tộc và nghĩa vụ quốc tế theo tư tưởng Hồ Chí Minh",
-   "question": "Phát huy bài học kết hợp sức mạnh dân tộc với sức mạnh thời đại trong giai đoạn hiện nay, theo tư tưởng Hồ Chí Minh cần nhất quán kết hợp những gì?",
+   "section": "5.11",
+   "sectionTitle": "2. Xây dựng khối đại đoàn kết toàn dân tộc trên nền tảng liên minh công - nông - trí dưới sự lãnh đạo của Đảng",
+   "page": 200,
+   "level": "van-dung",
+   "quote": "Ba là, giải quyết tốt quan hệ lợi ích giữa các giai cấp, tầng lớp xã hội",
+   "question": "Một địa phương triển khai tuyên truyền, vận động khá tốt nhưng chưa giải quyết thỏa đáng quan hệ lợi ích giữa các tầng lớp nhân dân, dẫn đến mất đoàn kết kéo dài. Theo năm vấn đề cơ bản để tăng cường khối đại đoàn kết toàn dân tộc, địa phương cần bổ sung định hướng nào?",
    "options": [
     {
-     "text": "Chủ nghĩa yêu nước với chủ nghĩa quốc tế, lợi ích dân tộc và nghĩa vụ quốc tế",
+     "text": "Giải quyết tốt quan hệ lợi ích giữa các giai cấp, tầng lớp xã hội; kết hợp hài hòa lợi ích cá nhân, lợi ích tập thể và toàn xã hội, đồng thời thực hiện đầy đủ cả năm vấn đề cơ bản.",
      "correct": true,
-     "why": "Giáo trình nêu rõ việc phát huy bài học kết hợp sức mạnh dân tộc với sức mạnh thời đại gắn với kết hợp chủ nghĩa yêu nước với chủ nghĩa quốc tế, lợi ích dân tộc và nghĩa vụ quốc tế."
+     "why": "Địa phương đang thiếu nội dung “Ba là”: giải quyết tốt quan hệ lợi ích giữa các giai cấp, tầng lớp xã hội, kết hợp hài hòa lợi ích cá nhân, tập thể và toàn xã hội; đồng thời phải thực hiện đầy đủ năm vấn đề cơ bản."
     },
     {
-     "text": "Chủ nghĩa yêu nước với chủ nghĩa dân tộc hẹp hòi, lợi ích dân tộc và lợi ích nhóm",
+     "text": "Tiếp tục đẩy mạnh hơn nữa công tác tuyên truyền vì nhận thức sâu sắc của các cấp, ngành là vấn đề duy nhất cần làm.",
      "correct": false,
-     "why": "Sai vì chủ nghĩa dân tộc hẹp hòi, vị kỷ là điều tư tưởng Hồ Chí Minh phê phán, không phải nội dung cần kết hợp."
+     "why": "Tuyên truyền nâng cao nhận thức chỉ là vấn đề thứ nhất trong năm vấn đề cơ bản; không thể thay thế việc giải quyết quan hệ lợi ích đang gây mất đoàn kết."
     },
     {
-     "text": "Chủ nghĩa quốc tế với chủ nghĩa trung lập, nghĩa vụ quốc tế và viện trợ nước ngoài",
+     "text": "Chuyển trọng tâm sang kiên quyết đấu tranh với các quan điểm sai trái, thù địch và coi đó là biện pháp duy nhất để khôi phục đoàn kết.",
      "correct": false,
-     "why": "Sai vì giáo trình nói kết hợp chủ nghĩa yêu nước với chủ nghĩa quốc tế, không phải chủ nghĩa trung lập hay viện trợ."
+     "why": "Đấu tranh với quan điểm sai trái, thù địch, phá hoại, chia rẽ là vấn đề thứ năm; giáo trình yêu cầu thực hiện đồng bộ các vấn đề, không dùng một biện pháp thay thế."
     },
     {
-     "text": "Độc lập tự chủ với việc dựa hoàn toàn vào sự ủng hộ của bên ngoài",
+     "text": "Chỉ cần tăng cường sự lãnh đạo của Đảng, quản lý của Nhà nước và thể chế hóa chủ trương, chính sách là đủ để khắc phục tình trạng mất đoàn kết.",
      "correct": false,
-     "why": "Sai vì tư tưởng Hồ Chí Minh nêu cao độc lập tự chủ, tự lực tự cường trên cơ sở sức mạnh bên trong, không phải dựa hoàn toàn vào bên ngoài."
+     "why": "Đó là nội dung “Hai là”; muốn khắc phục mất đoàn kết do chưa giải quyết thỏa đáng quan hệ lợi ích còn phải thực hiện nội dung “Ba là” và các vấn đề cơ bản khác."
     }
    ]
   },
@@ -2077,30 +2077,30 @@ window.TTHCM_DATA.chapters[5] = {
    "id": "C5-066",
    "section": "5.12",
    "sectionTitle": "3. Đại đoàn kết toàn dân tộc phải kết hợp với đoàn kết quốc tế",
-   "page": 202,
+   "page": 201,
    "level": "nho",
-   "quote": "xây dựng Đảng trong sạch, vững mạnh làm hạt nhân đoàn kết toàn dân tộc và đoàn kết quốc tế",
-   "question": "Trong bốn bài học vận dụng chiến lược đoàn kết quốc tế của Hồ Chí Minh, xây dựng Đảng trong sạch, vững mạnh nhằm mục đích gì?",
+   "quote": "Ba là, phải nêu cao tỉnh thần độc lập tự chủ, tự lực tự cường",
+   "question": "Trong bốn bài học rút ra từ chiến lược đoàn kết quốc tế của Hồ Chí Minh để vận dụng trong tình hình mới, bài học “Ba là” nhấn mạnh nội dung nào?",
    "options": [
     {
-     "text": "Làm hạt nhân đoàn kết toàn dân tộc và đoàn kết quốc tế",
+     "text": "Nêu cao tinh thần độc lập tự chủ, tự lực tự cường, kết hợp sức mạnh dân tộc với sức mạnh thời đại, sức mạnh trong nước và sức mạnh quốc tế để công nghiệp hóa, hiện đại hóa đất nước, góp phần vào sự nghiệp cách mạng thế giới.",
      "correct": true,
-     "why": "Giáo trình nêu bài học thứ tư: xây dựng Đảng trong sạch, vững mạnh làm hạt nhân đoàn kết toàn dân tộc và đoàn kết quốc tế."
+     "why": "Giáo trình nêu bài học “Ba là”: nêu cao tinh thần độc lập tự chủ, tự lực tự cường, kết hợp sức mạnh dân tộc với sức mạnh thời đại, sức mạnh trong nước và quốc tế để công nghiệp hóa, hiện đại hóa đất nước, góp phần vào sự nghiệp cách mạng thế giới."
     },
     {
-     "text": "Làm cơ quan duy nhất quản lý các hoạt động đối ngoại nhà nước",
+     "text": "Làm rõ đoàn kết để thực hiện mục tiêu cách mạng trong giai đoạn hiện nay là dân giàu, nước mạnh, dân chủ, xã hội công bằng, văn minh.",
      "correct": false,
-     "why": "Sai vì giáo trình nói Đảng là hạt nhân đoàn kết, không nói Đảng là cơ quan duy nhất quản lý đối ngoại."
+     "why": "Đây là nội dung của bài học “Một là”, không phải “Ba là”."
     },
     {
-     "text": "Làm cầu nối kinh tế giữa Việt Nam với khu vực và thế giới",
+     "text": "Mở cửa, hội nhập quốc tế, là bạn của tất cả các nước, phấn đấu vì hòa bình, độc lập và phát triển, đồng thời tham gia những vấn đề toàn cầu hiện nay.",
      "correct": false,
-     "why": "Sai vì đây không phải nội dung bài học thứ tư; giáo trình nói về nâng cao năng lực lãnh đạo, sức chiến đấu của Đảng."
+     "why": "Đây là nội dung của bài học “Hai là”, không phải “Ba là”."
     },
     {
-     "text": "Làm lực lượng thay thế Mặt trận trong việc tập hợp quần chúng",
+     "text": "Xây dựng Đảng trong sạch, vững mạnh làm hạt nhân đoàn kết toàn dân tộc và đoàn kết quốc tế, nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng.",
      "correct": false,
-     "why": "Sai vì Đảng là hạt nhân của đoàn kết, không thay thế Mặt trận và các đoàn thể trong tập hợp quần chúng."
+     "why": "Đây là nội dung của bài học “Bốn là”, không phải “Ba là”."
     }
    ]
   },
@@ -2110,28 +2110,28 @@ window.TTHCM_DATA.chapters[5] = {
    "sectionTitle": "3. Đại đoàn kết toàn dân tộc phải kết hợp với đoàn kết quốc tế",
    "page": 201,
    "level": "hieu",
-   "quote": "trên cơ sở sức mạnh bên trong mà tranh thủ và tận dụng sự đồng tình, ủng hộ rộng rãi của lực lượng bên ngoài",
-   "question": "Cụm từ “trên cơ sở sức mạnh bên trong mà tranh thủ và tận dụng sự đồng tình, ủng hộ rộng rãi của lực lượng bên ngoài” thể hiện quan điểm nào trong đoàn kết quốc tế?",
+   "quote": "phải nhất quán coi cách mạng Việt Nam là một bộ phận không thể tách rời của cách mạng thế giới",
+   "question": "Vì sao trong giai đoạn cách mạng hiện nay, đại đoàn kết toàn dân tộc phải kết hợp với đoàn kết quốc tế?",
    "options": [
     {
-     "text": "Nêu cao độc lập tự chủ, tự lực, tự cường; lấy sức mạnh nội lực làm cơ sở để tranh thủ sự ủng hộ quốc tế",
+     "text": "Vì phải phát huy bài học kết hợp sức mạnh dân tộc với sức mạnh thời đại, chủ nghĩa yêu nước với chủ nghĩa quốc tế, lợi ích dân tộc và nghĩa vụ quốc tế; cách mạng Việt Nam là bộ phận không thể tách rời của cách mạng thế giới.",
      "correct": true,
-     "why": "Đúng với đoạn giáo trình: Đảng, Nhà nước chủ trương nêu cao nguyên tắc độc lập tự chủ, tự lực, tự cường, phát huy sức mạnh dân tộc, trên cơ sở sức mạnh bên trong mà tranh thủ ủng hộ bên ngoài."
+     "why": "Giáo trình yêu cầu phát huy bài học kết hợp sức mạnh dân tộc với sức mạnh thời đại, chủ nghĩa yêu nước với chủ nghĩa quốc tế, lợi ích dân tộc và nghĩa vụ quốc tế, nhất quán coi cách mạng Việt Nam là bộ phận không thể tách rời của cách mạng thế giới."
     },
     {
-     "text": "Đề cao sự ủng hộ của bên ngoài hơn sức mạnh bên trong vì hợp tác quốc tế quyết định thành công",
+     "text": "Vì cách mạng thế giới giữ vai trò quyết định trực tiếp đối với thắng lợi của cách mạng Việt Nam.",
      "correct": false,
-     "why": "Sai vì giáo trình đặt sức mạnh bên trong làm cơ sở, sự ủng hộ bên ngoài chỉ là tranh thủ, tận dụng thêm."
+     "why": "Giáo trình khẳng định cách mạng Việt Nam là bộ phận không thể tách rời của cách mạng thế giới, không giao vai trò quyết định trực tiếp cho cách mạng thế giới."
     },
     {
-     "text": "Chỉ tranh thủ sự ủng hộ quốc tế khi sức mạnh bên trong đã suy yếu hoặc cạn kiệt",
+     "text": "Vì trong giai đoạn hiện nay, lợi ích quốc tế phải được đặt lên trên lợi ích dân tộc.",
      "correct": false,
-     "why": "Sai vì giáo trình nói tranh thủ trên cơ sở sức mạnh bên trong, không phải khi sức mạnh ấy đã suy yếu."
+     "why": "Trái với quan điểm đặt lợi ích dân tộc lên hàng đầu và kết hợp hài hòa lợi ích dân tộc với nghĩa vụ quốc tế theo tư tưởng Hồ Chí Minh."
     },
     {
-     "text": "Không cần hợp tác quốc tế nếu đã phát huy được sức mạnh của chủ nghĩa yêu nước trong nước",
+     "text": "Vì cần thay thế sức mạnh bên trong bằng sự đồng tình, ủng hộ của lực lượng bên ngoài.",
      "correct": false,
-     "why": "Sai vì giáo trình vẫn chủ trương tranh thủ, tận dụng sự đồng tình, ủng hộ của lực lượng bên ngoài, không phủ nhận hợp tác quốc tế."
+     "why": "Giáo trình chủ trương dựa trên cơ sở sức mạnh bên trong mà tranh thủ, tận dụng sự đồng tình, ủng hộ của lực lượng bên ngoài, không thay thế nội lực."
     }
    ]
   },
@@ -2141,28 +2141,28 @@ window.TTHCM_DATA.chapters[5] = {
    "sectionTitle": "3. Đại đoàn kết toàn dân tộc phải kết hợp với đoàn kết quốc tế",
    "page": 201,
    "level": "hieu",
-   "quote": "mỏ cửa, hội nhập quốc tế, là bạn của tất cả các nước, phấn đấu vì hòa bình, độc lập và phát triển",
-   "question": "Cách hiểu nào đúng nhất về bài học “mở cửa, hội nhập quốc tế, là bạn của tất cả các nước”?",
+   "quote": "trên cơ sở sức mạnh bên trong mà tranh thủ và tận dụng sự đồng tình, ủng hộ rộng rãi của lực lượng bên ngoài.",
+   "question": "Nhận định nào phản ánh đúng quan hệ giữa sức mạnh bên trong và sự ủng hộ của lực lượng bên ngoài trong chủ trương của Đảng, Nhà nước ta?",
    "options": [
     {
-     "text": "Hội nhập nhưng gắn với mục tiêu hòa bình, độc lập và phát triển, đồng thời tham gia giải quyết các vấn đề toàn cầu của quốc tế",
+     "text": "Nêu cao độc lập tự chủ, tự lực tự cường, phát huy sức mạnh dân tộc, sức mạnh của chủ nghĩa yêu nước, của người làm chủ và đại đoàn kết toàn dân, lấy đó làm cơ sở để tranh thủ, tận dụng sự đồng tình ủng hộ rộng rãi bên ngoài.",
      "correct": true,
-     "why": "Đúng với bài học thứ hai: mở cửa, hội nhập quốc tế, là bạn của tất cả các nước, phấn đấu vì hòa bình, độc lập và phát triển, đồng thời tham gia những vấn đề toàn cầu hiện nay."
+     "why": "Giáo trình nêu chủ trương nêu cao độc lập tự chủ, tự lực tự cường, phát huy sức mạnh dân tộc - sức mạnh của chủ nghĩa yêu nước, người làm chủ, đại đoàn kết toàn dân, trên cơ sở sức mạnh bên trong mà tranh thủ sự đồng tình, ủng hộ rộng rãi của lực lượng bên ngoài."
     },
     {
-     "text": "Mở rộng quan hệ với mọi nước bằng mọi giá, kể cả khi phải đánh đổi độc lập tự chủ",
+     "text": "Coi sự đồng tình, ủng hộ của lực lượng bên ngoài là cơ sở để phát huy sức mạnh bên trong.",
      "correct": false,
-     "why": "Sai vì mục 5.12 còn nêu cao nguyên tắc độc lập tự chủ, tự lực, tự cường, không có chuyện đánh đổi độc lập tự chủ."
+     "why": "Đảo ngược quan hệ: giáo trình lấy sức mạnh bên trong làm cơ sở để tranh thủ, tận dụng sự đồng tình, ủng hộ bên ngoài."
     },
     {
-     "text": "Chỉ quan hệ với các nước lớn để tranh thủ vốn và công nghệ, không cần quan tâm vấn đề toàn cầu",
+     "text": "Đặt sự ủng hộ của lực lượng bên ngoài lên hàng đầu rồi mới củng cố sức mạnh bên trong.",
      "correct": false,
-     "why": "Sai vì giáo trình nói “là bạn của tất cả các nước” và phải tham gia những vấn đề toàn cầu của quốc tế."
+     "why": "Trái với nguyên tắc độc lập tự chủ, tự lực tự cường và chủ trương dựa trên cơ sở sức mạnh bên trong."
     },
     {
-     "text": "Ưu tiên quan hệ kinh tế với khu vực, gác lại các mục tiêu hòa bình và phát triển",
+     "text": "Chỉ tranh thủ sự ủng hộ bên ngoài khi đã hoàn toàn tự lực, không cần chủ động hội nhập kinh tế với khu vực và thế giới.",
      "correct": false,
-     "why": "Sai vì hội nhập kinh tế đi cùng mục tiêu hòa bình, độc lập và phát triển chứ không gác lại."
+     "why": "Giáo trình nêu chủ động hội nhập kinh tế với khu vực và thế giới, đồng thời tranh thủ sự đồng tình, ủng hộ bên ngoài trên cơ sở nội lực, không phủ định hợp tác quốc tế."
     }
    ]
   },
@@ -2172,28 +2172,28 @@ window.TTHCM_DATA.chapters[5] = {
    "sectionTitle": "3. Đại đoàn kết toàn dân tộc phải kết hợp với đoàn kết quốc tế",
    "page": 201,
    "level": "van-dung",
-   "quote": "mục tiêu cách mạng trong giai đoạn hiện nay là dân giàu, nước mạnh, dân chủ, xã hội công bằng văn minh",
-   "question": "Ở một diễn đàn thanh niên, có ý kiến: “Tham gia hoạt động quốc tế chỉ nên để giới thiệu hình ảnh Việt Nam, không cần gắn với mục tiêu phát triển đất nước”. Vận dụng bốn bài học ở mục 5.12, phản hồi nào phù hợp nhất?",
+   "quote": "đồng thời phải tham gia những vấn đề toàn cầu hiện nay của quốc tế",
+   "question": "Trước những vấn đề toàn cầu hiện nay của quốc tế, có ý kiến cho rằng Việt Nam nên đứng ngoài để tránh rủi ro, chỉ giữ những quan hệ song phương có lợi trực tiếp. Theo bài học “Hai là” trong việc vận dụng chiến lược đoàn kết quốc tế của Hồ Chí Minh, lựa chọn nào phù hợp hơn?",
    "options": [
     {
-     "text": "Cần gắn hoạt động quốc tế với mục tiêu dân giàu, nước mạnh, dân chủ, xã hội công bằng, văn minh, đồng thời góp phần vào hòa bình, độc lập và phát triển của thế giới.",
+     "text": "Mở cửa, hội nhập quốc tế, là bạn của tất cả các nước, phấn đấu vì hòa bình, độc lập và phát triển, đồng thời phải tham gia những vấn đề toàn cầu hiện nay của quốc tế.",
      "correct": true,
-     "why": "Đúng với bài học thứ nhất và thứ hai: đoàn kết để thực hiện mục tiêu cách mạng trong giai đoạn hiện nay, đồng thời mở cửa, hội nhập, phấn đấu vì hòa bình, độc lập và phát triển."
+     "why": "Bài học “Hai là” chủ trương mở cửa, hội nhập quốc tế, là bạn của tất cả các nước, phấn đấu vì hòa bình, độc lập và phát triển, đồng thời phải tham gia những vấn đề toàn cầu hiện nay của quốc tế."
     },
     {
-     "text": "Chỉ cần giới thiệu hình ảnh là đủ, vì mục tiêu trong nước do các cơ quan nhà nước đảm nhiệm.",
+     "text": "Đứng ngoài các vấn đề toàn cầu để giữ vững độc lập tự chủ và chỉ hợp tác song phương khi có lợi trực tiếp.",
      "correct": false,
-     "why": "Sai vì bài học thứ nhất xác định mục tiêu cách mạng hiện nay là dân giàu, nước mạnh, dân chủ, xã hội công bằng, văn minh – mục tiêu chung mà hoạt động quốc tế cũng phải hướng tới."
+     "why": "Trái với bài học “Hai là”: phải mở cửa, hội nhập, là bạn của tất cả các nước và tham gia những vấn đề toàn cầu, không đứng ngoài."
     },
     {
-     "text": "Nên tham gia mọi diễn đàn để được coi là bạn của tất cả các nước, không cần xác định mục tiêu.",
+     "text": "Chỉ mở cửa, hội nhập với các nước có cùng mục tiêu chính trị, không là bạn với tất cả các nước.",
      "correct": false,
-     "why": "Sai vì “là bạn của tất cả các nước” gắn với phấn đấu vì hòa bình, độc lập và phát triển, không phải tham gia vô mục tiêu."
+     "why": "Bài học “Hai là” chủ trương là bạn của tất cả các nước, phấn đấu vì hòa bình, độc lập và phát triển, không giới hạn ở các nước cùng mục tiêu chính trị."
     },
     {
-     "text": "Hoạt động quốc tế nên đặt lợi ích của nước khác lên trước lợi ích dân tộc để được ủng hộ.",
+     "text": "Tranh thủ sự đồng tình, ủng hộ bên ngoài thay cho việc phát huy sức mạnh đại đoàn kết toàn dân ở bên trong.",
      "correct": false,
-     "why": "Sai vì tư tưởng Hồ Chí Minh kết hợp lợi ích dân tộc với nghĩa vụ quốc tế, không đặt lợi ích dân tộc xuống dưới."
+     "why": "Trái với yêu cầu nêu cao tinh thần độc lập tự chủ, tự lực tự cường và dựa trên cơ sở sức mạnh bên trong."
     }
    ]
   },
@@ -2203,28 +2203,28 @@ window.TTHCM_DATA.chapters[5] = {
    "sectionTitle": "3. Đại đoàn kết toàn dân tộc phải kết hợp với đoàn kết quốc tế",
    "page": 202,
    "level": "van-dung",
-   "quote": "nâng cao năng lực lãnh đạo và sức chiến đấu của Đẳng cho ngang tầm nhiệm vụ của dân tộc và của thời đại",
-   "question": "Một tổ chức đoàn thể địa phương muốn phát huy bài học thứ tư ở mục 5.12 trong giai đoạn hiện nay. Cách làm nào phù hợp nhất?",
+   "quote": "Bốn là, xây dựng Đảng trong sạch, vững mạnh làm hạt nhân đoàn kết toàn dân tộc và đoàn kết quốc tế",
+   "question": "Một cán bộ cho rằng xây dựng Đảng trong sạch, vững mạnh chỉ là công việc nội bộ của Đảng, không liên quan đến việc mở rộng khối đại đoàn kết toàn dân tộc và đoàn kết quốc tế. Theo bài học “Bốn là” trong vận dụng chiến lược đoàn kết quốc tế Hồ Chí Minh, nhận định đó cần được đánh giá thế nào?",
    "options": [
     {
-     "text": "Chăm lo xây dựng Đảng trong sạch, vững mạnh, đổi mới và chỉnh đốn Đảng, nâng cao năng lực lãnh đạo để Đảng thật sự là hạt nhân đoàn kết toàn dân tộc và đoàn kết quốc tế.",
+     "text": "Không đúng, vì xây dựng Đảng trong sạch, vững mạnh nhằm làm hạt nhân đoàn kết toàn dân tộc và đoàn kết quốc tế, tiếp tục đổi mới và chỉnh đốn Đảng, nâng cao năng lực lãnh đạo và sức chiến đấu cho ngang tầm nhiệm vụ của dân tộc và thời đại.",
      "correct": true,
-     "why": "Đúng với bài học thứ tư: xây dựng Đảng trong sạch, vững mạnh làm hạt nhân đoàn kết toàn dân tộc và đoàn kết quốc tế, tiếp tục đổi mới, chỉnh đốn, nâng cao năng lực lãnh đạo và sức chiến đấu."
+     "why": "Bài học “Bốn là” xác định xây dựng Đảng trong sạch, vững mạnh làm hạt nhân đoàn kết toàn dân tộc và đoàn kết quốc tế, tiếp tục đổi mới và chỉnh đốn Đảng, nâng cao năng lực lãnh đạo và sức chiến đấu cho ngang tầm nhiệm vụ của dân tộc và của thời đại."
     },
     {
-     "text": "Giao toàn bộ công tác đoàn kết quốc tế cho các tổ chức nước ngoài, địa phương chỉ lo kinh tế.",
+     "text": "Đúng, vì xây dựng Đảng chỉ phục vụ công tác tổ chức nội bộ, tách khỏi nhiệm vụ đoàn kết toàn dân tộc và đoàn kết quốc tế.",
      "correct": false,
-     "why": "Sai vì bài học thứ tư đặt vai trò hạt nhân của Đảng ở chính nước ta, không giao công tác đoàn kết cho tổ chức nước ngoài."
+     "why": "Trái với nội dung bài học “Bốn là”: xây dựng Đảng trong sạch, vững mạnh chính là làm hạt nhân của đoàn kết toàn dân tộc và đoàn kết quốc tế."
     },
     {
-     "text": "Chỉ tập trung mở rộng quan hệ đối ngoại, gác lại việc đổi mới phương thức lãnh đạo của Đảng.",
+     "text": "Đúng, vì hạt nhân của khối đại đoàn kết toàn dân tộc chỉ là liên minh công - nông - trí thức, không phải bản thân Đảng.",
      "correct": false,
-     "why": "Sai vì chính bài học thứ tư yêu cầu tiếp tục đổi mới và chỉnh đốn Đảng, nâng cao năng lực lãnh đạo."
+     "why": "Bài học “Bốn là” xác định xây dựng Đảng trong sạch, vững mạnh làm hạt nhân đoàn kết toàn dân tộc và đoàn kết quốc tế."
     },
     {
-     "text": "Chỉ cần tổ chức các hoạt động giao lưu văn hóa với nước ngoài, không cần quan tâm xây dựng Đảng.",
+     "text": "Không đúng, nhưng chỉ vì xây dựng Đảng là điều kiện để phát triển kinh tế - xã hội, không liên quan đến đoàn kết quốc tế.",
      "correct": false,
-     "why": "Sai vì giao lưu văn hóa không thay thế được yêu cầu xây dựng Đảng trong sạch, vững mạnh làm hạt nhân đoàn kết."
+     "why": "Vẫn tách rời xây dựng Đảng khỏi đoàn kết quốc tế, trong khi “Bốn là” nêu rõ Đảng làm hạt nhân của cả đoàn kết toàn dân tộc và đoàn kết quốc tế."
     }
    ]
   }

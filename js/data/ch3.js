@@ -64,28 +64,28 @@ window.TTHCM_DATA.chapters[3] = {
    "sectionTitle": "Vấn đề độc lập dân tộc",
    "page": 72,
    "level": "nho",
-   "quote": "hai nội dung chính là đồi quyền bình đẳng về mặt pháp lý và đồi các quyền tự do, dân chủ",
-   "question": "Bản Yêu sách của nhân dân An Nam mà Hồ Chí Minh gửi tới Hội nghị Vécxây (1919) có hai nội dung chính là gì?",
+   "quote": "bản Yêu sách của nhân dân An Nam, bao gồm 8 điểm với hai nội dung chính",
+   "question": "Bản “Yêu sách của nhân dân An Nam” mà Hồ Chí Minh gửi Hội nghị Vécxây (1919) có đặc điểm nào?",
    "options": [
     {
-     "text": "Đòi quyền bình đẳng pháp lý và các quyền tự do, dân chủ cho người dân Đông Dương.",
+     "text": "Gồm 8 điểm, xoay quanh quyền bình đẳng về pháp lý và quyền tự do, dân chủ của người dân Đông Dương.",
      "correct": true,
-     "why": "Đúng với giáo trình: Yêu sách gồm 8 điểm, hai nội dung chính là đòi quyền bình đẳng pháp lý và quyền tự do, dân chủ của người dân Đông Dương."
+     "why": "Đúng với giáo trình: bản Yêu sách gồm 8 điểm với hai nội dung chính là đòi quyền bình đẳng về mặt pháp lý và đòi các quyền tự do, dân chủ của người dân Đông Dương."
     },
     {
-     "text": "Đòi độc lập hoàn toàn và thành lập chính phủ cộng hòa cho Việt Nam.",
+     "text": "Gồm 8 điểm, đòi quyền tự quyết và nền độc lập hoàn toàn cho Đông Dương.",
      "correct": false,
-     "why": "Sai: năm 1919 Hồ Chí Minh mới đòi quyền bình đẳng về pháp lý và tự do, dân chủ, chưa nêu yêu cầu độc lập hoàn toàn."
+     "why": "Sai nội dung: giáo trình chỉ nêu hai nội dung chính là bình đẳng về pháp lý và tự do, dân chủ, không phải đòi độc lập hoàn toàn."
     },
     {
-     "text": "Đòi ruộng đất cho dân cày nghèo, bỏ sưu thuế và làm 8 giờ.",
+     "text": "Gồm 6 điểm, đòi quyền bình đẳng và quyền thành lập chính phủ tự trị.",
      "correct": false,
-     "why": "Sai: ruộng đất, thuế và ngày làm 8 giờ là những nội dung trong Chánh cương vắn tắt của Đảng năm 1930, không phải Yêu sách 1919."
+     "why": "Sai số điểm và nội dung: bản Yêu sách có 8 điểm, và không có yêu cầu thành lập chính phủ tự trị."
     },
     {
-     "text": "Đòi tham dự Hội nghị Vécxây với tư cách một quốc gia độc lập.",
+     "text": "Gồm 9 điểm, đòi quyền con người được ghi nhận trong hiến pháp Pháp.",
      "correct": false,
-     "why": "Sai: Yêu sách được gửi tới Hội nghị nhưng không đòi tư cách quốc gia độc lập tại đó; nội dung chính là quyền bình đẳng pháp lý và tự do, dân chủ."
+     "why": "Sai số điểm: giáo trình ghi 8 điểm; quyền con người là căn cứ Người dẫn ra sau đó, không phải số điểm của bản Yêu sách."
     }
    ]
   },
@@ -93,30 +93,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-002",
    "section": "3.1",
    "sectionTitle": "Vấn đề độc lập dân tộc",
-   "page": 73,
+   "page": 72,
    "level": "nho",
-   "quote": "quyết đem tất cả tình thần và lực lượng, tính mệnh và của cải để giữ vững quyền tự do và độc lập ấy",
-   "question": "Trong Tuyên ngôn độc lập năm 1945, Hồ Chí Minh khẳng định toàn thể dân Việt Nam quyết đem những gì để giữ vững quyền tự do và độc lập?",
+   "quote": "bản Tuyên ngôn độc lập của cách mạng Mỹ năm 1776, Tuyên ngôn nhân quyền và dân quyển của Cách mạng Pháp năm 1791",
+   "question": "Khi khẳng định quyền của các dân tộc, Hồ Chí Minh đã căn cứ vào hai bản tuyên ngôn nào?",
    "options": [
     {
-     "text": "Tất cả tinh thần và lực lượng, tính mệnh và của cải.",
+     "text": "Tuyên ngôn độc lập của cách mạng Mỹ (1776) và Tuyên ngôn nhân quyền và dân quyền của Cách mạng Pháp (1791).",
      "correct": true,
-     "why": "Đúng: Tuyên ngôn độc lập 1945 nêu rõ toàn thể dân Việt Nam quyết đem tất cả tình thần và lực lượng, tính mệnh và của cải để giữ vững quyền tự do và độc lập."
+     "why": "Đúng: giáo trình ghi Người căn cứ vào những quyền tự do, bình đẳng và quyền con người trong Tuyên ngôn độc lập của cách mạng Mỹ năm 1776 và Tuyên ngôn nhân quyền và dân quyền của Cách mạng Pháp năm 1791."
     },
     {
-     "text": "Tất cả ruộng đất và tài sản của địa chủ.",
+     "text": "Tuyên ngôn độc lập của cách mạng Mỹ (1776) và Tuyên ngôn nhân quyền và dân quyền của Cách mạng Pháp (1789).",
      "correct": false,
-     "why": "Sai: Tuyên ngôn độc lập không nói về ruộng đất của địa chủ; đó không phải nội dung của cam kết giữ vững độc lập, tự do."
+     "why": "Sai năm: bản Tuyên ngôn nhân quyền và dân quyền mà giáo trình dẫn là bản của Cách mạng Pháp năm 1791."
     },
     {
-     "text": "Tinh thần đại đoàn kết toàn dân và sự ủng hộ của quốc tế.",
+     "text": "Hiến pháp Mỹ (1787) và Tuyên ngôn nhân quyền và dân quyền của Cách mạng Pháp (1791).",
      "correct": false,
-     "why": "Sai: đại đoàn kết và ủng hộ quốc tế là những nhân tố quan trọng khác trong tư tưởng Hồ Chí Minh, nhưng Tuyên ngôn 1945 nói về tinh thần, lực lượng, tính mệnh và của cải của toàn dân."
+     "why": "Sai văn kiện Mỹ: giáo trình dẫn Tuyên ngôn độc lập của cách mạng Mỹ năm 1776, không phải Hiến pháp năm 1787."
     },
     {
-     "text": "Quân đội, chính quyền và nền tài chính quốc gia.",
+     "text": "Tuyên ngôn độc lập của cách mạng Mỹ (1776) và Tuyên ngôn của Đảng Cộng sản (1848).",
      "correct": false,
-     "why": "Sai: đây là những yếu tố của nền độc lập thật sự được nhắc ở phần độc lập hoàn toàn, triệt để, không phải lời cam kết trong Tuyên ngôn 1945."
+     "why": "Sai văn kiện thứ hai: giáo trình dẫn Tuyên ngôn nhân quyền và dân quyền của Cách mạng Pháp năm 1791."
     }
    ]
   },
@@ -127,27 +127,27 @@ window.TTHCM_DATA.chapters[3] = {
    "page": 74,
    "level": "nho",
    "quote": "Năm 1965, đế quốc Mỹ tăng cường mổ rộng chiến tranh ở Việt Nam",
-   "question": "Câu nói “Không có gì quý hơn độc lập, tự do” được Hồ Chí Minh nêu ra trong hoàn cảnh nào?",
+   "question": "Khẩu hiệu “Không có gì quý hơn độc lập, tự do” được Hồ Chí Minh nêu vào năm nào?",
    "options": [
     {
-     "text": "Khi đế quốc Mỹ tăng cường mở rộng chiến tranh ở Việt Nam (1965).",
+     "text": "Năm 1965.",
      "correct": true,
-     "why": "Đúng: năm 1965, đế quốc Mỹ mở rộng chiến tranh, Hồ Chí Minh nêu câu nói như một chân lý của thời đại."
+     "why": "Đúng: năm 1965, khi đế quốc Mỹ tăng cường mở rộng chiến tranh ở Việt Nam, Người nêu khẩu hiệu này như một chân lý thời đại."
     },
     {
-     "text": "Khi Hội nghị Vécxây đang họp (1919).",
+     "text": "Năm 1945.",
      "correct": false,
-     "why": "Sai: năm 1919 gắn với bản Yêu sách 8 điểm, chưa có câu nói này."
+     "why": "Sai: năm 1945 gắn với Tuyên ngôn độc lập, nơi Người khẳng định quyền hưởng tự do, độc lập và quyết tâm giữ vững."
     },
     {
-     "text": "Khi Chủ tịch Hồ Chí Minh đọc Tuyên ngôn độc lập (1945).",
+     "text": "Năm 1946.",
      "correct": false,
-     "why": "Sai: Tuyên ngôn độc lập 1945 khẳng định quyền hưởng tự do, độc lập và quyết tâm giữ vững quyền ấy, không có câu “Không có gì quý hơn độc lập, tự do”."
+     "why": "Sai: năm 1946 gắn với Lời kêu gọi toàn quốc kháng chiến (19/12/1946) – “thà hy sinh tất cả, chứ nhất định không chịu mất nước”."
     },
     {
-     "text": "Khi Hiệp định Giơnevơ được ký kết (1954).",
+     "text": "Năm 1954.",
      "correct": false,
-     "why": "Sai: năm 1954 là mốc đất nước tạm thời bị chia cắt hai miền, không phải hoàn cảnh câu nói được nêu."
+     "why": "Sai: năm 1954 gắn với Hiệp định Giơnevơ và việc đất nước tạm thời bị chia cắt hai miền."
     }
    ]
   },
@@ -155,30 +155,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-004",
    "section": "3.1",
    "sectionTitle": "Vấn đề độc lập dân tộc",
-   "page": 74,
-   "level": "nho",
-   "quote": "nhất định không chịu mất nước, nhất định không chịu làm nô lệ",
-   "question": "Trong Lời kêu gọi toàn quốc kháng chiến ngày 19/12/1946, Hồ Chí Minh khẳng định quyết tâm gì?",
+   "page": 72,
+   "level": "hieu",
+   "quote": "tư tưởng Hồ Chí Minh về quyển của các dân tộc thuộc địa mà trước hết là quyền bình đẳng và tự do",
+   "question": "Theo giáo trình, việc gửi Yêu sách tới Hội nghị Vécxây (1919) có ý nghĩa gì?",
    "options": [
     {
-     "text": "Thà hy sinh tất cả chứ nhất định không chịu mất nước, không chịu làm nô lệ.",
+     "text": "Lần đầu tiên tư tưởng của Người về quyền của các dân tộc thuộc địa – trước hết là quyền bình đẳng và tự do – đã hình thành.",
      "correct": true,
-     "why": "Đúng: đây là lời hiệu triệu trong Lời kêu gọi toàn quốc kháng chiến 19/12/1946, thể hiện quyết tâm bảo vệ nền độc lập vừa giành được."
+     "why": "Đúng: giáo trình ghi qua sự kiện này, lần đầu tiên tư tưởng Hồ Chí Minh về quyền của các dân tộc thuộc địa mà trước hết là quyền bình đẳng và tự do đã hình thành."
     },
     {
-     "text": "Nước độc lập mà dân không hưởng hạnh phúc tự do thì độc lập cũng chẳng có nghĩa lý gì.",
+     "text": "Đánh dấu bước chuyển của Người từ chủ nghĩa yêu nước sang con đường cách mạng vô sản.",
      "correct": false,
-     "why": "Sai: đây là câu Hồ Chí Minh nói sau Cách mạng Tháng Tám 1945 về mối quan hệ giữa độc lập với tự do, hạnh phúc của nhân dân, không thuộc Lời kêu gọi 1946."
+     "why": "Sai: giáo trình chỉ nói tư tưởng về quyền bình đẳng, tự do của các dân tộc thuộc địa đã hình thành, không nói về bước chuyển sang con đường vô sản."
     },
     {
-     "text": "Dù khó khăn gian khổ đến mấy, nhân dân ta nhất định sẽ hoàn toàn thắng lợi.",
+     "text": "Là thắng lợi đầu tiên vì Hội nghị Vécxây đã chấp nhận các yêu cầu của nhân dân An Nam.",
      "correct": false,
-     "why": "Sai: đây là nội dung Di chúc của Hồ Chí Minh, thể hiện niềm tin vào thắng lợi và thống nhất nước nhà, không phải Lời kêu gọi 1946."
+     "why": "Sai: giáo trình nói rõ bản yêu sách không được Hội nghị chấp nhận."
     },
     {
-     "text": "Không có gì quý hơn độc lập, tự do.",
+     "text": "Lần đầu tiên Người đòi quyền độc lập hoàn toàn cho Việt Nam trước quốc tế.",
      "correct": false,
-     "why": "Sai: đây là câu Hồ Chí Minh nêu năm 1965 khi đế quốc Mỹ mở rộng chiến tranh, không phải năm 1946."
+     "why": "Sai: hai nội dung chính của Yêu sách là quyền bình đẳng về pháp lý và quyền tự do, dân chủ, chưa phải đòi độc lập hoàn toàn."
     }
    ]
   },
@@ -186,30 +186,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-005",
    "section": "3.1",
    "sectionTitle": "Vấn đề độc lập dân tộc",
-   "page": 72,
+   "page": 74,
    "level": "hieu",
-   "quote": "lần đầu tiên, tư tưởng Hồ Chí Minh về quyển của các dân tộc thuộc địa",
-   "question": "Việc Hồ Chí Minh gửi Yêu sách tới Hội nghị Vécxây năm 1919, dù không được Hội nghị chấp nhận, có ý nghĩa gì?",
+   "quote": "dân tộc độc lập, dân quyền tự do và dân sinh hạnh phúc",
+   "question": "Vì sao Hồ Chí Minh đánh giá cao học thuyết “Tam dân” của Tôn Trung Sơn?",
    "options": [
     {
-     "text": "Lần đầu tiên hình thành tư tưởng về quyền bình đẳng và tự do của các dân tộc thuộc địa.",
+     "text": "Vì học thuyết đó gắn dân tộc độc lập với dân quyền tự do và dân sinh hạnh phúc – tức gắn độc lập với tự do, hạnh phúc của nhân dân.",
      "correct": true,
-     "why": "Đúng: giáo trình khẳng định qua sự kiện này lần đầu tiên tư tưởng về quyền của các dân tộc thuộc địa, trước hết là quyền bình đẳng và tự do, đã hình thành."
+     "why": "Đúng: Người đánh giá cao Tam dân ở ba yếu tố dân tộc độc lập, dân quyền tự do, dân sinh hạnh phúc, phù hợp với quan điểm độc lập phải gắn với tự do, hạnh phúc."
     },
     {
-     "text": "Chứng tỏ con đường đấu tranh pháp lý không còn cần thiết nên Hồ Chí Minh từ bỏ mọi yêu sách.",
+     "text": "Vì học thuyết đó chủ trương đánh đổ đế quốc và phong kiến bằng bạo lực cách mạng.",
      "correct": false,
-     "why": "Sai: giáo trình không nói Hồ Chí Minh từ bỏ yêu sách; sự kiện có ý nghĩa vì đã đặt ra quyền của các dân tộc thuộc địa."
+     "why": "Sai: đánh đổ đế quốc chủ nghĩa và bọn phong kiến là nội dung Chánh cương vắn tắt 1930, không phải nội dung Tam dân mà giáo trình nêu."
     },
     {
-     "text": "Đánh dấu việc Hồ Chí Minh thành lập Đảng Cộng sản để lãnh đạo cách mạng.",
+     "text": "Vì học thuyết đó xác định công nông là động lực chính của cách mạng.",
      "correct": false,
-     "why": "Sai: Đảng Cộng sản Việt Nam thành lập năm 1930, không phải từ sự kiện 1919."
+     "why": "Sai: Tam dân gồm dân tộc, dân quyền, dân sinh; giáo trình không nêu nội dung động lực công – nông gắn với học thuyết này."
     },
     {
-     "text": "Là bước hoàn chỉnh cuối cùng của tư tưởng Hồ Chí Minh về độc lập dân tộc.",
+     "text": "Vì học thuyết đó khẳng định chủ nghĩa xã hội là mục tiêu cuối cùng của cách mạng.",
      "correct": false,
-     "why": "Sai: đây chỉ là bước đầu hình thành tư tưởng; sau đó còn phát triển qua Tuyên ngôn độc lập 1945 và câu nói 1965."
+     "why": "Sai: Tam dân nói tới dân tộc độc lập, dân quyền tự do, dân sinh hạnh phúc, không phải mục tiêu chủ nghĩa xã hội."
     }
    ]
   },
@@ -217,30 +217,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-006",
    "section": "3.1",
    "sectionTitle": "Vấn đề độc lập dân tộc",
-   "page": 72,
+   "page": 73,
    "level": "hieu",
-   "quote": "Tuyên ngôn độc lập của cách mạng Mỹ năm 1776, Tuyên ngôn nhân quyền và dân quyển của Cách mạng Pháp năm 1791",
-   "question": "Hồ Chí Minh đã dựa vào những bản tuyên ngôn nào để khẳng định quyền sống, quyền sung sướng và quyền tự do của các dân tộc?",
+   "quote": "bảo vệ những quyền thiêng liêng nhất: Toàn vẹn lãnh thổ cho Tổ quốc và độc lập cho đất nước",
+   "question": "Trong Lời kêu gọi Liên hợp quốc (1946), Hồ Chí Minh nêu hai quyền thiêng liêng nhất mà nhân dân ta kiên quyết chiến đấu đến cùng để bảo vệ là gì?",
    "options": [
     {
-     "text": "Tuyên ngôn độc lập Mỹ 1776 và Tuyên ngôn nhân quyền, dân quyền Pháp 1791.",
+     "text": "Toàn vẹn lãnh thổ cho Tổ quốc và độc lập cho đất nước.",
      "correct": true,
-     "why": "Đúng: Hồ Chí Minh dựa vào những quyền tự do, bình đẳng, quyền con người đã ghi trong hai bản tuyên ngôn đó để khẳng định quyền của các dân tộc."
+     "why": "Đúng: giáo trình dẫn lời Người – kiên quyết chiến đấu đến cùng để bảo vệ những quyền thiêng liêng nhất là toàn vẹn lãnh thổ cho Tổ quốc và độc lập cho đất nước."
     },
     {
-     "text": "Bản Yêu sách 8 điểm gửi Hội nghị Vécxây năm 1919, đòi quyền bình đẳng và tự do.",
+     "text": "Tự do cho nhân dân và hạnh phúc cho đồng bào.",
      "correct": false,
-     "why": "Sai: Yêu sách 1919 là bước đi trước đó, không phải căn cứ lý luận mà Hồ Chí Minh viện dẫn để khẳng định quyền của các dân tộc."
+     "why": "Sai: tự do và hạnh phúc là nội dung Người gắn với độc lập ở phần khác; hai quyền Người nêu trong lời kêu gọi Liên hợp quốc là toàn vẹn lãnh thổ và độc lập."
     },
     {
-     "text": "Chánh cương vắn tắt của Đảng năm 1930, xác định mục tiêu độc lập và ruộng đất.",
+     "text": "Cơm no, áo ấm và quyền học hành cho mọi người.",
      "correct": false,
-     "why": "Sai: Chánh cương 1930 ra đời sau hai bản tuyên ngôn đó và xác định mục tiêu cách mạng, không phải căn cứ Hồ Chí Minh viện dẫn khi khẳng định quyền của các dân tộc."
+     "why": "Sai: đó là những việc Người yêu cầu thực hiện ngay sau Cách mạng Tháng Tám năm 1945."
     },
     {
-     "text": "Lời kêu gọi Liên hợp quốc năm 1946, khẳng định mong muốn hòa bình.",
+     "text": "Bình đẳng về pháp lý và tự do, dân chủ cho các dân tộc thuộc địa.",
      "correct": false,
-     "why": "Sai: Lời kêu gọi Liên hợp quốc 1946 nói về mong muốn hòa bình và bảo vệ toàn vẹn lãnh thổ, độc lập; không phải căn cứ của khẳng định dân tộc nào cũng có quyền sống, sung sướng, tự do."
+     "why": "Sai: đó là hai nội dung của Yêu sách gửi Hội nghị Vécxây năm 1919."
     }
    ]
   },
@@ -248,30 +248,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-007",
    "section": "3.1",
    "sectionTitle": "Vấn đề độc lập dân tộc",
-   "page": 74,
+   "page": 73,
    "level": "hieu",
-   "quote": "dân tộc độc lập, dân quyền tự do và dân sinh hạnh phúc",
-   "question": "Học thuyết “Tam dân” của Tôn Trung Sơn được Hồ Chí Minh đánh giá cao đã thể hiện quan điểm gì về độc lập?",
+   "quote": "quyết đem tất cả tình thần và lực lượng, tính mệnh và của cải để giữ vững quyền tự do và độc lập ấy",
+   "question": "Trong Tuyên ngôn độc lập (1945), câu nói trên thể hiện điều gì?",
    "options": [
     {
-     "text": "Độc lập dân tộc phải đi cùng tự do và hạnh phúc của nhân dân.",
+     "text": "Độc lập, tự do đã giành được phải được toàn dân bảo vệ bằng ý chí quyết tâm, sẵn sàng hy sinh cả tính mệnh và của cải.",
      "correct": true,
-     "why": "Đúng: học thuyết Tam dân gồm dân tộc độc lập, dân quyền tự do, dân sinh hạnh phúc, phù hợp với quan điểm độc lập phải gắn với tự do, hạnh phúc của nhân dân."
+     "why": "Đúng: Người nói toàn thể dân Việt Nam quyết đem tất cả tinh thần, lực lượng, tính mệnh và của cải để giữ vững quyền tự do và độc lập vừa giành được."
     },
     {
-     "text": "Độc lập dân tộc là mục tiêu duy nhất, dân quyền và dân sinh để sau.",
+     "text": "Độc lập mới chỉ là mục tiêu tuyên bố, chưa được thực hiện trên thực tế.",
      "correct": false,
-     "why": "Sai: Tam dân không tách rời ba yếu tố; nó gắn độc lập với tự do và hạnh phúc chứ không đặt dân quyền, dân sinh sau."
+     "why": "Sai: cùng đoạn Tuyên ngôn, Người khẳng định “sự thực đã thành một nước tự do và độc lập”."
     },
     {
-     "text": "Dân quyền tự do phải đặt sau dân sinh hạnh phúc.",
+     "text": "Chính phủ lâm thời đảm nhận toàn bộ việc bảo vệ độc lập, nhân dân không cần tham gia.",
      "correct": false,
-     "why": "Sai: học thuyết Tam dân nêu cả dân quyền tự do và dân sinh hạnh phúc song song, không nói dân quyền phải đặt sau."
+     "why": "Sai: Người nói “toàn thể dân Việt Nam” cùng quyết tâm giữ vững quyền tự do, độc lập."
     },
     {
-     "text": "Độc lập chỉ cần trên lĩnh vực chính trị, không cần hạnh phúc vật chất.",
+     "text": "Độc lập chỉ được giữ khi có sự công nhận của quốc tế, nên cần kêu gọi Liên hợp quốc.",
      "correct": false,
-     "why": "Sai: Tam dân bao gồm cả dân sinh hạnh phúc, tức không chỉ độc lập chính trị mà còn hạnh phúc của nhân dân."
+     "why": "Sai: đây là lời tuyên bố với quốc dân và thế giới về quyết tâm của toàn dân; việc gửi thông điệp tới Liên hợp quốc là văn kiện khác năm 1946."
     }
    ]
   },
@@ -282,27 +282,27 @@ window.TTHCM_DATA.chapters[3] = {
    "page": 75,
    "level": "hieu",
    "quote": "Nước độc lập mà dân không hưởng hạnh phúc tự do, thì độc lập cũng chẳng có nghĩa lý gì",
-   "question": "Câu nói “Nước độc lập mà dân không hưởng hạnh phúc tự do, thì độc lập cũng chẳng có nghĩa lý gì” thể hiện điều gì?",
+   "question": "Câu nói trên (1945) thể hiện quan điểm gì của Hồ Chí Minh về độc lập dân tộc?",
    "options": [
     {
-     "text": "Độc lập chỉ có ý nghĩa khi gắn với tự do và hạnh phúc của nhân dân.",
+     "text": "Độc lập phải gắn liền với tự do và hạnh phúc của nhân dân; nếu không, độc lập mất ý nghĩa.",
      "correct": true,
-     "why": "Đúng: câu nói cho thấy độc lập không thể tách rời tự do, hạnh phúc của nhân dân; độc lập mà dân không được hưởng thì mất ý nghĩa."
+     "why": "Đúng: Người khẳng định nước độc lập mà dân không hưởng hạnh phúc tự do thì độc lập cũng chẳng có nghĩa lý gì, tức độc lập phải gắn với tự do, hạnh phúc."
     },
     {
-     "text": "Độc lập là mục tiêu cao nhất, mọi quyền tự do khác để sau.",
+     "text": "Độc lập là mục tiêu tối thượng, nên giành độc lập trước rồi mới lo tự do, hạnh phúc sau.",
      "correct": false,
-     "why": "Sai: câu nói nhấn mạnh tự do, hạnh phúc của dân là nội dung của độc lập, không đặt chúng phía sau."
+     "why": "Sai: Người đòi độc lập phải gắn liền với tự do, hạnh phúc của nhân dân ngay từ đầu, không tách rời hai mặt đó."
     },
     {
-     "text": "Độc lập chỉ cần được chính quyền tuyên bố, không cần nhân dân hưởng.",
+     "text": "Hạnh phúc của nhân dân chỉ là phần thưởng sau khi nền độc lập đã được củng cố vững chắc.",
      "correct": false,
-     "why": "Sai: câu nói phủ định đúng điều đó – nếu dân không hưởng hạnh phúc tự do thì độc lập chẳng có nghĩa lý."
+     "why": "Sai: Người coi tự do, hạnh phúc là nội dung không thể thiếu của độc lập, không phải phần thưởng đến sau."
     },
     {
-     "text": "Nhân dân phải tự lo hạnh phúc, Nhà nước chỉ lo độc lập.",
+     "text": "Độc lập chỉ có ý nghĩa khi đất nước được thống nhất và toàn vẹn lãnh thổ.",
      "correct": false,
-     "why": "Sai: Hồ Chí Minh yêu cầu Nhà nước phải thực hiện ngay việc làm cho dân có ăn, mặc, chỗ ở, học hành, tức gắn độc lập với hạnh phúc của dân."
+     "why": "Đó là một quan điểm khác của Người về độc lập, nhưng không phải điều câu nói này thể hiện: câu nói nhấn vào tự do, hạnh phúc của nhân dân."
     }
    ]
   },
@@ -310,30 +310,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-009",
    "section": "3.1",
    "sectionTitle": "Vấn đề độc lập dân tộc",
-   "page": 76,
+   "page": 77,
    "level": "hieu",
-   "quote": "thực chất là nhằm che đậy bản chất “ăn cướp” và “giết người” của chúng",
-   "question": "Theo Hồ Chí Minh, khi thực dân, đế quốc tuyên truyền cái gọi là “độc lập tự do” giả hiệu cho nhân dân thuộc địa, thực chất chúng nhằm mục đích gì?",
+   "quote": "Sông có thể cạn, núi có thể mòn, song chân lý đó không bao giờ thay đổi",
+   "question": "Trong Thư gửi đồng bào Nam Bộ (1946), “chân lý đó” mà Hồ Chí Minh khẳng định không bao giờ thay đổi là gì?",
    "options": [
     {
-     "text": "Che đậy bản chất “ăn cướp” và “giết người” của chúng.",
+     "text": "Đồng bào Nam Bộ là dân nước Việt Nam – Nam Bộ là bộ phận không thể tách khỏi Việt Nam.",
      "correct": true,
-     "why": "Đúng: giáo trình nói rõ chiêu bài mị dân và “độc lập tự do” giả hiệu nhằm che đậy bản chất ăn cướp, giết người của thực dân, đế quốc."
+     "why": "Đúng: câu trước đó Người khẳng định “Đồng bào Nam Bộ là dân nước Việt Nam”, rồi nói sông cạn núi mòn nhưng chân lý đó không bao giờ thay đổi."
     },
     {
-     "text": "Trao quyền tự quyết thật sự cho các dân tộc thuộc địa.",
+     "text": "Nam Bộ có quyền tự trị dưới chế độ bảo hộ của Pháp.",
      "correct": false,
-     "why": "Sai: nền độc lập thật sự đòi hỏi quyền tự quyết về ngoại giao, quân đội riêng, tài chính riêng; chiêu bài giả hiệu không trao những quyền đó."
+     "why": "Sai: “Nam Kỳ tự trị” là chiêu bài chia cắt mà thực dân Pháp bày ra, trái với chân lý Người khẳng định."
     },
     {
-     "text": "Giúp thuộc địa xây dựng quân đội riêng và nền tài chính riêng.",
+     "text": "Độc lập chỉ được bảo đảm khi Nam Bộ có quân đội riêng.",
      "correct": false,
-     "why": "Sai: đây là những điều kiện của độc lập thật sự, hoàn toàn, triệt để mà chính quyền thuộc địa không muốn trao."
+     "why": "Sai: Người khẳng định Nam Bộ là dân nước Việt Nam; câu nói không bàn tới quân đội riêng của Nam Bộ."
     },
     {
-     "text": "Thực hiện đúng các quyền con người đã ghi trong Tuyên ngôn Pháp 1791.",
+     "text": "Nước Việt Nam phải được Liên hợp quốc công nhận độc lập trước khi thống nhất.",
      "correct": false,
-     "why": "Sai: Hồ Chí Minh viện dẫn Tuyên ngôn Pháp 1791 để khẳng định quyền dân tộc, còn chiêu bài “độc lập tự do” giả hiệu đi ngược lại những quyền ấy."
+     "why": "Sai: Người không đặt việc thống nhất sau sự công nhận quốc tế; chân lý là Nam Bộ thuộc Việt Nam, không bao giờ thay đổi."
     }
    ]
   },
@@ -341,30 +341,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-010",
    "section": "3.1",
    "sectionTitle": "Vấn đề độc lập dân tộc",
-   "page": 77,
-   "level": "hieu",
-   "quote": "Sau khi Hiệp định Giơnevở năm 1954 được ký kết, đất nước Việt Nam tạm thời bị chia cắt làm hai miền",
-   "question": "Phát biểu nào sau đây SAI về nội dung “độc lập dân tộc gắn liền với thống nhất và toàn vẹn lãnh thổ”?",
+   "page": 76,
+   "level": "van-dung",
+   "quote": "độc lập mà người dân không cố quyển tự quyết về ngoại giao, không có quân đội riêng, không có nền tài chính riêng",
+   "question": "Một chính quyền tuyên bố “đã độc lập”, nhưng không có quyền tự quyết về ngoại giao, không có quân đội riêng, không có nền tài chính riêng. Vận dụng tư tưởng Hồ Chí Minh, cách đánh giá nào đúng?",
    "options": [
     {
-     "text": "Hiệp định Giơnevơ 1954 đã thống nhất đất nước nên Hồ Chí Minh không còn phải đấu tranh thống nhất Tổ quốc.",
+     "text": "Đó chưa phải nền độc lập thật sự, hoàn toàn và triệt để, vì độc lập phải thể hiện trên tất cả các lĩnh vực.",
      "correct": true,
-     "why": "Phát biểu này sai: sau Hiệp định Giơnevơ 1954 đất nước tạm thời bị chia cắt làm hai miền, Hồ Chí Minh tiếp tục kiên trì đấu tranh để thống nhất Tổ quốc."
+     "why": "Đúng: Người nhấn mạnh độc lập phải là độc lập thật sự, hoàn toàn và triệt để trên tất cả các lĩnh vực; thiếu tự quyết ngoại giao, quân đội riêng, tài chính riêng thì “chẳng có ý nghĩa gì”."
     },
     {
-     "text": "Thực dân Pháp đã chia đất nước ta ra ba kỳ khi xâm lược.",
+     "text": "Đó vẫn là độc lập thật sự vì đã có chính quyền bản xứ tuyên bố độc lập.",
      "correct": false,
-     "why": "Phát biểu này đúng với giáo trình: thực dân Pháp chia đất nước ta ra ba kỳ, mỗi kỳ có chế độ cai trị riêng."
+     "why": "Sai: chính phủ bù nhìn và “độc lập tự do” giả hiệu chỉ che đậy bản chất ăn cướp, giết người của thực dân, đế quốc, không làm nên độc lập thật sự."
     },
     {
-     "text": "Trong Thư gửi đồng bào Nam Bộ (1946), Hồ Chí Minh khẳng định đồng bào Nam Bộ là dân nước Việt Nam.",
+     "text": "Đó là độc lập hoàn toàn nhưng thiếu điều kiện gắn với hạnh phúc của nhân dân.",
      "correct": false,
-     "why": "Phát biểu này đúng: Hồ Chí Minh viết “Đồng bào Nam Bộ là dân nước Việt Nam. Sông có thể cạn, núi có thể mòn, song chân lý đó không bao giờ thay đổi”."
+     "why": "Sai: vấn đề ở đây là thiếu quyền tự quyết về ngoại giao, quân đội, tài chính – những yếu tố của chủ quyền – chứ không phải thiếu điều kiện hạnh phúc."
     },
     {
-     "text": "Tháng 2/1958, Hồ Chí Minh khẳng định “Nước Việt Nam là một, dân tộc Việt Nam là một”.",
+     "text": "Đó là độc lập thật sự nhưng chưa đủ vì chưa được các nước công nhận về ngoại giao.",
      "correct": false,
-     "why": "Phát biểu này đúng: đây là khẳng định của Hồ Chí Minh tháng 2/1958 về sự thống nhất nước nhà."
+     "why": "Sai: Người nhấn mạnh tự quyết về ngoại giao, quân đội riêng, tài chính riêng; không đặt sự công nhận của các nước làm chuẩn của độc lập thật sự."
     }
    ]
   },
@@ -372,30 +372,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-011",
    "section": "3.1",
    "sectionTitle": "Vấn đề độc lập dân tộc",
-   "page": 72,
+   "page": 75,
    "level": "van-dung",
-   "quote": "Cái mà tôi cần nhất trên đời là đồng bào tôi được tự do, Tổ quốc tôi được độc lập",
-   "question": "Một nhóm người đề nghị đánh đổi quyền tự quyết của dân tộc lấy sự no đủ dưới một chính quyền do nước ngoài kiểm soát. Dựa vào tư tưởng Hồ Chí Minh, nên trả lời thế nào?",
+   "quote": "trong hoàn cảnh nhân dân đói rét, mù chữ... Hồ Chí Minh yêu cầu: “Chúng ta phải thực hiện ngay",
+   "question": "Sau Cách mạng Tháng Tám 1945, có ý kiến cho rằng “đã độc lập thì cứ để dân tự vượt qua khó khăn”. Theo Hồ Chí Minh, trong hoàn cảnh nhân dân đói rét, mù chữ, cần làm ngay những gì?",
    "options": [
     {
-     "text": "Không nên đánh đổi: độc lập cho dân tộc và tự do cho nhân dân là điều Hồ Chí Minh cần nhất.",
+     "text": "Làm cho dân có ăn, có mặc, có chỗ ở và có học hành.",
      "correct": true,
-     "why": "Đúng: Hồ Chí Minh nói điều Người cần nhất là đồng bào được tự do, Tổ quốc được độc lập; độc lập dân tộc gắn với tự do, hạnh phúc nhưng không thể đánh đổi chủ quyền."
+     "why": "Đúng: Người yêu cầu thực hiện ngay bốn việc – làm cho dân có ăn, có mặc, có chỗ ở, có học hành."
     },
     {
-     "text": "Nên đánh đổi, vì đời sống no đủ dưới chính quyền nước ngoài quan trọng hơn độc lập chính trị.",
+     "text": "Ổn định chính quyền trước, chỉ lo cho dân khi đất nước đã được công nhận độc lập.",
      "correct": false,
-     "why": "Sai: Hồ Chí Minh không đặt no đủ lên trên độc lập, tự do; Người coi đó là những giá trị thiêng liêng, bất khả xâm phạm."
+     "why": "Sai: Người yêu cầu thực hiện ngay, không chờ sự công nhận của bên ngoài."
     },
     {
-     "text": "Nên đánh đổi tạm thời, vì độc lập chỉ là hình thức pháp lý, còn đời sống mới là thực chất.",
+     "text": "Tăng cường đàm phán ngoại giao để xin viện trợ lương thực, còn mù chữ giải quyết sau.",
      "correct": false,
-     "why": "Sai: độc lập là quyền thiêng liêng của dân tộc, không phải hình thức pháp lý; đánh đổi tạm thời cũng là từ bỏ quyền tự quyết."
+     "why": "Sai: Người đặt bốn việc ăn, mặc, ở, học hành cùng lúc và làm ngay."
     },
     {
-     "text": "Không cần đánh đổi, vì độc lập sẽ tự đến khi kinh tế phát triển và đời sống được nâng cao.",
+     "text": "Tuyên truyền về chủ quyền trước, vì đói rét và mù chữ là khó khăn bình thường.",
      "correct": false,
-     "why": "Sai: độc lập không tự đến từ phát triển kinh tế; Hồ Chí Minh coi độc lập, tự do là điều phải đấu tranh và giữ vững."
+     "why": "Sai: Người coi đói rét, mù chữ là những việc cấp bách phải giải quyết ngay sau khi giành chính quyền."
     }
    ]
   },
@@ -403,30 +403,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-012",
    "section": "3.1",
    "sectionTitle": "Vấn đề độc lập dân tộc",
-   "page": 75,
-   "level": "nho",
-   "quote": "trong hoàn cảnh nhân dân đói rét, mù chữ... Hồ Chí Minh yêu cầu",
-   "question": "Sau Cách mạng Tháng Tám 1945, trong hoàn cảnh nhân dân đói rét, mù chữ, Hồ Chí Minh yêu cầu phải thực hiện ngay những việc gì?",
+   "page": 77,
+   "level": "van-dung",
+   "quote": "Tháng 2/1958, Người khẳng định: “Nước Việt Nam là một, dân tộc Việt Nam là một”",
+   "question": "Một nhà ngoại giao đề nghị: “Để có hòa bình, nên để Nam Bộ thành một chế độ tự trị riêng như cái gọi là ‘Nam Kỳ tự trị’.” Vận dụng tư tưởng Hồ Chí Minh, nhận định nào đúng?",
    "options": [
     {
-     "text": "Làm cho dân có ăn, có mặc, có chỗ ở, có học hành.",
+     "text": "Không thể chấp nhận, vì độc lập dân tộc gắn liền với thống nhất và toàn vẹn lãnh thổ; Người khẳng định nước Việt Nam là một.",
      "correct": true,
-     "why": "Đúng: Hồ Chí Minh nêu bốn việc cấp bách: làm cho dân có ăn, có mặc, có chỗ ở, có học hành, thể hiện độc lập phải gắn với hạnh phúc của nhân dân."
+     "why": "Đúng: Người coi thống nhất, toàn vẹn lãnh thổ là nội dung của độc lập, đã kiên trì đấu tranh thống nhất Tổ quốc sau Hiệp định Giơnevơ và khẳng định “Nước Việt Nam là một, dân tộc Việt Nam là một”."
     },
     {
-     "text": "Tổ chức tổng tuyển cử và ban hành Hiến pháp trước tiên.",
+     "text": "Chấp nhận được, vì hòa bình là điều kiện để giữ độc lập ở phần còn lại.",
      "correct": false,
-     "why": "Sai: đó không phải yêu cầu nêu trong hoàn cảnh đói rét, mù chữ; Hồ Chí Minh đòi những việc trực tiếp chăm lo đời sống vật chất và học hành cho dân."
+     "why": "Sai: Người không đánh đổi thống nhất bằng chia cắt; hòa bình không thể có được bằng cách chấp nhận chia cắt đất nước."
     },
     {
-     "text": "Đẩy mạnh công nghiệp hóa và xây dựng chủ nghĩa xã hội.",
+     "text": "Chấp nhận được, nếu Nam Bộ được hưởng tự do và có chính quyền do dân bầu.",
      "correct": false,
-     "why": "Sai: công nghiệp hóa, xây dựng chủ nghĩa xã hội là nhiệm vụ lâu dài về sau, không phải việc cấp bách ngay sau 1945 khi dân đói rét, mù chữ."
+     "why": "Sai: tự do ở một bộ phận không thay thế được thống nhất; Người khẳng định “Nước Việt Nam là một, dân tộc Việt Nam là một”."
     },
     {
-     "text": "Đàm phán với Pháp để đổi lấy viện trợ lương thực.",
+     "text": "Không thể chấp nhận, vì Nam Bộ khi đó chưa có cơ sở công nghiệp để tự trị.",
      "correct": false,
-     "why": "Sai: Hồ Chí Minh yêu cầu tự lo cho dân có ăn, mặc, chỗ ở, học hành, không đặt hạnh phúc của dân vào viện trợ của nước ngoài."
+     "why": "Sai: lý do của Người là chủ quyền, thống nhất và toàn vẹn lãnh thổ, không phải trình độ kinh tế."
     }
    ]
   },
@@ -434,30 +434,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-013",
    "section": "3.1",
    "sectionTitle": "Vấn đề độc lập dân tộc",
-   "page": 76,
+   "page": 73,
    "level": "van-dung",
-   "quote": "không có quân đội riêng, không có nền tài chính riêng... thì độc lập đó chẳng có ý nghĩa gì",
-   "question": "Một chính phủ bản xứ được thành lập nhưng ngoại giao, quân đội và tài chính đều do nước ngoài quyết định. Theo Hồ Chí Minh, có thể đánh giá nền độc lập đó thế nào?",
+   "quote": "Nước Việt Nam có quyển hưởng tự do và độc lập, và sự thực đã thành một nước tự do và độc lập",
+   "question": "Đối chiếu ba mốc: Yêu sách 1919, Tuyên ngôn độc lập 1945 và “Không có gì quý hơn độc lập, tự do” (1965), nhận định nào đúng về sự phát triển tư tưởng Hồ Chí Minh?",
    "options": [
     {
-     "text": "Chưa phải nền độc lập thật sự, hoàn toàn và triệt để, nên chẳng có ý nghĩa gì.",
+     "text": "Từ việc hình thành tư tưởng về quyền bình đẳng, tự do của dân tộc thuộc địa (1919), đến khẳng định quyền hưởng tự do, độc lập và quyết tâm giữ vững (1945), rồi nâng thành chân lý thời đại (1965).",
      "correct": true,
-     "why": "Đúng: Hồ Chí Minh nhấn mạnh độc lập mà không có quyền tự quyết ngoại giao, không có quân đội riêng, tài chính riêng thì độc lập đó chẳng có ý nghĩa gì."
+     "why": "Đúng: năm 1919 tư tưởng về quyền bình đẳng, tự do hình thành; năm 1945 Người khẳng định đã thành nước tự do, độc lập; năm 1965 Người nêu “Không có gì quý hơn độc lập, tự do” như chân lý thời đại."
     },
     {
-     "text": "Là nền độc lập hoàn toàn vì đã có chính phủ người bản xứ.",
+     "text": "Từ đòi độc lập hoàn toàn (1919) đến đòi quyền tự trị (1945) rồi kêu gọi hòa bình nhân nhượng (1965).",
      "correct": false,
-     "why": "Sai: có chính phủ bản xứ chưa đủ; độc lập thật sự, hoàn toàn, triệt để phải có quyền tự quyết về ngoại giao, quân đội riêng và tài chính riêng."
+     "why": "Sai: 1919 mới là quyền bình đẳng, tự do; 1945 khẳng định độc lập; 1965 là chân lý “không có gì quý hơn độc lập, tự do”, không phải nhân nhượng."
     },
     {
-     "text": "Là nền độc lập hợp pháp vì được quốc tế công nhận.",
+     "text": "Ba mốc thể hiện ba mục tiêu khác nhau, không có sự kế thừa vì mỗi thời kỳ có hoàn cảnh riêng.",
      "correct": false,
-     "why": "Sai: sự công nhận của quốc tế không thay thế được các quyền tự quyết ngoại giao, quân đội, tài chính mà Hồ Chí Minh coi là nội dung của độc lập thật sự."
+     "why": "Sai: ba mốc cho thấy mạch phát triển liên tục từ quyền dân tộc đến khẳng định đã thực hiện, giữ vững, rồi nâng thành chân lý."
     },
     {
-     "text": "Là nền độc lập đầy đủ vì nhân dân được hưởng tự do dân chủ.",
+     "text": "Năm 1919 là đỉnh cao; các giai đoạn sau chỉ nhắc lại nguyên văn mà không phát triển thêm.",
      "correct": false,
-     "why": "Sai: khi ngoại giao, quân đội, tài chính còn do nước ngoài quyết định thì tự do dân chủ trong nước không bảo đảm được nền độc lập thật sự."
+     "why": "Sai: năm 1945 và 1965 có bước phát triển mới – từ tư tưởng được hình thành đến thực tế đã thành nước tự do, độc lập và chân lý thời đại."
     }
    ]
   },
@@ -467,28 +467,28 @@ window.TTHCM_DATA.chapters[3] = {
    "sectionTitle": "Vấn đề độc lập dân tộc",
    "page": 77,
    "level": "van-dung",
-   "quote": "Sông có thể cạn, núi có thể mòn, song chân lý đó không bao giờ thay đổi",
-   "question": "Có ý kiến cho rằng: “Chỉ cần phần lãnh thổ còn lại được độc lập, việc một vùng bị tách ra không ảnh hưởng gì”. Dựa vào tư tưởng Hồ Chí Minh về thống nhất và toàn vẹn lãnh thổ, nên phản hồi thế nào?",
+   "quote": "trong đó có biện pháp ngoại giao, để bảo đảm nền độc lập thật sự của đất nước",
+   "question": "Sau năm 1945, đất nước gặp cả “thù trong giặc ngoài”. Có ý kiến cho rằng chỉ nên dùng sức mạnh quân sự, không cần đàm phán. Hồ Chí Minh đã làm gì?",
    "options": [
     {
-     "text": "Không đồng ý: độc lập dân tộc gắn liền với thống nhất và toàn vẹn lãnh thổ.",
+     "text": "Sử dụng nhiều biện pháp, trong đó có biện pháp ngoại giao, để bảo vệ nền độc lập thật sự mới giành được.",
      "correct": true,
-     "why": "Đúng: Hồ Chí Minh khẳng định “Nước Việt Nam là một, dân tộc Việt Nam là một”; chân lý về sự thống nhất, toàn vẹn lãnh thổ không bao giờ thay đổi."
+     "why": "Đúng: giáo trình ghi Người cùng Chính phủ Việt Nam Dân chủ Cộng hòa sử dụng nhiều biện pháp, trong đó có biện pháp ngoại giao, để bảo đảm nền độc lập thật sự của đất nước."
     },
     {
-     "text": "Đồng ý, vì độc lập của phần còn lại vẫn bảo đảm chủ quyền quốc gia.",
+     "text": "Chỉ dùng biện pháp quân sự, vì ngoại giao không thể giữ được độc lập.",
      "correct": false,
-     "why": "Sai: tư tưởng Hồ Chí Minh gắn độc lập với thống nhất và toàn vẹn lãnh thổ, không chấp nhận việc coi phần còn lại là đủ."
+     "why": "Sai: Người đã dùng nhiều biện pháp, trong đó có ngoại giao, chứ không chỉ dùng quân sự."
     },
     {
-     "text": "Đồng ý, vì độc lập và thống nhất là hai vấn đề hoàn toàn khác nhau.",
+     "text": "Nhường toàn bộ quyền ngoại giao và quân đội cho Pháp để đổi lấy hòa bình.",
      "correct": false,
-     "why": "Sai: độc lập dân tộc gắn liền với thống nhất Tổ quốc và toàn vẹn lãnh thổ, không phải hai vấn đề tách rời."
+     "why": "Sai: Người giữ nguyên tắc độc lập, từng hiệu triệu “thà hy sinh tất cả, chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ”."
     },
     {
-     "text": "Không đồng ý, nhưng chỉ vì vùng bị tách có nhiều tài nguyên quan trọng.",
+     "text": "Dựa hoàn toàn vào Liên hợp quốc để giải quyết xung đột với Pháp.",
      "correct": false,
-     "why": "Sai: lý do cốt lõi là chân lý về thống nhất và toàn vẹn lãnh thổ, không phải giá trị tài nguyên của vùng đất."
+     "why": "Sai: Người có gửi thông điệp tới Liên hợp quốc, nhưng không dựa hoàn toàn; Người còn dùng nhiều biện pháp khác để bảo vệ độc lập."
     }
    ]
   },
@@ -498,28 +498,28 @@ window.TTHCM_DATA.chapters[3] = {
    "sectionTitle": "Độc lập dân tộc là cơ sở, tiền đề để tiến lên chủ nghĩa xã hội",
    "page": 113,
    "level": "nho",
-   "quote": "bản thân cuộc cách mạng này ngay từ đầu đã mang tính định hướng xã hội chủ nghĩa",
-   "question": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc ở Việt Nam ngay từ đầu đã mang tính định hướng gì?",
+   "quote": "cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản",
+   "question": "Theo Chánh cương vắn tắt của Đảng (1930) được nêu trong giáo trình, sau khi làm “tư sản dân quyền cách mạng và thổ địa cách mạng”, cách mạng nước ta phải đi tới đâu?",
    "options": [
     {
-     "text": "Định hướng xã hội chủ nghĩa, vì được khẳng định là con đường cách mạng vô sản.",
+     "text": "Xã hội cộng sản.",
      "correct": true,
-     "why": "Đúng: Người khẳng định cách mạng giải phóng dân tộc ở Việt Nam là con đường cách mạng vô sản nên ngay từ đầu đã mang tính định hướng xã hội chủ nghĩa."
+     "why": "Đúng: Chánh cương vắn tắt xác định phương hướng chiến lược là làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản."
     },
     {
-     "text": "Định hướng tư bản chủ nghĩa, vì trước hết phải làm cách mạng tư sản dân quyền.",
+     "text": "Chế độ cộng hòa dân chủ nhân dân.",
      "correct": false,
-     "why": "Sai: làm tư sản dân quyền cách mạng chỉ là bước trong tiến trình đi tới xã hội cộng sản, không phải định hướng tư bản chủ nghĩa."
+     "why": "Sai: đó là mô hình nhà nước, không phải đích được nêu trong Chánh cương; giáo trình ghi đích là xã hội cộng sản."
     },
     {
-     "text": "Định hướng phong kiến, vì phải đánh đổ đế quốc và bọn phong kiến.",
+     "text": "Xã hội dân chủ mới, sau đó sẽ tính tiếp.",
      "correct": false,
-     "why": "Sai: đánh đổ phong kiến là một nhiệm vụ của cách mạng, không có nghĩa là mang định hướng phong kiến."
+     "why": "Sai: “chế độ dân chủ mới” là hình thức quá độ được bàn ở mục khác; câu Chánh cương nêu trực tiếp “để đi tới xã hội cộng sản”."
     },
     {
-     "text": "Không có định hướng nào, vì mục tiêu trước mắt chỉ là giành độc lập.",
+     "text": "Nền kinh tế tư bản chủ nghĩa phát triển.",
      "correct": false,
-     "why": "Sai: Người xác định định hướng xã hội chủ nghĩa ngay từ đầu, gắn độc lập dân tộc với chủ nghĩa xã hội."
+     "why": "Sai: Chánh cương nói làm tư sản dân quyền cách mạng và thổ địa cách mạng, nhưng đích cuối cùng là xã hội cộng sản, không phải phát triển tư bản chủ nghĩa."
     }
    ]
   },
@@ -529,28 +529,28 @@ window.TTHCM_DATA.chapters[3] = {
    "sectionTitle": "Độc lập dân tộc là cơ sở, tiền đề để tiến lên chủ nghĩa xã hội",
    "page": 113,
    "level": "hieu",
-   "quote": "tiền đề cho một cuộc cách mạng tiếp theo - cách mạng xã hội chủ nghĩa",
-   "question": "Vì sao Hồ Chí Minh không coi độc lập dân tộc là mục tiêu cuối cùng của cách mạng?",
+   "quote": "giành độc lập dân tộc sẽ là mục tiêu đầu tiên của cách mạng, là cơ sở, tiền đề cho mục tiêu tiếp theo",
+   "question": "Vì sao Hồ Chí Minh coi độc lập dân tộc là cơ sở, tiền đề để tiến lên chủ nghĩa xã hội?",
    "options": [
     {
-     "text": "Vì độc lập dân tộc là tiền đề cho cuộc cách mạng tiếp theo – cách mạng xã hội chủ nghĩa.",
+     "text": "Vì độc lập bao gồm cả nội dung dân tộc và dân chủ, gắn với thống nhất, chủ quyền, toàn vẹn lãnh thổ, tự do, cơm no áo ấm, hạnh phúc; nêu mục tiêu giải phóng dân tộc là đã định hướng tới chủ nghĩa xã hội.",
      "correct": true,
-     "why": "Đúng: Hồ Chí Minh coi độc lập dân tộc là tiền đề, không phải đích cuối, cho cuộc cách mạng xã hội chủ nghĩa tiếp theo."
+     "why": "Đúng: giáo trình nêu độc lập dân tộc bao gồm nội dung dân tộc và dân chủ, gắn với thống nhất, chủ quyền, toàn vẹn lãnh thổ, tự do, cơm no áo ấm, hạnh phúc; vì vậy khi nêu mục tiêu giải phóng dân tộc, Người đã định hướng đến chủ nghĩa xã hội."
     },
     {
-     "text": "Vì độc lập dân tộc chỉ là mục tiêu tạm thời, không có giá trị thực tiễn.",
+     "text": "Vì độc lập dân tộc đã giải quyết xong mọi mâu thuẫn giai cấp trong xã hội.",
      "correct": false,
-     "why": "Sai: độc lập dân tộc có giá trị thực tiễn to lớn, là tiền đề và nguồn sức mạnh cho cách mạng xã hội chủ nghĩa, không phải mục tiêu vô nghĩa."
+     "why": "Sai: giáo trình coi độc lập là tiền đề, còn mục tiêu tiếp theo là chủ nghĩa xã hội và chủ nghĩa cộng sản; không nói mâu thuẫn giai cấp đã hết."
     },
     {
-     "text": "Vì cách mạng xã hội chủ nghĩa sẽ diễn ra trước khi giành độc lập.",
+     "text": "Vì chủ nghĩa xã hội sẽ tự phát đến sau khi giành độc lập, không cần đấu tranh thêm.",
      "correct": false,
-     "why": "Sai: theo Chánh cương, giải phóng dân tộc, giành độc lập là mục tiêu đầu tiên; cách mạng xã hội chủ nghĩa là bước tiếp theo."
+     "why": "Sai: độc lập là tiền đề cho cuộc cách mạng tiếp theo – cách mạng xã hội chủ nghĩa – chứ không phải chủ nghĩa xã hội tự đến."
     },
     {
-     "text": "Vì độc lập dân tộc chỉ cần thiết khi bị chiến tranh xâm lược.",
+     "text": "Vì độc lập dân tộc là mục tiêu cuối cùng, còn chủ nghĩa xã hội chỉ là khẩu hiệu động viên nhất thời.",
      "correct": false,
-     "why": "Sai: độc lập dân tộc cần cho cả sự nghiệp xây dựng chủ nghĩa xã hội, không chỉ trong chiến tranh."
+     "why": "Sai: Người không coi độc lập là mục tiêu cuối cùng mà là tiền đề cho cách mạng xã hội chủ nghĩa."
     }
    ]
   },
@@ -560,28 +560,28 @@ window.TTHCM_DATA.chapters[3] = {
    "sectionTitle": "Độc lập dân tộc là cơ sở, tiền đề để tiến lên chủ nghĩa xã hội",
    "page": 113,
    "level": "van-dung",
-   "quote": "không những là tiền để mà còn là nguồn sức mạnh to lớn cho cách mạng xã hội chủ nghĩa",
-   "question": "Một địa phương vừa giành được chính quyền và cho rằng “đã độc lập thì không cần làm cách mạng dân tộc dân chủ nữa, chỉ cần giữ chính quyền”. Dựa vào tư tưởng Hồ Chí Minh, nên trả lời thế nào?",
+   "quote": "càng sâu sắc, triệt để thì càng tạo ra những tiển để thuận lợi, sức mạnh to lớn cho cách mạng xã hội chủ nghĩa",
+   "question": "Hai nước đều giành được độc lập: một nước làm cách mạng dân tộc dân chủ triệt để (giải quyết yêu cầu dân chủ, đem lại tự do, hạnh phúc cho nhân dân); nước kia chỉ giành chính quyền mà chưa giải quyết các yêu cầu dân chủ. Theo Hồ Chí Minh, nước nào có điều kiện thuận lợi hơn để tiến lên chủ nghĩa xã hội?",
    "options": [
     {
-     "text": "Tiếp tục cách mạng dân tộc dân chủ nhân dân, vì càng sâu sắc, triệt để càng tạo tiền đề và sức mạnh cho chủ nghĩa xã hội.",
+     "text": "Nước làm cách mạng dân tộc dân chủ triệt để, vì càng sâu sắc, triệt để thì càng tạo tiền đề thuận lợi, sức mạnh to lớn cho cách mạng xã hội chủ nghĩa.",
      "correct": true,
-     "why": "Đúng: giáo trình nêu cách mạng dân tộc dân chủ nhân dân càng sâu sắc, triệt để càng tạo tiền đề thuận lợi và sức mạnh cho cách mạng xã hội chủ nghĩa."
+     "why": "Đúng: giáo trình nêu cách mạng dân tộc dân chủ nhân dân càng sâu sắc, triệt để thì càng tạo ra những tiền đề thuận lợi, sức mạnh to lớn cho cách mạng xã hội chủ nghĩa."
     },
     {
-     "text": "Không cần tiếp tục, vì độc lập dân tộc đã là mục tiêu cuối cùng.",
+     "text": "Nước chỉ giành chính quyền, vì mâu thuẫn giai cấp không còn nên dễ xây dựng chủ nghĩa xã hội hơn.",
      "correct": false,
-     "why": "Sai: Hồ Chí Minh không coi độc lập dân tộc là mục tiêu cuối cùng mà là tiền đề cho cách mạng xã hội chủ nghĩa."
+     "why": "Sai: việc chưa giải quyết yêu cầu dân chủ làm cách mạng dân tộc dân chủ kém triệt để, không tạo được tiền đề thuận lợi bằng nước làm triệt để."
     },
     {
-     "text": "Chỉ cần giữ chính quyền, chờ kinh tế phát triển tự chuyển lên chủ nghĩa xã hội.",
+     "text": "Hai nước như nhau, vì cả hai đã giành được độc lập dân tộc là đủ tiền đề cho chủ nghĩa xã hội.",
      "correct": false,
-     "why": "Sai: Người nhấn mạnh phải làm cách mạng dân tộc dân chủ nhân dân sâu sắc, triệt để để tạo tiền đề, không phải ngồi chờ."
+     "why": "Sai: giáo trình nói mức độ sâu sắc, triệt để của cách mạng dân tộc dân chủ quyết định mức tiền đề thuận lợi, nên không thể coi như nhau."
     },
     {
-     "text": "Phải làm cách mạng vô sản ngay, bỏ qua mọi nhiệm vụ dân tộc dân chủ.",
+     "text": "Nước chỉ giành chính quyền, vì ít thay đổi xã hội hơn nên tránh được khó khăn khi xây dựng chủ nghĩa xã hội.",
      "correct": false,
-     "why": "Sai: phải hoàn thành cách mạng dân tộc dân chủ nhân dân, không bỏ qua nhiệm vụ này trước khi tiến lên chủ nghĩa xã hội."
+     "why": "Sai: ít thay đổi không phải điều kiện thuận lợi; giáo trình nhấn mạnh càng triệt để càng tạo tiền đề và sức mạnh cho cách mạng xã hội chủ nghĩa."
     }
    ]
   },
@@ -590,29 +590,29 @@ window.TTHCM_DATA.chapters[3] = {
    "section": "3.7",
    "sectionTitle": "Chủ nghĩa xã hội là điều kiện để bảo đảm nền độc lập dân tộc vững chắc",
    "page": 114,
-   "level": "nho",
-   "quote": "chỉ có chủ nghĩa xã hội, chủ nghĩa cộng sản mới giải phóng được các dân tộc bị áp bức",
-   "question": "Năm 1960, Hồ Chí Minh khẳng định điều gì mới giải phóng được các dân tộc bị áp bức và người lao động khỏi ách nô lệ?",
+   "level": "hieu",
+   "quote": "trước hết là một chế độ dân chủ, do nhân dân làm chủ, dưới sự lãnh đạo của Đẳng Cộng sản",
+   "question": "Theo Hồ Chí Minh, chủ nghĩa xã hội ở Việt Nam trước hết là gì?",
    "options": [
     {
-     "text": "Chủ nghĩa xã hội, chủ nghĩa cộng sản.",
+     "text": "Một chế độ dân chủ, do nhân dân làm chủ, dưới sự lãnh đạo của Đảng Cộng sản.",
      "correct": true,
-     "why": "Đúng: năm 1960 Hồ Chí Minh khẳng định chỉ có chủ nghĩa xã hội, chủ nghĩa cộng sản mới giải phóng các dân tộc bị áp bức và người lao động khỏi ách nô lệ."
+     "why": "Đúng: giáo trình ghi theo Hồ Chí Minh, chủ nghĩa xã hội ở Việt Nam trước hết là một chế độ dân chủ, do nhân dân làm chủ, dưới sự lãnh đạo của Đảng Cộng sản."
     },
     {
-     "text": "Chủ nghĩa tư bản tiến bộ.",
+     "text": "Một xã hội bình đẳng, công bằng, hợp lý với nền kinh tế phát triển cao.",
      "correct": false,
-     "why": "Sai: giáo trình không nêu chủ nghĩa tư bản là con đường giải phóng; khẳng định của Hồ Chí Minh dành cho chủ nghĩa xã hội, chủ nghĩa cộng sản."
+     "why": "Đó là những đặc trưng Người nêu về chủ nghĩa xã hội, nhưng khi nói “trước hết”, giáo trình ghi chủ nghĩa xã hội ở Việt Nam là chế độ dân chủ do nhân dân làm chủ dưới sự lãnh đạo của Đảng."
     },
     {
-     "text": "Độc lập chính trị đơn thuần.",
+     "text": "Một nền độc lập dân tộc được bảo đảm bằng pháp luật.",
      "correct": false,
-     "why": "Sai: độc lập dân tộc là tiền đề quan trọng, nhưng theo khẳng định năm 1960, chỉ chủ nghĩa xã hội, chủ nghĩa cộng sản mới giải phóng khỏi ách nô lệ."
+     "why": "Sai: độc lập dân tộc là điều kiện, tiền đề; chế độ dân chủ Người nói tới là nội dung của chủ nghĩa xã hội, không phải bản thân nền độc lập."
     },
     {
-     "text": "Đại đoàn kết quốc tế của các nước thuộc địa.",
+     "text": "Một chế độ kinh tế công hữu do nhà nước quản lý toàn bộ đời sống xã hội.",
      "correct": false,
-     "why": "Sai: đoàn kết quốc tế là nhân tố cần thiết nhưng không phải điều được Hồ Chí Minh khẳng định năm 1960 là giải phóng các dân tộc bị áp bức."
+     "why": "Sai: giáo trình nhấn mạnh chế độ dân chủ do nhân dân làm chủ, thể chế hóa bằng pháp luật; không nói nhà nước quản lý toàn bộ."
     }
    ]
   },
@@ -622,28 +622,28 @@ window.TTHCM_DATA.chapters[3] = {
    "sectionTitle": "Chủ nghĩa xã hội là điều kiện để bảo đảm nền độc lập dân tộc vững chắc",
    "page": 114,
    "level": "hieu",
-   "quote": "đây là điều kiện quan trọng nhất để bảo đảm nền độc lập dân tộc",
-   "question": "Theo Hồ Chí Minh, vì sao chủ nghĩa xã hội là điều kiện bảo đảm nền độc lập dân tộc vững chắc?",
+   "quote": "để bảo đảm nền độc lập dân tộc, tạo ra nền tảng ý thức xã hội bảo vệ chủ quyền dân tộc",
+   "question": "Theo Hồ Chí Minh, chế độ dân chủ trong chủ nghĩa xã hội được thể chế hóa bằng pháp luật có ý nghĩa gì đối với độc lập dân tộc?",
    "options": [
     {
-     "text": "Vì chế độ dân chủ do nhân dân làm chủ, được thể chế hóa bằng pháp luật, là nền tảng bảo vệ chủ quyền dân tộc.",
+     "text": "Là điều kiện quan trọng nhất để bảo đảm nền độc lập dân tộc, tạo nền tảng ý thức xã hội bảo vệ chủ quyền dân tộc.",
      "correct": true,
-     "why": "Đúng: Hồ Chí Minh cho rằng chế độ dân chủ do nhân dân làm chủ, được thể chế hóa bằng pháp luật, là điều kiện quan trọng nhất bảo đảm độc lập dân tộc và bảo vệ chủ quyền."
+     "why": "Đúng: giáo trình ghi đây là điều kiện quan trọng nhất để bảo đảm nền độc lập dân tộc, tạo ra nền tảng ý thức xã hội bảo vệ chủ quyền dân tộc, chống âm mưu thôn tính."
     },
     {
-     "text": "Vì chủ nghĩa xã hội làm các nước khác không còn khả năng xâm lược bằng quân sự.",
+     "text": "Là điều kiện để tranh thủ sự công nhận của các nước lớn đối với nền độc lập.",
      "correct": false,
-     "why": "Sai: giáo trình không nói chủ nghĩa xã hội loại trừ mọi khả năng xâm lược quân sự; nó nhấn mạnh nền tảng dân chủ, pháp luật và ý thức bảo vệ chủ quyền."
+     "why": "Sai: giáo trình nói dân chủ thể chế hóa bằng pháp luật tạo nền tảng ý thức xã hội bảo vệ chủ quyền, không nói để tranh thủ sự công nhận của nước lớn."
     },
     {
-     "text": "Vì chủ nghĩa xã hội xóa bỏ ngay mọi khác biệt giai cấp và mọi mâu thuẫn xã hội.",
+     "text": "Là bước thay thế việc bảo vệ độc lập bằng sức mạnh quốc phòng.",
      "correct": false,
-     "why": "Sai: đây là cách nói tuyệt đối hóa; nội dung trang 114 tập trung vào chế độ dân chủ, pháp luật và nền tảng ý thức xã hội bảo vệ chủ quyền."
+     "why": "Sai: dân chủ bổ sung nền tảng để bảo vệ chủ quyền, không thay thế quốc phòng."
     },
     {
-     "text": "Vì chủ nghĩa xã hội chỉ cần phát triển kinh tế, không cần quan tâm quốc phòng.",
+     "text": "Là yêu cầu phụ, chỉ quan trọng sau khi quốc phòng đã vững mạnh.",
      "correct": false,
-     "why": "Sai: chủ nghĩa xã hội phải bảo vệ chủ quyền, kiên quyết chống âm mưu thôn tính, đe dọa độc lập tự do nên không thể bỏ qua quốc phòng."
+     "why": "Sai: giáo trình gọi đây là điều kiện quan trọng nhất để bảo đảm độc lập dân tộc, không phải yêu cầu phụ."
     }
    ]
   },
@@ -653,28 +653,28 @@ window.TTHCM_DATA.chapters[3] = {
    "sectionTitle": "Chủ nghĩa xã hội là điều kiện để bảo đảm nền độc lập dân tộc vững chắc",
    "page": 114,
    "level": "van-dung",
-   "quote": "Chủ nghĩa xã hội là xu thế tất yếu của thời đại và phù hợp với lợi ích của nhân dân Việt Nam",
-   "question": "Một người cho rằng “chủ nghĩa xã hội chỉ là mong muốn chủ quan, không phải xu thế của thời đại; cách mạng giải phóng dân tộc không cần định hướng xã hội chủ nghĩa”. Theo Hồ Chí Minh, nên phản hồi thế nào?",
+   "quote": "Đó là một xã hội bình đẳng, công bằng và hợp lý: làm nhiều hưởng nhiều, làm ít hưởng ít, không làm không hưởng",
+   "question": "Một xã hội được tuyên bố là xã hội chủ nghĩa nhưng còn áp bức bóc lột, người làm ít hưởng nhiều, người già và trẻ em khó khăn không được bảo đảm phúc lợi. Theo Hồ Chí Minh, nhận định nào đúng?",
    "options": [
     {
-     "text": "Đó là xu thế tất yếu của thời đại, phù hợp lợi ích nhân dân Việt Nam; giải phóng dân tộc phải có định hướng xã hội chủ nghĩa.",
+     "text": "Chưa đúng với quan niệm của Người: chủ nghĩa xã hội là xã hội không còn áp bức bóc lột, bình đẳng, công bằng, hợp lý, có phúc lợi cho người già, trẻ em và người khó khăn.",
      "correct": true,
-     "why": "Đúng: Hồ Chí Minh khẳng định chủ nghĩa xã hội là xu thế tất yếu của thời đại, phù hợp lợi ích nhân dân Việt Nam, nên cách mạng giải phóng dân tộc phải mang tính định hướng xã hội chủ nghĩa mới thắng lợi hoàn toàn, triệt để."
+     "why": "Đúng: Người quan niệm chủ nghĩa xã hội là xã hội tốt đẹp, không còn chế độ áp bức bóc lột, bình đẳng, công bằng, hợp lý – làm nhiều hưởng nhiều, làm ít hưởng ít, không làm không hưởng – và bảo đảm phúc lợi xã hội cho người già, trẻ em, người khó khăn."
     },
     {
-     "text": "Chỉ cần giải phóng dân tộc, chủ nghĩa xã hội sẽ tự đến sau mà không cần định hướng.",
+     "text": "Vẫn là chủ nghĩa xã hội vì đã có chính quyền do Đảng lãnh đạo, các tiêu chí khác không quan trọng.",
      "correct": false,
-     "why": "Sai: Hồ Chí Minh nhấn mạnh định hướng xã hội chủ nghĩa ngay trong cách mạng giải phóng dân tộc; chủ nghĩa xã hội không tự đến."
+     "why": "Sai: chế độ dân chủ do Đảng lãnh đạo là một nội dung, nhưng Người còn nêu không áp bức bóc lột, công bằng, phúc lợi xã hội."
     },
     {
-     "text": "Chủ nghĩa xã hội chỉ phù hợp với các nước tư bản phát triển, không liên quan Việt Nam.",
+     "text": "Vẫn là chủ nghĩa xã hội vì chỉ cần nền kinh tế phát triển cao, không cần công bằng phân phối.",
      "correct": false,
-     "why": "Sai: giáo trình khẳng định chủ nghĩa xã hội phù hợp với lợi ích của nhân dân Việt Nam."
+     "why": "Sai: Người nêu rõ nguyên tắc làm nhiều hưởng nhiều, làm ít hưởng ít, không làm không hưởng và bảo đảm phúc lợi, không chỉ cần kinh tế phát triển cao."
     },
     {
-     "text": "Định hướng xã hội chủ nghĩa sẽ làm chậm thắng lợi của giải phóng dân tộc nên nên bỏ.",
+     "text": "Không phải chủ nghĩa xã hội chỉ vì chưa thực hiện phân phối bình quân tuyệt đối cho mọi người.",
      "correct": false,
-     "why": "Sai: định hướng xã hội chủ nghĩa là điều kiện để giải phóng dân tộc thắng lợi hoàn toàn và triệt để, không phải trở ngại."
+     "why": "Sai: Người chủ trương làm nhiều hưởng nhiều, làm ít hưởng ít, không làm không hưởng, tức phân phối công bằng, hợp lý chứ không phải bình quân tuyệt đối."
     }
    ]
   },
@@ -682,30 +682,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-021",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 78,
+   "page": 79,
    "level": "nho",
-   "quote": "sự khủng hoảng, bế tắc về giai cấp lãnh đạo và đường lối cách mạng",
-   "question": "Sự thất bại của những phong trào yêu nước Việt Nam trong thời kỳ này thể hiện điều gì?",
+   "quote": "sau khi đọc bản Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của V.I. Lênin",
+   "question": "Sự kiện nào được giáo trình gắn với thời điểm Hồ Chí Minh tìm thấy con đường cứu nước, giải phóng dân tộc là con đường cách mạng vô sản?",
    "options": [
     {
-     "text": "Sự khủng hoảng, bế tắc về giai cấp lãnh đạo và đường lối cách mạng",
+     "text": "Năm 1920, đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lênin",
      "correct": true,
-     "why": "Giáo trình khẳng định thất bại của các phong trào cho thấy sự khủng hoảng, bế tắc cả về giai cấp lãnh đạo lẫn đường lối cách mạng."
+     "why": "Đúng: giáo trình nêu năm 1920, sau khi đọc bản Sơ thảo này, Người tìm thấy con đường cứu nước, giải phóng dân tộc là con đường cách mạng vô sản."
     },
     {
-     "text": "Sự khủng hoảng kinh tế của nền nông nghiệp thuộc địa",
+     "text": "Năm 1917, Cách mạng Tháng Mười Nga giành thắng lợi, mở ra thời đại mới cho các dân tộc thuộc địa bị áp bức",
      "correct": false,
-     "why": "Vấn đề mà giáo trình nêu là khủng hoảng về giai cấp lãnh đạo và đường lối, không phải khủng hoảng kinh tế nông nghiệp."
+     "why": "Cách mạng Tháng Mười Nga có ảnh hưởng sâu sắc tới việc lựa chọn con đường, nhưng giáo trình không gắn mốc này với việc Người tìm thấy con đường qua luận cương của Lênin."
     },
     {
-     "text": "Sự non yếu của giai cấp công nhân Việt Nam",
+     "text": "Năm 1927, viết tác phẩm Đường cách mệnh, đặt vấn đề trước hết phải có đảng cách mệnh",
      "correct": false,
-     "why": "Giáo trình nói đến sự bế tắc chung về giai cấp lãnh đạo và đường lối, không quy nguyên nhân cho riêng giai cấp công nhân."
+     "why": "Đường cách mệnh bàn về yêu cầu có đảng cách mệnh và vai trò của Đảng; đây là mốc sau khi con đường cách mạng vô sản đã được xác định."
     },
     {
-     "text": "Sự thiếu thốn vũ khí và phương tiện chiến đấu",
+     "text": "Năm 1930, soạn Chánh cương vắn tắt, xác định phương hướng chiến lược cho cách mạng Việt Nam",
      "correct": false,
-     "why": "Điều được chỉ ra là bế tắc về đường lối và giai cấp lãnh đạo, không phải vấn đề trang bị vũ khí."
+     "why": "Chánh cương vắn tắt là cương lĩnh chính trị ra đời sau khi Hồ Chí Minh đã xác định con đường cách mạng vô sản, không phải mốc tìm thấy con đường."
     }
    ]
   },
@@ -713,30 +713,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-022",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 79,
+   "page": 82,
    "level": "nho",
-   "quote": "Muốn cứu nước và giải phóng dân tộc không có con đường nào khác con đường cách mạng vô sản",
-   "question": "Sau khi đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của V.I. Lênin (1920), Hồ Chí Minh khẳng định con đường cứu nước, giải phóng dân tộc là con đường nào?",
+   "quote": "Trong tác phẩm Đường cách mệnh (năm 1927), Người đặt vấn đề: Cách mệnh trước hết phải có cái gì?",
+   "question": "Hồ Chí Minh đặt vấn đề “Cách mệnh trước hết phải có cái gì?” trong tác phẩm nào?",
    "options": [
     {
-     "text": "Con đường cách mạng vô sản",
+     "text": "Đường cách mệnh, tác phẩm năm 1927",
      "correct": true,
-     "why": "Đây là con đường Người tìm thấy ở Luận cương của Lênin và sau này khẳng định không có con đường nào khác."
+     "why": "Đúng: giáo trình dẫn câu hỏi này trong tác phẩm Đường cách mệnh (năm 1927)."
     },
     {
-     "text": "Con đường cách mạng tư sản",
+     "text": "Con đường dẫn tôi đến chủ nghĩa Lênin",
      "correct": false,
-     "why": "Người đã quyết định không chọn con đường này vì cách mệnh Pháp, Mỹ là cách mệnh tư bản, \"không đến nơi\"."
+     "why": "Đây là bài Hồ Chí Minh kể lại việc đọc Luận cương của Lênin và niềm tin theo Quốc tế thứ ba, không phải nơi đặt câu hỏi về đảng cách mệnh."
     },
     {
-     "text": "Con đường cải cách xã hội hòa bình",
+     "text": "Chánh cương vắn tắt (năm 1930)",
      "correct": false,
-     "why": "Luận cương của Lênin mở ra con đường cách mạng vô sản triệt để, không phải cải cách hòa bình."
+     "why": "Chánh cương vắn tắt là cương lĩnh chính trị năm 1930, xác định mục tiêu và phương hướng chiến lược, không phải tác phẩm năm 1927."
     },
     {
-     "text": "Con đường đấu tranh theo mô hình phong kiến",
+     "text": "Sách lược vắn tắt (năm 1930)",
      "correct": false,
-     "why": "Không có nội dung này; Người hướng tới con đường cách mạng triệt để nhất phù hợp với yêu cầu của cách mạng Việt Nam."
+     "why": "Sách lược vắn tắt là văn kiện năm 1930 bàn về lực lượng và sách lược cách mạng, không phải nguồn của câu hỏi trên."
     }
    ]
   },
@@ -744,30 +744,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-023",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 78,
-   "level": "hieu",
-   "quote": "Hồ Chí Minh muốn tìm kiếm con đường cứu nước, giải phóng dân tộc ở phương Tây",
-   "question": "Trước sự bế tắc của các phong trào yêu nước, cách tìm đường cứu nước của Hồ Chí Minh có điểm gì khác các bậc tiền bối?",
+   "page": 80,
+   "level": "nho",
+   "quote": "làm tư sản dân quyển cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản",
+   "question": "Phương hướng chiến lược cách mạng Việt Nam mà Hồ Chí Minh khẳng định trong Chánh cương vắn tắt năm 1930 là gì?",
    "options": [
     {
-     "text": "Ra nước ngoài khảo sát thực tế ở phương Tây để xem người ta làm cách mạng thế nào rồi mới quyết định",
+     "text": "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản",
      "correct": true,
-     "why": "Người nói muốn đi ra nước ngoài, xem nước Pháp và các nước khác, sau khi xem xét sẽ trở về giúp đồng bào."
+     "why": "Đúng: giáo trình dẫn đúng công thức Hồ Chí Minh nêu trong Chánh cương vắn tắt năm 1930."
     },
     {
-     "text": "Dựa hoàn toàn vào kinh nghiệm của các sĩ phu yêu nước đi trước",
+     "text": "Đánh đổ đế quốc và bọn phong kiến, làm cho nước Nam được hoàn toàn độc lập",
      "correct": false,
-     "why": "Giáo trình nhấn mạnh Người vượt qua tầm nhìn của các bậc tiền bối, chứ không lặp lại kinh nghiệm cũ."
+     "why": "Đây là mục tiêu chính trị trước mắt cũng được nêu trong Chánh cương, nhưng không phải công thức phương hướng chiến lược “đi tới xã hội cộng sản”."
     },
     {
-     "text": "Đề nghị chính quyền thực dân tiến hành cải cách",
+     "text": "Thâu hết ruộng đất của đế quốc chủ nghĩa làm của công, chia cho dân cày nghèo",
      "correct": false,
-     "why": "Người đi tìm con đường cứu nước, giải phóng dân tộc, không phải xin thực dân cải cách."
+     "why": "Đây là chính sách ruộng đất cụ thể trong Chánh cương, một bộ phận của cương lĩnh chứ không phải phương hướng chiến lược tổng quát."
     },
     {
-     "text": "Chờ quần chúng nổi dậy rồi mới tham gia lãnh đạo",
+     "text": "Thực hiện ngay chủ trương người cày có ruộng trong cách mạng tư sản dân quyền",
      "correct": false,
-     "why": "Người chủ động ra đi tìm đường trước, khảo sát thực tế rồi mới trở về giúp đồng bào."
+     "why": "Giáo trình nói rõ trong Chánh cương Người chưa nêu chủ trương “người cày có ruộng”, mà chỉ chia ruộng đất của đế quốc cho dân cày nghèo."
     }
    ]
   },
@@ -775,30 +775,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-024",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 80,
+   "page": 82,
    "level": "nho",
-   "quote": "làm tư sản dân quyển cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản",
-   "question": "Trong Chánh cương vắn tắt của Đảng (1930), Hồ Chí Minh khẳng định phương hướng chiến lược của cách mạng Việt Nam là gì?",
+   "quote": "kiên quyết nhất, hăng hái nhất, trong sạch nhất, tận tâm tận lực phụng sự Tổ quốc",
+   "question": "Bộ cụm từ nào được giáo trình dẫn để mô tả Đảng Cộng sản khi Đảng đồng thời là đội tiên phong của nhân dân lao động?",
    "options": [
     {
-     "text": "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản",
+     "text": "Kiên quyết nhất, hăng hái nhất, trong sạch nhất, tận tâm tận lực phụng sự Tổ quốc",
      "correct": true,
-     "why": "Đây đúng là phương hướng nêu trong Chánh cương vắn tắt, được giáo trình trích dẫn."
+     "why": "Đúng: đây là bốn cụm từ được giáo trình dẫn nguyên văn khi nói Đảng là đội tiên phong của nhân dân lao động."
     },
     {
-     "text": "Làm cách mạng vô sản ngay để tiến thẳng lên chủ nghĩa cộng sản",
+     "text": "Đông đảo nhất, kiên quyết nhất, trong sạch nhất, tận tâm phụng sự nhân dân lao động",
      "correct": false,
-     "why": "Chánh cương nêu làm tư sản dân quyền và thổ địa cách mạng trước, rồi mới đi tới xã hội cộng sản."
+     "why": "Sai ở “đông đảo nhất” và “tận tâm phụng sự nhân dân lao động”: giáo trình dùng “hăng hái nhất” và “tận tâm tận lực phụng sự Tổ quốc”."
     },
     {
-     "text": "Làm tư sản dân quyền cách mạng để xây dựng chế độ tư bản chủ nghĩa",
+     "text": "Hăng hái nhất, sáng tạo nhất, trong sạch nhất, tận tụy phục vụ giai cấp công nhân",
      "correct": false,
-     "why": "Đích đến của phương hướng là xã hội cộng sản, không phải chế độ tư bản chủ nghĩa."
+     "why": "Sai ở “sáng tạo nhất” và “tận tụy phục vụ giai cấp”: hai cụm này không có trong đoạn mô tả của giáo trình."
     },
     {
-     "text": "Chỉ làm thổ địa cách mạng, giành ruộng đất cho nông dân",
+     "text": "Kiên cường nhất, hăng hái nhất, tiên tiến nhất, hết lòng vì dân",
      "correct": false,
-     "why": "Chánh cương gắn thổ địa cách mạng với tư sản dân quyền cách mạng để cùng đi tới xã hội cộng sản."
+     "why": "Các cụm “kiên cường nhất”, “tiên tiến nhất”, “hết lòng vì dân” không phải là những cụm từ giáo trình dẫn."
     }
    ]
   },
@@ -806,30 +806,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-025",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 81,
+   "page": 80,
    "level": "hieu",
-   "quote": "mà đặt lên hàng đầu nhiệm vụ chống đế quốc, giải phóng dân tộc",
-   "question": "Vì sao trong Chánh cương vắn tắt, Hồ Chí Minh chỉ nêu khẩu hiệu \"thâu hết ruộng đất của đế quốc chủ nghĩa làm của công, chia cho dân cày nghèo\" mà chưa nêu \"người cày có ruộng\"?",
+   "quote": "giải phóng dân tộc - giải phóng xã hội - giải phóng giai cấp - giải phóng con người",
+   "question": "Điểm khác biệt của Hồ Chí Minh so với Mác và Ăngghen về trình tự các nấc giải phóng là gì?",
    "options": [
     {
-     "text": "Vì ưu tiên chống đế quốc, giải phóng dân tộc; chống phong kiến, chia ruộng đất làm từng bước",
+     "text": "Mác và Ăngghen bắt đầu từ giải phóng giai cấp; Hồ Chí Minh bắt đầu từ giải phóng dân tộc, rồi xã hội, giai cấp, con người",
      "correct": true,
-     "why": "Giáo trình giải thích: xuất phát từ nước thuộc địa, Người ưu tiên chống đế quốc, còn mang ruộng đất cho nông dân thì làm dần."
+     "why": "Đúng: giáo trình nêu Mác và Ăngghen đi từ giải phóng giai cấp, còn Hồ Chí Minh ở Việt Nam và các nước thuộc địa đi từ giải phóng dân tộc trước."
     },
     {
-     "text": "Vì nông dân Việt Nam lúc đó chưa có nhu cầu ruộng đất",
+     "text": "Mác và Ăngghen bắt đầu từ giải phóng dân tộc; Hồ Chí Minh bắt đầu từ giải phóng giai cấp, rồi dân tộc, xã hội, con người",
      "correct": false,
-     "why": "Nông dân vẫn bị phong kiến chiếm ruộng đất; lý do là sự ưu tiên nhiệm vụ dân tộc, không phải nông dân không cần ruộng."
+     "why": "Đây là sự đảo ngược hoàn toàn: giáo trình nói Mác và Ăngghen bắt đầu từ giai cấp, Hồ Chí Minh bắt đầu từ dân tộc."
     },
     {
-     "text": "Vì Quốc tế Cộng sản đã cấm nêu khẩu hiệu đó",
+     "text": "Mác và Ăngghen bắt đầu từ giải phóng con người; Hồ Chí Minh bắt đầu từ giải phóng xã hội, rồi giai cấp, dân tộc, con người",
      "correct": false,
-     "why": "Giáo trình không nói bị cấm; Người chủ động chưa nêu để tập trung vào nhiệm vụ giải phóng dân tộc."
+     "why": "Cả hai đều không bắt đầu từ những nấc này: Mác bắt đầu từ giai cấp, Hồ Chí Minh bắt đầu từ dân tộc."
     },
     {
-     "text": "Vì Người chủ trương giữ nguyên chế độ ruộng đất phong kiến",
+     "text": "Cả hai đều bắt đầu từ giải phóng xã hội; chỉ khác nhau ở thứ tự hai nấc giải phóng giai cấp và con người",
      "correct": false,
-     "why": "Người vẫn làm thổ địa cách mạng và chia ruộng đất của đế quốc cho dân cày nghèo, chỉ là chưa nêu \"người cày có ruộng\"."
+     "why": "Không đúng: trình tự của Mác bắt đầu từ giai cấp, của Hồ Chí Minh bắt đầu từ dân tộc, không phải xã hội."
     }
    ]
   },
@@ -837,30 +837,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-026",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 82,
-   "level": "nho",
-   "quote": "Cách mệnh trước hết phải có cái gì? Trước hết phải có đẳng cách mệnh",
-   "question": "Trong tác phẩm Đường cách mệnh (1927), Hồ Chí Minh trả lời câu hỏi \"Cách mệnh trước hết phải có cái gì?\" như thế nào?",
+   "page": 81,
+   "level": "hieu",
+   "quote": "Hồ Chí Minh không coi hai nhiệm vụ đó nhất loạt phải thực hiện ngang nhau",
+   "question": "Điều gì làm nên nét riêng của Hồ Chí Minh so với chủ trương chung của Quốc tế Cộng sản về hai nhiệm vụ chống đế quốc và chống phong kiến?",
    "options": [
     {
-     "text": "Trước hết phải có đảng cách mệnh",
+     "text": "Không coi hai nhiệm vụ ngang nhau: ưu tiên chống đế quốc, giải phóng dân tộc; chống phong kiến, chia ruộng đất từng bước",
      "correct": true,
-     "why": "Người khẳng định phải có đảng cách mệnh để trong thì vận động, tổ chức dân chúng, ngoài thì liên lạc với các dân tộc bị áp bức."
+     "why": "Đúng: xuất phát từ một nước thuộc địa, Hồ Chí Minh ưu tiên chống đế quốc, giải phóng dân tộc, còn nhiệm vụ chống phong kiến và ruộng đất thì từng bước thực hiện."
     },
     {
-     "text": "Trước hết phải có lãnh tụ tài ba",
+     "text": "Coi hai nhiệm vụ phải thực hiện đồng thời, khăng khít và nương tựa vào nhau, không nhiệm vụ nào được nổi trội hơn",
      "correct": false,
-     "why": "Giáo trình dẫn lời Người: trước hết phải có đảng cách mệnh, không đặt lãnh tụ lên đầu."
+     "why": "Đây chính là chủ trương của Quốc tế Cộng sản được giáo trình nêu, không phải nét riêng của Hồ Chí Minh."
     },
     {
-     "text": "Trước hết phải có vũ khí hiện đại",
+     "text": "Đặt chống phong kiến lên hàng đầu để có ruộng đất rồi mới đánh đuổi đế quốc, giành độc lập cho dân tộc",
      "correct": false,
-     "why": "Người nói về tổ chức đảng và vận động quần chúng, không nêu vũ khí là điều kiện đầu tiên."
+     "why": "Sai thứ tự: giáo trình nói Người đặt chống đế quốc, giải phóng dân tộc lên hàng đầu."
     },
     {
-     "text": "Trước hết phải có tiền bạc và hậu phương",
+     "text": "Tách hẳn hai nhiệm vụ: chống đế quốc giao cho công nhân, chống phong kiến giao cho nông dân của thuộc địa",
      "correct": false,
-     "why": "Không có ý đó; điều kiện tiên quyết được Người nêu là đảng cách mệnh."
+     "why": "Giáo trình không nêu sự phân công như vậy; hai nhiệm vụ vẫn gắn với nhau nhưng không thực hiện ngang nhau."
     }
    ]
   },
@@ -868,30 +868,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-027",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 82,
-   "level": "nho",
-   "quote": "là Đẳng của giai cấp công nhân và nhân dân lao động, cho nên nó phải là Đẳng của dân tộc Việt Nam",
-   "question": "Trong Báo cáo chính trị tại Đại hội năm 1951, Hồ Chí Minh lý giải vì sao Đảng Lao động Việt Nam phải là Đảng của dân tộc Việt Nam?",
+   "page": 81,
+   "level": "hieu",
+   "quote": "Người chỉ nêu “thâu hết ruộng đất của đế quốc chủ nghĩa làm của công, chia cho dân cày nghèo”",
+   "question": "Vì sao việc Chánh cương vắn tắt chỉ nêu chia ruộng đất của đế quốc cho dân cày nghèo mà chưa nêu “người cày có ruộng” được giáo trình coi là nét độc đáo, sáng tạo?",
    "options": [
     {
-     "text": "Vì Đảng Lao động Việt Nam là Đảng của giai cấp công nhân và nhân dân lao động",
+     "text": "Vì xuất phát từ thực tiễn thuộc địa, Người đặt giải phóng dân tộc lên trước; chống phong kiến, chia ruộng đất làm từng bước",
      "correct": true,
-     "why": "Người viết: chính vì là Đảng của giai cấp công nhân và nhân dân lao động, cho nên nó phải là Đảng của dân tộc Việt Nam."
+     "why": "Đúng: giáo trình giải thích do ưu tiên chống đế quốc nên nhiệm vụ chống phong kiến, mang ruộng đất cho nông dân được thực hiện dần, đó là nét sáng tạo."
     },
     {
-     "text": "Vì Đảng Lao động Việt Nam chỉ có thành viên là trí thức",
+     "text": "Vì Người cho rằng nông dân chưa cần ruộng đất nên nhiệm vụ thổ địa có thể bỏ hẳn, chỉ lo đánh đuổi đế quốc",
      "correct": false,
-     "why": "Ngược lại, Người nói Đảng là của giai cấp công nhân và nhân dân lao động."
+     "why": "Sai: Người vẫn chia ruộng đất của đế quốc cho dân cày nghèo, chỉ là chưa nêu “người cày có ruộng” và sẽ làm từng bước."
     },
     {
-     "text": "Vì Đảng Lao động Việt Nam hoạt động hợp pháp dưới chế độ thực dân",
+     "text": "Vì Người muốn giữ nguyên chế độ phong kiến trong suốt thời kỳ cách mạng dân quyền để tập trung đánh đuổi đế quốc Pháp",
      "correct": false,
-     "why": "Đó không phải lý do Người nêu; căn cứ của Người là thành phần giai cấp và lợi ích mà Đảng đại diện."
+     "why": "Sai: Chánh cương vẫn xác định phải đánh đổ đế quốc và bọn phong kiến, chỉ khác ở thứ tự ưu tiên và bước đi."
     },
     {
-     "text": "Vì Đảng Lao động Việt Nam được các đảng phái khác ủy nhiệm",
+     "text": "Vì Người chờ Quốc tế Cộng sản quyết định thay về chính sách ruộng đất rồi mới đưa vào cương lĩnh của Đảng ta",
      "correct": false,
-     "why": "Không có chuyện ủy nhiệm; Đảng gắn với giai cấp công nhân, nhân dân lao động nên đại diện cho cả dân tộc."
+     "why": "Giáo trình không nói vậy; chính việc Người điều chỉnh so với chủ trương chung được gọi là độc đáo, sáng tạo của Hồ Chí Minh."
     }
    ]
   },
@@ -899,30 +899,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-028",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 83,
-   "level": "nho",
-   "quote": "trên đời này không gì quý bằng dân, được lòng dân thì được tất cả, mất lòng dân thì mất tất cả",
-   "question": "Theo Hồ Chí Minh, trên đời này không gì quý bằng dân; được lòng dân thì được tất cả, còn mất lòng dân thì thế nào?",
+   "page": 79,
+   "level": "hieu",
+   "quote": "tiếng là cộng hoà và dân chủ, kỳ thực trong thì nó tước lục công nông, ngoài thì nó áp bức thuộc địa",
+   "question": "Hồ Chí Minh không chọn con đường cách mạng tư sản trước hết vì đánh giá nào về các cuộc cách mạng Pháp, Mỹ?",
    "options": [
     {
-     "text": "Mất tất cả",
+     "text": "Đó là cách mệnh tư bản, “không đến nơi”: trong nước tước lục công nông, ngoài thì áp bức thuộc địa",
      "correct": true,
-     "why": "Người quan niệm: được lòng dân thì được tất cả, mất lòng dân thì mất tất cả."
+     "why": "Đúng: giáo trình dẫn lời Người rằng cách mệnh Pháp cũng như cách mệnh Mỹ là cách mệnh tư bản, không đến nơi, trong thì tước lục công nông, ngoài thì áp bức thuộc địa."
     },
     {
-     "text": "Vẫn giữ được chính quyền",
+     "text": "Đó là cách mệnh đã thành công đến nơi, chỉ không phù hợp với khí hậu và phong tục của Việt Nam",
      "correct": false,
-     "why": "Người khẳng định ngược lại: mất lòng dân là mất tất cả, chính quyền không thể vững."
+     "why": "Trái với giáo trình: Người đánh giá đó là cách mệnh “không đến nơi”, và lý do không phải khí hậu."
     },
     {
-     "text": "Chỉ mất một phần đất đai",
+     "text": "Đó là cách mệnh do nông dân lãnh đạo nên không đem lại cộng hòa, dân chủ thật sự cho nhân dân",
      "correct": false,
-     "why": "Câu của Người nói đến mất tất cả, không giới hạn ở đất đai."
+     "why": "Giáo trình không nói nông dân lãnh đạo; các cuộc cách mệnh này vẫn được gọi là cộng hòa, dân chủ nhưng chỉ là hình thức."
     },
     {
-     "text": "Phải nhờ nước ngoài giúp đỡ",
+     "text": "Đó là cách mệnh đã xóa bỏ giai cấp nên không còn việc làm cho công nông Pháp, buộc họ phải mưu cách mệnh lần nữa",
      "correct": false,
-     "why": "Không có ý đó; câu nói nhấn mạnh sự quý giá của dân và vai trò của lòng dân."
+     "why": "Trái với giáo trình: công nông Pháp còn phải mưu cách mệnh lần nữa mới hòng thoát khỏi vòng áp bức."
     }
    ]
   },
@@ -932,28 +932,28 @@ window.TTHCM_DATA.chapters[3] = {
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
    "page": 79,
    "level": "hieu",
-   "quote": "tiếng là cộng hoà và dân chủ, kỳ thực trong thì nó tước lục công nông, ngoài thì nó áp bức thuộc địa",
-   "question": "Vì sao Hồ Chí Minh không chọn con đường cách mạng tư sản?",
+   "quote": "dân chúng được hưởng cái hạnh phúc tự do, bình đẳng thật, không phải tự do và bình đẳng giả đối",
+   "question": "Hồ Chí Minh đánh giá Cách mạng Tháng Mười Nga “đã thành công, và thành công đến nơi” dựa trên căn cứ nào?",
    "options": [
     {
-     "text": "Vì cách mệnh Pháp, Mỹ là cách mệnh tư bản \"không đến nơi\": trong thì tước lục công nông, ngoài thì áp bức thuộc địa",
+     "text": "Dân chúng được hưởng tự do, bình đẳng thật, không phải thứ tự do, bình đẳng giả đối mà đế quốc Pháp khoe khoang",
      "correct": true,
-     "why": "Người nhìn thấy hạn chế của cách mệnh Pháp, Mỹ và cho rằng nó không giải phóng triệt để công nông và thuộc địa."
+     "why": "Đúng: giáo trình dẫn lời Người rằng cách mệnh Nga thành công đến nơi nghĩa là dân chúng được hưởng hạnh phúc tự do, bình đẳng thật, không phải giả đối."
     },
     {
-     "text": "Vì cách mạng tư sản chưa từng thành công ở bất kỳ nước nào",
+     "text": "Nước Nga đã trở thành nước tư bản phát triển nhất châu Âu, đánh bại mọi thế lực phong kiến và giành độc lập",
      "correct": false,
-     "why": "Người không phủ nhận nó đã thành công; Người nói nó thành công nhưng \"không đến nơi\"."
+     "why": "Không có trong giáo trình và trái với việc Người đặt cách mệnh Nga đối lập với cách mệnh tư bản."
     },
     {
-     "text": "Vì giai cấp tư sản Việt Nam chưa ra đời nên không thể lãnh đạo",
+     "text": "Cách mệnh Nga đã hoàn thành mọi nhiệm vụ của cách mệnh tư sản mà Pháp và Mỹ từng đặt ra",
      "correct": false,
-     "why": "Lý do Người nêu là bản chất hạn chế của cách mệnh tư bản, không phải việc giai cấp tư sản chưa ra đời."
+     "why": "Sai: Người coi cách mệnh Nga thành công đến nơi đúng nghĩa, khác với cách mệnh tư bản Pháp, Mỹ vẫn “không đến nơi”."
     },
     {
-     "text": "Vì Người chưa được đọc lý thuyết của chủ nghĩa tư bản",
+     "text": "Dân chúng Nga đã giành được độc lập khỏi mọi ách thuộc địa và được thành lập chính phủ cộng hòa",
      "correct": false,
-     "why": "Người đã khảo sát thực tế và tìm hiểu nhiều tài liệu; quyết định dựa trên hạn chế thực tế của cách mệnh tư bản."
+     "why": "Giáo trình không nêu điều này; căn cứ Người đưa ra là tự do, bình đẳng thật cho dân chúng."
     }
    ]
   },
@@ -961,30 +961,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-030",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 80,
+   "page": 82,
    "level": "hieu",
-   "quote": "ở Việt Nam và các nước thuộc địa do hoàn cảnh lịch sử - chính trị khác với châu Âu",
-   "question": "Vì sao Hồ Chí Minh xác định thứ tự giải phóng ở Việt Nam và các nước thuộc địa khác với thứ tự Mác - Ăngghen nêu cho châu Âu?",
+   "quote": "Đảng Cộng sản vừa là đội tiên phong của giai cấp công nhân vừa là đội tiên phong của nhân dân lao động",
+   "question": "Phát biểu nào KHÔNG đúng với quan điểm của Hồ Chí Minh về Đảng Cộng sản?",
    "options": [
     {
-     "text": "Vì hoàn cảnh lịch sử - chính trị ở thuộc địa khác châu Âu nên phải đặt giải phóng dân tộc trước hết",
+     "text": "Đảng chỉ là đội tiên phong của giai cấp công nhân, không phải của nhân dân lao động và của dân tộc",
      "correct": true,
-     "why": "Giáo trình giải thích do hoàn cảnh khác nhau nên Người xác định giải phóng dân tộc đi trước, rồi xã hội, giai cấp, con người."
+     "why": "Đây là phát biểu sai: giáo trình nêu Đảng vừa là đội tiên phong của giai cấp công nhân vừa của nhân dân lao động, và còn là Đảng của cả dân tộc Việt Nam."
     },
     {
-     "text": "Vì Hồ Chí Minh không tiếp thu quan điểm của Mác và Ăngghen",
+     "text": "Đảng là đội tiên phong của nhân dân lao động, kiên quyết nhất, hăng hái nhất, trong sạch nhất",
      "correct": false,
-     "why": "Người vẫn dựa trên lý luận Mác - Lênin, chỉ vận dụng sáng tạo cho điều kiện thuộc địa."
+     "why": "Phát biểu này đúng với giáo trình nên không phải là đáp án cần chọn."
     },
     {
-     "text": "Vì ở châu Âu không còn nhiệm vụ giải phóng giai cấp",
+     "text": "Đảng còn là Đảng của cả dân tộc Việt Nam và phải tận tâm tận lực phụng sự Tổ quốc",
      "correct": false,
-     "why": "Giáo trình vẫn nêu thứ tự giải phóng giai cấp ở châu Âu; lý do Người khác đi là hoàn cảnh thuộc địa."
+     "why": "Phát biểu này đúng với giáo trình nên không phải là đáp án cần chọn."
     },
     {
-     "text": "Vì Người muốn bỏ qua nhiệm vụ giải phóng con người",
+     "text": "Đảng là đội tiên phong của giai cấp công nhân, cũng là đội tiên phong của nhân dân lao động",
      "correct": false,
-     "why": "Thứ tự của Người vẫn kết thúc bằng giải phóng con người, chỉ đổi vị trí ưu tiên cho dân tộc."
+     "why": "Phát biểu này đúng với giáo trình nên không phải là phát biểu sai cần tìm."
     }
    ]
   },
@@ -992,30 +992,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-031",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 81,
+   "page": 82,
    "level": "hieu",
-   "quote": "không coi hai nhiệm vụ đó nhất loạt phải thực hiện ngang nhau, mà đặt lên hàng đầu nhiệm vụ chống đế quốc",
-   "question": "So với Quốc tế Cộng sản, Hồ Chí Minh xác định quan hệ giữa hai nhiệm vụ chống đế quốc và chống phong kiến ở thuộc địa như thế nào?",
+   "quote": "trong thì vận động và tổ chức dân chúng, ngoài thì liên lạc với các dân tộc bị áp bức",
+   "question": "Theo Đường cách mệnh, Đảng cách mệnh phải đảm nhận đồng thời hai việc nào?",
    "options": [
     {
-     "text": "Không thực hiện ngang nhau; đặt chống đế quốc, giải phóng dân tộc lên hàng đầu, chống phong kiến từng bước",
+     "text": "Trong thì vận động và tổ chức dân chúng; ngoài thì liên lạc với các dân tộc bị áp bức và vô sản giai cấp mọi nơi",
      "correct": true,
-     "why": "Giáo trình nói rõ Người không coi hai nhiệm vụ nhất loạt ngang nhau mà ưu tiên chống đế quốc, còn chia ruộng đất cho nông dân thì làm dần."
+     "why": "Đúng: giáo trình dẫn rằng Đảng để trong thì vận động và tổ chức dân chúng, ngoài thì liên lạc với các dân tộc bị áp bức và vô sản giai cấp mọi nơi."
     },
     {
-     "text": "Thực hiện hoàn toàn đồng thời, ngang nhau như Quốc tế Cộng sản chủ trương",
+     "text": "Trong thì liên lạc với vô sản giai cấp mọi nơi; ngoài thì vận động và tổ chức dân chúng ở các nước thuộc địa và phụ thuộc",
      "correct": false,
-     "why": "Đó là chủ trương của Quốc tế Cộng sản; Người không coi hai nhiệm vụ phải thực hiện ngang nhau."
+     "why": "Sai vì đảo ngược vị trí: liên lạc quốc tế là việc “ngoài”, vận động và tổ chức dân chúng là việc “trong”."
     },
     {
-     "text": "Đặt chống phong kiến lên hàng đầu để chia ruộng đất ngay",
+     "text": "Trong thì huấn luyện quần chúng; ngoài thì thương lượng với đế quốc Pháp để giành độc lập cho nước Nam",
      "correct": false,
-     "why": "Người đặt chống đế quốc lên hàng đầu; nhiệm vụ chống phong kiến được thực hiện từng bước."
+     "why": "Nửa đầu gần đúng vì giáo trình có nhắc huấn luyện quần chúng, nhưng nửa sau sai: không có chủ trương thương lượng với đế quốc Pháp."
     },
     {
-     "text": "Chỉ làm nhiệm vụ chống đế quốc, bỏ nhiệm vụ chống phong kiến",
+     "text": "Trong thì tập hợp công nông; ngoài thì gây dựng chính quyền ở thuộc địa và liên minh với các nước tư bản",
      "correct": false,
-     "why": "Người không bỏ; Người vẫn từng bước thực hiện nhiệm vụ chống phong kiến, chia ruộng đất cho nông dân."
+     "why": "Đây không phải hai việc được nêu trong Đường cách mệnh; tập hợp công nông thuộc phần lực lượng cách mạng, không phải chức năng “trong/ngoài” của Đảng."
     }
    ]
   },
@@ -1023,30 +1023,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-032",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 82,
+   "page": 84,
    "level": "hieu",
-   "quote": "Đây là một luận điểm quan trọng của Hồ Chí Minh có ý nghĩa bổ sung, phát triển lý luận mácxít về đẳng cộng sản",
-   "question": "Luận điểm Đảng Cộng sản vừa là đội tiên phong của giai cấp công nhân, vừa là đội tiên phong của nhân dân lao động và là Đảng của cả dân tộc Việt Nam có ý nghĩa gì?",
+   "quote": "phú nông, trung, tiểu địa chủ và tư sản Việt Nam mà chưa rõ mặt phản cách mạng thì phải lợi dụng",
+   "question": "Cặp ghép nào đúng với chủ trương của Hồ Chí Minh trong Sách lược vắn tắt?",
    "options": [
     {
-     "text": "Bổ sung, phát triển lý luận mácxít về đảng cộng sản",
+     "text": "Phú nông, trung, tiểu địa chủ và tư sản chưa rõ mặt phản cách mạng – lợi dụng, ít ra làm cho trung lập",
      "correct": true,
-     "why": "Giáo trình đánh giá đây là luận điểm quan trọng, bổ sung và phát triển lý luận mácxít về đảng cộng sản."
+     "why": "Đúng: giáo trình dẫn Sách lược vắn tắt nêu với nhóm này là phải lợi dụng, ít ra làm cho họ trung lập."
     },
     {
-     "text": "Lặp lại nguyên vẹn lý luận của Mác - Lênin về đảng",
+     "text": "Tiểu tư sản, trí thức, trung nông – đánh đổ trước tiên, không được liên lạc hay lôi kéo họ về phía cách mạng",
      "correct": false,
-     "why": "Giáo trình nói nó bổ sung, phát triển, chứ không phải lặp lại nguyên vẹn."
+     "why": "Trái với giáo trình: phải liên lạc với họ để lôi kéo về phía vô sản giai cấp."
     },
     {
-     "text": "Chỉ phù hợp với các nước tư bản phát triển",
+     "text": "Dân cày nghèo – chỉ lợi dụng, không được dựa vào họ làm thổ địa cách mạng như công nhân",
      "correct": false,
-     "why": "Luận điểm nảy sinh từ hoàn cảnh Việt Nam - nước thuộc địa phong kiến, nhằm phù hợp với thực tiễn đó."
+     "why": "Trái với giáo trình: phải dựa vào dân cày nghèo làm thổ địa cách mạng."
     },
     {
-     "text": "Phủ nhận vai trò lãnh đạo của giai cấp công nhân",
+     "text": "Công nhân – để trung lập, không cần thu phục đại bộ phận vì họ đã tự giác cách mạng",
      "correct": false,
-     "why": "Người vẫn khẳng định Đảng là đội tiên phong của giai cấp công nhân, đồng thời của nhân dân lao động và dân tộc."
+     "why": "Trái với giáo trình: Đảng phải thu phục đại bộ phận giai cấp công nhân."
     }
    ]
   },
@@ -1056,28 +1056,28 @@ window.TTHCM_DATA.chapters[3] = {
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
    "page": 83,
    "level": "hieu",
-   "quote": "cách mệnh là việc chung cả dân chúng chứ không phải việc một hai người",
-   "question": "Hồ Chí Minh nói \"cách mệnh là việc chung cả dân chúng chứ không phải việc một hai người\" nhằm nhấn mạnh điều gì?",
+   "quote": "dân tộc cách mệnh thì chưa phân giai cấp, nghĩa là sĩ, nông, công, thương đều nhất trí chống lại cường quyền",
+   "question": "Hồ Chí Minh lý giải “dân tộc cách mệnh thì chưa phân giai cấp” nhằm rút ra yêu cầu gì?",
    "options": [
     {
-     "text": "Cách mạng là sự nghiệp của quần chúng; phải tập hợp, đoàn kết toàn dân thì mới thành công",
+     "text": "Phải tập hợp và đoàn kết toàn dân, vì sĩ, nông, công, thương đều nhất trí chống lại cường quyền",
      "correct": true,
-     "why": "Ngay sau đó giáo trình nói: vậy nên phải tập hợp và đoàn kết toàn dân thì cách mạng mới thành công."
+     "why": "Đúng: ngay sau lý giải đó, giáo trình kết luận “Vậy nên phải tập hợp và đoàn kết toàn dân thì cách mạng mới thành công”."
     },
     {
-     "text": "Cách mạng chỉ do một nhóm người ưu tú lãnh đạo và thực hiện",
+     "text": "Phải loại trừ sĩ và thương, chỉ giữ nông và công làm lực lượng chính của cách mạng dân tộc",
      "correct": false,
-     "why": "Câu nói phủ định đúng điều đó: cách mạng không phải việc của một hai người."
+     "why": "Trái với ý Người: sĩ, nông, công, thương đều được nêu là nhất trí chống lại cường quyền."
     },
     {
-     "text": "Cách mạng là việc riêng của giai cấp công nhân",
+     "text": "Phải chờ giai cấp phân hóa rõ ràng rồi mới tiến hành cách mạng, tránh lực lượng hỗn tạp",
      "correct": false,
-     "why": "Người nói dân tộc cách mệnh chưa phân giai cấp, sĩ, nông, công, thương đều nhất trí; không tách riêng công nhân."
+     "why": "Trái với lập luận: chính vì chưa phân giai cấp trong nhiệm vụ dân tộc mà cần tập hợp, đoàn kết toàn dân."
     },
     {
-     "text": "Cách mạng chỉ cần sự đồng ý của dân chúng, không cần đấu tranh",
+     "text": "Phải trao quyền lãnh đạo cho giai cấp thương nhân vì họ thức thời nhất, hiểu đối ngoại nhất",
      "correct": false,
-     "why": "Người nói về sự nghiệp chung và đoàn kết đấu tranh, không phải chỉ xin ý kiến dân."
+     "why": "Giáo trình không nêu điều này; nền tảng lực lượng được xác định là công nông."
     }
    ]
   },
@@ -1085,30 +1085,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-034",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 84,
-   "level": "hieu",
-   "quote": "giai cấp công nhân và nông dân là hai giai cấp đông đảo và cách mạng nhất, bị bóc lột nặng nề nhất",
-   "question": "Trong tác phẩm Đường cách mệnh, vì sao Hồ Chí Minh cho rằng công nông là \"gốc cách mệnh\"?",
+   "page": 80,
+   "level": "van-dung",
+   "quote": "Học thuyết cách mạng vô sản của chủ nghĩa Mác - Lênin được Người vận dụng một cách sáng tạo",
+   "question": "Trong một buổi thảo luận, có ý kiến: “Đã theo con đường Nga thì chỉ cần áp dụng y nguyên mô hình cách mạng Nga cho Việt Nam”. Vận dụng tư tưởng Hồ Chí Minh, nên phản hồi thế nào?",
    "options": [
     {
-     "text": "Vì họ đông đảo, cách mạng nhất, bị bóc lột nặng nề nhất nên lòng cách mệnh bền, chí cách mệnh quyết",
+     "text": "Hồ Chí Minh tiếp thu học thuyết vô sản nhưng vận dụng sáng tạo vào Việt Nam, không sao chép y nguyên",
      "correct": true,
-     "why": "Giáo trình dẫn lời Người: họ đông đảo, cách mạng nhất, bị bóc lột nặng nề nhất nên gan góc, quyết tâm."
+     "why": "Đúng: giáo trình nói rõ Người vận dụng sáng tạo học thuyết Mác - Lênin, và chính Người đã điều chỉnh thứ tự giải phóng, ưu tiên nhiệm vụ chống đế quốc cho phù hợp hoàn cảnh thuộc địa."
     },
     {
-     "text": "Vì công nhân và nông dân có học vấn cao nhất trong xã hội",
+     "text": "Đúng, vì Hồ Chí Minh đã hoàn toàn tin theo Lênin và Quốc tế thứ ba nên không được điều chỉnh gì",
      "correct": false,
-     "why": "Người nhấn mạnh sự đông đảo, tinh thần cách mạng và mức bị bóc lột, không nói học vấn cao nhất."
+     "why": "Tin theo Lênin không đồng nghĩa sao chép: giáo trình nhấn mạnh Người vận dụng sáng tạo trong điều kiện cách mạng Việt Nam."
     },
     {
-     "text": "Vì công nhân và nông dân nắm toàn bộ chính quyền thuộc địa",
+     "text": "Đúng, vì mô hình Nga là mô hình duy nhất đã thành công đến nơi trên thế giới, nên chỉ cần học thuộc là đủ",
      "correct": false,
-     "why": "Họ bị bóc lột, áp bức chứ không nắm chính quyền thuộc địa."
+     "why": "Cả khi Người đánh giá cách mệnh Nga là thành công đến nơi, giáo trình vẫn nêu hoàn cảnh lịch sử - chính trị của Việt Nam và các nước thuộc địa khác với châu Âu, nên không thể áp dụng y nguyên."
     },
     {
-     "text": "Vì công nhân và nông dân được giai cấp tư sản ủng hộ",
+     "text": "Sai, vì Hồ Chí Minh không học hỏi gì từ cách mạng Nga mà chỉ chọn cách mạng Pháp, Mỹ đã thành công",
      "correct": false,
-     "why": "Không có ý đó; Người nói họ là gốc cách mệnh vì vị trí và tinh thần cách mạng của chính họ."
+     "why": "Trái với giáo trình: Người đã tìm hiểu cả Pháp, Mỹ nhưng từ chối con đường tư sản và đi theo con đường cách mạng vô sản mà Nga đã thực hiện."
     }
    ]
   },
@@ -1116,30 +1116,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-035",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 79,
-   "level": "hieu",
-   "quote": "Trong thế giới bây giờ chỉ có cách mệnh Nga là đã thành công, và thành công đến nơi",
-   "question": "Hồ Chí Minh đánh giá Cách mạng Tháng Mười Nga (1917) như thế nào khi so với cách mệnh Pháp, Mỹ?",
+   "page": 82,
+   "level": "van-dung",
+   "quote": "Đảng có vững cách mệnh mới thành công",
+   "question": "Một hội yêu nước muốn trở thành lực lượng lãnh đạo cách mạng nhưng chủ trương “không thuộc đảng phái nào, có quần chúng là đủ”. Dựa vào Đường cách mệnh, nhận xét nào đúng?",
    "options": [
     {
-     "text": "Là cách mệnh đã thành công và thành công đến nơi, dân chúng được hưởng tự do, bình đẳng thật",
+     "text": "Thiếu đảng cách mệnh thì khó thành công; “Đảng có vững cách mệnh mới thành công” vì Đảng tổ chức, lãnh đạo dân chúng",
      "correct": true,
-     "why": "Người nói chỉ có cách mệnh Nga là thành công đến nơi, dân chúng hưởng hạnh phúc tự do, bình đẳng thật, không phải giả đối như đế quốc Pháp khoe khoang."
+     "why": "Đúng: Đường cách mệnh đặt yêu cầu trước hết phải có đảng cách mệnh, và Đảng có vững thì cách mệnh mới thành công."
     },
     {
-     "text": "Cũng giống cách mệnh Pháp, Mỹ vì đều là cách mệnh tư bản",
+     "text": "Đủ, vì cách mệnh là việc chung cả dân chúng chứ không phải việc một hai người, nên hội quần chúng không cần đến đảng cách mệnh",
      "correct": false,
-     "why": "Người phân biệt rõ: cách mệnh Nga thành công đến nơi, còn cách mệnh Pháp, Mỹ là cách mệnh tư bản không đến nơi."
+     "why": "Lấy đúng một câu của Hồ Chí Minh nhưng suy ra sai: việc chung cả dân chúng không loại trừ vai trò lãnh đạo của Đảng."
     },
     {
-     "text": "Chưa thành công vì chưa giải phóng thuộc địa",
+     "text": "Đủ, vì Đảng Cộng sản chỉ là một hội quần chúng như mọi hội khác, không có vai trò lãnh đạo gì",
      "correct": false,
-     "why": "Đánh giá của Người là thành công đến nơi về quyền lợi của dân chúng; Người tiếp tục tìm đường cho thuộc địa."
+     "why": "Trái với giáo trình: Đảng Cộng sản là đội tiên phong, nhân tố chủ quan để giai cấp công nhân hoàn thành sứ mệnh lịch sử."
     },
     {
-     "text": "Không có ảnh hưởng gì đến việc chọn đường cứu nước của Người",
+     "text": "Thiếu đảng cách mệnh chỉ là thiếu về danh nghĩa; hội quần chúng vẫn thay được Đảng trong mọi việc",
      "correct": false,
-     "why": "Giáo trình nói Cách mạng Tháng Mười ảnh hưởng sâu sắc đến việc Người lựa chọn con đường cứu nước."
+     "why": "Trái với vai trò Đảng được nêu: Đảng vận động, tổ chức, huấn luyện quần chúng và đưa quần chúng ra đấu tranh; hội quần chúng không thay được."
     }
    ]
   },
@@ -1147,30 +1147,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-036",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 80,
+   "page": 83,
    "level": "van-dung",
-   "quote": "Độc lập dân tộc gắn liền với chủ nghĩa xã hội",
-   "question": "Một bạn trẻ đề xuất chương trình hành động: \"Chỉ cần giành độc lập dân tộc, còn chế độ xã hội sau đó thế nào cũng được\". Vận dụng tư tưởng Hồ Chí Minh, nên phản hồi thế nào?",
+   "quote": "Không có sự đồng tình ủng hộ của đại đa số nhân dân lao động đối với đội tiên phong của mình",
+   "question": "Một phong trào cách mạng chỉ nhận được sự ủng hộ của một nhóm nhỏ trí thức, còn đa số nhân dân lao động đứng ngoài. Theo quan điểm Hồ Chí Minh kế thừa từ Lênin, khó khăn căn bản nhất là gì?",
    "options": [
     {
-     "text": "Độc lập dân tộc phải gắn liền với chủ nghĩa xã hội, như Chánh cương 1930 xác định đi tới xã hội cộng sản",
+     "text": "Thiếu sự đồng tình ủng hộ của đại đa số nhân dân lao động, nên cách mạng vô sản không thể thực hiện được",
      "correct": true,
-     "why": "Giáo trình nêu rõ độc lập dân tộc gắn liền với chủ nghĩa xã hội và dẫn Chánh cương: làm tư sản dân quyền và thổ địa cách mạng để đi tới xã hội cộng sản."
+     "why": "Đúng: giáo trình dẫn Lênin rằng không có sự đồng tình ủng hộ của đại đa số nhân dân lao động đối với đội tiên phong thì cách mạng vô sản không thể thực hiện được."
     },
     {
-     "text": "Đúng, vì Hồ Chí Minh cho độc lập là mục tiêu cuối cùng",
+     "text": "Thiếu đội ngũ trí thức đủ trình độ để soạn cương lĩnh và tuyên truyền cho phong trào quần chúng rộng khắp",
      "correct": false,
-     "why": "Độc lập gắn với chủ nghĩa xã hội, không phải điểm dừng; Chánh cương còn xác định đi tới xã hội cộng sản."
+     "why": "Trong tình huống này trí thức đã ủng hộ; vấn đề căn bản là đa số nhân dân lao động chưa ủng hộ."
     },
     {
-     "text": "Đúng, vì mọi chế độ xã hội đều như nhau miễn là dân chủ",
+     "text": "Thiếu vũ khí và phương tiện chiến tranh hiện đại để đối phó với quân đội đế quốc",
      "correct": false,
-     "why": "Tư tưởng Hồ Chí Minh gắn độc lập với chủ nghĩa xã hội, không coi mọi chế độ xã hội là như nhau."
+     "why": "Đây không phải điều Lênin nhấn mạnh trong đoạn giáo trình dẫn."
     },
     {
-     "text": "Chỉ cần giữ độc lập, không cần quan tâm đến giải phóng giai cấp và con người",
+     "text": "Thiếu sự công nhận của các đảng cộng sản châu Âu để nhận được viện trợ và chỉ thị",
      "correct": false,
-     "why": "Con đường của Người còn hướng tới giải phóng xã hội, giai cấp, con người chứ không dừng ở độc lập."
+     "why": "Giáo trình không nêu tiêu chí này; điều kiện được nói là sự ủng hộ của đa số nhân dân lao động."
     }
    ]
   },
@@ -1178,30 +1178,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-037",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 83,
+   "page": 84,
    "level": "van-dung",
-   "quote": "phải tập hợp và đoàn kết toàn dân thì cách mạng mới thành công",
-   "question": "Một nhóm hoạt động chỉ muốn tập hợp công nhân, cho rằng không cần nông dân và các tầng lớp khác. Vận dụng tư tưởng Hồ Chí Minh về lực lượng cách mạng, nên góp ý thế nào?",
+   "quote": "công nông là người chủ cách mệnh... là gốc cách mệnh",
+   "question": "Hai cán bộ tuyên truyền tranh luận: người A nói chỉ cần kêu gọi công nông; người B nói mọi giai tầng hoàn toàn như nhau, không cần nền tảng. Đánh giá nào đúng với Hồ Chí Minh?",
    "options": [
     {
-     "text": "Phải tập hợp, đoàn kết toàn dân, lấy liên minh công - nông làm nền tảng",
+     "text": "Đoàn kết toàn dân nhưng công nông là nền tảng; các giai tầng khác được lôi kéo, lợi dụng, trung lập",
      "correct": true,
-     "why": "Người xác định lực lượng là đại đoàn kết toàn dân tộc, lấy liên minh công - nông làm nền tảng; công nông là gốc nhưng vẫn phải lôi kéo tiểu tư sản, trí thức, trung nông."
+     "why": "Đúng: giáo trình vừa nói lực lượng cách mạng là toàn dân, vừa lưu ý công nông là gốc, và Sách lược vắn tắt phân biệt cách xử lý với từng giai tầng."
     },
     {
-     "text": "Chỉ cần công nhân vì đó là giai cấp duy nhất cách mạng",
+     "text": "Chỉ công nông mới là lực lượng cách mạng; phú nông, địa chủ, tư sản phải bị đánh đổ ngay, không khoan nhượng",
      "correct": false,
-     "why": "Người nói công nông là gốc, nhưng cách mạng còn cần tập hợp toàn dân; Sách lược vắn tắt còn liên lạc với tiểu tư sản, trí thức, trung nông."
+     "why": "Trái với giáo trình: phú nông, trung, tiểu địa chủ và tư sản Việt Nam chưa rõ mặt phản cách mạng thì lợi dụng, ít ra làm cho trung lập."
     },
     {
-     "text": "Chỉ cần trí thức vì họ hiểu lý luận nhất",
+     "text": "Mọi giai tầng ngang nhau, không giai tầng nào là nền tảng, nên không cần phân biệt đối tượng",
      "correct": false,
-     "why": "Người nhấn mạnh nền tảng công - nông và đoàn kết toàn dân, không đặt trí thức làm lực lượng duy nhất."
+     "why": "Trái với giáo trình: công nông là người chủ, là gốc cách mệnh; liên minh công – nông là nền tảng."
     },
     {
-     "text": "Không cần tập hợp ai vì dân chúng tự giác sẽ tự đứng lên",
+     "text": "Chỉ cần lợi dụng phú nông, địa chủ vì họ giữ nhiều ruộng đất; công nông chỉ là lực lượng phụ",
      "correct": false,
-     "why": "Người chủ trương phải tập hợp, đoàn kết, vận động quần chúng chứ không chờ tự phát."
+     "why": "Trái với giáo trình: công nông là gốc, là chủ cách mệnh, không phải lực lượng phụ."
     }
    ]
   },
@@ -1209,30 +1209,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-038",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 82,
+   "page": 80,
    "level": "van-dung",
-   "quote": "Đảng có vững cách mệnh mới thành công",
-   "question": "Một tổ chức cách mạng muốn bỏ qua việc xây dựng đảng vững mạnh, chỉ lo vận động quần chúng. Vận dụng tư tưởng Hồ Chí Minh trong Đường cách mệnh, nên khuyên gì?",
+   "quote": "Giải phóng dân tộc gắn với giải phóng giai cấp, trong đó giải phóng dân tộc là trước hết, trên hết",
+   "question": "Một bài viết cho rằng: “Vì giải phóng dân tộc là trước hết, trên hết nên cứ giành độc lập đã, chuyện giai cấp và chủ nghĩa xã hội tính sau, không cần gắn vào”. Phản biện nào đúng với Hồ Chí Minh?",
    "options": [
     {
-     "text": "Phải xây dựng đảng cách mệnh vững mạnh trước hết, vì Đảng có vững thì cách mệnh mới thành công",
+     "text": "Giải phóng dân tộc trước hết nhưng gắn với giải phóng giai cấp; độc lập dân tộc gắn liền chủ nghĩa xã hội",
      "correct": true,
-     "why": "Người đặt câu hỏi \"Cách mệnh trước hết phải có cái gì?\" và trả lời: trước hết phải có đảng cách mệnh; Đảng có vững cách mệnh mới thành công."
+     "why": "Đúng: giáo trình nói giải phóng dân tộc gắn với giải phóng giai cấp, độc lập dân tộc gắn liền với chủ nghĩa xã hội, và Chánh cương xác định đi tới xã hội cộng sản."
     },
     {
-     "text": "Chỉ cần vận động quần chúng, không cần tổ chức đảng",
+     "text": "Đúng, vì Hồ Chí Minh tách hẳn nhiệm vụ giành độc lập khỏi nhiệm vụ giai cấp trong suốt tiến trình cách mạng Việt Nam",
      "correct": false,
-     "why": "Người khẳng định đảng cách mệnh là điều kiện trước hết để vận động và tổ chức dân chúng."
+     "why": "Trái với cụm “gắn với giải phóng giai cấp” trong giáo trình."
     },
     {
-     "text": "Cứ để quần chúng tự lập đảng khi cần, không phải chuẩn bị",
+     "text": "Đúng, vì chủ nghĩa xã hội chỉ đặt ra sau khi đã hoàn thành giải phóng dân tộc ở cả thế giới",
      "correct": false,
-     "why": "Người chủ trương chủ động thành lập Đảng Cộng sản, không thụ động chờ."
+     "why": "Giáo trình không nêu điều kiện đó; trái với việc độc lập dân tộc được nói là gắn liền với chủ nghĩa xã hội."
     },
     {
-     "text": "Chỉ cần liên lạc với nước ngoài, không cần tổ chức trong nước",
+     "text": "Sai, vì Hồ Chí Minh đặt giải phóng giai cấp lên trước giải phóng dân tộc như Mác ở châu Âu",
      "correct": false,
-     "why": "Đảng phải làm cả hai: trong thì vận động, tổ chức dân chúng, ngoài thì liên lạc với các dân tộc bị áp bức."
+     "why": "Sai: ở Việt Nam và các nước thuộc địa, Hồ Chí Minh đặt giải phóng dân tộc trước hết, trên hết."
     }
    ]
   },
@@ -1240,30 +1240,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-039",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 84,
+   "page": 78,
    "level": "van-dung",
-   "quote": "đối với phú nông, trung, tiểu địa chủ và tư sản Việt Nam mà chưa rõ mặt phản cách mạng thì phải lợi dụng",
-   "question": "Trong một cuộc vận động xây dựng mặt trận, có cán bộ đề nghị đánh ngay phú nông, trung, tiểu địa chủ và tư sản Việt Nam vì chưa tin được. Vận dụng Sách lược vắn tắt của Hồ Chí Minh, nên chọn cách nào?",
+   "quote": "Sau khi xem xét họ làm như thế nào, tôi sẽ trở về giúp đồng bào chúng ta",
+   "question": "Một bạn nói: “Hồ Chí Minh ra nước ngoài vì đã nắm sẵn học thuyết cách mạng vô sản và chỉ đi để tuyên truyền”. Nhận xét nào đúng với nội dung giáo trình?",
    "options": [
     {
-     "text": "Lợi dụng, ít ra cũng làm cho họ trung lập",
+     "text": "Không: Người đi xem nước Pháp và các nước khác làm thế nào rồi về giúp đồng bào; con đường vô sản chỉ định hình vào năm 1920",
      "correct": true,
-     "why": "Giáo trình trích Sách lược vắn tắt: với các thành phần chưa rõ mặt phản cách mạng thì phải lợi dụng, ít ra làm họ trung lập."
+     "why": "Đúng: trang 78 ghi mục đích đi xem xét rồi về giúp đồng bào, còn trang 79 ghi năm 1920 Người mới tìm thấy con đường cách mạng vô sản qua Luận cương của Lênin."
     },
     {
-     "text": "Tiêu diệt ngay để tránh nguy hiểm",
+     "text": "Đúng: Người đã có học thuyết vô sản trong tay từ trước khi ra đi nên chỉ cần phổ biến cho đồng bào Việt Nam mà không phải tìm hiểu thêm",
      "correct": false,
-     "why": "Người chủ trương lợi dụng và trung lập hóa, không tiêu diệt những người chưa rõ mặt phản cách mạng."
+     "why": "Trái với trình tự giáo trình: năm 1920 Người mới đọc Luận cương và tìm thấy con đường vô sản, sau khi ra nước ngoài."
     },
     {
-     "text": "Giao chính quyền cho họ lãnh đạo",
+     "text": "Đúng: Người ra đi chủ yếu để liên lạc với Quốc tế thứ ba và nhận chỉ thị về đường lối cách mạng của châu Á",
      "correct": false,
-     "why": "Người chỉ lợi dụng và làm trung lập, không trao quyền lãnh đạo."
+     "why": "Mốc tin theo Quốc tế thứ ba gắn với năm 1920 về sau; lý do được nêu khi ra đi là tìm hiểu nước Pháp và các nước khác."
     },
     {
-     "text": "Mặc kệ, không cần liên hệ",
+     "text": "Sai hoàn toàn: Người ra đi chỉ để học nghề kiếm sống, không hề tìm hiểu cách mạng ở các nước phương Tây",
      "correct": false,
-     "why": "Người chủ động có chính sách với họ: lợi dụng hoặc trung lập hóa, chứ không mặc kệ."
+     "why": "Trái với giáo trình: Người muốn tìm kiếm con đường cứu nước, giải phóng dân tộc ở phương Tây và đi xem xét cách làm của các nước."
     }
    ]
   },
@@ -1271,30 +1271,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-040",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 84,
-   "level": "nho",
-   "quote": "Bất kỳ đàn ông, đàn bà, bất kỳ người già, người trẻ, không chia tôn giáo, đảng phái, dân tộc",
-   "question": "Trong Lời kêu gọi toàn quốc kháng chiến, Hồ Chí Minh vận động những ai đứng lên đánh thực dân Pháp?",
+   "page": 83,
+   "level": "van-dung",
+   "quote": "cách mệnh là việc chung cả dân chúng chứ không phải việc một hai người",
+   "question": "Có ý kiến cho rằng “cách mệnh là việc chung cả dân chúng” mâu thuẫn với yêu cầu “Đảng có vững cách mệnh mới thành công”. Giải thích nào đúng với Hồ Chí Minh?",
    "options": [
     {
-     "text": "Mọi người Việt Nam, không phân biệt đàn ông hay đàn bà, già hay trẻ, tôn giáo, đảng phái, dân tộc",
+     "text": "Không mâu thuẫn: quần chúng là chủ thể cách mạng, Đảng là đội tiên phong vận động, tổ chức, huấn luyện quần chúng và lãnh đạo",
      "correct": true,
-     "why": "Người viết: bất kỳ đàn ông, đàn bà, bất kỳ người già, người trẻ, không chia tôn giáo, đảng phái, dân tộc; hễ là người Việt Nam thì phải đứng lên."
+     "why": "Đúng: giáo trình nói quần chúng nhân dân là chủ thể sáng tạo lịch sử, đồng thời Đảng vận động, tổ chức, huấn luyện và đưa quần chúng ra đấu tranh; hai điều bổ sung nhau."
     },
     {
-     "text": "Chỉ những người đã tham gia Đảng Cộng sản Việt Nam và Mặt trận Việt Minh",
+     "text": "Mâu thuẫn, nên Hồ Chí Minh đã bỏ yêu cầu vai trò của Đảng khi đặt lực lượng toàn dân làm chủ thể",
      "correct": false,
-     "why": "Sai: Lời kêu gọi hướng tới mọi người Việt Nam, không chỉ người đã tham gia Đảng hay Mặt trận."
+     "why": "Trái với giáo trình: Đảng vẫn giữ vai trò lãnh đạo, “Đảng có vững cách mệnh mới thành công”."
     },
     {
-     "text": "Chỉ nam giới ở độ tuổi chiến đấu, không kể người già và phụ nữ",
+     "text": "Mâu thuẫn, vì Hồ Chí Minh coi dân chúng chỉ là công cụ để Đảng giành chính quyền và lãnh đạo",
      "correct": false,
-     "why": "Sai: Người nêu cả đàn bà, người già, người trẻ; không giới hạn nam giới hay độ tuổi."
+     "why": "Trái với giáo trình: quần chúng nhân dân là chủ thể sáng tạo ra lịch sử, không phải công cụ."
     },
     {
-     "text": "Chỉ những ai không theo tôn giáo nào và tán thành chính phủ hiện hành",
+     "text": "Không mâu thuẫn, vì Đảng Cộng sản chỉ là một bộ phận dân chúng, đông đảo hơn các hội khác nên đương nhiên tự đại diện cho toàn dân",
      "correct": false,
-     "why": "Sai: Người nói không chia tôn giáo, đảng phái, nên không loại trừ ai theo tiêu chí này."
+     "why": "Sai: Đảng là đội tiên phong lãnh đạo, không phải hội đông đảo hơn các hội khác; giáo trình không nêu cách lý giải đó."
     }
    ]
   },
@@ -1302,30 +1302,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-041",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 89,
+   "page": 85,
    "level": "nho",
-   "quote": "bạo lực cách mạng ở đây là bạo lực của quần chúng, được thực hiện với hai lực lượng chính trị và quân sự",
-   "question": "Theo Hồ Chí Minh, bạo lực cách mạng là bạo lực của ai và được thực hiện với hai lực lượng nào?",
+   "quote": "chỉ có thể thực hiện hoàn toàn công cuộc giải phóng các nước thuộc địa khi giai cấp vô sản giành được thắng lợi ở các nước tư bản tiên tiến",
+   "question": "Theo Những luận cương được Đại hội VI Quốc tế Cộng sản (năm 1928) thông qua, công cuộc giải phóng các nước thuộc địa chỉ có thể thực hiện hoàn toàn khi nào?",
    "options": [
     {
-     "text": "Bạo lực của quần chúng, với hai lực lượng chính trị và quân sự",
+     "text": "Khi giai cấp vô sản giành được thắng lợi ở các nước tư bản tiên tiến",
      "correct": true,
-     "why": "Đúng: Người viết bạo lực cách mạng là bạo lực của quần chúng, được thực hiện với hai lực lượng chính trị và quân sự."
+     "why": "Đúng nội dung luận cương: giải phóng thuộc địa chỉ được thực hiện hoàn toàn khi giai cấp vô sản thắng lợi ở các nước tư bản tiên tiến."
     },
     {
-     "text": "Bạo lực của giai cấp tư sản, với hai lực lượng quân đội và cảnh sát",
+     "text": "Khi nhân dân thuộc địa tự đứng lên đấu tranh bằng nỗ lực của bản thân mình",
      "correct": false,
-     "why": "Sai: bạo lực cách mạng là của quần chúng chứ không phải của giai cấp tư sản, và giáo trình chỉ nêu hai lực lượng chính trị và quân sự."
+     "why": "Đây là quan điểm của Hồ Chí Minh khi dẫn công thức của C. Mác về sự tự giải phóng, không phải điều kiện mà luận cương năm 1928 nêu."
     },
     {
-     "text": "Bạo lực của Đảng Cộng sản, với hai lực lượng ngoại giao và tuyên truyền",
+     "text": "Khi cách mạng thuộc địa giành thắng lợi trước cách mạng vô sản ở chính quốc",
      "correct": false,
-     "why": "Sai: Người xác định đó là bạo lực của quần chúng với hai lực lượng chính trị và quân sự, không phải ngoại giao và tuyên truyền."
+     "why": "Đây là luận điểm sáng tạo của Hồ Chí Minh, ngược lại với quan điểm đặt thuộc địa phụ thuộc vào chính quốc trong luận cương."
     },
     {
-     "text": "Bạo lực của nhà nước thuộc địa, với hai lực lượng lính lệ và quan chức",
+     "text": "Khi các nước thuộc địa đã phát triển thành những nước tư bản tiên tiến",
      "correct": false,
-     "why": "Sai: đó là bạo lực phản cách mạng; Người chỉ rõ chế độ thực dân tự bản thân nó đã là hành động bạo lực của kẻ mạnh đối với kẻ yếu."
+     "why": "Luận cương không nêu điều kiện này; nó xem cách mạng thuộc địa phụ thuộc vào thắng lợi của giai cấp vô sản ở chính quốc."
     }
    ]
   },
@@ -1333,30 +1333,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-042",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 85,
+   "page": 86,
    "level": "hieu",
-   "quote": "mối quan hệ bình đẳng, không lệ thuộc, phụ thuộc vào nhau",
-   "question": "Khác với quan điểm cho rằng cách mạng thuộc địa phải phụ thuộc vào cách mạng vô sản ở chính quốc, Hồ Chí Minh xác định quan hệ giữa hai cuộc cách mạng này là gì?",
+   "quote": "cách mạng thuộc địa không những không phụ thuộc vào cách mạng vô sản ở chính quốc mà có thể giành thắng lợi trước",
+   "question": "Phát biểu nào phản ánh đúng luận điểm sáng tạo của Hồ Chí Minh về quan hệ giữa cách mạng thuộc địa và cách mạng vô sản ở chính quốc?",
    "options": [
     {
-     "text": "Khăng khít, tác động qua lại lẫn nhau, bình đẳng; cách mạng thuộc địa có thể giành thắng lợi trước",
+     "text": "Hai cuộc cách mạng có quan hệ bình đẳng, không lệ thuộc vào nhau, và cách mạng thuộc địa có thể thắng lợi trước",
      "correct": true,
-     "why": "Đúng: Người nói rõ mối quan hệ khăng khít, tác động qua lại, bình đẳng, không lệ thuộc và cách mạng thuộc địa có thể thắng trước."
+     "why": "Đúng: Hồ Chí Minh khẳng định quan hệ khăng khít nhưng bình đẳng, không lệ thuộc, phụ thuộc vào nhau, và cách mạng thuộc địa có thể giành thắng lợi trước cách mạng vô sản ở chính quốc."
     },
     {
-     "text": "Phụ thuộc một chiều: thuộc địa chỉ thắng lợi sau khi chính quốc thắng lợi",
+     "text": "Cách mạng thuộc địa có thể thắng lợi trước nhưng vẫn phải chờ chính quốc công nhận",
      "correct": false,
-     "why": "Sai: đây chính là quan điểm mà Người phê phán – quan điểm làm giảm tính chủ động, sáng tạo của nhân dân thuộc địa."
+     "why": "Sai: Người nhấn mạnh quan hệ bình đẳng, không lệ thuộc; không có chuyện phải chờ chính quốc công nhận."
     },
     {
-     "text": "Tách rời: hai cuộc cách mạng diễn ra độc lập, không ảnh hưởng đến nhau",
+     "text": "Cách mạng vô sản ở chính quốc phải thắng trước rồi thuộc địa mới được giải phóng",
      "correct": false,
-     "why": "Sai: Người nhấn mạnh mối quan hệ khăng khít, tác động qua lại lẫn nhau, không phải tách rời."
+     "why": "Sai: đây chính là quan điểm của luận cương Đại hội VI Quốc tế Cộng sản (1928) mà Hồ Chí Minh phản bác."
     },
     {
-     "text": "Chính quốc giữ vai trò quyết định, thuộc địa chỉ là nơi cung cấp tài nguyên",
+     "text": "Cách mạng thuộc địa chỉ là hỗ trợ phụ, vai trò quyết định vẫn thuộc chính quốc",
      "correct": false,
-     "why": "Sai: Người coi thuộc địa có vị trí, vai trò đặc biệt, thậm chí nọc độc và sức sống của chủ nghĩa tư bản tập trung ở thuộc địa hơn là ở chính quốc."
+     "why": "Sai: thuộc địa là nơi tập trung “nọc độc và sức sống” của chủ nghĩa tư bản nên có vai trò rất lớn trong việc tiêu diệt chủ nghĩa đế quốc, không phải hỗ trợ phụ."
     }
    ]
   },
@@ -1364,30 +1364,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-043",
    "section": "3.2",
    "sectionTitle": "Về cách mạng giải phóng dân tộc",
-   "page": 86,
+   "page": 89,
    "level": "van-dung",
-   "quote": "cách mạng thuộc địa không những không phụ thuộc vào cách mạng vô sản ở chính quốc mà có thể giành thắng lợi trước",
-   "question": "Trong một buổi thảo luận, có ý kiến: “Phong trào giải phóng dân tộc ở thuộc địa muốn thắng lợi thì nhất định phải chờ cách mạng vô sản ở chính quốc nổ ra trước.” Vận dụng tư tưởng Hồ Chí Minh, cách phản hồi đúng nhất là:",
+   "quote": "Trong cuộc đấu tranh gian khổ chống kẻ thù của giai cấp và đân tộc, cần dùng bạo lực cách mạng chống lại bạo lực phản cách mạng, giành lấy chính quyền và bảo vệ chính quyền",
+   "question": "Trong một buổi thảo luận có ý kiến: “Vì bạo lực chỉ gây đổ máu, ta nên đấu tranh chính trị ôn hòa, tránh bạo lực, rồi chờ chính quyền thực dân trao trả độc lập”. Vận dụng tư tưởng Hồ Chí Minh về bạo lực cách mạng, nhận xét nào đúng nhất?",
    "options": [
     {
-     "text": "Không đúng: thuộc địa có thể chủ động, sáng tạo và thắng lợi trước; thắng lợi năm 1945 ở Việt Nam và phong trào giải phóng những năm 60 đã chứng minh",
+     "text": "Không đúng: chế độ thực dân tự bản thân đã là bạo lực của kẻ mạnh với kẻ yếu, nên phải dùng bạo lực cách mạng chống lại bạo lực phản cách mạng để giành và bảo vệ chính quyền",
      "correct": true,
-     "why": "Đúng: Người khẳng định thuộc địa không phụ thuộc mà có thể thắng trước; thực tiễn 1945 và những năm 60 chứng minh luận điểm độc đáo, sáng tạo này."
+     "why": "Đúng: Người vạch rõ chế độ thực dân đã là hành động bạo lực và khẳng định cần dùng bạo lực cách mạng chống bạo lực phản cách mạng, giành lấy rồi bảo vệ chính quyền."
     },
     {
-     "text": "Đúng: Hồ Chí Minh cũng cho rằng cách mạng thuộc địa phải phụ thuộc hoàn toàn vào chính quốc",
+     "text": "Đúng một phần: nên đấu tranh chính trị trước, còn bạo lực chỉ dùng sau khi đã có chính quyền",
      "correct": false,
-     "why": "Sai: đó là quan điểm của Quốc tế Cộng sản mà Người phản bác, không phải quan điểm của Người."
+     "why": "Sai: bạo lực cách mạng cần cho cả việc giành lấy chính quyền lẫn bảo vệ chính quyền, không phải chỉ sau khi đã có chính quyền."
     },
     {
-     "text": "Đúng: vì Những luận cương của Quốc tế Cộng sản năm 1928 là cơ sở duy nhất và không thể bổ sung",
+     "text": "Đúng: vì bạo lực cách mạng chỉ là việc của quân đội chuyên nghiệp, quần chúng không nên tham gia",
      "correct": false,
-     "why": "Sai: Người đã chỉ ra Những luận cương 1928 làm giảm tính chủ động, sáng tạo của nhân dân thuộc địa; thực tiễn sau đó chứng minh luận điểm của Người."
+     "why": "Sai: bạo lực cách mạng là bạo lực của quần chúng với hai lực lượng chính trị và quân sự, không chỉ là việc của quân đội chuyên nghiệp."
     },
     {
-     "text": "Không đúng: cách mạng thuộc địa và chính quốc hoàn toàn không có quan hệ, nên không cần chờ đợi cũng không cần liên hệ",
+     "text": "Không đúng, nhưng cách sửa đúng là chỉ dùng đấu tranh vũ trang, bỏ hẳn đấu tranh chính trị",
      "correct": false,
-     "why": "Sai: Người vẫn khẳng định mối quan hệ khăng khít, tác động qua lại lẫn nhau giữa hai cuộc cách mạng."
+     "why": "Sai: Người chủ trương kết hợp đấu tranh chính trị (là cơ sở, nền tảng) với đấu tranh vũ trang, không bỏ đấu tranh chính trị."
     }
    ]
   },
@@ -1395,30 +1395,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-044",
    "section": "3.3",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội",
-   "page": 91,
+   "page": 93,
    "level": "nho",
-   "quote": "chủ nghĩa xã hội trước hết nhằm làm cho nhân dân lao động thoát nạn bần cùng",
-   "question": "Theo Hồ Chí Minh, “nói một cách tóm tắt, mộc mạc”, chủ nghĩa xã hội trước hết nhằm mục đích gì?",
+   "quote": "Có nước thì đi thẳng đến chủ nghĩa xã hội như Liên Xô. Có nước thì phải kinh qua chế độ dân chủ mới, rồi tiến lên chủ nghĩa xã hội như các nước Đông Âu, Trung Quốc, Việt Nam ta",
+   "question": "Phát biểu nào đúng về các con đường tiến lên chủ nghĩa xã hội mà Hồ Chí Minh đã nêu?",
    "options": [
     {
-     "text": "Làm cho nhân dân lao động thoát nạn bần cùng, mọi người có công ăn việc làm, được ấm no và sống một đời hạnh phúc",
+     "text": "Liên Xô đi thẳng lên chủ nghĩa xã hội; Đông Âu, Trung Quốc, Việt Nam phải kinh qua chế độ dân chủ mới",
      "correct": true,
-     "why": "Đúng: đây là quan niệm mộc mạc, dễ hiểu của Người về mục đích trước hết của chủ nghĩa xã hội."
+     "why": "Đúng như Người nêu: có nước đi thẳng như Liên Xô, có nước phải kinh qua chế độ dân chủ mới rồi tiến lên như Đông Âu, Trung Quốc, Việt Nam."
     },
     {
-     "text": "Xây dựng lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu",
+     "text": "Liên Xô và Đông Âu đi thẳng; Trung Quốc, Việt Nam phải kinh qua chế độ dân chủ mới",
      "correct": false,
-     "why": "Đây là đặc trưng kinh tế của xã hội xã hội chủ nghĩa, không phải nội dung “trước hết” trong quan niệm mộc mạc của Người."
+     "why": "Sai: Liên Xô đi thẳng, còn Đông Âu được Người xếp vào nhóm phải kinh qua chế độ dân chủ mới."
     },
     {
-     "text": "Thực hiện nguyên tắc phân phối làm nhiều hưởng nhiều, làm ít hưởng ít",
+     "text": "Trung Quốc đi thẳng; Liên Xô, Đông Âu, Việt Nam phải kinh qua chế độ dân chủ mới",
      "correct": false,
-     "why": "Đây là nguyên tắc phân phối trong xã hội xã hội chủ nghĩa, không phải mục đích “trước hết” mà Người tóm tắt."
+     "why": "Sai: Trung Quốc thuộc nhóm phải kinh qua chế độ dân chủ mới, không đi thẳng."
     },
     {
-     "text": "Xác lập nền chuyên chính của giai cấp tư sản dân tộc và địa chủ tiến bộ",
+     "text": "Việt Nam đi thẳng; Liên Xô, Đông Âu, Trung Quốc phải kinh qua chế độ dân chủ mới",
      "correct": false,
-     "why": "Sai: chủ nghĩa xã hội của Người hướng tới nhân dân lao động làm chủ, không phải chuyên chính của giai cấp tư sản dân tộc và địa chủ."
+     "why": "Sai: Việt Nam thuộc nhóm phải kinh qua chế độ dân chủ mới, không đi thẳng."
     }
    ]
   },
@@ -1426,30 +1426,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-045",
    "section": "3.3",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội",
-   "page": 91,
-   "level": "nho",
-   "quote": "Giai đoạn thấp, tức là chủ nghĩa xã hội",
-   "question": "Theo Hồ Chí Minh, chủ nghĩa cộng sản có hai giai đoạn; giai đoạn thấp là gì?",
+   "page": 92,
+   "level": "hieu",
+   "quote": "Sức sản xuất đã phát triển cao; nền tảng kinh tế thì tư liệu sản xuất đều là của chung; không có giai cấp áp bức bóc lột",
+   "question": "Khi phân biệt hai giai đoạn của chủ nghĩa cộng sản, Hồ Chí Minh cho rằng giai đoạn thấp (chủ nghĩa xã hội) và giai đoạn cao (chủ nghĩa cộng sản) giống nhau ở điểm nào?",
    "options": [
     {
-     "text": "Chủ nghĩa xã hội",
+     "text": "Sức sản xuất phát triển cao, tư liệu sản xuất là của chung, không còn giai cấp áp bức bóc lột",
      "correct": true,
-     "why": "Đúng: Người viết giai đoạn thấp tức là chủ nghĩa xã hội, giai đoạn cao tức là chủ nghĩa cộng sản."
+     "why": "Đúng: theo Người, hai giai đoạn giống nhau ở chỗ sức sản xuất đã phát triển cao, tư liệu sản xuất đều là của chung, không có giai cấp áp bức bóc lột."
     },
     {
-     "text": "Chủ nghĩa cộng sản",
+     "text": "Đều còn chút ít vết tích của xã hội cũ",
      "correct": false,
-     "why": "Sai: chủ nghĩa cộng sản là giai đoạn cao, giai đoạn thấp chính là chủ nghĩa xã hội."
+     "why": "Sai: chỉ chủ nghĩa xã hội còn chút ít vết tích xã hội cũ; xã hội cộng sản thì hoàn toàn không còn."
     },
     {
-     "text": "Chế độ dân chủ mới",
+     "text": "Đều còn giai cấp và đấu tranh giai cấp",
      "correct": false,
-     "why": "Sai: chế độ dân chủ mới là chế độ một số nước kinh qua trước khi tiến lên chủ nghĩa xã hội, không phải giai đoạn thấp của chủ nghĩa cộng sản."
+     "why": "Sai: cả hai giai đoạn đều không còn giai cấp áp bức bóc lột theo Hồ Chí Minh."
     },
     {
-     "text": "Chế độ phong kiến",
+     "text": "Đều còn chế độ tư hữu về tư liệu sản xuất",
      "correct": false,
-     "why": "Sai: chế độ phong kiến thuộc các chế độ xã hội cũ trong tiến trình lịch sử, không phải giai đoạn của chủ nghĩa cộng sản."
+     "why": "Sai: ở cả hai giai đoạn, nền tảng kinh tế là tư liệu sản xuất đều thuộc về của chung."
     }
    ]
   },
@@ -1457,30 +1457,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-046",
    "section": "3.3",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội",
-   "page": 93,
-   "level": "nho",
-   "quote": "phải kinh qua chế độ dân chủ mới, rồi tiến lên chủ nghĩa xã hội",
-   "question": "Theo Hồ Chí Minh (1953), các nước Đông Âu, Trung Quốc và Việt Nam ta tiến lên chủ nghĩa xã hội theo con đường nào?",
+   "page": 92,
+   "level": "hieu",
+   "quote": "Học thuyết về hình thái kinh tế - xã hội của Ơ. Mác khẳng định sự phát triển của xã hội loài người là quá trình lịch sử - tự nhiên",
+   "question": "Theo trang 92, Hồ Chí Minh vận dụng học thuyết nào của C. Mác để khẳng định tiến lên chủ nghĩa xã hội là tất yếu khách quan?",
    "options": [
     {
-     "text": "Kinh qua chế độ dân chủ mới rồi tiến lên chủ nghĩa xã hội",
+     "text": "Học thuyết về hình thái kinh tế - xã hội",
      "correct": true,
-     "why": "Đúng: Người nêu rõ các nước này phải kinh qua chế độ dân chủ mới rồi tiến lên chủ nghĩa xã hội."
+     "why": "Giáo trình nêu Người vận dụng học thuyết hình thái kinh tế - xã hội của C. Mác, theo đó phát triển xã hội là quá trình lịch sử - tự nhiên."
     },
     {
-     "text": "Đi thẳng đến chủ nghĩa xã hội như Liên Xô",
+     "text": "Học thuyết về giá trị thặng dư",
      "correct": false,
-     "why": "Sai: Người ví “có nước thì đi thẳng đến chủ nghĩa xã hội như Liên Xô”, còn Đông Âu, Trung Quốc, Việt Nam ta thì phải qua chế độ dân chủ mới."
+     "why": "Đây là học thuyết khác của C. Mác, không được nêu ở trang 92 gắn với tất yếu tiến lên chủ nghĩa xã hội."
     },
     {
-     "text": "Trải qua một thời kỳ dài phát triển tư bản chủ nghĩa trước khi tiến lên",
+     "text": "Học thuyết về đấu tranh giai cấp",
      "correct": false,
-     "why": "Sai: Người xếp các nước này vào nhóm bỏ qua giai đoạn phát triển tư bản chủ nghĩa, không phải trải qua thời kỳ dài tư bản chủ nghĩa."
+     "why": "Trang 92 nhấn mạnh hình thái kinh tế - xã hội và tính lịch sử - tự nhiên, không dẫn đấu tranh giai cấp cho luận điểm này."
     },
     {
-     "text": "Bỏ qua cả chế độ dân chủ mới, xây dựng chủ nghĩa xã hội ngay sau khi giành độc lập",
+     "text": "Học thuyết về nhà nước chuyên chính vô sản",
      "correct": false,
-     "why": "Sai: chế độ dân chủ mới chính là bước trung gian Người nêu cho các nước này."
+     "why": "Đây là học thuyết khác của C. Mác, không phải cơ sở được nêu cho luận điểm tất yếu khách quan ở trang 92."
     }
    ]
   },
@@ -1488,30 +1488,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-047",
    "section": "3.3",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội",
-   "page": 96,
-   "level": "nho",
-   "quote": "dựa trên lực lượng sẵn xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu",
-   "question": "Theo Hồ Chí Minh, nền kinh tế của xã hội xã hội chủ nghĩa phát triển cao dựa trên cơ sở nào?",
+   "page": 91,
+   "level": "hieu",
+   "quote": "Nói một cách tóm tắt, mộc mạc, chủ nghĩa xã hội trước hết nhằm làm cho nhân dân lao động thoát nạn bần cùng, làm cho mọi người có công ăn việc làm, được ấm no và sống một đời hạnh phúc",
+   "question": "Theo quan niệm “mộc mạc” của Hồ Chí Minh, chủ nghĩa xã hội trước hết nhằm mục đích gì?",
    "options": [
     {
-     "text": "Lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu",
+     "text": "Làm cho nhân dân lao động thoát nạn bần cùng, có công ăn việc làm, ấm no và hạnh phúc",
      "correct": true,
-     "why": "Đúng: Người xác định nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu."
+     "why": "Đúng như Người nói: trước hết nhằm làm cho nhân dân lao động thoát nạn bần cùng, mọi người có công ăn việc làm, được ấm no và sống một đời hạnh phúc."
     },
     {
-     "text": "Lực lượng sản xuất thủ công và chế độ tư hữu về tư liệu sản xuất",
+     "text": "Xây dựng nền đại công nghiệp để đuổi kịp các nước tư bản",
      "correct": false,
-     "why": "Sai: đây là đặc điểm của nền sản xuất cũ; Người nhấn mạnh lực lượng sản xuất hiện đại và công hữu."
+     "why": "Đây là một yêu cầu về lực lượng sản xuất hiện đại, không phải mục đích “trước hết, mộc mạc” mà Người tóm tắt."
     },
     {
-     "text": "Nhiều thành phần kinh tế với sở hữu tư nhân giữ vai trò chủ đạo",
+     "text": "Thực hiện công hữu hóa toàn bộ tư liệu sản xuất",
      "correct": false,
-     "why": "Sai: Người nói chế độ công hữu về tư liệu sản xuất chủ yếu, không phải sở hữu tư nhân giữ vai trò chủ đạo."
+     "why": "Công hữu về tư liệu sản xuất chủ yếu là đặc trưng kinh tế, không phải mục đích trước hết Người nêu."
     },
     {
-     "text": "Chế độ sở hữu nhà nước tuyệt đối với mọi tư liệu sản xuất",
+     "text": "Xây dựng trình độ văn hóa, đạo đức cao và quan hệ xã hội công bằng, hợp lý",
      "correct": false,
-     "why": "Sai: Người nói công hữu (của chung, thuộc về nhân dân) chứ không phải sở hữu nhà nước tuyệt đối với mọi tư liệu sản xuất."
+     "why": "Đây là đặc trưng về văn hóa, đạo đức, quan hệ xã hội, không phải mục đích mộc mạc trước hết."
     }
    ]
   },
@@ -1519,30 +1519,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-048",
    "section": "3.3",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội",
-   "page": 98,
-   "level": "nho",
-   "quote": "làm nhiều thì hưởng nhiều, làm ít thì hưởng ít, không làm thì không hưởng",
-   "question": "Theo Hồ Chí Minh, thành quả lao động trong xã hội xã hội chủ nghĩa được phân phối theo nguyên tắc nào?",
+   "page": 91,
+   "level": "hieu",
+   "quote": "Trong xã hội có giai cấp bóc lột thống trị, chỉ có lợi ích cá nhân của một số rất ít người thuộc giai cấp thống trị là được thỏa mãn, còn lợi ích cá nhân của quần chúng lao động thì bị giày xéo",
+   "question": "Theo Hồ Chí Minh, điểm khác căn bản về lợi ích cá nhân giữa chế độ có giai cấp bóc lột thống trị và chế độ xã hội chủ nghĩa là gì?",
    "options": [
     {
-     "text": "Làm nhiều hưởng nhiều, làm ít hưởng ít, không làm không hưởng, trừ người chưa hoặc không còn khả năng lao động",
+     "text": "Chế độ bóc lột chỉ bảo đảm lợi ích của số ít giai cấp thống trị; trong chế độ xã hội chủ nghĩa, nhân dân lao động làm chủ và lợi ích cá nhân nằm trong lợi ích tập thể",
      "correct": true,
-     "why": "Đúng: Người nêu nguyên tắc làm nhiều hưởng nhiều, làm ít hưởng ít, không làm không hưởng, trừ những người chưa có hoặc không còn khả năng lao động."
+     "why": "Đúng: Người nêu trong xã hội có giai cấp bóc lột thống trị chỉ lợi ích của số rất ít người thuộc giai cấp thống trị được thỏa mãn, còn lợi ích quần chúng lao động bị giày xéo; trái lại, trong chế độ xã hội chủ nghĩa do nhân dân lao động làm chủ, lợi ích cá nhân là một bộ phận của lợi ích tập thể."
     },
     {
-     "text": "Chia đều cho mọi người, không phân biệt mức độ hay kết quả lao động",
+     "text": "Chế độ bóc lột không có lợi ích cá nhân, còn chế độ xã hội chủ nghĩa mới có lợi ích cá nhân",
      "correct": false,
-     "why": "Sai: Người phân biệt theo mức lao động, không chia đều."
+     "why": "Sai: chế độ bóc lột vẫn có lợi ích cá nhân, nhưng chỉ của số ít người thuộc giai cấp thống trị."
     },
     {
-     "text": "Phân phối theo nhu cầu của từng người, không cần căn cứ vào lao động",
+     "text": "Chế độ bóc lột bảo đảm lợi ích tập thể, còn chế độ xã hội chủ nghĩa chỉ chăm lo lợi ích cá nhân",
      "correct": false,
-     "why": "Sai: Người căn cứ vào lao động chứ không phải chỉ theo nhu cầu."
+     "why": "Sai: ngược lại, chính chế độ xã hội chủ nghĩa mới đặt lợi ích cá nhân trong lợi ích tập thể của nhân dân lao động làm chủ."
     },
     {
-     "text": "Phân phối theo vốn sở hữu tư liệu sản xuất mà mỗi người đóng góp",
+     "text": "Hai chế độ giống nhau vì đều có cả lợi ích cá nhân và lợi ích tập thể",
      "correct": false,
-     "why": "Sai: Người lấy lao động làm căn cứ phân phối, không phải vốn sở hữu."
+     "why": "Sai: Người nhấn mạnh sự khác nhau về bản chất – ai được thỏa mãn lợi ích và lợi ích cá nhân có nằm trong lợi ích tập thể hay không."
     }
    ]
   },
@@ -1550,30 +1550,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-049",
    "section": "3.3",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội",
-   "page": 92,
+   "page": 94,
    "level": "hieu",
-   "quote": "Chủ nghĩa xã hội vẫn còn chút ít vết tích xã hội cũ",
-   "question": "Theo Hồ Chí Minh, điểm khác nhau giữa giai đoạn thấp (chủ nghĩa xã hội) và giai đoạn cao (chủ nghĩa cộng sản) là gì?",
+   "quote": "tiến lên chú nghĩa xã hội là một quá trình tất yếu, tuân theo những quy luật khách quan, trước hết là những quy luật trong sản xuất vật chất",
+   "question": "Phát biểu nào khái quát đúng nhất quan điểm Hồ Chí Minh về con đường tiến lên chủ nghĩa xã hội?",
    "options": [
     {
-     "text": "Chủ nghĩa xã hội còn chút ít vết tích xã hội cũ; xã hội cộng sản hoàn toàn không còn vết tích xã hội cũ",
+     "text": "Là tất yếu theo quy luật khách quan, nhưng thời gian và phương thức ở mỗi quốc gia có thể khác nhau tùy bối cảnh cụ thể",
      "correct": true,
-     "why": "Đúng: Người nói hai giai đoạn khác nhau ở chỗ chủ nghĩa xã hội vẫn còn chút ít vết tích xã hội cũ, còn xã hội cộng sản thì hoàn toàn không còn."
+     "why": "Đúng: Người cho rằng đó là quá trình tất yếu tuân theo quy luật khách quan, đồng thời tùy bối cảnh cụ thể mà thời gian, phương thức tiến lên ở mỗi quốc gia diễn ra khác nhau – thể hiện tính chung của quy luật và tính đặc thù."
     },
     {
-     "text": "Chủ nghĩa xã hội chưa có sức sản xuất phát triển cao; chỉ xã hội cộng sản mới có",
+     "text": "Mọi quốc gia bắt buộc phải trải qua giai đoạn phát triển tư bản chủ nghĩa",
      "correct": false,
-     "why": "Sai: Người nói hai giai đoạn giống nhau ở chỗ sức sản xuất đã phát triển cao."
+     "why": "Sai: Người cho rằng có nước đã trải qua thì “đi thẳng”, nhưng có nước chưa qua vẫn có thể đi lên sau khi đánh đổ đế quốc, phong kiến."
     },
     {
-     "text": "Chủ nghĩa xã hội vẫn còn giai cấp áp bức bóc lột; xã hội cộng sản mới xóa bỏ được",
+     "text": "Mọi quốc gia đều đi thẳng lên chủ nghĩa xã hội giống nhau về thời gian",
      "correct": false,
-     "why": "Sai: Người nói hai giai đoạn giống nhau ở chỗ không có giai cấp áp bức bóc lột."
+     "why": "Sai: Người phân biệt hai phương thức và nhấn mạnh thời gian, phương thức khác nhau tùy bối cảnh."
     },
     {
-     "text": "Chủ nghĩa xã hội còn chế độ tư hữu; xã hội cộng sản mới thực hiện tư liệu sản xuất của chung",
+     "text": "Hoàn toàn do ý chí của Đảng quyết định, không theo quy luật nào",
      "correct": false,
-     "why": "Sai: Người nói nền tảng kinh tế của cả hai giai đoạn đều là tư liệu sản xuất của chung."
+     "why": "Sai: Người khẳng định quá trình đó tuân theo những quy luật khách quan, trước hết là quy luật trong sản xuất vật chất."
     }
    ]
   },
@@ -1581,30 +1581,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-050",
    "section": "3.3",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội",
-   "page": 91,
+   "page": 95,
    "level": "hieu",
-   "quote": "lợi ích cá nhân là nằm trong lợi ích của tập thể, là một bộ phận của lợi ích tập thể",
-   "question": "Theo Hồ Chí Minh, trong chế độ xã hội chủ nghĩa, lợi ích cá nhân có quan hệ như thế nào với lợi ích tập thể?",
+   "quote": "nhân dân là chủ dưới sự lãnh đạo của đẳng cộng sản trên nền tảng liên minh công - nông",
+   "question": "Phát biểu nào SAI về đặc trưng chính trị của xã hội xã hội chủ nghĩa theo Hồ Chí Minh?",
    "options": [
     {
-     "text": "Lợi ích cá nhân nằm trong lợi ích tập thể; lợi ích chung được bảo đảm thì lợi ích riêng mới có điều kiện thỏa mãn",
+     "text": "Địa vị cao nhất trong xã hội xã hội chủ nghĩa thuộc về nhân dân",
+     "correct": false,
+     "why": "Phát biểu này đúng theo giáo trình (địa vị cao nhất là nhân dân) nên không phải là phát biểu sai cần chọn."
+    },
+    {
+     "text": "Nhà nước trong xã hội xã hội chủ nghĩa là của dân, do dân và vì dân",
+     "correct": false,
+     "why": "Phát biểu này đúng: Người xác định nhà nước là của dân, do dân và vì dân."
+    },
+    {
+     "text": "Nhân dân làm chủ dưới sự lãnh đạo của Đảng Cộng sản trên nền tảng liên minh công - nông",
+     "correct": false,
+     "why": "Phát biểu này đúng: đây chính là nội dung Người nêu về đặc trưng chính trị."
+    },
+    {
+     "text": "Mọi quyền lực nhà nước đều thuộc về đội ngũ cán bộ được nhân dân ủy quyền",
      "correct": true,
-     "why": "Đúng: Người coi lợi ích cá nhân là một bộ phận của lợi ích tập thể, lợi ích chung được bảo đảm thì lợi ích riêng mới được thỏa mãn."
-    },
-    {
-     "text": "Lợi ích cá nhân hoàn toàn tách rời và đối lập với lợi ích tập thể",
-     "correct": false,
-     "why": "Sai: Người nhấn mạnh lợi ích cá nhân gắn bó, thống nhất với lợi ích tập thể chứ không tách rời, đối lập."
-    },
-    {
-     "text": "Lợi ích cá nhân của một số ít người thống trị được thỏa mãn, còn quần chúng lao động bị giày xéo",
-     "correct": false,
-     "why": "Sai: đó là đặc điểm của xã hội có giai cấp bóc lột thống trị, chế độ mà Người đem so sánh với chủ nghĩa xã hội."
-    },
-    {
-     "text": "Lợi ích tập thể phải hy sinh để thỏa mãn lợi ích cá nhân của mỗi người",
-     "correct": false,
-     "why": "Sai: Người nói lợi ích cá nhân nằm trong lợi ích tập thể, không phải tập thể hy sinh cho cá nhân."
+     "why": "Đây là phát biểu sai: mọi quyền lợi, quyền lực, quyền hạn thuộc về nhân dân, nhà nước là của dân, do dân, vì dân, không phải quyền lực thuộc về đội ngũ cán bộ."
     }
    ]
   },
@@ -1612,30 +1612,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-051",
    "section": "3.3",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội",
-   "page": 93,
-   "level": "hieu",
-   "quote": "chế độ dưới sự lãnh đạo của Đẳng và giai cấp công nhân, nhân đân đã đánh đổ đế quốc và phong kiến",
-   "question": "Theo Hồ Chí Minh, “chế độ dân chủ mới” là chế độ như thế nào?",
+   "page": 96,
+   "level": "nho",
+   "quote": "Lấy nhà máy, xe lửa, ngân hàng, v.v. làm của chung; là tư liệu sản xuất thuộc về nhân dân",
+   "question": "Khi diễn đạt chế độ công hữu tư liệu sản xuất chủ yếu trong xã hội xã hội chủ nghĩa, Hồ Chí Minh lấy những gì làm “của chung”?",
    "options": [
     {
-     "text": "Chế độ dưới sự lãnh đạo của Đảng và giai cấp công nhân, nhân dân đã đánh đổ đế quốc và phong kiến; trên nền tảng công nông liên minh, nhân dân lao động làm chủ",
+     "text": "Nhà máy, xe lửa, ngân hàng",
      "correct": true,
-     "why": "Đúng: Người giải thích đó là chế độ dưới sự lãnh đạo của Đảng và giai cấp công nhân sau khi nhân dân đánh đổ đế quốc, phong kiến; trên nền tảng công nông liên minh, nhân dân lao động làm chủ."
+     "why": "Đúng như Người diễn đạt: lấy nhà máy, xe lửa, ngân hàng, v.v. làm của chung – tức tư liệu sản xuất thuộc về nhân dân."
     },
     {
-     "text": "Chế độ do giai cấp tư sản dân tộc lãnh đạo, liên minh với địa chủ phong kiến",
+     "text": "Ruộng đất, trâu bò, nông cụ",
      "correct": false,
-     "why": "Sai: chế độ dân chủ mới đặt dưới sự lãnh đạo của Đảng và giai cấp công nhân, không phải giai cấp tư sản dân tộc và địa chủ."
+     "why": "Đây là những tư liệu sản xuất khác, không nằm trong ví dụ Người nêu về “của chung”."
     },
     {
-     "text": "Chế độ cộng sản chủ nghĩa ở giai đoạn cao, đã hoàn toàn không còn vết tích xã hội cũ",
+     "text": "Nhà cửa, chợ búa, đường sá",
      "correct": false,
-     "why": "Sai: chế độ dân chủ mới là bước trung gian để tiến lên chủ nghĩa xã hội, không phải giai đoạn cao của chủ nghĩa cộng sản."
+     "why": "Nhà cửa, chợ búa, đường sá không phải ví dụ Người nêu khi nói về tư liệu sản xuất thuộc về nhân dân."
     },
     {
-     "text": "Chế độ do đế quốc và phong kiến duy trì, nhân dân chỉ được hưởng tự do trong khuôn khổ cho phép",
+     "text": "Vàng bạc, tiền tệ, kho bãi",
      "correct": false,
-     "why": "Sai: chế độ dân chủ mới ra đời sau khi đánh đổ đế quốc và phong kiến, không phải chế độ do chúng duy trì."
+     "why": "Vàng bạc, tiền tệ, kho bãi không phải ví dụ Người dùng để diễn đạt chế độ công hữu tư liệu sản xuất."
     }
    ]
   },
@@ -1643,30 +1643,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-052",
    "section": "3.3",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội",
-   "page": 94,
+   "page": 97,
    "level": "hieu",
-   "quote": "thời gian, phương thức tiến lên chủ nghĩa xã hội ở mỗi quốc gia sẽ diễn ra một cách khác nhau",
-   "question": "Theo Hồ Chí Minh, vì sao thời gian và phương thức tiến lên chủ nghĩa xã hội ở mỗi quốc gia lại diễn ra khác nhau?",
+   "quote": "xã hội không còn hiện tượng người bóc lột người; con người được tôn trọng, được bảo đảm đối xử công bằng, bình đẳng và các dân tộc đoàn kết, gắn bó với nhau",
+   "question": "Nội dung nào KHÔNG thuộc đặc trưng về văn hóa, đạo đức và các quan hệ xã hội của xã hội xã hội chủ nghĩa?",
    "options": [
     {
-     "text": "Vì mỗi quốc gia có bối cảnh cụ thể khác nhau, tuy đều tuân theo những quy luật khách quan, trước hết là quy luật trong sản xuất vật chất",
+     "text": "Nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu",
      "correct": true,
-     "why": "Đúng: Người cho rằng tiến lên chủ nghĩa xã hội là tất yếu, tuân theo quy luật khách quan, nhưng tùy bối cảnh cụ thể mà thời gian, phương thức ở mỗi quốc gia khác nhau."
+     "why": "Đây là nội dung thuộc đặc trưng kinh tế, không thuộc đặc trưng văn hóa - đạo đức - quan hệ xã hội."
     },
     {
-     "text": "Vì quy luật phát triển xã hội không khách quan nên mỗi nước có thể tùy ý lựa chọn con đường",
+     "text": "Xã hội không còn hiện tượng người bóc lột người",
      "correct": false,
-     "why": "Sai: Người khẳng định đây là quá trình tất yếu, tuân theo quy luật khách quan, không phải tùy ý lựa chọn."
+     "why": "Đây đúng là biểu hiện của đặc trưng văn hóa - đạo đức - quan hệ xã hội."
     },
     {
-     "text": "Vì các nước tiên tiến không phải tuân theo quy luật sản xuất vật chất",
+     "text": "Con người được tôn trọng, được bảo đảm đối xử công bằng, bình đẳng và các dân tộc đoàn kết, gắn bó",
      "correct": false,
-     "why": "Sai: Người nói trước hết là những quy luật trong sản xuất vật chất – điều áp dụng cho mọi quốc gia."
+     "why": "Đây là nội dung thuộc đặc trưng văn hóa - đạo đức - quan hệ xã hội."
     },
     {
-     "text": "Vì chủ nghĩa xã hội chỉ là mong muốn chủ quan của từng dân tộc, không có cơ sở lịch sử",
+     "text": "Bảo đảm tính công bằng và hợp lý trong các quan hệ xã hội",
      "correct": false,
-     "why": "Sai: Người coi đó vừa là tất yếu của lịch sử vừa đáp ứng khát vọng của lực lượng tiến bộ xã hội."
+     "why": "Đây cũng là nội dung của đặc trưng văn hóa - đạo đức - quan hệ xã hội."
     }
    ]
   },
@@ -1674,30 +1674,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-053",
    "section": "3.3",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội",
-   "page": 95,
-   "level": "hieu",
-   "quote": "Trong xã hội xã hội chủ nghĩa, địa vị cao nhất là nhân dân. Nhà nước là của dân, do dân và vì đân",
-   "question": "Theo Hồ Chí Minh, trong xã hội xã hội chủ nghĩa, địa vị cao nhất thuộc về ai và điều đó gắn với đặc trưng nào?",
+   "page": 98,
+   "level": "nho",
+   "quote": "trên nguyên tắc làm nhiều thì hưởng nhiều, làm ít thì hưởng ít, không làm thì không hưởng, tất nhiên là trừ những người chưa có khả năng lao động hoặc không còn khả năng lao động",
+   "question": "Phát biểu nào đúng về nguyên tắc phân phối trong xã hội xã hội chủ nghĩa theo Hồ Chí Minh?",
    "options": [
     {
-     "text": "Nhân dân – gắn với đặc trưng chính trị: nhân dân làm chủ, Nhà nước của dân, do dân, vì dân",
+     "text": "Làm nhiều hưởng nhiều, làm ít hưởng ít, không làm không hưởng, trừ người chưa hoặc không còn khả năng lao động",
      "correct": true,
-     "why": "Đúng: Người khẳng định địa vị cao nhất là nhân dân; Nhà nước là của dân, do dân và vì dân, mọi quyền lợi, quyền lực, quyền hạn thuộc về nhân dân."
+     "why": "Đúng: Người nêu nguyên tắc làm nhiều hưởng nhiều, làm ít hưởng ít, không làm không hưởng, tất nhiên trừ những người chưa có hoặc không còn khả năng lao động."
     },
     {
-     "text": "Đảng Cộng sản – gắn với đặc trưng kinh tế: Đảng nắm toàn bộ tư liệu sản xuất",
+     "text": "Làm nhiều hưởng nhiều, làm ít hưởng ít, không làm không hưởng, không có ngoại lệ",
      "correct": false,
-     "why": "Sai: Đảng lãnh đạo nhưng địa vị cao nhất là nhân dân; Người không nói Đảng nắm toàn bộ tư liệu sản xuất."
+     "why": "Sai: Người nêu rõ ngoại lệ với người chưa có hoặc không còn khả năng lao động."
     },
     {
-     "text": "Giai cấp công nhân – gắn với đặc trưng văn hóa: chỉ công nhân được hưởng văn hóa",
+     "text": "Mọi người hưởng như nhau để bảo đảm bình đẳng tuyệt đối",
      "correct": false,
-     "why": "Sai: xã hội xã hội chủ nghĩa là của nhân dân nói chung, không phải chỉ giai cấp công nhân được hưởng văn hóa."
+     "why": "Sai: Người phân phối theo lao động – làm nhiều hưởng nhiều, làm ít hưởng ít – chứ không chia đều."
     },
     {
-     "text": "Nhà nước – gắn với đặc trưng xã hội: Nhà nước đứng trên nhân dân để cai quản",
+     "text": "Ai góp vốn nhiều thì hưởng nhiều hơn người lao động",
      "correct": false,
-     "why": "Sai: Người nói Nhà nước là của dân, do dân và vì dân, không đứng trên nhân dân."
+     "why": "Sai: Người nêu nguyên tắc hưởng theo lao động, không theo vốn góp."
     }
    ]
   },
@@ -1705,30 +1705,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-054",
    "section": "3.3",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội",
-   "page": 97,
+   "page": 98,
    "level": "hieu",
-   "quote": "xã hội không còn hiện tượng người bóc lột người",
-   "question": "Theo Hồ Chí Minh, sự phát triển cao về văn hóa và đạo đức của xã hội xã hội chủ nghĩa được thể hiện như thế nào?",
+   "quote": "Cần có sự lãnh đạo của một đẳng cách mạng chân chính của giai cấp công nhân, toàn tâm toàn ý phục vụ nhân dân",
+   "question": "Theo Hồ Chí Minh, yêu cầu nào đặt ra đối với Đảng trong sự nghiệp xây dựng chủ nghĩa xã hội?",
    "options": [
     {
-     "text": "Không còn người bóc lột người; con người được tôn trọng, đối xử công bằng, bình đẳng; các dân tộc đoàn kết, gắn bó",
+     "text": "Là đảng cách mạng chân chính của giai cấp công nhân, toàn tâm toàn ý phục vụ nhân dân, biết vận dụng sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước mình",
      "correct": true,
-     "why": "Đúng: Người nêu biểu hiện của trình độ văn hóa, đạo đức cao: không còn người bóc lột người, con người được tôn trọng, bảo đảm đối xử công bằng, bình đẳng và các dân tộc đoàn kết, gắn bó."
+     "why": "Đúng: Người khẳng định cần sự lãnh đạo của một đảng cách mạng chân chính của giai cấp công nhân, toàn tâm toàn ý phục vụ nhân dân, biết vận dụng sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước mình."
     },
     {
-     "text": "Mọi người có thu nhập hoàn toàn bằng nhau, không ai hơn ai",
+     "text": "Chỉ cần lãnh đạo giành chính quyền, còn xây dựng chủ nghĩa xã hội giao hết cho bộ máy nhà nước",
      "correct": false,
-     "why": "Sai: Người nêu nguyên tắc làm nhiều hưởng nhiều, làm ít hưởng ít, không làm không hưởng, không phải thu nhập tuyệt đối bằng nhau."
+     "why": "Sai: Người đặt yêu cầu với Đảng trong cả sự nghiệp xây dựng chủ nghĩa xã hội, không chỉ lúc giành chính quyền."
     },
     {
-     "text": "Chỉ còn một dân tộc duy nhất, các dân tộc khác hòa tan vào đó",
+     "text": "Áp dụng nguyên bản mọi kết luận của chủ nghĩa Mác - Lênin, không được điều chỉnh",
      "correct": false,
-     "why": "Sai: Người nói các dân tộc đoàn kết, gắn bó với nhau, không phải hòa tan thành một dân tộc."
+     "why": "Sai: Người yêu cầu vận dụng một cách sáng tạo vào điều kiện cụ thể của nước mình."
     },
     {
-     "text": "Văn hóa chỉ dành cho tầng lớp trí thức, nhân dân lao động không được hưởng",
+     "text": "Là đảng của toàn dân, không cần xác định nền tảng là giai cấp công nhân",
      "correct": false,
-     "why": "Sai: đây là xã hội của nhân dân lao động làm chủ, nhân dân được hưởng thành quả, không phải văn hóa chỉ dành cho trí thức."
+     "why": "Sai: Người nói Đảng là đảng cách mạng chân chính của giai cấp công nhân."
     }
    ]
   },
@@ -1736,30 +1736,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-055",
    "section": "3.3",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội",
-   "page": 90,
-   "level": "hieu",
-   "quote": "Hồ Chí Minh không định nghĩa về chủ nghĩa xã hội",
-   "question": "Cách tiếp cận khái niệm “chủ nghĩa xã hội” của Hồ Chí Minh có đặc điểm gì?",
+   "page": 91,
+   "level": "van-dung",
+   "quote": "Lợi ích chung của tập thể được bảo đảm thì lợi ích riêng của cá nhân mới có điểu kiện được thỏa mãn",
+   "question": "Một hợp tác xã dự định giữ toàn bộ lợi nhuận vào quỹ tập thể, không chi cho nhu cầu chính đáng của xã viên, lập luận: “Chủ nghĩa xã hội là vì tập thể, nên lợi ích cá nhân không cần quan tâm”. Vận dụng tư tưởng Hồ Chí Minh, ý kiến nào đúng nhất?",
    "options": [
     {
-     "text": "Không định nghĩa mà chỉ ra đặc trưng ở từng lĩnh vực (kinh tế, chính trị, văn hóa…) bằng cách diễn đạt dễ hiểu, dễ nhớ",
+     "text": "Không nên: lợi ích cá nhân nằm trong lợi ích tập thể; bảo đảm lợi ích chung là điều kiện để lợi ích riêng chính đáng được thỏa mãn, nên cần chăm lo cả hai",
      "correct": true,
-     "why": "Đúng: Người không định nghĩa mà tiếp cận ở nhiều góc độ, chỉ ra đặc trưng ở một lĩnh vực nào đó với cách diễn đạt dễ hiểu, dễ nhớ."
+     "why": "Đúng: Người khẳng định lợi ích cá nhân là một bộ phận của lợi ích tập thể và lợi ích chung được bảo đảm thì lợi ích riêng mới có điều kiện thỏa mãn – không phải phủ nhận lợi ích cá nhân."
     },
     {
-     "text": "Định nghĩa chặt chẽ bằng thuật ngữ triết học Mác – Lênin ngay từ đầu",
+     "text": "Nên: vì trong chủ nghĩa xã hội chỉ tồn tại lợi ích tập thể, không có lợi ích cá nhân",
      "correct": false,
-     "why": "Sai: Người không định nghĩa về chủ nghĩa xã hội, càng không dùng thuật ngữ triết học chặt chẽ ngay từ đầu."
+     "why": "Sai: trong chế độ xã hội chủ nghĩa vẫn có lợi ích cá nhân nằm trong lợi ích tập thể, không phải bị phủ nhận hoàn toàn."
     },
     {
-     "text": "Chỉ so sánh với chế độ nô lệ cổ đại, không đề cập chính trị, kinh tế",
+     "text": "Nên: vì lợi ích cá nhân chỉ được xét ở giai đoạn chủ nghĩa cộng sản",
      "correct": false,
-     "why": "Sai: Người so sánh nhiều chế độ xã hội trong lịch sử và đề cập cả chính trị, kinh tế, văn hóa – đạo đức."
+     "why": "Sai: lợi ích cá nhân chính đáng được xét ngay trong chế độ xã hội chủ nghĩa, không phải chờ đến giai đoạn cộng sản."
     },
     {
-     "text": "Gắn khái niệm với mong muốn chủ quan, không cần căn cứ thực tiễn",
+     "text": "Không nên, nhưng phải sửa ngược lại: ưu tiên tuyệt đối lợi ích cá nhân, bỏ quỹ tập thể",
      "correct": false,
-     "why": "Sai: Người gắn quan niệm với mục đích cách mạng và thực tiễn xây dựng xã hội, không phải mong muốn chủ quan."
+     "why": "Sai: Người đặt lợi ích cá nhân trong lợi ích tập thể, không thủ tiêu lợi ích tập thể."
     }
    ]
   },
@@ -1767,30 +1767,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-056",
    "section": "3.3",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội",
-   "page": 95,
+   "page": 94,
    "level": "van-dung",
-   "quote": "Mọi quyền lợi, quyền lực, quyền hạn thuộc về nhân dân",
-   "question": "Trong một buổi góp ý về quản trị địa phương, một cán bộ đề xuất: “Nên tập trung mọi quyền hạn vào chủ tịch xã để quyết định nhanh.” Vận dụng đặc trưng chính trị của xã hội xã hội chủ nghĩa theo Hồ Chí Minh, nhận xét đúng nhất là:",
+   "quote": "Những nước chưa qua giai đoạn phát triển này có thể đi lên chủ nghĩa xã hội sau khi đã “đánh đổ đế quốc và phong kiến” dưới sự lãnh đạo của đẳng vô sản và được tư tưởng Mác - Lênin dẫn đường",
+   "question": "Một nước thuộc địa vừa giành được độc lập nhưng chưa trải qua giai đoạn phát triển tư bản chủ nghĩa. Theo Hồ Chí Minh, muốn đi lên chủ nghĩa xã hội, nước đó cần những điều kiện gì?",
    "options": [
     {
-     "text": "Không phù hợp: xã hội xã hội chủ nghĩa do nhân dân làm chủ, mọi quyền lợi, quyền lực, quyền hạn thuộc về nhân dân",
+     "text": "Đánh đổ đế quốc và phong kiến, có Đảng vô sản lãnh đạo và được tư tưởng Mác - Lênin dẫn đường",
      "correct": true,
-     "why": "Đúng: Người khẳng định nhân dân là chủ, địa vị cao nhất là nhân dân, mọi quyền lợi, quyền lực, quyền hạn thuộc về nhân dân."
+     "why": "Đúng: Người nói những nước chưa qua giai đoạn phát triển tư bản chủ nghĩa có thể đi lên chủ nghĩa xã hội sau khi đánh đổ đế quốc và phong kiến, dưới sự lãnh đạo của Đảng vô sản và được tư tưởng Mác - Lênin dẫn đường."
     },
     {
-     "text": "Phù hợp: vì chủ tịch xã đại diện cho nhân dân nên nắm mọi quyền hạn",
+     "text": "Chờ cho lực lượng sản xuất tư bản phát triển đầy đủ rồi mới đi lên chủ nghĩa xã hội",
      "correct": false,
-     "why": "Sai: Người nói quyền hạn thuộc về nhân dân, không phải tập trung mọi quyền vào chủ tịch xã."
+     "why": "Sai: Người khẳng định nước chưa qua giai đoạn tư bản chủ nghĩa vẫn có thể đi lên chủ nghĩa xã hội."
     },
     {
-     "text": "Phù hợp: vì Hồ Chí Minh chủ trương tập trung tuyệt đối quyền lực vào cá nhân người đứng đầu",
+     "text": "Chỉ cần nhân dân tự phát nổi dậy, không cần chính đảng lãnh đạo",
      "correct": false,
-     "why": "Sai: Người nhấn mạnh sức mạnh của nhân dân và sự lãnh đạo của Đảng trên nền tảng liên minh công – nông, không phải tập trung tuyệt đối vào cá nhân."
+     "why": "Sai: Người yêu cầu có Đảng vô sản lãnh đạo và tư tưởng Mác - Lênin dẫn đường."
     },
     {
-     "text": "Không phù hợp: vì chủ tịch xã không có quyền hạn gì, mọi việc do nhân dân tự quyết trực tiếp",
+     "text": "Trải qua đầy đủ các giai đoạn nô lệ, phong kiến, tư bản chủ nghĩa như các nước châu Âu",
      "correct": false,
-     "why": "Sai: Người không phủ nhận vai trò của bộ máy; Nhà nước là của dân, do dân và vì dân, nhưng quyền lực thuộc về nhân dân chứ không phải chủ tịch xã không có quyền gì."
+     "why": "Sai: Người cho rằng có thể bỏ qua giai đoạn phát triển tư bản chủ nghĩa."
     }
    ]
   },
@@ -1798,30 +1798,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-057",
    "section": "3.3",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội",
-   "page": 94,
+   "page": 95,
    "level": "van-dung",
-   "quote": "đánh đổ đế quốc và phong kiến dưới sự lãnh đạo của Đẳng vô sản và được tư tưởng Mác - Lênin dẫn đường",
-   "question": "Một nước chưa trải qua giai đoạn phát triển tư bản chủ nghĩa. Theo Hồ Chí Minh, nước đó có thể tiến lên chủ nghĩa xã hội khi có điều kiện gì?",
+   "quote": "Mọi quyền lợi, quyền lực, quyền hạn thuộc về nhân dân",
+   "question": "Trong một cuộc góp ý, có ý kiến đề nghị xếp tiêu chí “nhân dân làm chủ” xuống cuối vì cho rằng trước hết phải xây dựng kinh tế hiện đại, chính trị chỉ là chuyện phụ. Vận dụng quan điểm Hồ Chí Minh về đặc trưng chính trị của chủ nghĩa xã hội, nên phản hồi thế nào?",
    "options": [
     {
-     "text": "Sau khi đánh đổ đế quốc và phong kiến, dưới sự lãnh đạo của Đảng vô sản và được tư tưởng Mác – Lênin dẫn đường",
+     "text": "Không nên xếp cuối: xã hội xã hội chủ nghĩa trước hết là xã hội do nhân dân làm chủ; địa vị cao nhất là nhân dân, mọi quyền lợi, quyền lực, quyền hạn thuộc về nhân dân",
      "correct": true,
-     "why": "Đúng: Người cho rằng nước chưa qua tư bản chủ nghĩa vẫn có thể đi lên chủ nghĩa xã hội sau khi đánh đổ đế quốc, phong kiến dưới sự lãnh đạo của Đảng vô sản và tư tưởng Mác – Lênin dẫn đường."
+     "why": "Đúng: Người xác định xã hội xã hội chủ nghĩa là xã hội do nhân dân làm chủ, nhân dân là chủ dưới sự lãnh đạo của Đảng trên nền tảng liên minh công - nông; địa vị cao nhất là nhân dân; mọi quyền lợi, quyền lực, quyền hạn thuộc về nhân dân."
     },
     {
-     "text": "Sau khi đã tự phát triển đầy đủ giai đoạn tư bản chủ nghĩa rồi mới tiến lên",
+     "text": "Nên xếp cuối: vì chính trị chỉ là phương tiện, nhân dân chỉ được hưởng thành quả kinh tế",
      "correct": false,
-     "why": "Sai: đó là lộ trình của những nước đã trải qua giai đoạn phát triển tư bản chủ nghĩa, đi thẳng lên chủ nghĩa xã hội."
+     "why": "Sai: nhân dân không chỉ hưởng thụ mà là chủ thể quyền lực; chính trị không phải chuyện phụ."
     },
     {
-     "text": "Khi nhân dân đã hoàn toàn thoát khỏi mọi tổ chức chính trị, không cần Đảng lãnh đạo",
+     "text": "Nên xếp cuối: vì nhân dân chỉ tham gia giám sát, còn quyết định thuộc về cán bộ nhà nước",
      "correct": false,
-     "why": "Sai: Người nêu rõ cần Đảng vô sản lãnh đạo và tư tưởng Mác – Lênin dẫn đường."
+     "why": "Sai: nhân dân không chỉ giám sát mà nắm mọi quyền lợi, quyền lực, quyền hạn; nhà nước là của dân, do dân, vì dân."
     },
     {
-     "text": "Khi chờ các nước tư bản tiên tiến giúp đỡ vốn và kỹ thuật là đủ",
+     "text": "Không nên xếp cuối, nhưng cũng không nên đề cao: nhân dân chỉ là chủ thể khi kinh tế đã phát triển",
      "correct": false,
-     "why": "Sai: Người không đặt điều kiện là chờ viện trợ của các nước tư bản; khát vọng và tất yếu lịch sử phải do chính dân tộc và Đảng lãnh đạo thực hiện."
+     "why": "Sai: nhân dân làm chủ là đặc trưng chính trị của xã hội xã hội chủ nghĩa, không phải đợi đến khi kinh tế phát triển mới có."
     }
    ]
   },
@@ -1829,30 +1829,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-058",
    "section": "3.3",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội",
-   "page": 98,
+   "page": 97,
    "level": "van-dung",
-   "quote": "chính nhân dân là chủ thể, là lực lượng quyết định tốc độ xây dựng và sự vững mạnh của chủ nghĩa xã hội",
-   "question": "Một cán bộ cho rằng: “Xây dựng nông thôn mới là việc của Đảng và Nhà nước, nhân dân chỉ cần làm theo.” Vận dụng tư tưởng Hồ Chí Minh về chủ thể xây dựng chủ nghĩa xã hội, nhận xét đúng nhất là:",
+   "quote": "chỉ ở trong chế độ xã hội chủ nghĩa thì mỗi người mới có điều kiện để cải thiện đời sống riêng của mình, phát huy tính cách riêng và sở trường riêng của mình",
+   "question": "Một cơ quan có ý kiến: “Để tránh phân hóa, nên hạn chế người có sở trường riêng phát huy, chỉ làm theo phân công chung”. Vận dụng đặc trưng về văn hóa, đạo đức và quan hệ xã hội của Hồ Chí Minh, nhận xét nào đúng nhất?",
    "options": [
     {
-     "text": "Không đúng: nhân dân là chủ thể, là lực lượng quyết định; Đảng và Nhà nước lãnh đạo nhưng phải dựa vào nhân dân",
+     "text": "Không đúng: ở chế độ xã hội chủ nghĩa mỗi người có điều kiện cải thiện đời sống riêng, phát huy tính cách riêng và sở trường riêng; công bằng không có nghĩa là triệt tiêu sở trường",
      "correct": true,
-     "why": "Đúng: Người khẳng định chủ nghĩa xã hội là công trình tập thể của nhân dân dưới sự lãnh đạo của Đảng Cộng sản; chính nhân dân là chủ thể, là lực lượng quyết định."
+     "why": "Đúng: Người nói chỉ ở trong chế độ xã hội chủ nghĩa mỗi người mới có điều kiện cải thiện đời sống riêng, phát huy tính cách riêng, sở trường riêng – đó là biểu hiện chế độ quan tâm lợi ích cá nhân đúng đắn."
     },
     {
-     "text": "Đúng: vì Đảng là đội tiên phong nên một mình Đảng quyết định mọi việc",
+     "text": "Đúng: xã hội xã hội chủ nghĩa đòi hỏi mọi người hoàn toàn giống nhau, không có sở trường riêng",
      "correct": false,
-     "why": "Sai: Người nói Đảng lãnh đạo nhưng chủ thể xây dựng là nhân dân, không phải Đảng làm thay mọi việc."
+     "why": "Sai: Người nói ngược lại – chế độ xã hội chủ nghĩa tạo điều kiện phát huy tính cách riêng, sở trường riêng."
     },
     {
-     "text": "Đúng: vì nhân dân chưa có trình độ nên không thể tham gia xây dựng chủ nghĩa xã hội",
+     "text": "Đúng: phát huy sở trường riêng là biểu hiện của chủ nghĩa cá nhân cần xóa bỏ",
      "correct": false,
-     "why": "Sai: Người tin vào nhân dân, coi nhân dân là lực lượng quyết định, không loại trừ nhân dân."
+     "why": "Sai: phát huy sở trường riêng là điều Người coi là ưu điểm của chế độ xã hội chủ nghĩa, không phải chủ nghĩa cá nhân cần xóa bỏ."
     },
     {
-     "text": "Không đúng: vì xây dựng chủ nghĩa xã hội chỉ là công việc của trí thức và chuyên gia",
+     "text": "Không đúng: vì phát huy sở trường riêng chỉ là đặc quyền của chế độ tư bản chủ nghĩa, không liên quan đến xã hội chủ nghĩa",
      "correct": false,
-     "why": "Sai: Người nói công trình ấy là của nhân dân, không chỉ của trí thức và chuyên gia."
+     "why": "Sai: Người khẳng định điều đó chỉ có trong chế độ xã hội chủ nghĩa, không phải đặc quyền của chủ nghĩa tư bản."
     }
    ]
   },
@@ -1862,28 +1862,28 @@ window.TTHCM_DATA.chapters[3] = {
    "sectionTitle": "Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội",
    "page": 96,
    "level": "van-dung",
-   "quote": "Lấy nhà máy, xe lửa, ngân hàng, v.v. làm của chung; là tư liệu sản xuất thuộc về nhân dân",
-   "question": "Một hợp tác xã quyết định đưa nhà máy, xe lửa, ngân hàng và các tư liệu sản xuất chủ yếu thành tài sản chung của các thành viên, phục vụ nhân dân. Cách làm này phù hợp nhất với đặc trưng nào của xã hội xã hội chủ nghĩa theo Hồ Chí Minh?",
+   "quote": "chủ nghĩa xã hội là chế độ xã hội phát triển cao hơn chủ nghĩa tư bản nên xã hội xã hội chủ nghĩa phải có nền kinh tế phát triển cao hơn nền kinh tế của xã hội tư bản chủ nghĩa",
+   "question": "Một xã viên thắc mắc: “Đã là xã hội chủ nghĩa sao còn phải lo phát triển lực lượng sản xuất hiện đại?”. Trả lời theo Hồ Chí Minh, lý do đúng nhất là gì?",
    "options": [
     {
-     "text": "Đặc trưng kinh tế: chế độ công hữu về tư liệu sản xuất chủ yếu, tư liệu sản xuất thuộc về nhân dân",
+     "text": "Vì chủ nghĩa xã hội là chế độ phát triển cao hơn chủ nghĩa tư bản, nên nền kinh tế phải phát triển cao hơn, dựa trên lực lượng sản xuất hiện đại và công hữu tư liệu sản xuất chủ yếu",
      "correct": true,
-     "why": "Đúng: việc biến tư liệu sản xuất chủ yếu thành của chung, thuộc về nhân dân thể hiện chế độ công hữu – đặc trưng kinh tế của xã hội xã hội chủ nghĩa."
+     "why": "Đúng: Người lập luận chủ nghĩa xã hội phát triển cao hơn chủ nghĩa tư bản nên phải có nền kinh tế phát triển cao hơn nền kinh tế của xã hội tư bản chủ nghĩa, dựa trên lực lượng sản xuất hiện đại và chế độ công hữu tư liệu sản xuất chủ yếu."
     },
     {
-     "text": "Đặc trưng chính trị: nhân dân làm chủ Nhà nước dưới sự lãnh đạo của Đảng",
+     "text": "Vì cần cạnh tranh với các nước tư bản về quân sự và công nghiệp nặng",
      "correct": false,
-     "why": "Sai: đặc trưng chính trị nói về nhân dân làm chủ, không phải về sở hữu tư liệu sản xuất."
+     "why": "Sai: Người không nêu lý do cạnh tranh quân sự; yêu cầu bắt nguồn từ bản chất chế độ xã hội chủ nghĩa phát triển cao hơn."
     },
     {
-     "text": "Đặc trưng văn hóa – đạo đức: không còn người bóc lột người",
+     "text": "Vì lực lượng sản xuất hiện đại tự nó sinh ra quan hệ xã hội chủ nghĩa, không cần cải tạo",
      "correct": false,
-     "why": "Sai: đặc trưng văn hóa – đạo đức nói về trình độ văn hóa, đạo đức và quan hệ xã hội công bằng, không trực tiếp về sở hữu."
+     "why": "Sai: Người còn nói đến quan hệ sản xuất (công hữu tư liệu sản xuất chủ yếu), không cho rằng lực lượng sản xuất tự sinh ra chế độ xã hội chủ nghĩa."
     },
     {
-     "text": "Đặc trưng về chủ thể: nhân dân xây dựng dưới sự lãnh đạo của Đảng",
+     "text": "Vì phát triển kinh tế là mục đích duy nhất, chính trị và văn hóa không quan trọng",
      "correct": false,
-     "why": "Sai: đặc trưng về chủ thể nói về ai xây dựng chủ nghĩa xã hội, không phải về chế độ sở hữu."
+     "why": "Sai: Người xác định đặc trưng trên nhiều lĩnh vực – chính trị, kinh tế, văn hóa - đạo đức, chủ thể xây dựng – không coi kinh tế là duy nhất."
     }
    ]
   },
@@ -1891,30 +1891,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-060",
    "section": "3.3",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội",
-   "page": 97,
+   "page": 98,
    "level": "van-dung",
-   "quote": "ai cũng phải lao động và ai cũng có quyền lao động",
-   "question": "Một cơ quan chỉ nhận người quen vào làm việc, loại trừ người khác dù họ có năng lực, và cho rằng “không làm thì không hưởng là đủ công bằng”. Vận dụng quan điểm Hồ Chí Minh về công bằng, hợp lý trong quan hệ xã hội, nhận xét đúng nhất là:",
+   "quote": "chính nhân dân là chủ thể, là lực lượng quyết định tốc độ xây dựng và sự vững mạnh của chủ nghĩa xã hội",
+   "question": "Một huyện triển khai xây dựng nông thôn mới: cán bộ lập toàn bộ kế hoạch, nhân dân chỉ thực hiện. Theo Hồ Chí Minh về chủ thể xây dựng chủ nghĩa xã hội, nhận xét nào đúng nhất?",
    "options": [
     {
-     "text": "Chưa công bằng: xã hội xã hội chủ nghĩa bảo đảm bình đẳng trước pháp luật, ai cũng phải lao động và ai cũng có quyền lao động",
+     "text": "Cách làm đó chưa đúng: nhân dân là chủ thể, là lực lượng quyết định tốc độ và sự vững mạnh của chủ nghĩa xã hội; Đảng lãnh đạo nhưng phải toàn tâm toàn ý phục vụ nhân dân",
      "correct": true,
-     "why": "Đúng: Người nêu xã hội xã hội chủ nghĩa bảo đảm quyền bình đẳng trước pháp luật, mọi người đoàn kết trên cơ sở bình đẳng về quyền lợi và nghĩa vụ; ai cũng phải lao động và ai cũng có quyền lao động."
+     "why": "Đúng: Người khẳng định chính nhân dân là chủ thể, là lực lượng quyết định tốc độ xây dựng và sự vững mạnh của chủ nghĩa xã hội; đồng thời cần sự lãnh đạo của đảng cách mạng chân chính toàn tâm toàn ý phục vụ nhân dân."
     },
     {
-     "text": "Đã công bằng: vì ai không làm cũng không được hưởng, đúng nguyên tắc phân phối",
+     "text": "Cách làm đó đúng: cán bộ có trình độ nên quyết định thay nhân dân",
      "correct": false,
-     "why": "Sai: nguyên tắc phân phối được áp dụng sau khi mọi người bình đẳng về quyền lao động; dùng nó để biện minh cho việc loại trừ người có năng lực là không công bằng."
+     "why": "Sai: cán bộ có trình độ nhưng nhân dân mới là chủ thể quyết định."
     },
     {
-     "text": "Đã công bằng: vì người quen dễ tin cậy hơn nên được ưu tiên tuyển dụng",
+     "text": "Cách làm đó đúng: nhân dân chỉ là người hưởng thụ thành quả, không cần tham gia xây dựng",
      "correct": false,
-     "why": "Sai: ưu tiên người quen trái với bình đẳng trước pháp luật và bình đẳng về quyền lợi, nghĩa vụ."
+     "why": "Sai: nhân dân vừa xây dựng vừa hưởng thụ, không phải chỉ hưởng thụ."
     },
     {
-     "text": "Chưa công bằng vì ai cũng phải được hưởng như nhau bất kể có lao động hay không",
+     "text": "Cách làm đó sai, nhưng vì Đảng không có vai trò gì trong xây dựng chủ nghĩa xã hội",
      "correct": false,
-     "why": "Sai: Người nêu nguyên tắc làm nhiều hưởng nhiều, không làm không hưởng (trừ người chưa hoặc không còn khả năng lao động), không phải ai cũng hưởng như nhau."
+     "why": "Sai: Người khẳng định cần có sự lãnh đạo của đảng cách mạng chân chính của giai cấp công nhân."
     }
    ]
   },
@@ -1922,30 +1922,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-061",
    "section": "3.4",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam",
-   "page": 99,
+   "page": 100,
    "level": "nho",
-   "quote": "Chế độ ta là chế độ dân chủ. Tức là nhân dân làm chủ",
-   "question": "Theo Hồ Chí Minh, mục tiêu về chế độ chính trị của chủ nghĩa xã hội ở Việt Nam là gì?",
+   "quote": "Theo Người, “kinh tế quốc doanh là hình thức sở hữu của toàn dân, nó lãnh đạo nền kinh tế quốc dân",
+   "question": "Theo Hồ Chí Minh, cặp hình thức sở hữu nào tương ứng đúng với kinh tế quốc doanh và kinh tế hợp tác xã?",
    "options": [
     {
-     "text": "Xây dựng chế độ dân chủ, nhân dân làm chủ",
+     "text": "Kinh tế quốc doanh – sở hữu toàn dân; kinh tế hợp tác xã – sở hữu tập thể của nhân dân lao động",
      "correct": true,
-     "why": "Đúng: Hồ Chí Minh khẳng định “Chế độ ta là chế độ dân chủ. Tức là nhân dân làm chủ”, nên mục tiêu chính trị là xây dựng chế độ dân chủ."
+     "why": "Đúng: giáo trình nêu kinh tế quốc doanh là hình thức sở hữu của toàn dân, còn kinh tế hợp tác xã là hình thức sở hữu tập thể của nhân dân lao động."
     },
     {
-     "text": "Xây dựng chế độ công bằng, văn minh",
+     "text": "Kinh tế quốc doanh – sở hữu tập thể; kinh tế hợp tác xã – sở hữu toàn dân của nhân dân",
      "correct": false,
-     "why": "Đây là nội dung thuộc mục tiêu về quan hệ xã hội, không phải mục tiêu về chế độ chính trị."
+     "why": "Sai: đây là hai hình thức bị hoán đổi; quốc doanh thuộc sở hữu toàn dân, hợp tác xã thuộc sở hữu tập thể của nhân dân lao động."
     },
     {
-     "text": "Xây dựng nền kinh tế phát triển cao",
+     "text": "Kinh tế quốc doanh – sở hữu toàn dân; kinh tế hợp tác xã – sở hữu toàn dân của nhân dân",
      "correct": false,
-     "why": "Đây là mục tiêu về kinh tế, không phải mục tiêu về chế độ chính trị."
+     "why": "Sai: hợp tác xã không phải sở hữu toàn dân mà là sở hữu tập thể của nhân dân lao động."
     },
     {
-     "text": "Xây dựng nền văn hóa dân tộc, khoa học, đại chúng",
+     "text": "Kinh tế quốc doanh – sở hữu tập thể; kinh tế hợp tác xã – sở hữu tập thể của nhân dân lao động",
      "correct": false,
-     "why": "Đây là mục tiêu về văn hóa, không phải mục tiêu về chế độ chính trị."
+     "why": "Sai: kinh tế quốc doanh là sở hữu của toàn dân, không phải sở hữu tập thể."
     }
    ]
   },
@@ -1953,30 +1953,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-062",
    "section": "3.4",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam",
-   "page": 100,
-   "level": "nho",
-   "quote": "Mục tiêu về văn hóa: Phải xây dựng được nền văn hóa mang tính dân tộc, khoa học, đại chúng",
-   "question": "Theo Hồ Chí Minh, nền văn hóa cần xây dựng trong chủ nghĩa xã hội ở Việt Nam mang tính chất nào?",
+   "page": 103,
+   "level": "hieu",
+   "quote": "phải bảo đảm Tợi ích của dân, dân chủ của dân, sức mạnh đoàn kết toàn dân",
+   "question": "Hồ Chí Minh xác định những động lực hàng đầu của chủ nghĩa xã hội là gì?",
    "options": [
     {
-     "text": "Dân tộc, khoa học, đại chúng",
+     "text": "Lợi ích của dân, dân chủ của dân, sức mạnh đoàn kết toàn dân",
      "correct": true,
-     "why": "Đúng: Người xác định xây dựng nền văn hóa mang tính dân tộc, khoa học, đại chúng, đồng thời tiếp thu tinh hoa văn hóa của nhân loại."
+     "why": "Đúng: giáo trình nêu lợi ích của dân, dân chủ của dân, sức mạnh đoàn kết toàn dân là những động lực hàng đầu của chủ nghĩa xã hội."
     },
     {
-     "text": "Hiện đại, hội nhập, thị trường",
+     "text": "Lợi ích của dân, sự lãnh đạo của Đảng, sự giúp đỡ của các nước anh em",
      "correct": false,
-     "why": "Đây không phải các tính chất Người nêu; tính chất được xác định là dân tộc, khoa học, đại chúng."
+     "why": "Sai: sự lãnh đạo của Đảng giữ vai trò quyết định trong hoạt động của các tổ chức, còn sự giúp đỡ quốc tế không thuộc bộ ba động lực hàng đầu được nêu."
     },
     {
-     "text": "Truyền thống, bảo thủ, khép kín",
+     "text": "Dân chủ của dân, khoa học – kỹ thuật tiên tiến, nguồn ngoại lực quốc tế",
      "correct": false,
-     "why": "Trái với yêu cầu vừa phát triển truyền thống tốt đẹp vừa hấp thụ những cái mới của văn hóa tiến bộ thế giới."
+     "why": "Sai: khoa học – kỹ thuật và ngoại lực là những yếu tố khác của hệ thống động lực, không nằm trong bộ ba được xác định là hàng đầu."
     },
     {
-     "text": "Khoa học, kỹ thuật, công nghiệp",
+     "text": "Sức mạnh đoàn kết toàn dân, nội lực dân tộc, sự quản lý của Nhà nước",
      "correct": false,
-     "why": "Đây là các yếu tố phát triển kinh tế – kỹ thuật, không phải tính chất của nền văn hóa mà Người xác định."
+     "why": "Sai: nội lực dân tộc là nhân dân giữ vai trò quyết định, nhưng bộ ba động lực hàng đầu được nêu là lợi ích của dân, dân chủ của dân và đoàn kết toàn dân."
     }
    ]
   },
@@ -1984,30 +1984,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-063",
    "section": "3.4",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam",
-   "page": 102,
-   "level": "nho",
-   "quote": "giữ vai trò quyết định là nội lực dân tộc, là nhân dân",
-   "question": "Trong hệ thống động lực thúc đẩy tiến trình cách mạng xã hội chủ nghĩa, Hồ Chí Minh xác định yếu tố nào giữ vai trò quyết định?",
+   "page": 100,
+   "level": "hieu",
+   "quote": "Chế độ chính trị và kinh tế của xã hội là nền tảng và quyết định tính chất của văn hóa",
+   "question": "Hồ Chí Minh xác định mối quan hệ giữa văn hóa với chính trị và kinh tế như thế nào?",
    "options": [
     {
-     "text": "Nội lực dân tộc, nhân dân",
+     "text": "Chính trị và kinh tế là nền tảng, quyết định tính chất của văn hóa; văn hóa góp phần thực hiện mục tiêu của chính trị và kinh tế",
      "correct": true,
-     "why": "Đúng: Người cho rằng các động lực đều quan trọng và có quan hệ biện chứng, nhưng giữ vai trò quyết định là nội lực dân tộc, là nhân dân."
+     "why": "Đúng: đây là mối quan hệ biện chứng – chính trị và kinh tế quyết định tính chất văn hóa, còn văn hóa góp phần thực hiện mục tiêu của chính trị và kinh tế."
     },
     {
-     "text": "Ngoại lực và sự giúp đỡ của các nước anh em",
+     "text": "Văn hóa là nền tảng, quyết định tính chất của chính trị và kinh tế; chính trị và kinh tế phục vụ văn hóa",
      "correct": false,
-     "why": "Ngoại lực là một phần trong hệ thống động lực, nhưng không giữ vai trò quyết định theo Người."
+     "why": "Sai: giáo trình nói chính trị và kinh tế mới là nền tảng quyết định tính chất của văn hóa, không phải ngược lại."
     },
     {
-     "text": "Vốn, kỹ thuật và máy móc hiện đại",
+     "text": "Chính trị quyết định kinh tế và văn hóa; văn hóa không có tác động trở lại với chính trị, kinh tế",
      "correct": false,
-     "why": "Đây là những yếu tố vật chất cụ thể, không được Người xác định là động lực quyết định."
+     "why": "Sai: văn hóa vẫn có tác động trở lại vì nó góp phần thực hiện mục tiêu của chính trị và kinh tế."
     },
     {
-     "text": "Hệ thống pháp luật và bộ máy hành chính",
+     "text": "Văn hóa và kinh tế quyết định chính trị; chính trị chỉ là kết quả của phát triển văn hóa",
      "correct": false,
-     "why": "Pháp luật và bộ máy là công cụ quản lý, không phải yếu tố quyết định trong hệ thống động lực."
+     "why": "Sai: giáo trình không đặt chính trị ở vị trí kết quả phụ; chính trị và kinh tế cùng là nền tảng quyết định tính chất văn hóa."
     }
    ]
   },
@@ -2015,30 +2015,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-064",
    "section": "3.4",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam",
-   "page": 100,
-   "level": "nho",
-   "quote": "Kinh tế hợp tác xã là hình thức sở hữu tập thể của nhân dân lao động",
-   "question": "Theo Hồ Chí Minh, kinh tế hợp tác xã là hình thức sở hữu của ai?",
+   "page": 101,
+   "level": "hieu",
+   "quote": "ta có câu: Có thực mới vực được đạo; vì thế kinh tế phải đi trước",
+   "question": "Khi viện dẫn câu “Có thực mới vực được đạo; vì thế kinh tế phải đi trước”, Hồ Chí Minh muốn làm rõ điều gì?",
    "options": [
     {
-     "text": "Sở hữu tập thể của nhân dân lao động",
+     "text": "Kinh tế là điều kiện vật chất để phát triển văn hóa, nên trong quan hệ kinh tế – văn hóa phải ưu tiên phát triển kinh tế",
      "correct": true,
-     "why": "Đúng: Người viết “Kinh tế hợp tác xã là hình thức sở hữu tập thể của nhân dân lao động” và chủ trương khuyến khích, hướng dẫn nó phát triển."
+     "why": "Đúng: câu tục ngữ được dùng để nhấn mạnh kinh tế phải đi trước vì muốn phát triển văn hóa cần có cơ sở vật chất."
     },
     {
-     "text": "Sở hữu toàn dân",
+     "text": "Văn hóa là điều kiện để phát triển kinh tế, nên phải phát triển văn hóa trước rồi mới phát triển kinh tế",
      "correct": false,
-     "why": "Đây là hình thức sở hữu của kinh tế quốc doanh, không phải của hợp tác xã."
+     "why": "Sai: Hồ Chí Minh nói “kinh tế phải đi trước”, tức đặt kinh tế trước văn hóa trong thứ tự phát triển, không phải ngược lại."
     },
     {
-     "text": "Sở hữu tư nhân của giai cấp tư sản",
+     "text": "Kinh tế và văn hóa là hai lĩnh vực độc lập, không có quan hệ ràng buộc lẫn nhau",
      "correct": false,
-     "why": "Trái với nội dung giáo trình: hợp tác xã là sở hữu tập thể của nhân dân lao động."
+     "why": "Sai: giáo trình khẳng định kinh tế và văn hóa có quan hệ biện chứng, không phải hai lĩnh vực độc lập."
     },
     {
-     "text": "Sở hữu hỗn hợp giữa Nhà nước và tư nhân",
+     "text": "Văn hóa quyết định tính chất của kinh tế, nên phải hoàn thành cách mạng văn hóa trước",
      "correct": false,
-     "why": "Giáo trình không nêu hình thức này; nó phân biệt sở hữu toàn dân (quốc doanh) với sở hữu tập thể (hợp tác xã)."
+     "why": "Sai: chính trị và kinh tế mới là nền tảng quyết định tính chất văn hóa; hơn nữa Người nói kinh tế phải đi trước."
     }
    ]
   },
@@ -2046,30 +2046,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-065",
    "section": "3.4",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam",
-   "page": 100,
+   "page": 101,
    "level": "hieu",
-   "quote": "Chế độ chính trị và kinh tế của xã hội là nền tảng và quyết định tính chất của văn hóa",
-   "question": "Trong quan niệm của Hồ Chí Minh về mối quan hệ giữa văn hóa với chính trị và kinh tế, yếu tố nào là nền tảng và quyết định tính chất của văn hóa?",
+   "quote": "văn hóa phải xã hội chủ nghĩa về nội dung và dân tộc về hình thức",
+   "question": "Theo Hồ Chí Minh, nền văn hóa phục vụ sự nghiệp cách mạng xã hội chủ nghĩa phải có đặc trưng nào?",
    "options": [
     {
-     "text": "Chế độ chính trị và kinh tế của xã hội",
+     "text": "Mang nội dung xã hội chủ nghĩa và hình thức dân tộc",
      "correct": true,
-     "why": "Đúng: Người xác định chế độ chính trị và kinh tế của xã hội là nền tảng và quyết định tính chất của văn hóa."
+     "why": "Đúng: giáo trình dẫn lời Hồ Chí Minh: văn hóa phải xã hội chủ nghĩa về nội dung và dân tộc về hình thức."
     },
     {
-     "text": "Truyền thống văn hóa lâu đời của dân tộc",
+     "text": "Mang nội dung dân tộc và hình thức xã hội chủ nghĩa",
      "correct": false,
-     "why": "Truyền thống được kế thừa, phát huy nhưng không phải yếu tố Người coi là nền tảng quyết định tính chất văn hóa."
+     "why": "Sai: đây là cách đảo ngược – nội dung phải xã hội chủ nghĩa, còn hình thức là dân tộc."
     },
     {
-     "text": "Trình độ khoa học – kỹ thuật của nhân loại",
+     "text": "Mang nội dung khoa học và hình thức đại chúng",
      "correct": false,
-     "why": "Khoa học – kỹ thuật là thành tựu cần hấp thụ, không phải cái quyết định tính chất văn hóa theo Người."
+     "why": "Sai: khoa học và đại chúng là tính chất của nền văn hóa Việt Nam cần xây dựng, nhưng câu nói về nội dung – hình thức là xã hội chủ nghĩa và dân tộc."
     },
     {
-     "text": "Ý thức đạo đức của mỗi cá nhân",
+     "text": "Mang nội dung đại chúng và hình thức khoa học",
      "correct": false,
-     "why": "Đạo đức là một mặt của văn hóa, không phải nền tảng quyết định tính chất của toàn bộ nền văn hóa."
+     "why": "Sai: đây là sự ghép sai các tính chất; không phải điều Hồ Chí Minh khẳng định về nội dung và hình thức của văn hóa."
     }
    ]
   },
@@ -2077,30 +2077,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-066",
    "section": "3.4",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam",
-   "page": 100,
-   "level": "hieu",
-   "quote": "còn văn hóa góp phần thực hiện mục tiêu của chính trị và kinh tế",
-   "question": "Theo Hồ Chí Minh, khi chế độ chính trị và kinh tế quyết định tính chất của văn hóa thì ngược lại, văn hóa có vai trò gì?",
+   "page": 102,
+   "level": "nho",
+   "quote": "nghiêm cấm lợi dụng các quyển tự do dân chủ để xâm phạm đến lợi ích của Nhà nước, của nhân dân",
+   "question": "Nhà nước bảo đảm quyền tự do dân chủ cho công dân, nhưng Hồ Chí Minh yêu cầu nghiêm cấm điều gì?",
    "options": [
     {
-     "text": "Góp phần thực hiện mục tiêu của chính trị và kinh tế",
+     "text": "Lợi dụng các quyền tự do dân chủ để xâm phạm đến lợi ích của Nhà nước, của nhân dân",
      "correct": true,
-     "why": "Đúng: Người nhấn mạnh mối quan hệ biện chứng – văn hóa góp phần thực hiện mục tiêu của chính trị và kinh tế."
+     "why": "Đúng: giáo trình nêu Nhà nước bảo đảm tự do dân chủ nhưng nghiêm cấm lợi dụng các quyền đó để xâm phạm lợi ích của Nhà nước, của nhân dân."
     },
     {
-     "text": "Quyết định toàn bộ đường lối chính trị của xã hội",
+     "text": "Lợi dụng các quyền tự do dân chủ để phê bình cán bộ, cơ quan Nhà nước",
      "correct": false,
-     "why": "Sai: cái quyết định tính chất văn hóa là chính trị và kinh tế; văn hóa chỉ góp phần thực hiện mục tiêu."
+     "why": "Sai: phê bình cán bộ, cơ quan Nhà nước là việc làm được khuyến khích trong khuôn khổ dân chủ, không phải điều bị nghiêm cấm."
     },
     {
-     "text": "Chỉ phản ánh xã hội, không tác động trở lại",
+     "text": "Lợi dụng các quyền tự do dân chủ để thành lập các hội, đoàn thể quần chúng",
      "correct": false,
-     "why": "Sai: Người nói văn hóa góp phần thực hiện mục tiêu chính trị, kinh tế, tức là có tác động trở lại."
+     "why": "Sai: lập hội là một quyền tự do dân chủ được Nhà nước bảo đảm cho công dân."
     },
     {
-     "text": "Hoàn toàn độc lập với chính trị và kinh tế",
+     "text": "Lợi dụng các quyền tự do dân chủ để bày tỏ ý kiến tại các cuộc hội họp",
      "correct": false,
-     "why": "Sai: Người xác lập quan hệ biện chứng, gắn bó giữa văn hóa với chính trị và kinh tế."
+     "why": "Sai: hội họp và bày tỏ ý kiến là những quyền tự do dân chủ hợp pháp, không thuộc điều bị nghiêm cấm."
     }
    ]
   },
@@ -2108,30 +2108,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-067",
    "section": "3.4",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam",
-   "page": 104,
+   "page": 102,
    "level": "hieu",
-   "quote": "lợi ích của dân, dân chủ của dân, đoàn kết toàn dân gắn bó hữu cơ với nhau, là cơ sở, tiền đề của nhau",
-   "question": "Hồ Chí Minh quan niệm lợi ích của dân, dân chủ của dân và đoàn kết toàn dân có quan hệ với nhau như thế nào?",
+   "quote": "giữ vai trò quyết định là nội lực dân tộc, là nhân dân",
+   "question": "Trong hệ thống động lực của chủ nghĩa xã hội, Hồ Chí Minh cho rằng yếu tố nào giữ vai trò quyết định?",
    "options": [
     {
-     "text": "Gắn bó hữu cơ, là cơ sở, tiền đề của nhau",
+     "text": "Nội lực dân tộc, mà cốt lõi là nhân dân và sức mạnh đoàn kết",
      "correct": true,
-     "why": "Đúng: Người coi chúng gắn bó hữu cơ, là cơ sở, tiền đề của nhau, tạo nên những động lực mạnh mẽ của chủ nghĩa xã hội."
+     "why": "Đúng: giáo trình khẳng định trong các động lực thì giữ vai trò quyết định là nội lực dân tộc, là nhân dân."
     },
     {
-     "text": "Độc lập, có thể tách rời nhau trong từng giai đoạn",
+     "text": "Ngoại lực, mà trước hết là sự giúp đỡ của các nước anh em",
      "correct": false,
-     "why": "Sai: Người khẳng định chúng gắn bó hữu cơ và lợi ích của dân với dân chủ của dân không thể tách rời."
+     "why": "Sai: ngoại lực là một phần của hệ thống động lực nhưng không giữ vai trò quyết định."
     },
     {
-     "text": "Chỉ phát huy tác dụng khi có ngoại lực hỗ trợ",
+     "text": "Khoa học – kỹ thuật tiên tiến cùng máy móc, phương tiện lao động hiện đại",
      "correct": false,
-     "why": "Sai: Người nhấn mạnh nội lực dân tộc, nhân dân giữ vai trò quyết định, không phụ thuộc vào ngoại lực."
+     "why": "Sai: máy móc, kỹ thuật là điều kiện vật chất, không được nêu là động lực giữ vai trò quyết định."
     },
     {
-     "text": "Ngang hàng nhau nhưng không có liên hệ với nhau",
+     "text": "Lợi ích cá nhân của từng người lao động trong xã hội",
      "correct": false,
-     "why": "Sai: Chúng có quan hệ biện chứng, là cơ sở, tiền đề của nhau chứ không tách rời."
+     "why": "Sai: lợi ích cá nhân đúng đắn nằm trong lợi ích tập thể; yếu tố quyết định được nêu là nội lực dân tộc, là nhân dân."
     }
    ]
   },
@@ -2140,29 +2140,29 @@ window.TTHCM_DATA.chapters[3] = {
    "section": "3.4",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam",
    "page": 104,
-   "level": "hieu",
+   "level": "van-dung",
    "quote": "Đẳng như người cầm lái, người cầm lái có vững thì thuyền mới chạy",
-   "question": "Hình ảnh “Đảng như người cầm lái, người cầm lái có vững thì thuyền mới chạy” của Hồ Chí Minh nhằm khẳng định điều gì?",
+   "question": "Một địa phương chủ trương để Nhà nước tự quyết mọi công việc lớn, còn Đảng chỉ lo công tác tư tưởng của cán bộ. Vận dụng hình ảnh “người cầm lái” của Hồ Chí Minh, nhận định nào đúng?",
    "options": [
     {
-     "text": "Sự lãnh đạo của Đảng Cộng sản giữ vai trò quyết định đối với sự nghiệp cách mạng",
+     "text": "Sai: Đảng giữ vai trò lãnh đạo quyết định; Nhà nước quản lý xã hội và các tổ chức hoạt động dưới sự lãnh đạo của Đảng",
      "correct": true,
-     "why": "Đúng: Người so sánh Đảng với người cầm lái để khẳng định sự lãnh đạo của Đảng là nhân tố quyết định."
+     "why": "Đúng: Hồ Chí Minh ví Đảng như người cầm lái, khẳng định sự lãnh đạo của Đảng giữ vai trò quyết định; Nhà nước quản lý xã hội để biến đường lối của Đảng thành hiện thực."
     },
     {
-     "text": "Nhà nước là tổ chức duy nhất lãnh đạo xã hội",
+     "text": "Đúng: Nhà nước đại diện cho ý chí, quyền lực của nhân dân nên phải tự quyết mọi công việc lớn",
      "correct": false,
-     "why": "Sai: Nhà nước đại diện cho ý chí và quyền lực của nhân dân, quản lý xã hội dưới sự lãnh đạo của Đảng."
+     "why": "Sai: Nhà nước đại diện ý chí, quyền lực của nhân dân và quản lý xã hội, nhưng không vì thế mà thay thế vai trò lãnh đạo của Đảng."
     },
     {
-     "text": "Các tổ chức chính trị – xã hội thay thế Đảng để quản lý đất nước",
+     "text": "Đúng: Đảng chỉ là tổ chức lo tư tưởng, không có chức năng quản lý xã hội nên phải đứng ngoài",
      "correct": false,
-     "why": "Sai: Các tổ chức chính trị – xã hội hoạt động dưới sự lãnh đạo của Đảng, quản lý của Nhà nước."
+     "why": "Sai: Đảng không chỉ lo tư tưởng mà là người lãnh đạo quyết định toàn bộ tiến trình cách mạng; Nhà nước là công cụ quản lý dưới sự lãnh đạo của Đảng."
     },
     {
-     "text": "Chỉ cần đoàn kết toàn dân, không cần tổ chức lãnh đạo",
+     "text": "Sai: các tổ chức chính trị – xã hội mới là người quyết định thay cho Nhà nước trong mọi việc",
      "correct": false,
-     "why": "Sai: Đoàn kết là động lực quan trọng nhưng Người vẫn xác định sự lãnh đạo của Đảng là quyết định."
+     "why": "Sai: các tổ chức chính trị – xã hội hoạt động dưới sự lãnh đạo của Đảng và quản lý của Nhà nước, không thay thế Nhà nước."
     }
    ]
   },
@@ -2170,30 +2170,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-069",
    "section": "3.4",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam",
-   "page": 105,
-   "level": "nho",
-   "quote": "Chủ nghĩa cá nhân; quan liêu, mệnh lệnh; tham ô, lãng phí; bảo thủ, rụt rẻ.",
-   "question": "Trong bài nói chuyện năm 1961 về tư tưởng và tác phong xã hội chủ nghĩa, Hồ Chí Minh liệt kê những tư tưởng, tác phong xấu cần chống là gì?",
+   "page": 100,
+   "level": "van-dung",
+   "quote": "còn văn hóa góp phần thực hiện mục tiêu của chính trị và kinh tế",
+   "question": "Một cán bộ cho rằng: “Chỉ cần kinh tế phát triển, văn hóa tự khắc tiến bộ, không cần đầu tư cho văn hóa.” Vận dụng tư tưởng Hồ Chí Minh về quan hệ văn hóa – kinh tế – chính trị, đánh giá nào đúng?",
    "options": [
     {
-     "text": "Chủ nghĩa cá nhân; quan liêu, mệnh lệnh; tham ô, lãng phí; bảo thủ, rụt rẻ",
+     "text": "Không đúng: kinh tế phải đi trước, nhưng văn hóa còn góp phần thực hiện mục tiêu của chính trị và kinh tế",
      "correct": true,
-     "why": "Đúng: Đây là bốn nhóm tư tưởng, tác phong xấu Người yêu cầu phải chống lại."
+     "why": "Đúng: Hồ Chí Minh khẳng định quan hệ biện chứng – kinh tế, chính trị quyết định tính chất văn hóa nhưng văn hóa góp phần thực hiện mục tiêu của chính trị và kinh tế, nên không thể buông lỏng văn hóa."
     },
     {
-     "text": "Tinh thần tập thể; cần kiệm; tiến nhanh, tiến mạnh",
+     "text": "Đúng hoàn toàn: Hồ Chí Minh đã nói “Có thực mới vực được đạo”, nên văn hóa chỉ là hệ quả phụ",
      "correct": false,
-     "why": "Sai: Đây là những tư tưởng, tác phong tốt cần bồi dưỡng, không phải cần chống."
+     "why": "Sai: “Có thực mới vực được đạo” nói về việc kinh tế phải đi trước trong phát triển kinh tế và văn hóa, không nói văn hóa là hệ quả phụ."
     },
     {
-     "text": "Ý thức làm chủ nhà nước; quan điểm phục vụ sản xuất",
+     "text": "Đúng: chính trị và kinh tế quyết định tính chất văn hóa nên văn hóa không tác động trở lại",
      "correct": false,
-     "why": "Sai: Đây là những phẩm chất mới cần xây dựng."
+     "why": "Sai: quyết định tính chất không đồng nghĩa với việc văn hóa không tác động trở lại; giáo trình nêu rõ văn hóa góp phần thực hiện mục tiêu chính trị, kinh tế."
     },
     {
-     "text": "Đoàn kết toàn dân; tôn trọng con người; dân chủ",
+     "text": "Không đúng: văn hóa mới quyết định tính chất của chính trị và kinh tế, còn kinh tế chỉ là điều kiện",
      "correct": false,
-     "why": "Sai: Đây là những giá trị cần phát huy, không nằm trong danh mục cần chống."
+     "why": "Sai: giáo trình nói chính trị và kinh tế là nền tảng, quyết định tính chất văn hóa; đảo ngược quan hệ này là không đúng."
     }
    ]
   },
@@ -2201,30 +2201,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-070",
    "section": "3.4",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam",
-   "page": 99,
+   "page": 105,
    "level": "van-dung",
-   "quote": "các cấp chính quyền do dân cử ra, các tổ chức đoàn thể do dân tổ chức nên",
-   "question": "Một chính quyền xã tự quyết mọi việc mà không hỏi ý kiến nhân dân, lý do được đưa ra là “cán bộ đã được dân bầu nên có toàn quyền thay dân quyết định”. Vận dụng tư tưởng Hồ Chí Minh về chế độ dân chủ, nhận định nào đúng nhất?",
+   "quote": "Muốn xây dựng chủ nghĩa xã hội, trước hết cần có những con người xã hội chủ nghĩa",
+   "question": "Một cán bộ chủ trương: “Cứ xây dựng nhà máy hiện đại, con người sẽ tự đổi theo điều kiện mới.” Theo tư tưởng Hồ Chí Minh, chủ trương ấy bỏ qua yêu cầu gì trước hết?",
    "options": [
     {
-     "text": "Không đúng: dân là chủ, quyền hạn đều của dân; chính quyền do dân cử ra phải phục vụ và chịu sự làm chủ của dân",
+     "text": "Phải có những con người xã hội chủ nghĩa, với tư tưởng và tác phong xã hội chủ nghĩa",
      "correct": true,
-     "why": "Đúng: Người nêu tất cả quyền hạn đều của dân, chính quyền do dân cử ra, đoàn thể do dân tổ chức, nên cán bộ không thể đứng trên dân."
+     "why": "Đúng: Hồ Chí Minh khẳng định muốn xây dựng chủ nghĩa xã hội, trước hết cần có những con người xã hội chủ nghĩa, có tư tưởng và tác phong xã hội chủ nghĩa."
     },
     {
-     "text": "Đúng, vì cán bộ được dân bầu thì đương nhiên được thay mặt dân quyết định mọi việc",
+     "text": "Phải có trình độ khoa học – kỹ thuật tiên tiến và máy móc hiện đại",
      "correct": false,
-     "why": "Sai: Người nhấn mạnh dân là chủ và cán bộ phải chịu sự kiểm tra của dân, không có toàn quyền thay dân."
+     "why": "Sai: khoa học – kỹ thuật tiên tiến là điều kiện vật chất mà chủ trương trên đã tính đến, không phải điều bị bỏ qua."
     },
     {
-     "text": "Đúng, vì nhân dân không có trình độ tham gia quản lý các công việc chung",
+     "text": "Phải có cơ chế quản lý kinh tế hiện đại và đội ngũ chuyên gia giỏi",
      "correct": false,
-     "why": "Sai: Người đòi hỏi bồi dưỡng để nhân dân có tri thức, năng lực làm chủ, không coi nhân dân là không có trình độ."
+     "why": "Sai: quản lý và chuyên gia là cần thiết nhưng không phải yêu cầu “trước hết” mà Hồ Chí Minh nêu về con người xã hội chủ nghĩa."
     },
     {
-     "text": "Không đúng, vì chính quyền phải do cấp trên chỉ định mới hợp pháp",
+     "text": "Phải có sự đoàn kết quốc tế và sự giúp đỡ của các nước xã hội chủ nghĩa",
      "correct": false,
-     "why": "Sai: Người khẳng định chính quyền do dân cử ra, không phải do cấp trên chỉ định."
+     "why": "Sai: đoàn kết quốc tế là một nguồn lực, không phải điều trước hết trong quan điểm về xây dựng con người xã hội chủ nghĩa."
     }
    ]
   },
@@ -2232,30 +2232,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-071",
    "section": "3.4",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam",
-   "page": 100,
-   "level": "van-dung",
-   "quote": "Muốn tiến lên chủ nghĩa xã hội phải phát triển kinh tế và văn hóa",
-   "question": "Một huyện dồn toàn bộ nguồn lực cho các dự án kinh tế, cắt giảm trường học và thiết chế văn hóa, với lý do “kinh tế phải đi trước”. Vận dụng tư tưởng Hồ Chí Minh về mục tiêu chủ nghĩa xã hội, đánh giá nào đúng nhất?",
+   "page": 105,
+   "level": "nho",
+   "quote": "do Ban Bí thư Trung ương Đẳng triệu tập từ ngày 13 đến ngày 21/3/1961",
+   "question": "Hội nghị bồi dưỡng cán bộ lãnh đạo các cấp toàn miền Bắc, nơi Hồ Chí Minh trình bày chi tiết về tư tưởng, tác phong xã hội chủ nghĩa, được Ban Bí thư Trung ương triệu tập vào thời gian nào?",
    "options": [
     {
-     "text": "Chưa đúng: muốn tiến lên chủ nghĩa xã hội phải phát triển cả kinh tế và văn hóa; văn hóa góp phần thực hiện mục tiêu chính trị, kinh tế",
+     "text": "Từ ngày 13 đến ngày 21/3/1961",
      "correct": true,
-     "why": "Đúng: Người nói “Muốn tiến lên chủ nghĩa xã hội phải phát triển kinh tế và văn hóa”, đồng thời chỉ rõ văn hóa tác động trở lại chính trị và kinh tế."
+     "why": "Đúng: giáo trình ghi rõ hội nghị do Ban Bí thư Trung ương triệu tập từ ngày 13 đến ngày 21/3/1961."
     },
     {
-     "text": "Đúng, vì kinh tế phải đi trước nên có thể tạm gác văn hóa đến khi kinh tế phát triển",
+     "text": "Từ ngày 13 đến ngày 21/5/1961",
      "correct": false,
-     "why": "Sai: Người thừa nhận kinh tế phải đi trước nhưng vẫn yêu cầu phát triển văn hóa song song, không tạm gác."
+     "why": "Sai: tháng 5 không đúng; hội nghị diễn ra trong tháng 3 năm 1961."
     },
     {
-     "text": "Sai hoàn toàn, vì phải phát triển văn hóa trước rồi mới được làm kinh tế",
+     "text": "Từ ngày 21 đến ngày 31/3/1961",
      "correct": false,
-     "why": "Sai: Người nói kinh tế phải đi trước, nhưng đồng thời phải phát triển văn hóa; không đảo ngược hoàn toàn thứ tự."
+     "why": "Sai: khoảng thời gian này đảo và thay đổi các mốc ngày; đúng là từ ngày 13 đến ngày 21."
     },
     {
-     "text": "Không cần đánh giá, vì văn hóa là việc riêng của mỗi gia đình, không thuộc mục tiêu chủ nghĩa xã hội",
+     "text": "Từ ngày 13 đến ngày 21/3/1960",
      "correct": false,
-     "why": "Sai: Văn hóa là một trong các mục tiêu của chủ nghĩa xã hội và là điều kiện cho nhân dân tiến bộ."
+     "why": "Sai: hội nghị diễn ra năm 1961, không phải năm 1960."
     }
    ]
   },
@@ -2265,28 +2265,28 @@ window.TTHCM_DATA.chapters[3] = {
    "sectionTitle": "Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam",
    "page": 105,
    "level": "van-dung",
-   "quote": "có tỉnh thần tập thể xã hội chủ nghĩa và tư tưởng “mình vì mọi người, mọi người vì mình”",
-   "question": "Một trường chính trị thiết kế chương trình bồi dưỡng phẩm chất cho cán bộ theo tư tưởng, tác phong xã hội chủ nghĩa của Hồ Chí Minh. Nội dung nào dưới đây phù hợp nhất?",
+   "quote": "chống lại những tư tưởng, tác phong xấu là: Chủ nghĩa cá nhân; quan liêu, mệnh lệnh; tham ô, lãng phí; bảo thủ, rụt rẻ",
+   "question": "Theo Hồ Chí Minh, để bồi dưỡng con người xã hội chủ nghĩa, bên cạnh việc xây dựng các tư tưởng, tác phong mới cần đồng thời làm gì?",
    "options": [
     {
-     "text": "Bồi dưỡng ý thức làm chủ nhà nước, tinh thần tập thể, “mình vì mọi người, mọi người vì mình”, cần kiệm xây dựng nước nhà",
+     "text": "Chống chủ nghĩa cá nhân, quan liêu – mệnh lệnh, tham ô – lãng phí, bảo thủ – rụt rẻ",
      "correct": true,
-     "why": "Đúng: Đây là những tư tưởng, tác phong mới mà Người khái quát tại Hội nghị bồi dưỡng cán bộ năm 1961."
+     "why": "Đúng: giáo trình liệt kê bốn nhóm tư tưởng, tác phong xấu phải chống: chủ nghĩa cá nhân; quan liêu, mệnh lệnh; tham ô, lãng phí; bảo thủ, rụt rẻ."
     },
     {
-     "text": "Chỉ chú trọng năng lực kỹ thuật, không cần rèn luyện tinh thần tập thể",
+     "text": "Chống chủ nghĩa cá nhân; các tư tưởng, tác phong xấu khác sẽ tự hết",
      "correct": false,
-     "why": "Sai: Người coi trọng cả tư tưởng, tác phong xã hội chủ nghĩa, trong đó có tinh thần tập thể."
+     "why": "Sai: chủ nghĩa cá nhân chỉ là một trong bốn nhóm; quan liêu – mệnh lệnh, tham ô – lãng phí, bảo thủ – rụt rẻ cũng phải chống."
     },
     {
-     "text": "Đặt lợi ích cá nhân lên trên lợi ích tập thể để khuyến khích cạnh tranh",
+     "text": "Chống kẻ địch bên ngoài trước, rồi mới chống kẻ địch bên trong",
      "correct": false,
-     "why": "Sai: Người yêu cầu chống chủ nghĩa cá nhân, hướng tới “mình vì mọi người, mọi người vì mình”."
+     "why": "Sai: tuy phải cảnh giác kẻ địch bên ngoài, nhưng đối với con người xã hội chủ nghĩa phải chống cả kẻ địch bên trong là chủ nghĩa cá nhân cùng các tư tưởng, tác phong xấu nêu trên."
     },
     {
-     "text": "Giữ nguyên nếp làm việc cũ, tránh thay đổi để không phạm sai lầm",
+     "text": "Chống mọi tư tưởng mới để giữ nguyên nếp sống cũ của dân tộc",
      "correct": false,
-     "why": "Sai: Người phê phán bảo thủ, rụt rẻ và đòi hỏi tinh thần tiến nhanh, tiến mạnh, tiến vững chắc."
+     "why": "Sai: phải xây dựng tư tưởng, tác phong mới chứ không giữ nguyên nếp cũ; bảo thủ, rụt rẻ chính là thứ phải chống."
     }
    ]
   },
@@ -2294,30 +2294,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-073",
    "section": "3.4",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam",
-   "page": 105,
-   "level": "van-dung",
-   "quote": "phải chống cả kẻ địch bên trong là chủ nghĩa cá nhân",
-   "question": "Một cơ quan chỉ chú trọng biểu dương gương tốt mà không xử lý các biểu hiện tham ô, lãng phí, quan liêu, bảo thủ của cán bộ. Đối chiếu với tư tưởng Hồ Chí Minh về xây dựng con người xã hội chủ nghĩa, đánh giá nào đúng nhất?",
+   "page": 101,
+   "level": "hieu",
+   "quote": "Mục tiêu về quan hệ xã hội: Phải bảo đảm dân chủ, công bằng, văn minh",
+   "question": "Trong bốn mục tiêu xây dựng chủ nghĩa xã hội ở Việt Nam, mục tiêu nào được Hồ Chí Minh xác định là “bảo đảm dân chủ, công bằng, văn minh”?",
    "options": [
     {
-     "text": "Thiếu cả mặt “chống”: phải đấu tranh loại bỏ tư tưởng, tác phong xấu song song với bồi dưỡng cái tốt",
+     "text": "Mục tiêu về quan hệ xã hội",
      "correct": true,
-     "why": "Đúng: Người dạy phải chống cả kẻ địch bên trong là chủ nghĩa cá nhân và các tư tưởng, tác phong xấu như quan liêu, tham ô, lãng phí, bảo thủ."
+     "why": "Đúng: giáo trình xác định mục tiêu về quan hệ xã hội là phải bảo đảm dân chủ, công bằng, văn minh."
     },
     {
-     "text": "Đúng, vì chỉ cần nêu gương tốt là đủ để mọi người tự sửa chữa",
+     "text": "Mục tiêu về chế độ chính trị",
      "correct": false,
-     "why": "Sai: Người yêu cầu vừa xây vừa chống, không chỉ nêu gương tốt."
+     "why": "Sai: mục tiêu về chế độ chính trị là xây dựng chế độ dân chủ – nhân dân làm chủ, không phải câu “dân chủ, công bằng, văn minh”."
     },
     {
-     "text": "Đúng, vì chống tiêu cực là việc của cơ quan pháp luật, không liên quan đến xây dựng con người",
+     "text": "Mục tiêu về kinh tế",
      "correct": false,
-     "why": "Sai: Người coi chống tư tưởng, tác phong xấu là một phần của xây dựng con người xã hội chủ nghĩa, không khoán cho cơ quan pháp luật."
+     "why": "Sai: mục tiêu kinh tế là nền kinh tế phát triển cao gắn bó mật thiết với mục tiêu chính trị."
     },
     {
-     "text": "Sai, nhưng chỉ vì chưa có hình thức khen thưởng hấp dẫn",
+     "text": "Mục tiêu về văn hóa",
      "correct": false,
-     "why": "Sai: Vấn đề không nằm ở mức khen thưởng mà ở việc thiếu đấu tranh chống các biểu hiện tiêu cực."
+     "why": "Sai: mục tiêu văn hóa là nền văn hóa dân tộc, khoa học, đại chúng và tiếp thu tinh hoa văn hóa nhân loại."
     }
    ]
   },
@@ -2327,28 +2327,28 @@ window.TTHCM_DATA.chapters[3] = {
    "sectionTitle": "Tư tưởng Hồ Chí Minh về thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam",
    "page": 106,
    "level": "nho",
-   "quote": "Đây là thời kỳ cải biến sâu sắc nhất nhưng phức tạp, lâu dài, khó khăn, gian khổ.",
-   "question": "Theo Hồ Chí Minh, tính chất của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là gì?",
+   "quote": "nên nó là công cuộc biến đổi sâu sắc nhất, khó khăn nhất, thậm chí còn khó khăn, phức tạp hơn cả việc đánh giặc",
+   "question": "Hồ Chí Minh đánh giá thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam khó khăn, phức tạp đến mức nào?",
    "options": [
     {
-     "text": "Cải biến sâu sắc nhất, nhưng phức tạp, lâu dài, khó khăn, gian khổ",
+     "text": "Khó khăn, phức tạp hơn cả việc đánh giặc",
      "correct": true,
-     "why": "Đúng: Người mô tả thời kỳ quá độ là thời kỳ cải biến sâu sắc nhất, phức tạp, lâu dài, khó khăn, gian khổ."
+     "why": "Đúng: giáo trình nói rõ đây là công cuộc biến đổi sâu sắc nhất, khó khăn nhất, thậm chí còn khó khăn, phức tạp hơn cả việc đánh giặc."
     },
     {
-     "text": "Ngắn ngủi và đơn giản, vì đã có sự giúp đỡ của các nước anh em",
+     "text": "Khó khăn, phức tạp ngang với việc đánh giặc",
      "correct": false,
-     "why": "Sai: Người nhấn mạnh tính phức tạp, lâu dài, khó khăn chứ không hề nói ngắn ngủi, đơn giản."
+     "why": "Sai: giáo trình dùng chữ “hơn cả việc đánh giặc”, không nói ngang bằng."
     },
     {
-     "text": "Chỉ là thời kỳ khôi phục kinh tế sau chiến tranh",
+     "text": "Khó khăn, phức tạp hơn việc giành chính quyền nhưng kém hơn việc đánh giặc",
      "correct": false,
-     "why": "Sai: Đây là thời kỳ cải biến xã hội cũ thành xã hội mới chưa từng có, không chỉ khôi phục kinh tế."
+     "why": "Sai: giáo trình so sánh trực tiếp với việc đánh giặc, không đặt thang so sánh với việc giành chính quyền."
     },
     {
-     "text": "Duy trì nguyên vẹn những quan hệ xã hội cũ cho ổn định",
+     "text": "Khó khăn, phức tạp chỉ trong thời gian đầu, sau đó sẽ bằng phẳng",
      "correct": false,
-     "why": "Sai: Người nói phải cải biến triệt để nếp sống, thói quen, ý nghĩ và thành kiến cũ."
+     "why": "Sai: thời kỳ quá độ là lâu dài, phức tạp, không thể một sớm một chiều."
     }
    ]
   },
@@ -2356,30 +2356,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-075",
    "section": "3.5",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam",
-   "page": 107,
-   "level": "nho",
-   "quote": "từ một nước nông nghiệp lạc hậu tiến thẳng lên chủ nghĩa xã hội, không trải qua giai đoạn phát triển tư bản chủ nghĩa",
-   "question": "Hồ Chí Minh xác định đặc điểm lớn nhất của thời kỳ quá độ ở Việt Nam là gì?",
+   "page": 106,
+   "level": "hieu",
+   "quote": "phải thay đối triệt để những nếp sống, thói quen, ý nghĩ và thành kiến có gốc rễ sâu xa hàng ngàn năm",
+   "question": "Vì sao Hồ Chí Minh cho rằng tiến lên chủ nghĩa xã hội ở Việt Nam “không thể một sớm một chiều”?",
    "options": [
     {
-     "text": "Từ một nước nông nghiệp lạc hậu tiến thẳng lên chủ nghĩa xã hội, không trải qua giai đoạn phát triển tư bản chủ nghĩa",
+     "text": "Vì phải thay đổi nếp sống, thói quen, ý nghĩ, thành kiến có gốc rễ hàng ngàn năm, xóa bỏ giai cấp bóc lột, đưa nước dốt nát, cực khổ lên văn hóa cao",
      "correct": true,
-     "why": "Đúng: Đây là “đặc điểm to nhất” Người xác định cho thời kỳ quá độ của nước ta."
+     "why": "Đúng: thời kỳ quá độ phải cải biến xã hội cũ thành xã hội mới chưa từng có, thay đổi triệt để nếp sống, thói quen, ý nghĩ, thành kiến gốc rễ hàng ngàn năm, xóa bỏ giai cấp bóc lột nên phải làm dần dần."
     },
     {
-     "text": "Từ một nước công nghiệp hiện đại tiến thẳng lên chủ nghĩa xã hội, không trải qua giai đoạn phát triển tư bản chủ nghĩa",
+     "text": "Vì nước ta đã trải qua giai đoạn phát triển tư bản chủ nghĩa nên còn nhiều tàn dư của giai cấp tư sản để cải tạo",
      "correct": false,
-     "why": "Sai: Việt Nam là nước nông nghiệp lạc hậu, không phải nước công nghiệp hiện đại."
+     "why": "Sai: Việt Nam tiến thẳng lên chủ nghĩa xã hội không trải qua giai đoạn phát triển tư bản chủ nghĩa."
     },
     {
-     "text": "Từ một nước nông nghiệp lạc hậu phải kinh qua giai đoạn phát triển tư bản chủ nghĩa rồi mới lên chủ nghĩa xã hội",
+     "text": "Vì phải chờ các nước xã hội chủ nghĩa anh em xây dựng xong để học tập kinh nghiệm và nhận viện trợ",
      "correct": false,
-     "why": "Sai: Người nói tiến thẳng, không trải qua giai đoạn phát triển tư bản chủ nghĩa."
+     "why": "Sai: khó khăn là do tính chất cải biến sâu sắc trong điều kiện nước nông nghiệp lạc hậu, không phải do phải chờ các nước anh em."
     },
     {
-     "text": "Từ một nước thuộc địa nửa phong kiến tiến thẳng lên chủ nghĩa cộng sản, bỏ qua cả giai đoạn xây dựng chủ nghĩa xã hội",
+     "text": "Vì giai cấp bóc lột vẫn còn nắm chính quyền và nhân dân chưa giành được độc lập dân tộc",
      "correct": false,
-     "why": "Sai: Người xác định tiến lên chủ nghĩa xã hội, không phải bỏ qua giai đoạn xây dựng chủ nghĩa xã hội."
+     "why": "Sai: nhân dân đã giành được chính quyền và mới thoát khỏi ách thực dân, phong kiến; nhiệm vụ bây giờ là cải tạo và xây dựng."
     }
    ]
   },
@@ -2387,30 +2387,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-076",
    "section": "3.5",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam",
-   "page": 106,
+   "page": 108,
    "level": "hieu",
-   "quote": "công cuộc biến đổi sâu sắc nhất, khó khăn nhất, thậm chí còn khó khăn, phức tạp hơn cả việc đánh giặc",
-   "question": "Vì sao Hồ Chí Minh cho rằng thời kỳ quá độ là công cuộc biến đổi khó khăn, phức tạp hơn cả việc đánh giặc?",
+   "quote": "Giữa cải tạo và xây dựng thì xây dựng là nhiệm vụ chủ chốt và lâu dài",
+   "question": "Về nhiệm vụ kinh tế của thời kỳ quá độ, cách diễn đạt nào đúng với quan điểm Hồ Chí Minh?",
    "options": [
     {
-     "text": "Vì phải cải biến sâu sắc xã hội cũ, thay đổi nếp sống, thói quen, thành kiến ngàn năm, xóa bỏ giai cấp bóc lột và biến nước dốt nát thành nước văn hóa cao",
+     "text": "Cải tạo kinh tế cũ và xây dựng kinh tế mới là nhiệm vụ quan trọng nhất; giữa cải tạo và xây dựng thì xây dựng là chủ chốt, lâu dài",
      "correct": true,
-     "why": "Đúng: Người chỉ ra chính những việc phải làm đó – cải biến triệt để nếp sống, thói quen, ý nghĩ, xóa bỏ giai cấp bóc lột, biến đổi cả xã hội – nên khó khăn hơn đánh giặc."
+     "why": "Đúng: giáo trình xác định nhiệm vụ quan trọng nhất là cải tạo nền kinh tế cũ, xây dựng nền kinh tế mới; đồng thời nêu xây dựng là nhiệm vụ chủ chốt và lâu dài."
     },
     {
-     "text": "Vì phải chiến đấu chống đội quân xâm lược được trang bị vũ khí hiện đại và đông đảo hơn hẳn",
+     "text": "Xây dựng kinh tế mới là nhiệm vụ quan trọng nhất; giữa xây dựng và cải tạo thì cải tạo là chủ chốt, lâu dài",
      "correct": false,
-     "why": "Sai: Người so sánh với đánh giặc để nhấn mạnh độ khó của cải biến xã hội, không phải vì có quân xâm lược mạnh hơn."
+     "why": "Sai: đã đảo hai vế – theo giáo trình, xây dựng mới là nhiệm vụ chủ chốt và lâu dài."
     },
     {
-     "text": "Vì phải chờ nhân dân các nước khác hoàn thành cách mạng rồi mới tiến hành biến đổi xã hội",
+     "text": "Cải tạo kinh tế cũ là nhiệm vụ chủ chốt, lâu dài; xây dựng kinh tế mới chỉ là điều kiện trước mắt",
      "correct": false,
-     "why": "Sai: Người chủ trương phát huy nội lực dân tộc, không chờ đợi nước khác."
+     "why": "Sai: giáo trình khẳng định xây dựng, không phải cải tạo, là nhiệm vụ chủ chốt và lâu dài."
     },
     {
-     "text": "Vì phải khôi phục lại những nếp sống, thói quen và thành kiến cũ cho phù hợp với xã hội mới",
+     "text": "Cải tạo và xây dựng là hai nhiệm vụ ngang nhau, không nhiệm vụ nào được coi là chủ chốt",
      "correct": false,
-     "why": "Sai: Người đòi thay đổi triệt để, xóa bỏ chứ không khôi phục nếp sống và thành kiến cũ."
+     "why": "Sai: giáo trình phân biệt rõ hai nhiệm vụ và xác định xây dựng là nhiệm vụ chủ chốt."
     }
    ]
   },
@@ -2419,29 +2419,29 @@ window.TTHCM_DATA.chapters[3] = {
    "section": "3.5",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam",
    "page": 108,
-   "level": "hieu",
-   "quote": "vì đây là bản chất của chủ nghĩa xã hội",
-   "question": "Theo Hồ Chí Minh, vì sao trong thời kỳ quá độ nhiệm vụ về chính trị là phải xây dựng được chế độ dân chủ?",
+   "level": "van-dung",
+   "quote": "phải luôn gắn với việc thực hiện đẩy đủ quyển làm chủ của nhân dân",
+   "question": "Một huyện xây dựng khu công nghiệp mới nhưng tự quyết mọi việc, không công khai để nhân dân biết và tham gia kiểm tra. Vận dụng tư tưởng Hồ Chí Minh về nhiệm vụ kinh tế trong thời kỳ quá độ, cách đánh giá nào phù hợp?",
    "options": [
     {
-     "text": "Vì dân chủ là bản chất của chủ nghĩa xã hội",
+     "text": "Cần xây dựng kinh tế nhưng phải gắn với thực hiện đầy đủ quyền làm chủ của nhân dân, nên cách làm trên thiếu dân chủ",
      "correct": true,
-     "why": "Đúng: Người viết phải xây dựng được chế độ dân chủ “vì đây là bản chất của chủ nghĩa xã hội”."
+     "why": "Đúng: Hồ Chí Minh nêu xây dựng là nhiệm vụ chủ chốt, lâu dài nhưng phải luôn gắn với việc thực hiện đầy đủ quyền làm chủ của nhân dân; không công khai, để dân kiểm tra là vi phạm yêu cầu này."
     },
     {
-     "text": "Vì dân chủ chỉ là hình thức tổ chức bầu cử định kỳ",
+     "text": "Cách làm trên đúng, vì xây dựng kinh tế là nhiệm vụ chủ chốt nên nhân dân không cần tham gia",
      "correct": false,
-     "why": "Sai: Người coi dân chủ là bản chất của chế độ, không chỉ là thủ tục bầu cử."
+     "why": "Sai: xây dựng kinh tế là chủ chốt không có nghĩa là loại trừ quyền làm chủ của nhân dân – giáo trình gắn hai việc này với nhau."
     },
     {
-     "text": "Vì dân chủ là mục tiêu duy nhất, còn kinh tế chỉ là phương tiện phụ",
+     "text": "Cách làm trên đúng, vì quyền làm chủ chỉ áp dụng trong chính trị, không áp dụng trong kinh tế",
      "correct": false,
-     "why": "Sai: Người xác định nhiều nhiệm vụ trên các lĩnh vực, trong đó kinh tế là nhiệm vụ quan trọng, xây dựng là chủ chốt."
+     "why": "Sai: quyền làm chủ của nhân dân được đặt ngay trong nhiệm vụ kinh tế, không chỉ ở lĩnh vực chính trị."
     },
     {
-     "text": "Vì dân chủ là công cụ để thay thế vai trò lãnh đạo của Đảng",
+     "text": "Cách làm trên sai, vì phải cải tạo kinh tế cũ xong rồi mới được xây dựng kinh tế mới",
      "correct": false,
-     "why": "Sai: Dân chủ được xây dựng dưới sự lãnh đạo của Đảng, không nhằm thay thế vai trò đó."
+     "why": "Sai: giáo trình không nói phải cải tạo xong mới xây dựng; hai việc tiến hành song song, trong đó xây dựng là chủ chốt, lâu dài."
     }
    ]
   },
@@ -2451,28 +2451,28 @@ window.TTHCM_DATA.chapters[3] = {
    "sectionTitle": "Tư tưởng Hồ Chí Minh về thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam",
    "page": 108,
    "level": "hieu",
-   "quote": "Giữa cải tạo và xây dựng thì xây dựng là nhiệm vụ chủ chốt và lâu dài",
-   "question": "Trong hai nhiệm vụ cải tạo nền kinh tế cũ và xây dựng nền kinh tế mới, Hồ Chí Minh xác định nhiệm vụ nào là chủ chốt và lâu dài?",
+   "quote": "phải chống tất cả các biểu hiện của chủ nghĩa cá nhân, trước hết ở trong Đảng, trong bộ máy chính quyền",
+   "question": "Theo Hồ Chí Minh, để xây dựng được chế độ dân chủ – bản chất của chủ nghĩa xã hội – trong thời kỳ quá độ phải làm gì về chính trị?",
    "options": [
     {
-     "text": "Xây dựng nền kinh tế mới có công nghiệp và nông nghiệp hiện đại",
+     "text": "Chống mọi biểu hiện chủ nghĩa cá nhân, trước hết trong Đảng và bộ máy chính quyền; đồng thời bồi dưỡng để nhân dân có tri thức, năng lực làm chủ",
      "correct": true,
-     "why": "Đúng: Người nói giữa cải tạo và xây dựng thì xây dựng là nhiệm vụ chủ chốt, lâu dài, gắn với bảo đảm quyền làm chủ của nhân dân."
+     "why": "Đúng: giáo trình nêu phải chống tất cả biểu hiện của chủ nghĩa cá nhân, trước hết trong Đảng, bộ máy chính quyền từ cơ sở đến Trung ương, đồng thời bồi dưỡng, giáo dục để nhân dân có tri thức, năng lực làm chủ."
     },
     {
-     "text": "Cải tạo nền kinh tế cũ là nhiệm vụ chủ chốt, lâu dài",
+     "text": "Chỉ cần ban hành đầy đủ pháp luật về dân chủ, nhân dân sẽ tự biết cách làm chủ đất nước",
      "correct": false,
-     "why": "Sai: Cải tạo vẫn cần nhưng Người xác định xây dựng mới là chủ chốt, lâu dài."
+     "why": "Sai: pháp luật là cần nhưng không đủ; Hồ Chí Minh còn yêu cầu chống chủ nghĩa cá nhân và nâng cao năng lực làm chủ của nhân dân."
     },
     {
-     "text": "Ưu tiên phát triển kinh tế quốc doanh là nhiệm vụ chủ chốt, lâu dài",
+     "text": "Chỉ cần giáo dục nhân dân, không cần chống chủ nghĩa cá nhân trong Đảng và bộ máy chính quyền",
      "correct": false,
-     "why": "Sai: Kinh tế quốc doanh được coi là sở hữu toàn dân và được phát triển ưu tiên, nhưng nhiệm vụ chủ chốt được xác định là xây dựng nền kinh tế mới."
+     "why": "Sai: giáo trình đặt việc chống chủ nghĩa cá nhân trước hết trong Đảng, bộ máy chính quyền, không thể bỏ qua."
     },
     {
-     "text": "Duy trì nền kinh tế tự cấp, tự túc của nông thôn là nhiệm vụ chủ chốt",
+     "text": "Trước hết phải thanh lọc các tổ chức quần chúng, sau đó mới xét đến Đảng và bộ máy Nhà nước",
      "correct": false,
-     "why": "Sai: Người hướng tới nền kinh tế có công nghiệp và nông nghiệp hiện đại, không duy trì kinh tế tự cấp tự túc."
+     "why": "Sai: thứ tự trong giáo trình là trước hết trong Đảng, bộ máy chính quyền, không phải thanh lọc tổ chức quần chúng trước."
     }
    ]
   },
@@ -2480,30 +2480,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-079",
    "section": "3.5",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam",
-   "page": 107,
+   "page": 108,
    "level": "van-dung",
-   "quote": "không thể một sớm một chiều, không thể làm mau được mà phải làm dần dần",
-   "question": "Một địa phương muốn “đốt cháy giai đoạn”: xóa ngay mọi hình thức kinh tế cũ và dựng ngay công nghiệp nặng trong vài năm, dù nông nghiệp còn lạc hậu. Vận dụng tư tưởng Hồ Chí Minh về thời kỳ quá độ, nhận định nào đúng nhất?",
+   "quote": "xây dựng một nền văn hóa Việt Nam có tính chất dân tộc, khoa học và đại chúng",
+   "question": "Mục tiêu văn hóa của chủ nghĩa xã hội (mục 3.4) và nhiệm vụ văn hóa trong thời kỳ quá độ (mục 3.5) có điểm gặp nhau nào thể hiện trong đoạn trên?",
    "options": [
     {
-     "text": "Không phù hợp: tiến lên chủ nghĩa xã hội phải làm dần dần, xuất phát từ đặc điểm nông nghiệp lạc hậu, không thể một sớm một chiều",
+     "text": "Cùng hướng tới xây dựng nền văn hóa Việt Nam mang tính dân tộc, khoa học và đại chúng",
      "correct": true,
-     "why": "Đúng: Người nói không thể một sớm một chiều, không thể làm mau mà phải làm dần dần; đặc điểm lớn nhất là nông nghiệp lạc hậu tiến thẳng lên chủ nghĩa xã hội."
+     "why": "Đúng: cả mục tiêu ở 3.4 và nhiệm vụ ở 3.5 đều hướng tới nền văn hóa Việt Nam có tính dân tộc, khoa học và đại chúng."
     },
     {
-     "text": "Phù hợp: thời kỳ quá độ càng rút ngắn càng tốt, không cần chú ý điều kiện thực tế",
+     "text": "Cùng đặt nhiệm vụ tẩy trừ văn hóa đế quốc lên trước mọi nhiệm vụ kinh tế",
      "correct": false,
-     "why": "Sai: Người nhấn mạnh tính lâu dài, phức tạp và phải xuất phát từ điều kiện thực tế của đất nước."
+     "why": "Sai: tẩy trừ di tích thuộc địa là một nội dung cụ thể, không được đặt trước mọi nhiệm vụ kinh tế; giáo trình nói kinh tế phải đi trước."
     },
     {
-     "text": "Phù hợp: Hồ Chí Minh chủ trương xóa ngay mọi thành phần kinh tế cũ trong thời gian ngắn",
+     "text": "Cùng chủ trương tiếp thu toàn bộ văn hóa phương Tây, gạt bỏ truyền thống dân tộc",
      "correct": false,
-     "why": "Sai: Người xác định cải tạo đi cùng xây dựng, xây dựng là chủ chốt và lâu dài, không phải xóa ngay trong thời gian ngắn."
+     "why": "Sai: nhiệm vụ là phát triển truyền thống tốt đẹp của văn hóa dân tộc và hấp thụ cái mới, không phải gạt bỏ truyền thống."
     },
     {
-     "text": "Không phù hợp, vì theo Hồ Chí Minh phải chờ phát triển xong tư bản chủ nghĩa mới được lên chủ nghĩa xã hội",
+     "text": "Cùng coi văn hóa là yếu tố quyết định tính chất của chính trị và kinh tế",
      "correct": false,
-     "why": "Sai: Người xác định nước ta tiến thẳng lên chủ nghĩa xã hội, không trải qua giai đoạn phát triển tư bản chủ nghĩa."
+     "why": "Sai: theo giáo trình, chính trị và kinh tế mới là nền tảng quyết định tính chất của văn hóa, không phải ngược lại."
     }
    ]
   },
@@ -2511,30 +2511,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-080",
    "section": "3.5",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam",
-   "page": 108,
+   "page": 107,
    "level": "van-dung",
-   "quote": "chống tất cả các biểu hiện của chủ nghĩa cá nhân, trước hết ở trong Đảng, trong bộ máy chính quyền",
-   "question": "Một cơ quan họp bàn dân chủ hình thức: ý kiến của lãnh đạo luôn được quyết, còn cán bộ có biểu hiện tham ô, lãng phí. Vận dụng tư tưởng Hồ Chí Minh về nhiệm vụ chính trị trong thời kỳ quá độ, việc cần làm trước hết là gì?",
+   "quote": "Việt Nam cũng có những đặc điểm giống như đặc điểm của các nước khác khi bước vào thời này",
+   "question": "Một cán bộ nhận xét: “Việt Nam đi lên chủ nghĩa xã hội không qua tư bản chủ nghĩa thì không có gì giống các nước khác, cứ làm theo mô hình nước đã đi trước là được.” Đánh giá nào đúng với quan điểm Hồ Chí Minh về đặc điểm thời kỳ quá độ?",
    "options": [
     {
-     "text": "Chống chủ nghĩa cá nhân trong Đảng, bộ máy chính quyền; bồi dưỡng để nhân dân có năng lực làm chủ",
+     "text": "Không đúng: Việt Nam có đặc điểm giống các nước, nhưng đặc điểm lớn nhất là từ nông nghiệp lạc hậu tiến thẳng lên chủ nghĩa xã hội, không qua tư bản chủ nghĩa",
      "correct": true,
-     "why": "Đúng: Muốn xây dựng chế độ dân chủ, Người yêu cầu chống chủ nghĩa cá nhân trước hết trong Đảng, bộ máy chính quyền và bồi dưỡng, giáo dục để nhân dân có tri thức, năng lực làm chủ."
+     "why": "Đúng: giáo trình nêu Việt Nam cũng có đặc điểm giống các nước khác khi bước vào thời kỳ quá độ, nhưng đặc điểm lớn nhất là từ nước nông nghiệp lạc hậu tiến thẳng lên chủ nghĩa xã hội, không trải qua giai đoạn phát triển tư bản chủ nghĩa, nên phải tính đặc thù của Việt Nam."
     },
     {
-     "text": "Chỉ cần tăng số cuộc họp để hình thức dân chủ trở nên đầy đủ hơn",
+     "text": "Đúng hoàn toàn: đặc điểm thời kỳ quá độ ở đâu cũng như nhau nên không cần tính đặc thù của Việt Nam",
      "correct": false,
-     "why": "Sai: Người quan tâm nội dung thực chất của dân chủ, không phải chỉ tăng số cuộc họp."
+     "why": "Sai: giáo trình nhấn mạnh đặc điểm lớn nhất riêng của Việt Nam, nên không thể coi đặc điểm ở đâu cũng như nhau."
     },
     {
-     "text": "Chỉ cần giảm bớt số cán bộ tham gia quyết định",
+     "text": "Đúng một phần: Việt Nam khác mọi nước ở mọi đặc điểm nên không có điểm chung nào để tham khảo",
      "correct": false,
-     "why": "Sai: Vấn đề là chống chủ nghĩa cá nhân và nâng cao năng lực làm chủ, không phải giảm số người quyết định."
+     "why": "Sai: giáo trình nói rõ Việt Nam vẫn có những đặc điểm giống các nước khác, như sự tồn tại đan xen giữa yếu tố xã hội cũ và mới."
     },
     {
-     "text": "Không cần làm gì thêm vì dân chủ sẽ tự hình thành theo thời gian",
+     "text": "Sai hoàn toàn: Việt Nam không có đặc điểm nào giống các nước khác khi bước vào thời kỳ quá độ",
      "correct": false,
-     "why": "Sai: Người chủ trương phải chủ động xây dựng dân chủ, đấu tranh chống các biểu hiện tiêu cực."
+     "why": "Sai: chính giáo trình khẳng định Việt Nam có những đặc điểm giống các nước khác khi bước vào thời kỳ quá độ."
     }
    ]
   },
@@ -2545,27 +2545,27 @@ window.TTHCM_DATA.chapters[3] = {
    "page": 109,
    "level": "nho",
    "quote": "Thứ nhất, mọi tư tưởng, hành động phải được thực hiện trên nền tảng chủ nghĩa Mác - Lênin.",
-   "question": "Theo Hồ Chí Minh, nguyên tắc đầu tiên trong xây dựng chủ nghĩa xã hội ở thời kỳ quá độ là gì?",
+   "question": "Trong bốn nguyên tắc xây dựng chủ nghĩa xã hội thời kỳ quá độ, Hồ Chí Minh yêu cầu mọi tư tưởng, hành động phải được thực hiện trên nền tảng nào?",
    "options": [
     {
-     "text": "Mọi tư tưởng, hành động phải được thực hiện trên nền tảng chủ nghĩa Mác – Lênin.",
+     "text": "Nền tảng chủ nghĩa Mác – Lênin",
      "correct": true,
-     "why": "Đúng: mục 3.5 nêu nguyên tắc thứ nhất là mọi tư tưởng, hành động phải dựa trên nền tảng chủ nghĩa Mác – Lênin."
+     "why": "Đúng: nguyên tắc thứ nhất nêu rõ mọi tư tưởng, hành động phải được thực hiện trên nền tảng chủ nghĩa Mác - Lênin."
     },
     {
-     "text": "Phải giữ vững độc lập dân tộc đã giành được trong suốt thời kỳ quá độ.",
+     "text": "Nền tảng truyền thống văn hóa dân tộc",
      "correct": false,
-     "why": "Đây là nguyên tắc thứ hai trong xây dựng chủ nghĩa xã hội thời kỳ quá độ, không phải nguyên tắc đầu tiên."
+     "why": "Sai: truyền thống văn hóa dân tộc là nguồn gốc hình thành tư tưởng Hồ Chí Minh, nhưng nguyên tắc xây dựng chủ nghĩa xã hội được nêu là nền tảng chủ nghĩa Mác - Lênin."
     },
     {
-     "text": "Phải đoàn kết, học tập kinh nghiệm của các nước anh em xã hội chủ nghĩa.",
+     "text": "Nền tảng đại đoàn kết toàn dân tộc",
      "correct": false,
-     "why": "Đây là nguyên tắc thứ ba, được nêu sau nguyên tắc về nền tảng Mác – Lênin và nguyên tắc giữ vững độc lập dân tộc."
+     "why": "Sai: đại đoàn kết dân tộc là nguồn sức mạnh, là điều kiện của cách mạng, nhưng không phải nền tảng của mọi tư tưởng, hành động trong nguyên tắc thứ nhất."
     },
     {
-     "text": "Xây phải đi đôi với chống mọi thế lực cản trở, phá hoại sự phát triển.",
+     "text": "Nền tảng kinh nghiệm của các nước anh em",
      "correct": false,
-     "why": "Đây là nguyên tắc thứ tư, được nêu cuối cùng trong các nguyên tắc xây dựng chủ nghĩa xã hội thời kỳ quá độ."
+     "why": "Sai: Hồ Chí Minh chủ trương học tập kinh nghiệm các nước anh em nhưng không được áp đặt máy móc, đó không phải nền tảng của mọi tư tưởng, hành động."
     }
    ]
   },
@@ -2574,29 +2574,29 @@ window.TTHCM_DATA.chapters[3] = {
    "section": "3.5",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam",
    "page": 110,
-   "level": "nho",
-   "quote": "điểu mong muốn cuối cùng của Người trong Di chúc cũng là đất nước “thống nhất, độc lập, dân chủ và giàu mạnh”",
-   "question": "Điều mong muốn cuối cùng của Hồ Chí Minh trong Di chúc về đất nước là gì?",
+   "level": "hieu",
+   "quote": "cụ thể hóa chủ nghĩa Mác - Lênin cho thích hợp với điều kiện hoàn cảnh từng lúc và từng nơi",
+   "question": "Yêu cầu “cụ thể hóa chủ nghĩa Mác – Lênin cho thích hợp với điều kiện hoàn cảnh từng lúc và từng nơi” của Hồ Chí Minh thể hiện điều gì?",
    "options": [
     {
-     "text": "Thống nhất, độc lập, dân chủ và giàu mạnh.",
+     "text": "Phải chờ hoàn cảnh giống các nước anh em rồi mới áp dụng chủ nghĩa Mác – Lênin",
+     "correct": false,
+     "why": "Sai: yêu cầu là thích hợp với hoàn cảnh từng lúc, từng nơi của chính mình, không phải chờ cho hoàn cảnh giống nước khác."
+    },
+    {
+     "text": "Vận dụng sáng tạo chủ nghĩa Mác – Lênin vào hoàn cảnh cụ thể Việt Nam",
      "correct": true,
-     "why": "Đúng nguyên văn: Di chúc thể hiện mong muốn đất nước “thống nhất, độc lập, dân chủ và giàu mạnh”."
+     "why": "Đúng: Người yêu cầu trung thành với chủ nghĩa Mác - Lênin nhưng biết cụ thể hóa cho phù hợp với điều kiện hoàn cảnh từng lúc, từng nơi."
     },
     {
-     "text": "Hòa bình, thống nhất, dân chủ và văn minh.",
+     "text": "Phải sửa đổi những nguyên lý cơ bản của chủ nghĩa Mác – Lênin cho hợp thực tế",
      "correct": false,
-     "why": "Di chúc nêu “độc lập” và “giàu mạnh”, không phải “hòa bình” và “văn minh”."
+     "why": "Sai: “cụ thể hóa” là vận dụng sáng tạo, không phải sửa đổi nguyên lý; giáo trình nhấn mạnh phải trung thành với những nguyên tắc của chủ nghĩa Mác - Lênin."
     },
     {
-     "text": "Độc lập, tự do, hạnh phúc và ấm no.",
+     "text": "Chỉ cần học thuộc các luận điểm của chủ nghĩa Mác – Lênin là đủ",
      "correct": false,
-     "why": "Đây không phải cụm từ trong điều mong muốn cuối cùng của Di chúc; Di chúc nói “thống nhất, độc lập, dân chủ và giàu mạnh”."
-    },
-    {
-     "text": "Thống nhất, tự do, bình đẳng và bác ái.",
-     "correct": false,
-     "why": "Các giá trị “tự do, bình đẳng, bác ái” không xuất hiện trong điều mong muốn cuối cùng của Di chúc."
+     "why": "Sai: Người yêu cầu học tập lập trường, quan điểm và phương pháp, đồng thời cụ thể hóa cho phù hợp hoàn cảnh, chứ không chỉ học thuộc luận điểm."
     }
    ]
   },
@@ -2604,30 +2604,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-083",
    "section": "3.5",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam",
-   "page": 109,
+   "page": 111,
    "level": "hieu",
-   "quote": "chủ nghĩa Mác - Lênin là khoa học về cách mạng của quần chúng bị áp bức và bóc lột",
-   "question": "Vì sao Hồ Chí Minh đòi hỏi mọi tư tưởng, hành động trong xây dựng chủ nghĩa xã hội phải dựa trên nền tảng chủ nghĩa Mác – Lênin?",
+   "quote": "Ta không thể giống Liên Xô, vì Liên Xô có phong tục tập quán khác, có lịch sử địa lý khác",
+   "question": "Hồ Chí Minh đưa ra căn cứ trực tiếp nào khi khẳng định “Ta không thể giống Liên Xô… ta có thể đi con đường khác để tiến lên chủ nghĩa xã hội”?",
    "options": [
     {
-     "text": "Vì Mác – Lênin là khoa học về cách mạng của quần chúng bị áp bức, về thắng lợi của chủ nghĩa xã hội; cách mạng công nhân chỉ thành công khi trung thành với các nguyên tắc của nó.",
+     "text": "Việt Nam đã trải qua giai đoạn phát triển tư bản chủ nghĩa",
+     "correct": false,
+     "why": "Sai: Việt Nam quá độ lên chủ nghĩa xã hội từ một nước nông nghiệp lạc hậu, không qua giai đoạn phát triển tư bản chủ nghĩa."
+    },
+    {
+     "text": "Việt Nam nhận sự giúp đỡ của nhiều nước, không chỉ Liên Xô",
+     "correct": false,
+     "why": "Sai: giáo trình chỉ nêu sự khác biệt về phong tục tập quán, lịch sử, địa lý làm căn cứ, không nêu lý do này."
+    },
+    {
+     "text": "Liên Xô có phong tục tập quán, lịch sử, địa lý khác Việt Nam",
      "correct": true,
-     "why": "Đúng: Người coi Mác – Lênin là khoa học của cách mạng và của sự thắng lợi chủ nghĩa xã hội, nên trung thành sắt đá với các nguyên tắc của nó là cơ sở để cách mạng đạt thành tựu."
+     "why": "Đúng: Người nêu chính sự khác biệt về phong tục tập quán và lịch sử địa lý để giải thích vì sao không thể giống Liên Xô và có thể đi con đường khác."
     },
     {
-     "text": "Vì Mác – Lênin đã vạch sẵn mô hình kinh tế cụ thể cho từng nước, chỉ cần áp dụng rập khuôn.",
+     "text": "Liên Xô chưa thật sự thành công trong xây dựng chủ nghĩa xã hội",
      "correct": false,
-     "why": "Ngược lại, Hồ Chí Minh yêu cầu phải cụ thể hóa chủ nghĩa Mác – Lênin cho phù hợp với điều kiện, hoàn cảnh từng lúc và từng nơi, không áp dụng máy móc."
-    },
-    {
-     "text": "Vì chủ nghĩa Mác – Lênin thay thế được kinh nghiệm xây dựng chủ nghĩa xã hội của các nước anh em, không cần học tập ai.",
-     "correct": false,
-     "why": "Học tập kinh nghiệm các nước anh em vẫn là một nguyên tắc riêng; nền tảng Mác – Lênin không thay thế việc học tập kinh nghiệm đó."
-    },
-    {
-     "text": "Vì chủ nghĩa Mác – Lênin chủ trương giữ nguyên mọi quan hệ sản xuất cũ trong thời kỳ quá độ.",
-     "correct": false,
-     "why": "Thời kỳ quá độ là thời kỳ cải biến sâu sắc, xóa bỏ tàn tích xã hội cũ và xây dựng yếu tố mới, không phải giữ nguyên quan hệ sản xuất cũ."
+     "why": "Sai: giáo trình nói Hồ Chí Minh đánh giá rất cao thành tựu xây dựng chủ nghĩa xã hội ở Liên Xô, không phải vì Liên Xô thất bại."
     }
    ]
   },
@@ -2635,30 +2635,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-084",
    "section": "3.5",
    "sectionTitle": "Tư tưởng Hồ Chí Minh về thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam",
-   "page": 111,
+   "page": 110,
    "level": "hieu",
-   "quote": "không được áp đặt những kinh nghiệm ấy một cách máy móc mà phải vận dụng nó một cách sáng tạo",
-   "question": "Theo Hồ Chí Minh, khi học tập kinh nghiệm của các nước anh em, cách mạng Việt Nam phải làm gì?",
+   "quote": "độc lập dân tộc là điều kiện tiên quyết để thực hiện chủ nghĩa xã hội và chủ nghĩa xã hội là cơ sở bảo đảm vững chắc cho độc lập đân tộc trường tổn",
+   "question": "Khi bàn về nguyên tắc “giữ vững độc lập dân tộc”, Hồ Chí Minh xác định mối quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội như thế nào?",
    "options": [
     {
-     "text": "Học tập nhưng không áp đặt máy móc, phải vận dụng sáng tạo cho phù hợp với điều kiện Việt Nam.",
+     "text": "Chủ nghĩa xã hội là điều kiện tiên quyết; độc lập dân tộc chỉ là kết quả phụ của xây dựng chủ nghĩa xã hội ở Việt Nam",
+     "correct": false,
+     "why": "Sai: đây là đảo ngược vai trò – độc lập dân tộc mới là điều kiện tiên quyết, còn chủ nghĩa xã hội là cơ sở bảo đảm vững chắc."
+    },
+    {
+     "text": "Độc lập dân tộc là mục tiêu cuối cùng, chủ nghĩa xã hội chỉ là phương tiện tạm thời để đạt mục tiêu đó",
+     "correct": false,
+     "why": "Sai: giáo trình xác định độc lập dân tộc là mục tiêu trước hết, nhưng chủ nghĩa xã hội không phải phương tiện tạm thời mà là cơ sở bảo đảm vững chắc cho độc lập dân tộc trường tồn."
+    },
+    {
+     "text": "Hai mục tiêu song song, độc lập với nhau: giành được độc lập là đủ, không cần xây dựng chủ nghĩa xã hội",
+     "correct": false,
+     "why": "Sai: giáo trình đặt hai mục tiêu trong quan hệ điều kiện – cơ sở bảo đảm, không tách rời nhau."
+    },
+    {
+     "text": "Độc lập dân tộc là điều kiện tiên quyết; chủ nghĩa xã hội là cơ sở bảo đảm vững chắc cho độc lập dân tộc trường tồn",
      "correct": true,
-     "why": "Đúng: Người khẳng định “Ta không thể giống Liên Xô, vì Liên Xô có phong tục tập quán khác, có lịch sử địa lý khác... ta có thể đi con đường khác để tiến lên chủ nghĩa xã hội”."
-    },
-    {
-     "text": "Sao chép nguyên mô hình của Liên Xô để rút ngắn thời gian.",
-     "correct": false,
-     "why": "Hồ Chí Minh nói rõ không thể giống Liên Xô vì điều kiện phong tục tập quán, lịch sử địa lý khác nhau, nên không thể sao chép nguyên mô hình."
-    },
-    {
-     "text": "Từ chối mọi kinh nghiệm nước ngoài, chỉ dựa vào thực tiễn Việt Nam.",
-     "correct": false,
-     "why": "Người vẫn yêu cầu học tập kinh nghiệm các nước anh em; điều Người phản đối là áp đặt kinh nghiệm ấy một cách máy móc."
-    },
-    {
-     "text": "Chỉ học tập kinh nghiệm của các nước tư bản phát triển.",
-     "correct": false,
-     "why": "Nội dung nói về việc học tập kinh nghiệm của các nước anh em trong đoàn kết với lực lượng hòa bình dân chủ, xã hội chủ nghĩa, không phải các nước tư bản."
+     "why": "Đúng: giáo trình nêu đủ hai chiều – độc lập dân tộc là điều kiện tiên quyết để thực hiện chủ nghĩa xã hội, còn chủ nghĩa xã hội là cơ sở bảo đảm vững chắc cho độc lập dân tộc trường tồn."
     }
    ]
   },
@@ -2668,28 +2668,28 @@ window.TTHCM_DATA.chapters[3] = {
    "sectionTitle": "Tư tưởng Hồ Chí Minh về thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam",
    "page": 111,
    "level": "van-dung",
-   "quote": "cùng với việc xây dựng các lĩnh vực của đời sống xã hội phải chống lại mọi hình thức của các thế lực cần trở",
-   "question": "Một huyện miền núi đẩy mạnh xây dựng nông thôn mới: làm đường, xây trường học, nhà văn hóa. Nhưng cán bộ huyện lại bỏ qua đấu tranh với tham nhũng, lãng phí, quan liêu, cho rằng “cứ xây dựng thật nhiều thì sẽ thành công”. Vận dụng nguyên tắc xây dựng chủ nghĩa xã hội trong thời kỳ quá độ của Hồ Chí Minh, nhận định nào đúng nhất?",
+   "quote": "người cộng sản phải luôn luôn tỉnh táo, giữ vững lập trường, quyết không được vì hoàn cảnh hòa bình mà mất cảnh giác",
+   "question": "Đất nước đã hòa bình, một cán bộ cho rằng từ nay chỉ cần tập trung xây dựng kinh tế, không cần cảnh giác với âm mưu phá hoại của kẻ địch. Vận dụng nguyên tắc “xây phải đi đôi với chống” của Hồ Chí Minh, nhận định nào đúng?",
    "options": [
     {
-     "text": "Cách làm này chưa đúng: theo nguyên tắc “xây phải đi đôi với chống”, phải đồng thời chống các thế lực cản trở, phá hoại sự phát triển của cách mạng.",
+     "text": "Không đúng, vì Người dặn không được vì hòa bình mà mất cảnh giác, phải sẵn sàng đập tan âm mưu độc ác bảo vệ thành quả cách mạng",
      "correct": true,
-     "why": "Đúng: Hồ Chí Minh yêu cầu cùng với việc xây dựng các lĩnh vực của đời sống xã hội phải chống lại mọi hình thức của các thế lực cản trở, phá hoại sự phát triển của cách mạng."
+     "why": "Đúng: cùng với xây dựng phải chống các thế lực cản trở, phá hoại; Người dặn người cộng sản luôn tỉnh táo, giữ vững lập trường, không mất cảnh giác vì hoàn cảnh hòa bình."
     },
     {
-     "text": "Cách làm này đúng, vì thời kỳ quá độ chỉ cần xây dựng cái mới, còn việc chống cái cũ để sau.",
+     "text": "Đúng, vì khi hòa bình đã lập lại thì kẻ địch không còn, nhiệm vụ chủ chốt chỉ là xây dựng kinh tế",
      "correct": false,
-     "why": "Người xác định xây và chống là hai mặt phải làm đồng thời, không thể gác lại một mặt, nên không thể chỉ xây dựng mà bỏ qua đấu tranh chống tiêu cực."
+     "why": "Sai: giáo trình nêu đối với kẻ địch phải luôn luôn tỉnh táo, giữ vững lập trường, quyết không được vì hoàn cảnh hòa bình mà mất cảnh giác."
     },
     {
-     "text": "Cách làm này đúng, vì kinh tế phát triển sẽ tự động loại bỏ tham nhũng, quan liêu.",
+     "text": "Đúng, vì xây dựng là nhiệm vụ chủ chốt và lâu dài, còn việc chống chỉ đặt ra khi có chiến tranh",
      "correct": false,
-     "why": "Người không cho rằng phát triển kinh tế tự động loại bỏ tiêu cực; phải chủ động chống lại các thế lực cản trở, phá hoại."
+     "why": "Sai: nguyên tắc là xây phải đi đôi với chống – chống mọi hình thức của các thế lực cản trở, phá hoại sự phát triển của cách mạng, không phải chỉ khi có chiến tranh."
     },
     {
-     "text": "Cách làm này sai, vì huyện đã không chú trọng học tập kinh nghiệm các nước anh em.",
+     "text": "Không đúng, nhưng vì hòa bình thì chỉ cần chống các thế lực bên ngoài, không cần cảnh giác với âm mưu bên trong của kẻ địch",
      "correct": false,
-     "why": "Vấn đề đặt ra trong tình huống là thiếu mặt “chống”, chứ không phải thiếu việc học tập kinh nghiệm các nước anh em."
+     "why": "Sai: giáo trình không phân biệt như vậy; yêu cầu là luôn tỉnh táo, giữ vững lập trường trước mọi âm mưu của kẻ địch."
     }
    ]
   },
@@ -2700,27 +2700,27 @@ window.TTHCM_DATA.chapters[3] = {
    "page": 115,
    "level": "nho",
    "quote": "Một là, phải bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản trong suốt tiến trình cách mạng.",
-   "question": "Theo Hồ Chí Minh, để bảo đảm độc lập dân tộc gắn liền với chủ nghĩa xã hội, vai trò lãnh đạo của Đảng Cộng sản phải được bảo đảm như thế nào?",
+   "question": "Điều kiện đầu tiên để bảo đảm độc lập dân tộc gắn liền với chủ nghĩa xã hội theo Hồ Chí Minh là gì?",
    "options": [
     {
-     "text": "Tuyệt đối và trong suốt tiến trình cách mạng.",
+     "text": "Phát huy dân chủ xã hội chủ nghĩa, mở rộng dân chủ trực tiếp và đại diện",
+     "correct": false,
+     "why": "Sai: đây là nội dung phát huy sức mạnh dân chủ xã hội chủ nghĩa, không nằm trong ba điều kiện được nêu."
+    },
+    {
+     "text": "Bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản trong suốt tiến trình cách mạng",
      "correct": true,
-     "why": "Đúng: điều kiện thứ nhất là phải bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản trong suốt tiến trình cách mạng."
+     "why": "Đúng: giáo trình nêu “Một là” chính là bảo đảm vai trò lãnh đạo tuyệt đối của Đảng Cộng sản trong suốt tiến trình cách mạng."
     },
     {
-     "text": "Tương đối, chỉ trong thời kỳ quá độ lên chủ nghĩa xã hội.",
+     "text": "Củng cố khối đại đoàn kết toàn dân tộc trên nền tảng liên minh công – nông",
      "correct": false,
-     "why": "Vai trò ấy là “tuyệt đối” và kéo dài “trong suốt tiến trình cách mạng”, không phải tương đối và không giới hạn ở thời kỳ quá độ."
+     "why": "Sai: đây là điều kiện thứ hai (“Hai là”), không phải điều kiện đầu tiên."
     },
     {
-     "text": "Chỉ trong giai đoạn đấu tranh giành chính quyền.",
+     "text": "Đoàn kết, gắn bó chặt chẽ với cách mạng thế giới trong suốt tiến trình cách mạng",
      "correct": false,
-     "why": "Người nhấn mạnh “trong suốt tiến trình cách mạng”, không chỉ giai đoạn giành chính quyền."
-    },
-    {
-     "text": "Chỉ ở cấp Trung ương, còn địa phương do Nhà nước quyết định.",
-     "correct": false,
-     "why": "Nội dung nêu không giới hạn ở cấp nào; vai trò lãnh đạo tuyệt đối của Đảng bao quát toàn bộ tiến trình cách mạng."
+     "why": "Sai: đây là điều kiện thứ ba (“Ba là”), không phải điều kiện đầu tiên."
     }
    ]
   },
@@ -2730,28 +2730,28 @@ window.TTHCM_DATA.chapters[3] = {
    "sectionTitle": "Điều kiện để bảo đảm độc lập dân tộc gắn liền với chủ nghĩa xã hội",
    "page": 115,
    "level": "hieu",
-   "quote": "không thể đi theo con đường cách mạng vô sản và không thể giành được độc lập dân tộc",
-   "question": "Theo Hồ Chí Minh, vì sao cách mạng Việt Nam phải có sự lãnh đạo của Đảng Cộng sản?",
+   "quote": "Không có sự lãnh đạo của Đẳng thì cách mạng Việt Nam không thể đi theo con đường cách mạng vô sản và không thể giành được độc lập dân tộc.",
+   "question": "Theo Hồ Chí Minh, nếu thiếu sự lãnh đạo của Đảng thì cách mạng Việt Nam sẽ ra sao?",
    "options": [
     {
-     "text": "Vì không có sự lãnh đạo của Đảng thì cách mạng Việt Nam không thể đi theo con đường cách mạng vô sản và không thể giành được độc lập dân tộc.",
+     "text": "Vẫn đi theo con đường cách mạng vô sản nhưng sẽ chậm hơn so với khi có Đảng",
+     "correct": false,
+     "why": "Sai: không thể đi theo con đường cách mạng vô sản nếu thiếu sự lãnh đạo của Đảng, không phải chỉ chậm hơn."
+    },
+    {
+     "text": "Đảng sẽ mất vai trò lãnh đạo nhưng chủ nghĩa xã hội vẫn đứng vững",
+     "correct": false,
+     "why": "Sai: giáo trình nói nếu không củng cố, tăng cường vai trò lãnh đạo thì Đảng sẽ đánh mất vai trò lãnh đạo và chủ nghĩa xã hội sẽ sụp đổ, tan rã."
+    },
+    {
+     "text": "Không thể đi theo con đường cách mạng vô sản và không thể giành được độc lập dân tộc",
      "correct": true,
-     "why": "Đúng: mục 3.8 khẳng định không có sự lãnh đạo của Đảng thì cách mạng Việt Nam không thể đi theo con đường cách mạng vô sản và không thể giành được độc lập dân tộc."
+     "why": "Đúng: giáo trình khẳng định không có sự lãnh đạo của Đảng thì cách mạng Việt Nam không thể đi theo con đường cách mạng vô sản và không thể giành được độc lập dân tộc."
     },
     {
-     "text": "Vì Đảng là tổ chức duy nhất trong hệ thống chính trị có tư cách pháp nhân.",
+     "text": "Vẫn giành được độc lập dân tộc nhưng không xây dựng được chủ nghĩa xã hội",
      "correct": false,
-     "why": "Lý do đúng là sự cần thiết của vai trò lãnh đạo đối với con đường cách mạng vô sản và độc lập dân tộc, không phải vấn đề tư cách pháp nhân."
-    },
-    {
-     "text": "Vì chỉ có Đảng mới trực tiếp quản lý toàn bộ hoạt động kinh tế – xã hội.",
-     "correct": false,
-     "why": "Đảng lãnh đạo chứ không thay thế Nhà nước trong quản lý; lý do được nêu là bảo đảm con đường cách mạng vô sản và giành độc lập dân tộc."
-    },
-    {
-     "text": "Vì Đảng thay mặt nhân dân thực hiện quyền lập pháp, hành pháp và tư pháp.",
-     "correct": false,
-     "why": "Đó không phải lý do mục 3.8 nêu ra; vai trò lãnh đạo của Đảng gắn với sự nghiệp cách mạng, còn các cơ quan nhà nước thực hiện các quyền đó."
+     "why": "Sai: giáo trình nói không thể giành được độc lập dân tộc, chứ không phải vẫn giành được rồi mới không xây dựng được chủ nghĩa xã hội."
     }
    ]
   },
@@ -2759,30 +2759,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-088",
    "section": "3.8",
    "sectionTitle": "Điều kiện để bảo đảm độc lập dân tộc gắn liền với chủ nghĩa xã hội",
-   "page": 115,
+   "page": 116,
    "level": "van-dung",
-   "quote": "vai trò lãnh đạo tuyệt đối của Đảng Cộng sản trong suốt tiến trình cách mạng",
-   "question": "Trong một buổi sinh hoạt chính trị, có ý kiến cho rằng: “Khi Nhà nước đã ban hành đầy đủ pháp luật và bộ máy chính quyền hoạt động hiệu quả thì vai trò lãnh đạo của Đảng không còn cần thiết.” Vận dụng nội dung mục 3.8, cách phản hồi đúng nhất là:",
+   "quote": "Đoàn kết quốc tế, theo Hồ Chí Minh, là để tạo ra một sức mạnh to lớn cho cách mạng và cũng để góp phần chung cho nền hoà bình, độc lập, dân chủ và chủ nghĩa xã hội trên thế giới.",
+   "question": "Một ý kiến cho rằng: “Đã có Đảng lãnh đạo và khối đại đoàn kết dân tộc thì không cần quan hệ với cách mạng thế giới nữa”. Vận dụng ba điều kiện của Hồ Chí Minh, đánh giá nào đúng?",
    "options": [
     {
-     "text": "Không đồng ý: Đảng phải lãnh đạo tuyệt đối trong suốt tiến trình cách mạng; mất vai trò đó thì chủ nghĩa xã hội sẽ sụp đổ, tan rã.",
+     "text": "Đúng: ba điều kiện có thể thay thế nhau, chỉ cần bảo đảm Đảng lãnh đạo và khối đại đoàn kết dân tộc",
+     "correct": false,
+     "why": "Sai: ba điều kiện phải được bảo đảm, gắn bó chặt chẽ với nhau, không thay thế được cho nhau."
+    },
+    {
+     "text": "Đúng: đoàn kết quốc tế chỉ cần khi cách mạng trong nước gặp khó khăn về kinh tế hoặc bị bao vây",
+     "correct": false,
+     "why": "Sai: đoàn kết quốc tế nhằm tạo sức mạnh cho cách mạng và góp phần vào hòa bình thế giới, không phải chỉ khi gặp khó khăn kinh tế."
+    },
+    {
+     "text": "Không đúng, nhưng chỉ vì đoàn kết quốc tế để tranh thủ viện trợ kinh tế, không liên quan đến hòa bình thế giới",
+     "correct": false,
+     "why": "Sai: giáo trình nêu mục đích tạo sức mạnh cho cách mạng và góp phần vào hòa bình, độc lập, dân chủ, chủ nghĩa xã hội trên thế giới, không phải chỉ để tranh thủ viện trợ."
+    },
+    {
+     "text": "Không đúng: đoàn kết với cách mạng thế giới là điều kiện thứ ba, tạo sức mạnh cho cách mạng và góp phần vào hòa bình thế giới",
      "correct": true,
-     "why": "Đúng: mục 3.8 khẳng định càng phải củng cố, tăng cường vai trò lãnh đạo của Đảng; nếu không Đảng sẽ đánh mất vai trò lãnh đạo và chủ nghĩa xã hội sẽ sụp đổ, tan rã."
-    },
-    {
-     "text": "Đồng ý, vì pháp luật và bộ máy nhà nước đã thay thế được vai trò lãnh đạo của Đảng.",
-     "correct": false,
-     "why": "Trái với nội dung mục 3.8: vai trò lãnh đạo tuyệt đối của Đảng vẫn phải được bảo đảm trong suốt tiến trình cách mạng, không bị thay thế."
-    },
-    {
-     "text": "Đồng ý, vì Đảng chỉ lãnh đạo trong thời kỳ đấu tranh giành chính quyền.",
-     "correct": false,
-     "why": "Mục 3.8 nói rõ vai trò lãnh đạo của Đảng kéo dài trong suốt tiến trình cách mạng, không chỉ thời kỳ giành chính quyền."
-    },
-    {
-     "text": "Không đồng ý, nhưng vì Đảng phải trực tiếp quản lý mọi hoạt động kinh tế – xã hội thay cho Nhà nước.",
-     "correct": false,
-     "why": "Kết luận không đồng ý là đúng, nhưng lý do sai: Đảng lãnh đạo chứ không thay thế Nhà nước quản lý; lý do đúng là nguy cơ mất vai trò lãnh đạo và chủ nghĩa xã hội tan rã."
+     "why": "Đúng: giáo trình xác định đoàn kết quốc tế là điều kiện thứ ba, nhằm tạo sức mạnh to lớn cho cách mạng và góp phần chung cho hòa bình, độc lập, dân chủ và chủ nghĩa xã hội trên thế giới."
     }
    ]
   },
@@ -2792,28 +2792,28 @@ window.TTHCM_DATA.chapters[3] = {
    "sectionTitle": "Kiên định mục tiêu và con đường cách mạng mà Hồ Chí Minh đã xác định",
    "page": 116,
    "level": "nho",
-   "quote": "Đại hội đại biểu toàn quốc lần thứ VII của Đẳng đã thông qua Cương lĩnh xây dựng đất nước",
+   "quote": "Đại hội đại biểu toàn quốc lần thứ VII của Đẳng đã thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội.",
    "question": "Đại hội nào của Đảng đã thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội?",
    "options": [
     {
-     "text": "Đại hội VII.",
+     "text": "Đại hội đại biểu toàn quốc lần thứ VII",
      "correct": true,
-     "why": "Đúng: văn bản nêu rõ Đại hội đại biểu toàn quốc lần thứ VII của Đảng đã thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội."
+     "why": "Đúng: giáo trình nêu Đại hội đại biểu toàn quốc lần thứ VII của Đảng đã thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội."
     },
     {
-     "text": "Đại hội VI.",
+     "text": "Đại hội đại biểu toàn quốc lần thứ VI",
      "correct": false,
-     "why": "Văn bản chỉ ghi Đại hội VII là đại hội đã thông qua Cương lĩnh, không phải Đại hội VI."
+     "why": "Sai: giáo trình chỉ nêu Đại hội VII thông qua Cương lĩnh, không phải Đại hội VI."
     },
     {
-     "text": "Đại hội VIII.",
+     "text": "Đại hội đại biểu toàn quốc lần thứ IX",
      "correct": false,
-     "why": "Văn bản chỉ ghi Đại hội VII là đại hội đã thông qua Cương lĩnh, không phải Đại hội VIII."
+     "why": "Sai: Đại hội IX không được nêu là nơi thông qua Cương lĩnh."
     },
     {
-     "text": "Đại hội X.",
+     "text": "Đại hội đại biểu toàn quốc lần thứ XI",
      "correct": false,
-     "why": "Văn bản chỉ ghi Đại hội VII là đại hội đã thông qua Cương lĩnh, không phải Đại hội X."
+     "why": "Sai: Đại hội XI là nơi Cương lĩnh được bổ sung và phát triển, không phải thông qua lần đầu."
     }
    ]
   },
@@ -2821,30 +2821,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-090",
    "section": "3.9",
    "sectionTitle": "Kiên định mục tiêu và con đường cách mạng mà Hồ Chí Minh đã xác định",
-   "page": 116,
+   "page": 117,
    "level": "hieu",
-   "quote": "quá trình hợp quy luật, phù hợp với khát vọng của nhân dân Việt Nam, là sự lựa chọn đúng đắn",
-   "question": "Theo mục 3.9, vì sao con đường tiến tới chủ nghĩa xã hội và chủ nghĩa cộng sản được khẳng định là mục tiêu cần kiên định?",
+   "quote": "nấm vững ngọn cờ độc lập dân tộc và chủ nghĩa xã hội - ngọn cờ quang vinh mà Chủ tịch Hồ Chí Minh đã trao lại cho thế hệ hôm nay và các thế hệ mai sau",
+   "question": "Bài học đầu tiên mà Đảng rút ra trong Cương lĩnh được diễn đạt bằng hình ảnh “ngọn cờ” nào?",
    "options": [
     {
-     "text": "Vì đó là quá trình hợp quy luật, phù hợp khát vọng nhân dân và là sự lựa chọn đúng đắn của Hồ Chí Minh và Đảng.",
+     "text": "Ngọn cờ dân chủ và pháp luật – ngọn cờ của thời kỳ hoàn thiện nhà nước pháp quyền xã hội chủ nghĩa",
+     "correct": false,
+     "why": "Sai: giáo trình không nêu hình ảnh này; ngọn cờ được nêu là ngọn cờ Hồ Chí Minh trao lại cho thế hệ hôm nay và mai sau."
+    },
+    {
+     "text": "Ngọn cờ độc lập dân tộc và chủ nghĩa xã hội – ngọn cờ quang vinh Hồ Chí Minh trao lại cho thế hệ hôm nay và mai sau",
      "correct": true,
-     "why": "Đúng: văn bản khẳng định tiến tới chủ nghĩa xã hội và chủ nghĩa cộng sản là quá trình hợp quy luật, phù hợp khát vọng nhân dân, là sự lựa chọn đúng đắn của Hồ Chí Minh và sự khẳng định của Đảng."
+     "why": "Đúng: giáo trình dẫn nguyên văn bài học đầu tiên là nắm vững ngọn cờ độc lập dân tộc và chủ nghĩa xã hội – ngọn cờ quang vinh mà Chủ tịch Hồ Chí Minh đã trao lại cho thế hệ hôm nay và các thế hệ mai sau."
     },
     {
-     "text": "Vì đó là con đường ngắn nhất, dễ nhất để phát triển kinh tế.",
+     "text": "Ngọn cờ đại đoàn kết toàn dân tộc – ngọn cờ được trao lại từ thời kỳ kháng chiến chống thực dân, đế quốc",
      "correct": false,
-     "why": "Không phải vì dễ hay ngắn: thời kỳ quá độ được mô tả là phức tạp, lâu dài, khó khăn, gian khổ."
+     "why": "Sai: đại đoàn kết là nền tảng sức mạnh, nhưng bài học đầu tiên trong Cương lĩnh nói về ngọn cờ độc lập dân tộc và chủ nghĩa xã hội."
     },
     {
-     "text": "Vì tất cả các nước trên thế giới đều đã đi theo con đường này.",
+     "text": "Ngọn cờ đổi mới và hội nhập quốc tế – ngọn cờ của thời kỳ toàn cầu hóa và phát triển kinh tế",
      "correct": false,
-     "why": "Lý do không dựa vào việc mọi nước đã đi; văn bản nói quá trình đó hợp quy luật và phù hợp với khát vọng của nhân dân Việt Nam."
-    },
-    {
-     "text": "Vì Cương lĩnh của Đảng quy định không được phép thay đổi bất kỳ nội dung nào.",
-     "correct": false,
-     "why": "Không phải vì cấm thay đổi; lý do là tính hợp quy luật và sự lựa chọn đúng đắn đối với nhân dân Việt Nam."
+     "why": "Sai: Cương lĩnh có nhấn mạnh thống nhất giữa kiên định và đổi mới, nhưng ngọn cờ trong bài học đầu tiên là độc lập dân tộc và chủ nghĩa xã hội."
     }
    ]
   },
@@ -2852,30 +2852,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-091",
    "section": "3.9",
    "sectionTitle": "Kiên định mục tiêu và con đường cách mạng mà Hồ Chí Minh đã xác định",
-   "page": 116,
+   "page": 117,
    "level": "van-dung",
-   "quote": "là sự lựa chọn đúng đắn của Hồ Chí Minh và sự khẳng định của Đảng Cộng sản Việt Nam",
-   "question": "Một bạn trẻ phát biểu: “Lý tưởng xã hội chủ nghĩa là quá xa vời, không phù hợp với Việt Nam hiện nay.” Vận dụng mục 3.9 về kiên định mục tiêu và con đường cách mạng, cách phản hồi đúng nhất là:",
+   "quote": "Sự thống nhất giữa tính kiên định và đổi mới, khoa học và cách mạng, trí tuệ và tình cảm, hiện tại và tương lai của Cương lĩnh là định hướng cho cả dân tộc thực hiện mục tiêu và con đường cách mạng mà Hồ Chí Minh đã xác định.",
+   "question": "Một sinh viên nói: “Kiên định con đường Hồ Chí Minh đã chọn nghĩa là không được đổi mới bất cứ điều gì”. Vận dụng nội dung mục 3.9, nhận xét nào đúng?",
    "options": [
     {
-     "text": "Khẳng định đó là quá trình hợp quy luật, phù hợp khát vọng nhân dân và là sự lựa chọn đúng đắn nên cần kiên định mục tiêu, con đường đã xác định.",
+     "text": "Đúng, vì Cương lĩnh đã hoàn chỉnh nên không cần bổ sung, phát triển trong giai đoạn hiện nay",
+     "correct": false,
+     "why": "Sai: giáo trình cho biết Cương lĩnh được bổ sung và phát triển tại Đại hội XI."
+    },
+    {
+     "text": "Sai, vì Đại hội XI đã thay thế mục tiêu cũ bằng những đặc trưng hoàn toàn mới của xã hội",
+     "correct": false,
+     "why": "Sai: Đại hội XI bổ sung, phát triển Cương lĩnh chứ không thay thế mục tiêu; Cương lĩnh vẫn xác định đặc trưng xã hội xã hội chủ nghĩa và định hướng theo con đường Hồ Chí Minh đã xác định."
+    },
+    {
+     "text": "Sai, vì Cương lĩnh thống nhất giữa kiên định và đổi mới, định hướng thực hiện con đường Hồ Chí Minh đã xác định",
      "correct": true,
-     "why": "Đúng: mục 3.9 khẳng định đó là quá trình hợp quy luật, phù hợp khát vọng nhân dân Việt Nam và là sự lựa chọn đúng đắn của Hồ Chí Minh và Đảng Cộng sản Việt Nam."
+     "why": "Đúng: giáo trình nêu Cương lĩnh thống nhất giữa tính kiên định và đổi mới (cùng với khoa học và cách mạng, trí tuệ và tình cảm, hiện tại và tương lai), là định hướng cho cả dân tộc."
     },
     {
-     "text": "Đồng ý, vì chủ nghĩa xã hội chỉ phù hợp với các nước đã phát triển tư bản chủ nghĩa.",
+     "text": "Đúng, vì đổi mới sẽ làm phai nhạt mục tiêu độc lập dân tộc và chủ nghĩa xã hội mà Hồ Chí Minh đã xác định",
      "correct": false,
-     "why": "Không có căn cứ trong mục 3.9; nội dung tại đây khẳng định con đường đó phù hợp với nhân dân Việt Nam."
-    },
-    {
-     "text": "Đồng ý, vì Đảng đã từ bỏ mục tiêu chủ nghĩa xã hội sau khi thông qua Cương lĩnh.",
-     "correct": false,
-     "why": "Trái với nội dung: Đảng khẳng định con đường tiến tới chủ nghĩa xã hội, chủ nghĩa cộng sản, không từ bỏ mục tiêu đó."
-    },
-    {
-     "text": "Không đồng ý, nhưng chỉ vì chủ nghĩa xã hội giúp tăng trưởng kinh tế nhanh hơn chủ nghĩa tư bản.",
-     "correct": false,
-     "why": "Lý do đúng là tính hợp quy luật và phù hợp khát vọng của nhân dân, không phải chỉ vì tốc độ tăng trưởng kinh tế."
+     "why": "Sai: Cương lĩnh đặt kiên định song hành với đổi mới, không đối lập hai điều này."
     }
    ]
   },
@@ -2884,29 +2884,29 @@ window.TTHCM_DATA.chapters[3] = {
    "section": "3.10",
    "sectionTitle": "Phát huy sức mạnh dân chủ xã hội chủ nghĩa",
    "page": 117,
-   "level": "hieu",
-   "quote": "phát huy sức mạnh bản chất ưu việt của chế độ xã hội xã hội chủ nghĩa",
-   "question": "Theo mục 3.10, phát huy sức mạnh dân chủ xã hội chủ nghĩa trước hết là phát huy điều gì?",
+   "level": "nho",
+   "quote": "để nhân dân tham gia vào tất cả các khâu của quá trình đưa ra những quyết định liên quan đến lợi ích của nhân dân theo phương châm “dân biết, dân bàn, dân làm, dân kiểm tra”",
+   "question": "Phương châm nào được nêu để nhân dân tham gia vào tất cả các khâu của quá trình ra quyết định liên quan đến lợi ích của mình?",
    "options": [
     {
-     "text": "Sức mạnh bản chất ưu việt của chế độ xã hội xã hội chủ nghĩa, bảo đảm tất cả quyền lực nhà nước thuộc về nhân dân.",
+     "text": "Dân biết, dân bàn, dân làm, dân hưởng",
+     "correct": false,
+     "why": "Sai: khâu cuối trong phương châm là dân kiểm tra, không phải dân hưởng."
+    },
+    {
+     "text": "Dân bàn, dân làm, dân kiểm tra, dân giám sát",
+     "correct": false,
+     "why": "Sai: phương châm bắt đầu bằng dân biết và không có khâu dân giám sát tách riêng."
+    },
+    {
+     "text": "Dân chủ trực tiếp, dân chủ đại diện",
+     "correct": false,
+     "why": "Sai: đây là các hình thức dân chủ, không phải phương châm bốn khâu được nêu."
+    },
+    {
+     "text": "Dân biết, dân bàn, dân làm, dân kiểm tra",
      "correct": true,
-     "why": "Đúng: văn bản nêu phát huy sức mạnh dân chủ xã hội chủ nghĩa là phát huy sức mạnh bản chất ưu việt của chế độ xã hội chủ nghĩa và bảo đảm quyền lực nhà nước thuộc về nhân dân."
-    },
-    {
-     "text": "Sự chủ động của bộ máy nhà nước trong việc hạn chế quyền của công dân.",
-     "correct": false,
-     "why": "Ngược lại: dân chủ xã hội chủ nghĩa bảo đảm quyền lực nhà nước thuộc về nhân dân, không phải hạn chế quyền của công dân."
-    },
-    {
-     "text": "Vai trò quyết định của các doanh nghiệp nhà nước trong nền kinh tế.",
-     "correct": false,
-     "why": "Đây không phải nội dung mục 3.10; nội dung ở đây gắn với quyền làm chủ của nhân dân, không phải vai trò của doanh nghiệp."
-    },
-    {
-     "text": "Sức mạnh của bộ máy quan liêu để quản lý nhân dân.",
-     "correct": false,
-     "why": "Quan liêu đi ngược với dân chủ; mục 3.10 nhấn mạnh nhân dân là chủ và tham gia vào các khâu của quá trình quyết định."
+     "why": "Đúng: giáo trình nêu phương châm “dân biết, dân bàn, dân làm, dân kiểm tra”."
     }
    ]
   },
@@ -2914,30 +2914,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-093",
    "section": "3.10",
    "sectionTitle": "Phát huy sức mạnh dân chủ xã hội chủ nghĩa",
-   "page": 117,
+   "page": 118,
    "level": "hieu",
-   "quote": "nhân dân tham gia vào tất cả các khâu của quá trình đưa ra những quyết định liên quan đến lợi ích của nhân dân",
-   "question": "Phương châm “dân biết, dân bàn, dân làm, dân kiểm tra” trong tư tưởng Hồ Chí Minh nhằm bảo đảm điều gì?",
+   "quote": "Phát huy sức mạnh dân chủ xã hội chủ nghĩa không tách rời quá trình hoàn thiện hệ thống pháp luật, tôn trọng, bảo đảm, bảo vệ quyển con người, quyển và nghĩa vụ công dân theo tỉnh thần của Hiến pháp hiện hành.",
+   "question": "Theo giáo trình, phát huy sức mạnh dân chủ xã hội chủ nghĩa gắn với hoàn thiện hệ thống pháp luật nhằm mục đích gì?",
    "options": [
     {
-     "text": "Nhân dân tham gia vào tất cả các khâu của quá trình đưa ra quyết định liên quan đến lợi ích của mình.",
+     "text": "Tôn trọng, bảo đảm, bảo vệ quyền con người, quyền và nghĩa vụ công dân",
      "correct": true,
-     "why": "Đúng: văn bản nêu dân chủ phải được thực hiện đầy đủ, nghiêm túc để nhân dân tham gia vào tất cả các khâu của quá trình đưa ra những quyết định liên quan đến lợi ích của nhân dân theo phương châm này."
+     "why": "Đúng: giáo trình nêu phát huy dân chủ không tách rời hoàn thiện pháp luật, nhằm tôn trọng, bảo đảm, bảo vệ quyền con người, quyền và nghĩa vụ công dân theo tinh thần Hiến pháp hiện hành."
     },
     {
-     "text": "Nhân dân chỉ được thông báo và chấp hành quyết định của cán bộ.",
+     "text": "Hạn chế quyền tự do của công dân để giữ ổn định chính trị",
      "correct": false,
-     "why": "Phương châm có cả “dân bàn” và “dân kiểm tra”, nên nhân dân không chỉ được thông báo và chấp hành."
+     "why": "Sai: giáo trình nói bảo vệ quyền con người, quyền công dân, không phải hạn chế quyền tự do."
     },
     {
-     "text": "Cán bộ quyết định thay nhân dân, nhân dân chỉ giám sát sau cùng.",
+     "text": "Thay thế dân chủ trực tiếp bằng dân chủ đại diện trên mọi lĩnh vực",
      "correct": false,
-     "why": "Nhân dân tham gia cả khâu bàn và làm, không chỉ giám sát sau cùng."
+     "why": "Sai: giáo trình không nêu việc thay thế; dân chủ phải được thực hiện đầy đủ, nghiêm túc trên mọi lĩnh vực."
     },
     {
-     "text": "Nhân dân giao toàn bộ quyền quyết định cho Nhà nước để tăng hiệu quả.",
+     "text": "Xử lý nghiêm minh những biểu hiện dân chủ cực đoan, dân chủ hình thức",
      "correct": false,
-     "why": "Trái với tinh thần quyền lực nhà nước thuộc về nhân dân và nhân dân tham gia vào tất cả các khâu."
+     "why": "Sai: đây là nội dung đi đôi với tăng cường pháp chế, không phải mục đích của việc hoàn thiện pháp luật gắn với bảo vệ quyền con người, quyền công dân."
     }
    ]
   },
@@ -2945,30 +2945,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-094",
    "section": "3.10",
    "sectionTitle": "Phát huy sức mạnh dân chủ xã hội chủ nghĩa",
-   "page": 117,
+   "page": 118,
    "level": "van-dung",
-   "quote": "bảo đảm tất cả quyển lực nhà nước thuộc về nhân dân",
-   "question": "Một cán bộ xã cho rằng: “Dân chủ xã hội chủ nghĩa chỉ cần tổ chức tốt bầu cử đại biểu Hội đồng nhân dân là đủ.” Vận dụng mục 3.10, nhận định nào đúng nhất?",
+   "quote": "xử lý nghiêm minh những hành vi lợi dụng dân chủ làm mất an nĩnh chính trị, trật tự an toàn xã hội",
+   "question": "Một nhóm người lợi dụng quyền dân chủ để gây mất an ninh chính trị, trật tự an toàn xã hội. Vận dụng quan điểm ở mục 3.10, cách xử lý nào phù hợp?",
    "options": [
     {
-     "text": "Chưa đủ: nhân dân phải tham gia mọi khâu theo phương châm “dân biết, dân bàn, dân làm, dân kiểm tra”, không chỉ bầu cử.",
+     "text": "Chỉ tuyên truyền, giáo dục đạo đức, không cần xử lý bằng pháp luật",
+     "correct": false,
+     "why": "Sai: giáo trình nêu rõ phải xử lý nghiêm minh bằng pháp luật, gắn với tăng cường pháp chế."
+    },
+    {
+     "text": "Xử lý nghiêm minh theo pháp luật, gắn với phê phán dân chủ cực đoan, hình thức",
      "correct": true,
-     "why": "Đúng: mục 3.10 yêu cầu dân chủ được thực hiện đầy đủ, nghiêm túc trên tất cả các lĩnh vực của đời sống để nhân dân tham gia vào tất cả các khâu, không chỉ bầu cử."
+     "why": "Đúng: giáo trình yêu cầu xử lý nghiêm minh hành vi lợi dụng dân chủ làm mất an ninh chính trị, trật tự an toàn xã hội, gắn với phê phán dân chủ cực đoan, dân chủ hình thức."
     },
     {
-     "text": "Đúng: bầu cử là hình thức duy nhất để nhân dân thực hiện quyền làm chủ.",
+     "text": "Không xử lý, vì đó là quyền tự do dân chủ của mỗi công dân trong xã hội dân chủ",
      "correct": false,
-     "why": "Mục 3.10 nêu nhân dân tham gia tất cả các khâu của quá trình quyết định, nên bầu cử không phải hình thức duy nhất."
+     "why": "Sai: lợi dụng dân chủ để gây mất an ninh chính trị, trật tự an toàn xã hội là hành vi phải bị xử lý nghiêm minh, không phải quyền tự do dân chủ."
     },
     {
-     "text": "Đúng: sau bầu cử, nhân dân chuyển hết quyền lực cho đại biểu và không cần tham gia nữa.",
+     "text": "Hạn chế mọi hình thức dân chủ để tránh mất an ninh chính trị, trật tự",
      "correct": false,
-     "why": "Quyền lực nhà nước thuộc về nhân dân; đại biểu là người đại diện, nhân dân vẫn tham gia bàn bạc, làm và kiểm tra."
-    },
-    {
-     "text": "Sai, vì trước hết phải hạn chế quyền lực của Nhà nước để nhân dân tự quyết mọi việc.",
-     "correct": false,
-     "why": "Kết luận “sai” đúng nhưng lý do không đúng: mục 3.10 gắn dân chủ với bảo đảm quyền lực nhà nước thuộc về nhân dân chứ không phải hạn chế máy móc quyền lực nhà nước."
+     "why": "Sai: dân chủ phải được thực hiện đầy đủ, nghiêm túc trên mọi lĩnh vực; chỉ xử lý hành vi lợi dụng dân chủ."
     }
    ]
   },
@@ -2977,29 +2977,29 @@ window.TTHCM_DATA.chapters[3] = {
    "section": "3.11",
    "sectionTitle": "Củng cố, kiện toàn, phát huy sức mạnh và hiệu quả hoạt động của toàn bộ hệ thống chính trị",
    "page": 118,
-   "level": "nho",
-   "quote": "Đặc điểm của hệ thống chính trị ở Việt Nam là tính nhất nguyên và tính thống nhất",
-   "question": "Theo mục 3.11, đặc điểm của hệ thống chính trị Việt Nam là gì?",
+   "level": "hieu",
+   "quote": "Nhất nguyên về chính trị, về tổ chức, về tư tưởng; thống nhất dưới sự lãnh đạo của Đảng Cộng sản Việt Nam, thống nhất về mục tiêu chính trị.",
+   "question": "Tính nhất nguyên của hệ thống chính trị Việt Nam được thể hiện trên những phương diện nào?",
    "options": [
     {
-     "text": "Tính nhất nguyên và tính thống nhất.",
+     "text": "Tổ chức, tư tưởng, quốc phòng",
+     "correct": false,
+     "why": "Sai: quốc phòng không thuộc ba phương diện nhất nguyên được nêu; giáo trình chỉ nêu chính trị, tổ chức, tư tưởng."
+    },
+    {
+     "text": "Chính trị, pháp luật, đối ngoại",
+     "correct": false,
+     "why": "Sai: pháp luật và đối ngoại không thuộc ba phương diện nhất nguyên được nêu."
+    },
+    {
+     "text": "Chính trị, tổ chức, tư tưởng",
      "correct": true,
-     "why": "Đúng: văn bản nêu đặc điểm của hệ thống chính trị ở Việt Nam là tính nhất nguyên và tính thống nhất."
+     "why": "Đúng: giáo trình nêu nhất nguyên về chính trị, về tổ chức, về tư tưởng, đồng thời thống nhất dưới sự lãnh đạo của Đảng và thống nhất về mục tiêu chính trị."
     },
     {
-     "text": "Tính đa nguyên và tính đối lập.",
+     "text": "Kinh tế, chính trị, văn hóa",
      "correct": false,
-     "why": "Văn bản khẳng định nhất nguyên về chính trị, tổ chức, tư tưởng, không phải đa nguyên và đối lập."
-    },
-    {
-     "text": "Tính phân quyền và tính kiềm chế.",
-     "correct": false,
-     "why": "Đây không phải các đặc điểm được nêu trong mục 3.11; hệ thống chính trị ở đây thống nhất dưới sự lãnh đạo của Đảng."
-    },
-    {
-     "text": "Tính tự trị và tính phi chính trị.",
-     "correct": false,
-     "why": "Hệ thống chính trị tất yếu mang tính chính trị và thống nhất về mục tiêu chính trị, nên không phải phi chính trị."
+     "why": "Sai: kinh tế và văn hóa không thuộc ba phương diện nhất nguyên được nêu."
     }
    ]
   },
@@ -3008,29 +3008,29 @@ window.TTHCM_DATA.chapters[3] = {
    "section": "3.11",
    "sectionTitle": "Củng cố, kiện toàn, phát huy sức mạnh và hiệu quả hoạt động của toàn bộ hệ thống chính trị",
    "page": 118,
-   "level": "hieu",
-   "quote": "có tính chất, vị trí, vai trò, chức năng, nhiệm vụ, phương thức hoạt động khác nhau nhưng gắn bó mật thiết với nhau",
-   "question": "Theo mục 3.11, mối quan hệ giữa các tổ chức trong hệ thống chính trị Việt Nam được hiểu như thế nào?",
+   "level": "van-dung",
+   "quote": "Các tổ chức trong hệ thống chính trị ở Việt Nam có tính chất, vị trí, vai trò, chức năng, nhiệm vụ, phương thức hoạt động khác nhau nhưng gắn bó mật thiết với nhau tạo nên một thể thống nhất",
+   "question": "Một cán bộ lập luận: “Mỗi tổ chức trong hệ thống chính trị có chức năng riêng, nên có thể hoạt động độc lập, không cần gắn bó với tổ chức khác”. Vận dụng nội dung mục 3.11, nhận xét nào đúng?",
    "options": [
     {
-     "text": "Khác nhau về tính chất, vị trí, chức năng, nhiệm vụ, phương thức hoạt động nhưng gắn bó mật thiết thành một thể thống nhất.",
+     "text": "Đúng: chức năng khác nhau thì không thể phối hợp với nhau trong một hệ thống",
+     "correct": false,
+     "why": "Sai: giáo trình khẳng định chúng gắn bó mật thiết và tạo nên một thể thống nhất dù chức năng khác nhau."
+    },
+    {
+     "text": "Đúng: chỉ Nhà nước mới cần đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam",
+     "correct": false,
+     "why": "Sai: toàn bộ hệ thống chính trị trong đó có các tổ chức khác nhau đều thống nhất dưới sự lãnh đạo của Đảng Cộng sản Việt Nam."
+    },
+    {
+     "text": "Sai: nhưng chỉ vì mọi tổ chức phải có cùng chức năng, nhiệm vụ và phương thức hoạt động giống nhau",
+     "correct": false,
+     "why": "Sai: giáo trình nói các tổ chức có chức năng, nhiệm vụ khác nhau chứ không phải giống nhau; điểm sai của lập luận là phủ nhận sự gắn bó thống nhất."
+    },
+    {
+     "text": "Sai: tuy chức năng khác nhau nhưng các tổ chức gắn bó trong một thể thống nhất dưới sự lãnh đạo của Đảng",
      "correct": true,
-     "why": "Đúng: văn bản nêu các tổ chức khác nhau về tính chất, vị trí, vai trò, chức năng, nhiệm vụ, phương thức hoạt động nhưng gắn bó mật thiết với nhau tạo nên một thể thống nhất."
-    },
-    {
-     "text": "Hoạt động hoàn toàn độc lập, không có sự gắn kết vì mỗi tổ chức có mục tiêu riêng.",
-     "correct": false,
-     "why": "Trái với nội dung: các tổ chức gắn bó mật thiết với nhau tạo nên một thể thống nhất, thống nhất về mục tiêu chính trị."
-    },
-    {
-     "text": "Có chức năng giống hệt nhau nên có thể thay thế cho nhau bất cứ lúc nào.",
-     "correct": false,
-     "why": "Văn bản nói chức năng, nhiệm vụ của các tổ chức khác nhau, không phải giống hệt nhau."
-    },
-    {
-     "text": "Cạnh tranh lẫn nhau để giành quyền lãnh đạo đất nước.",
-     "correct": false,
-     "why": "Không có sự cạnh tranh giành quyền lãnh đạo; hệ thống thống nhất dưới sự lãnh đạo của Đảng Cộng sản Việt Nam."
+     "why": "Đúng: giáo trình nêu các tổ chức có tính chất, vị trí, chức năng, nhiệm vụ, phương thức hoạt động khác nhau nhưng gắn bó mật thiết với nhau tạo nên một thể thống nhất, dưới sự lãnh đạo của Đảng Cộng sản Việt Nam."
     }
    ]
   },
@@ -3038,30 +3038,30 @@ window.TTHCM_DATA.chapters[3] = {
    "id": "C3-097",
    "section": "3.11",
    "sectionTitle": "Củng cố, kiện toàn, phát huy sức mạnh và hiệu quả hoạt động của toàn bộ hệ thống chính trị",
-   "page": 118,
+   "page": 119,
    "level": "van-dung",
-   "quote": "thống nhất dưới sự lãnh đạo của Đảng Cộng sản Việt Nam, thống nhất về mục tiêu chính trị",
-   "question": "Trong một hội thảo, có ý kiến cho rằng nên “cải cách” hệ thống chính trị Việt Nam theo hướng các tổ chức hoạt động đa nguyên, hoàn toàn độc lập với Đảng Cộng sản. Vận dụng mục 3.11, nhận xét nào phù hợp nhất?",
+   "quote": "củng cố, kiện toàn, phát huy sức mạnh và hiệu quả hoạt động của toàn bộ hệ thống chính trị thực chất là để nền dân chủ xã hội chủ nghĩa được thực hiện, quyền làm chủ của nhân dân được phát huy đầy đủ",
+   "question": "Một người cho rằng mục đích của việc củng cố hệ thống chính trị chủ yếu là làm bộ máy gọn nhẹ và giảm chi phí. Vận dụng phần kết luận của mục 3.11, đánh giá nào đúng?",
    "options": [
     {
-     "text": "Không phù hợp: hệ thống chính trị Việt Nam nhất nguyên, thống nhất dưới sự lãnh đạo của Đảng.",
+     "text": "Chưa đúng: thực chất là để dân chủ xã hội chủ nghĩa được thực hiện, nhân dân được phát huy quyền làm chủ",
      "correct": true,
-     "why": "Đúng: mục 3.11 khẳng định tính nhất nguyên về chính trị, tổ chức, tư tưởng và tính thống nhất dưới sự lãnh đạo của Đảng Cộng sản Việt Nam."
+     "why": "Đúng: giáo trình kết luận củng cố, kiện toàn, phát huy sức mạnh và hiệu quả hoạt động của toàn bộ hệ thống chính trị thực chất là để nền dân chủ xã hội chủ nghĩa được thực hiện, quyền làm chủ của nhân dân được phát huy đầy đủ."
     },
     {
-     "text": "Phù hợp, vì đa nguyên sẽ giúp các tổ chức hoạt động hiệu quả hơn.",
+     "text": "Đúng: mục đích chính là tinh gọn bộ máy và tiết kiệm ngân sách nhà nước",
      "correct": false,
-     "why": "Đây là giả định không có trong mục 3.11; nội dung ở đây khẳng định tính nhất nguyên và thống nhất của hệ thống chính trị."
+     "why": "Sai: giáo trình không nêu mục đích tinh gọn bộ máy, tiết kiệm ngân sách; mục đích thực chất là phát huy dân chủ và quyền làm chủ của nhân dân."
     },
     {
-     "text": "Phù hợp, vì hệ thống chính trị Việt Nam hiện nay không có sự thống nhất.",
+     "text": "Đúng: vì hệ thống chính trị chỉ cần hoạt động hiệu quả về tổ chức, không liên quan dân chủ",
      "correct": false,
-     "why": "Trái với văn bản: hệ thống chính trị Việt Nam có tính nhất nguyên và tính thống nhất."
+     "why": "Sai: hệ thống chính trị được củng cố chính là để dân chủ xã hội chủ nghĩa được thực hiện, quyền làm chủ của nhân dân được phát huy."
     },
     {
-     "text": "Không phù hợp, vì các tổ chức trong hệ thống phải có chức năng giống hệt nhau.",
+     "text": "Chưa đúng, nhưng chỉ vì cần mở rộng dân chủ đại diện và thu hẹp dân chủ trực tiếp",
      "correct": false,
-     "why": "Kết luận “không phù hợp” đúng nhưng lý do sai: các tổ chức khác nhau về chức năng, nhiệm vụ nhưng gắn bó thống nhất."
+     "why": "Sai: nhân dân thực hiện quyền làm chủ qua cả dân chủ trực tiếp và dân chủ đại diện, giáo trình không nêu việc thu hẹp hình thức nào."
     }
    ]
   },
@@ -3070,29 +3070,29 @@ window.TTHCM_DATA.chapters[3] = {
    "section": "3.12",
    "sectionTitle": "Đấu tranh chống những biểu hiện suy thoái về tư tưởng chính trị, đạo đức, lối sống và “tự diễn biến”, “tự chuyển hóa” trong nội bộ",
    "page": 119,
-   "level": "nho",
-   "quote": "là một nguy cơ trực tiếp đe dọa sự tồn vong của Đảng và chế độ",
-   "question": "Theo mục 3.12, tình trạng suy thoái về tư tưởng chính trị, đạo đức, lối sống của một bộ phận cán bộ, đảng viên được đánh giá là gì?",
+   "level": "hieu",
+   "quote": "chỉ là một bước ngắn, thậm chí rất ngắn, nguy hiểm khôn lường... là một nguy cơ trực tiếp đe dọa sự tồn vong của Đảng và chế độ",
+   "question": "Giáo trình đánh giá tình trạng suy thoái về tư tưởng chính trị, đạo đức, lối sống của một bộ phận cán bộ, đảng viên như thế nào nếu không được ngăn chặn, đẩy lùi kịp thời?",
    "options": [
     {
-     "text": "Là nguy cơ trực tiếp đe dọa sự tồn vong của Đảng và chế độ.",
+     "text": "Là vấn đề đã được đẩy lùi hoàn toàn nhờ các nghị quyết về xây dựng, chỉnh đốn Đảng",
+     "correct": false,
+     "why": "Sai: giáo trình nói phải tăng cường xây dựng, chỉnh đốn Đảng và ngăn chặn, đẩy lùi tình trạng này, tức chưa được đẩy lùi hoàn toàn."
+    },
+    {
+     "text": "Chỉ là một bước ngắn, nguy hiểm khôn lường; là nguy cơ trực tiếp đe dọa sự tồn vong của Đảng và chế độ",
      "correct": true,
-     "why": "Đúng: văn bản dẫn cảnh báo tình trạng suy thoái là “một nguy cơ trực tiếp đe dọa sự tồn vong của Đảng và chế độ”."
+     "why": "Đúng: giáo trình dẫn nhận định tình trạng suy thoái này “chỉ là một bước ngắn, thậm chí rất ngắn, nguy hiểm khôn lường... là một nguy cơ trực tiếp đe dọa sự tồn vong của Đảng và chế độ”."
     },
     {
-     "text": "Là hiện tượng nhỏ, không ảnh hưởng đến sự phát triển của đất nước.",
+     "text": "Là hiện tượng cá biệt, không ảnh hưởng đến sự tồn vong của Đảng và chế độ xã hội chủ nghĩa",
      "correct": false,
-     "why": "Trái với đánh giá trong văn bản: tình trạng này nghiêm trọng, “nguy hiểm khôn lường” và là nguy cơ trực tiếp."
+     "why": "Sai: giáo trình nói tình trạng này đã trở nên nghiêm trọng ở một bộ phận không nhỏ cán bộ, đảng viên và là nguy cơ trực tiếp đe dọa sự tồn vong của Đảng và chế độ."
     },
     {
-     "text": "Là khó khăn tạm thời chỉ xảy ra ở một vài cán bộ cấp cao.",
+     "text": "Là nguy cơ gián tiếp, chỉ đe dọa uy tín của một số cán bộ lãnh đạo chứ không đe dọa chế độ",
      "correct": false,
-     "why": "Văn bản nói tình trạng này ở “một bộ phận không nhỏ cán bộ, đảng viên” và trở nên nghiêm trọng, không phải chỉ ở cấp cao."
-    },
-    {
-     "text": "Là vấn đề của riêng công tác kinh tế, không liên quan đến đạo đức, lối sống.",
-     "correct": false,
-     "why": "Văn bản xác định rõ suy thoái cả về tư tưởng chính trị, đạo đức, lối sống, không phải chỉ là vấn đề kinh tế."
+     "why": "Sai: giáo trình nói là nguy cơ trực tiếp đe dọa sự tồn vong của Đảng và chế độ, không phải nguy cơ gián tiếp chỉ về uy tín cá nhân."
     }
    ]
   },
@@ -3102,28 +3102,28 @@ window.TTHCM_DATA.chapters[3] = {
    "sectionTitle": "Đấu tranh chống những biểu hiện suy thoái về tư tưởng chính trị, đạo đức, lối sống và “tự diễn biến”, “tự chuyển hóa” trong nội bộ",
    "page": 120,
    "level": "hieu",
-   "quote": "xây dựng Đảng là nhiệm vụ then chốt trong sự nghiệp đổi mới",
-   "question": "Theo mục 3.12, vì sao các nghị quyết về xây dựng Đảng giữ vị trí rất quan trọng trong việc vận dụng tư tưởng Hồ Chí Minh giai đoạn hiện nay?",
+   "quote": "Hô Chí Minh chưa sử dụng những khái niệm như “suy thoái” về tư tưởng chính trị, đạo đức, lối sống, “tự diễn biến”, “tự chuyển hóa”, nhưng Người đã đề cập đến nhiều “căn bệnh” biểu hiện của nó",
+   "question": "Nhận định nào đúng về cách Hồ Chí Minh đề cập những hiện tượng nay gọi là “suy thoái” về tư tưởng chính trị, đạo đức, lối sống, “tự diễn biến”, “tự chuyển hóa”?",
    "options": [
     {
-     "text": "Vì xây dựng Đảng là nhiệm vụ then chốt trong sự nghiệp đổi mới.",
+     "text": "Người chỉ nói đến “tự diễn biến” mà chưa đề cập “tự chuyển hóa” và “suy thoái”",
+     "correct": false,
+     "why": "Sai: giáo trình nói Người chưa dùng cả ba khái niệm, nhưng đã đề cập nhiều “căn bệnh” biểu hiện của chúng."
+    },
+    {
+     "text": "Người coi đó là hiện tượng bình thường của mọi đảng cầm quyền nên không cần cảnh báo",
+     "correct": false,
+     "why": "Sai: Người đã cảnh báo về tác hại của những “căn bệnh” này, không coi là chuyện bình thường."
+    },
+    {
+     "text": "Người chưa dùng các khái niệm đó nhưng đã đề cập nhiều “căn bệnh” biểu hiện và cảnh báo về tác hại",
      "correct": true,
-     "why": "Đúng: văn bản nêu các nghị quyết về xây dựng Đảng giữ vị trí rất quan trọng, vì xây dựng Đảng là nhiệm vụ then chốt trong sự nghiệp đổi mới."
+     "why": "Đúng: giáo trình nêu Hồ Chí Minh chưa sử dụng những khái niệm đó nhưng đã đề cập nhiều “căn bệnh” biểu hiện của nó và cảnh báo về tác hại của những “căn bệnh” này."
     },
     {
-     "text": "Vì các nghị quyết về xây dựng Đảng thay thế toàn bộ pháp luật của Nhà nước.",
+     "text": "Người đã dùng đúng các khái niệm đó và cho rằng chúng chỉ thuộc lĩnh vực kinh tế",
      "correct": false,
-     "why": "Nghị quyết của Đảng định hướng chứ không thay thế pháp luật của Nhà nước."
-    },
-    {
-     "text": "Vì Đảng chỉ cần xây dựng trong giai đoạn sau khi đất nước đã giàu mạnh.",
-     "correct": false,
-     "why": "Xây dựng Đảng là nhiệm vụ then chốt ngay trong sự nghiệp đổi mới, không chờ đến khi đất nước giàu mạnh."
-    },
-    {
-     "text": "Vì xây dựng Đảng là nhiệm vụ duy nhất, thay thế cả phát triển kinh tế.",
-     "correct": false,
-     "why": "Đây là nhiệm vụ then chốt chứ không phải duy nhất; nó không thay thế các nhiệm vụ phát triển khác."
+     "why": "Sai: giáo trình nói Người chưa sử dụng các khái niệm đó; chúng thuộc về tư tưởng chính trị, đạo đức, lối sống chứ không chỉ kinh tế."
     }
    ]
   },
@@ -3133,28 +3133,28 @@ window.TTHCM_DATA.chapters[3] = {
    "sectionTitle": "Đấu tranh chống những biểu hiện suy thoái về tư tưởng chính trị, đạo đức, lối sống và “tự diễn biến”, “tự chuyển hóa” trong nội bộ",
    "page": 120,
    "level": "van-dung",
-   "quote": "Hô Chí Minh chưa sử dụng những khái niệm như “suy thoái” về tư tưởng chính trị, đạo đức, lối sống",
-   "question": "Một cán bộ lập luận: “Hồ Chí Minh chưa từng dùng các khái niệm ‘tự diễn biến’, ‘tự chuyển hóa’, nên không thể dựa vào tư tưởng của Người để đấu tranh chống những biểu hiện này.” Vận dụng mục 3.12, cách phản hồi đúng nhất là:",
+   "quote": "Tăng cường xây dựng, chỉnh đốn Đẳng; ngăn chặn, đẩy lùi sự suy thoái về tư tưởng chính trị, đạo đức, lối sống, “tự diễn biến”, “tự chuyển hóa” trong nội bộ là những hành động cụ thể",
+   "question": "Một cơ quan cho rằng chống suy thoái là việc riêng của cơ quan bảo vệ pháp luật: chỉ cần xử lý những người đã bị phát hiện, không cần xây dựng, chỉnh đốn Đảng. Vận dụng nội dung mục 3.12, nhận xét nào phù hợp?",
    "options": [
     {
-     "text": "Không đúng: tuy chưa dùng khái niệm đó, Người đã nêu nhiều “căn bệnh” biểu hiện và cảnh báo tác hại, nên vẫn phải ngăn chặn, đẩy lùi.",
+     "text": "Phù hợp: vì xử lý người vi phạm là đủ để ngăn chặn suy thoái trong nội bộ",
+     "correct": false,
+     "why": "Sai: giáo trình nêu phải tăng cường xây dựng, chỉnh đốn Đảng, không chỉ xử lý người đã bị phát hiện."
+    },
+    {
+     "text": "Phù hợp: vì cơ quan bảo vệ pháp luật là chủ thể duy nhất có trách nhiệm chống suy thoái trong nội bộ Đảng",
+     "correct": false,
+     "why": "Sai: xây dựng Đảng là nhiệm vụ then chốt trong sự nghiệp đổi mới, không phải việc riêng của cơ quan bảo vệ pháp luật."
+    },
+    {
+     "text": "Chưa phù hợp, nhưng chỉ vì cơ quan bảo vệ pháp luật thiếu năng lực xử lý các vụ việc phức tạp",
+     "correct": false,
+     "why": "Sai: vấn đề không phải năng lực của cơ quan bảo vệ pháp luật mà là phải xây dựng, chỉnh đốn Đảng và ngăn chặn, đẩy lùi suy thoái trong nội bộ."
+    },
+    {
+     "text": "Chưa phù hợp: xây dựng, chỉnh đốn Đảng và ngăn chặn suy thoái là hành động cụ thể, vì xây dựng Đảng là nhiệm vụ then chốt",
      "correct": true,
-     "why": "Đúng: văn bản nêu Hồ Chí Minh chưa sử dụng các khái niệm đó nhưng đã đề cập nhiều “căn bệnh” biểu hiện và cảnh báo tác hại; do đó cần tăng cường xây dựng, chỉnh đốn Đảng, ngăn chặn, đẩy lùi suy thoái, “tự diễn biến”, “tự chuyển hóa”."
-    },
-    {
-     "text": "Đúng: chỉ khi Hồ Chí Minh đã dùng đúng khái niệm thì mới có thể vận dụng tư tưởng của Người.",
-     "correct": false,
-     "why": "Tài liệu chỉ ra ngược lại: dù chưa dùng khái niệm, Người đã đề cập các “căn bệnh” biểu hiện của suy thoái, “tự diễn biến”, “tự chuyển hóa”."
-    },
-    {
-     "text": "Đúng: tư tưởng Hồ Chí Minh chỉ dành cho giai đoạn đấu tranh giải phóng dân tộc.",
-     "correct": false,
-     "why": "Tài liệu khẳng định việc vận dụng tư tưởng của Người trong giai đoạn hiện nay là cần thiết và Đảng tiếp tục thực hiện."
-    },
-    {
-     "text": "Không đúng, nhưng vì tư tưởng Hồ Chí Minh đã thay thế hoàn toàn các nghị quyết của Đảng.",
-     "correct": false,
-     "why": "Kết luận “không đúng” đúng, nhưng lý do sai: vận dụng tư tưởng của Người gắn với việc thực hiện các nghị quyết của Đảng, không thay thế chúng."
+     "why": "Đúng: giáo trình nêu tăng cường xây dựng, chỉnh đốn Đảng và ngăn chặn, đẩy lùi suy thoái, “tự diễn biến”, “tự chuyển hóa” trong nội bộ là những hành động cụ thể, và xây dựng Đảng là nhiệm vụ then chốt trong sự nghiệp đổi mới."
     }
    ]
   }
