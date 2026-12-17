@@ -230,7 +230,9 @@
       '</div>' +
       '<div class="panel">' +
         '<div class="panel-head"><h3>Dữ liệu trên máy này</h3></div>' +
-        '<p class="small muted">Tiến độ, câu đánh dấu và lịch sử điểm được lưu trong localStorage của trình duyệt. Xóa tiến độ sẽ không thể hoàn tác.</p>' +
+        '<p class="small muted">Tiến độ, câu đánh dấu và lịch sử điểm được lưu trong localStorage của trình duyệt. Muốn làm bài trên thiết bị khác mà vẫn giữ tiến độ: bấm <b>Xuất tiến độ</b> ở máy này, rồi <b>Nhập tiến độ</b> ở máy kia. Xóa tiến độ sẽ không thể hoàn tác.</p>' +
+        '<div class="btn-row"><button class="btn" id="exportProgress">Xuất tiến độ</button><button class="btn" id="importProgress">Nhập tiến độ</button></div>' +
+        '<input type="file" id="importFile" accept="application/json,.json" hidden>' +
         '<button class="btn btn-danger" id="clearProgress">Xóa tiến độ</button>' +
       '</div>';
 
@@ -248,6 +250,13 @@
     });
     on('goHistory', function () { renderHistory(); });
     on('clearProgress', confirmClear);
+    on('exportProgress', exportProgress);
+    on('importProgress', function () {
+      var input = document.getElementById('importFile');
+      if (input) input.click();
+    });
+    var importInput = document.getElementById('importFile');
+    if (importInput) importInput.addEventListener('change', onImportFile);
     if (resume) {
       on('resumeExam', resumeExam);
       on('discardExam', function () { store.exam = null; saveStore(); renderHome(); });
@@ -687,6 +696,74 @@
       var wrong = items.filter(function (x) { return !(x.chosen != null && x.opts[x.chosen].correct); }).map(function (x) { return x.q; });
       if (wrong.length) startSession('wrong', shuffle(wrong), 'Thi thử · làm lại câu sai');
       else toast('Không có câu sai');
+    });
+  }
+
+  /* ---------- xuất / nhập tiến độ ---------- */
+
+  function exportProgress() {
+    var payload = JSON.stringify({
+      app: 'on-tap-tthcm',
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      q: store.q,
+      history: store.history
+    }, null, 1);
+    var a = document.createElement('a');
+    a.href = 'data:application/json;charset=utf-8,' + encodeURIComponent(payload);
+    a.download = 'tthcm-tien-do-' + new Date().toISOString().slice(0, 10) + '.json';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    toast('Đã tải file tiến độ');
+  }
+
+  function parseImport(text) {
+    var data;
+    try { data = JSON.parse(text); } catch (e) {
+      return { ok: false, error: 'File không phải JSON hợp lệ' };
+    }
+    if (!data || typeof data !== 'object' || !data.q || typeof data.q !== 'object' || Array.isArray(data.q)) {
+      return { ok: false, error: 'File không đúng định dạng tiến độ' };
+    }
+    if (data.history !== undefined && !Array.isArray(data.history)) {
+      return { ok: false, error: 'Lịch sử điểm trong file không hợp lệ' };
+    }
+    return { ok: true, data: { q: data.q, history: data.history || [] } };
+  }
+
+  function onImportFile(e) {
+    var input = e.target;
+    var file = input.files && input.files[0];
+    if (!file) return;
+    var reader = new FileReader();
+    reader.onload = function () {
+      input.value = '';
+      var res = parseImport(String(reader.result || ''));
+      if (!res.ok) { toast(res.error); return; }
+      confirmImport(res.data);
+    };
+    reader.onerror = function () { input.value = ''; toast('Không đọc được file'); };
+    reader.readAsText(file);
+  }
+
+  function confirmImport(data) {
+    var root = document.getElementById('modalRoot');
+    var n = Object.keys(data.q).length;
+    root.innerHTML = '<div class="modal-backdrop"><div class="modal">' +
+      '<h3>Nhập tiến độ từ file?</h3>' +
+      '<p class="small muted">File có ' + n + ' câu và ' + data.history.length + ' lượt lịch sử. Tiến độ hiện có trên máy này sẽ bị thay thế. Không thể hoàn tác.</p>' +
+      '<div class="btn-row"><button class="btn btn-ghost" id="cancelImport">Hủy</button><button class="btn" id="doImport">Nhập tiến độ</button></div>' +
+    '</div></div>';
+    document.getElementById('cancelImport').addEventListener('click', function () { root.innerHTML = ''; });
+    document.getElementById('doImport').addEventListener('click', function () {
+      store.q = data.q;
+      store.history = data.history;
+      store.exam = null;
+      saveStore();
+      root.innerHTML = '';
+      toast('Đã nhập tiến độ');
+      renderHome();
     });
   }
 

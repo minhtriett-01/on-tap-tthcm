@@ -12,7 +12,7 @@ Web trắc nghiệm ôn tập môn **Tư tưởng Hồ Chí Minh**, biên soạn
 - **Thi thử**: 40 câu ngẫu nhiên từ cả 6 chương, 45 phút, nộp bài tự động khi hết giờ.
 - Chương, mục và đề thi thử **làm lại không giới hạn**; mỗi lần đều xáo lại thứ tự câu và đáp án.
 - **Làm lại riêng câu sai**, **đánh dấu câu khó**, thống kê **mục đang yếu**, lưu **lịch sử điểm**.
-- **Xóa tiến độ** (có hộp thoại xác nhận).
+- **Xóa tiến độ** (có hộp thoại xác nhận) và **Xuất/Nhập tiến độ** ra file JSON để mang tiến độ sang thiết bị khác.
 - Tiến độ lưu bằng `localStorage`; giao diện sáng/tối, dùng tốt trên điện thoại.
 
 ## Chạy thử ở máy
@@ -56,7 +56,7 @@ Mỗi câu trong file dữ liệu có: `id`, `section`, `sectionTitle`, `page`, 
 2. **Chia mục**: các mục được chia theo tiêu đề gốc của sách (cấp La Mã và cấp số), có tham khảo mục lục. Tiêu đề bị OCR sai đã được sửa tối thiểu theo ngữ cảnh; phần nào không đọc được chắc chắn thì ghi chú trong bản đồ chương chứ không đoán bừa.
 3. **Mức độ**: Nhớ = sự kiện, mốc, khái niệm; Hiểu & phân tích = giải thích, phân biệt, sắp xếp, phát hiện sai; Vận dụng = liên hệ mục/chương, tình huống thực tế. Bản hiện tại theo tỉ lệ 20/45/35 để câu hỏi khó hơn.
 4. **Đề thi thử 40 câu**: lấy ngẫu nhiên theo tỉ lệ số câu từng chương (3/6/8/7/6/10), sau đó xáo lại toàn bộ; thời gian 45 phút; hết giờ tự nộp.
-5. **Lưu trữ**: dùng một khóa `localStorage` duy nhất là `tthcm_progress_v1` (tiến độ từng câu, câu đánh dấu, lịch sử điểm, bài thi đang dở, giao diện sáng/tối).
+5. **Lưu trữ**: dùng một khóa `localStorage` duy nhất là `tthcm_progress_v1` (tiến độ từng câu, câu đánh dấu, lịch sử điểm, bài thi đang dở, giao diện sáng/tối). Trên trang chủ có **Xuất tiến độ** (tải file JSON) và **Nhập tiến độ** (nạp file JSON, thay thế tiến độ hiện có sau khi xác nhận) để chuyển tiến độ giữa các thiết bị/trình duyệt; không có đồng bộ tự động vì web chạy tĩnh, không có tài khoản hay máy chủ.
 6. **Trích dẫn căn cứ**: đoạn `quote` được giữ **nguyên văn theo bản OCR** (kể cả khi OCR có lỗi chính tả) để bảo đảm đối chiếu được với nguồn; phần câu hỏi và đáp án dùng tiếng Việt đã chuẩn hóa theo nội dung giáo trình.
 
 ## Lưu ý về chất lượng OCR
