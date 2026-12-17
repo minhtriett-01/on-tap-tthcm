@@ -1,12 +1,12 @@
 # Theo dõi tiến độ
 
-Cập nhật lần cuối: 17/12/2026 12:21
+Cập nhật lần cuối: 17/12/2026 12:24
 
 ## Đợt nâng cấp: câu hỏi khó hơn (v2)
 
 Mục tiêu: làm lại toàn bộ 500 câu hỏi khó hơn nhiều theo `docs/QUESTION_SPEC_V2.md` (20% nhớ, 45% hiểu & phân tích, 35% vận dụng), giữ nguyên cấu trúc 6 chương và số trang nguồn. Web đang chạy vẫn là bản v1 đã kiểm định cho tới khi cả 6 chương soạn + rà soát xong mới thay thế.
 
-**Tổng tiến độ soạn v2: 444/500 câu.**
+**Tổng tiến độ soạn v2: 481/500 câu.**
 
 | Chương | Cần | Đã soạn v2 | Nhớ / Hiểu / Vận dụng | Rà soát | Đưa lên web |
 |---|---:|---|---|---|---|
@@ -14,8 +14,8 @@ Mục tiêu: làm lại toàn bộ 500 câu hỏi khó hơn nhiều theo `docs/Q
 | 2 | 80 | **xong 80/80** | 16 / 36 / 28 | ✅ xong (sửa 9 câu) | – |
 | 3 | 100 | **xong 100/100** | 20 / 45 / 35 | ✅ xong (sửa 1 câu) | – |
 | 4 | 90 | **xong 90/90** | 18 / 41 / 31 | ✅ xong (sửa 8 câu) | – |
-| 5 | 70 | đang soạn 50/70 | 10 / 23 / 17 | chờ đủ câu | – |
-| 6 | 120 | đang soạn 84/120 | 17 / 37 / 30 | chờ đủ câu | – |
+| 5 | 70 | **xong 70/70** | 14 / 32 / 24 | ✅ xong (sửa 3 câu) | – |
+| 6 | 120 | đang soạn 101/120 | 20 / 45 / 36 | chờ đủ câu | – |
 
 ## Các đợt đã soạn xong (check_batch 0 lỗi)
 
@@ -23,8 +23,8 @@ Mục tiêu: làm lại toàn bộ 500 câu hỏi khó hơn nhiều theo `docs/Q
 - Chương 2: `C2-01` (20 câu), `C2-02` (20 câu), `C2-03` (20 câu), `C2-04` (20 câu)
 - Chương 3: `C3-01` (20 câu), `C3-02` (20 câu), `C3-03` (20 câu), `C3-04` (20 câu), `C3-05` (20 câu)
 - Chương 4: `C4-01` (18 câu), `C4-02` (20 câu), `C4-03` (18 câu), `C4-04` (17 câu), `C4-05` (17 câu)
-- Chương 5: `C5-01` (20 câu), `C5-02` (17 câu), `C5-04` (13 câu)
-- Chương 6: `C6-01` (16 câu), `C6-03` (11 câu), `C6-04` (14 câu), `C6-06` (14 câu), `C6-07` (13 câu), `C6-08` (16 câu)
+- Chương 5: `C5-01` (20 câu), `C5-02` (17 câu), `C5-03` (20 câu), `C5-04` (13 câu)
+- Chương 6: `C6-01` (16 câu), `C6-02` (17 câu), `C6-03` (11 câu), `C6-04` (14 câu), `C6-06` (14 câu), `C6-07` (13 câu), `C6-08` (16 câu)
 
 ## Cách theo dõi
 
