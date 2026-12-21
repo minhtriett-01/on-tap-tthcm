@@ -7,6 +7,14 @@
   var EXAM_SIZE = 40;
   var EXAM_DIST = { 1: 3, 2: 6, 3: 8, 4: 7, 5: 6, 6: 10 };
 
+  var DE1 = window.TTHCM_DE1 || null;
+  var DE1_QUESTIONS = [];
+  var DE1_BYID = {};
+  if (DE1) {
+    DE1_QUESTIONS = DE1.questions.map(function (q) { q.de1 = true; return q; });
+    DE1_QUESTIONS.forEach(function (q) { DE1_BYID[q.id] = q; });
+  }
+
   var DATA = (window.TTHCM_DATA && window.TTHCM_DATA.chapters) || {};
   var CHAPTERS = Object.keys(DATA).map(function (k) { return DATA[k]; })
     .sort(function (a, b) { return a.id - b.id; });
@@ -120,6 +128,32 @@
     });
   }
 
+  function de1WrongQuestions() {
+    return DE1_QUESTIONS.filter(function (q) {
+      var r = store.q[q.id];
+      return r && r.lastCorrect === false;
+    });
+  }
+
+  function de1MarkedQuestions() {
+    return DE1_QUESTIONS.filter(function (q) {
+      var r = store.q[q.id];
+      return r && r.marked;
+    });
+  }
+
+  function de1Stats() {
+    var answered = 0, right = 0, unique = 0;
+    DE1_QUESTIONS.forEach(function (q) {
+      var r = store.q[q.id];
+      if (!r || !r.seen) return;
+      unique += 1;
+      answered += r.seen;
+      right += r.right;
+    });
+    return { unique: unique, answered: answered, right: right, accuracy: pct(right, answered) };
+  }
+
   function overallStats() {
     var answered = 0, right = 0, seenUnique = 0;
     Object.keys(store.q).forEach(function (id) {
@@ -175,6 +209,7 @@
     var markedAll = markedQuestions();
     var weak = weakSections(5);
     var resume = canResumeExam();
+    var d1 = de1Stats();
 
     var html = '' +
       '<section class="hero">' +
@@ -190,9 +225,14 @@
       '</div>' +
       (resume ?
       '<div class="panel"><div class="panel-head"><h3>Bài thi đang dở</h3><span class="badge badge-warn">còn ' + fmtClock(resume.remaining) + '</span></div>' +
-      '<p class="small muted">Bạn có một bài thi thử chưa nộp. Hết giờ làm sẽ tự động nộp bài.</p>' +
+      '<p class="small muted">Bạn có một bài ' + (resume.kind === 'de1' ? 'thi thử Đề 1' : 'thi thử') + ' chưa nộp. Hết giờ làm sẽ tự động nộp bài.</p>' +
       '<div class="btn-row"><button class="btn btn-primary" id="resumeExam">Tiếp tục bài thi</button><button class="btn btn-ghost" id="discardExam">Bỏ bài thi</button></div></div>' : '') +
       '<div class="card-grid">' +
+        (DE1 ? '<button class="action-card de1-card" id="goDe1">' +
+          '<span class="title">Đề 1 · mã đề ' + esc(DE1.meta.code) + '</span>' +
+          '<span class="desc">Đề thi học kỳ 1 (2023-2024): ' + DE1_QUESTIONS.length + '/' + DE1.meta.totalQuestions + ' câu có trong ảnh, thi thử ' + DE1.meta.minutes + ' phút.</span>' +
+          '<span class="meta">' + (d1.unique ? d1.unique + '/' + DE1_QUESTIONS.length + ' câu đã làm · ' + d1.accuracy + '% đúng →' : 'Vào Đề 1 →') + '</span>' +
+        '</button>' : '') +
         '<button class="action-card" id="goExam">' +
           '<span class="title">Thi thử</span>' +
           '<span class="desc">' + EXAM_SIZE + ' câu ngẫu nhiên từ cả 6 chương, tính giờ ' + EXAM_MINUTES + ' phút.</span>' +
@@ -239,6 +279,7 @@
     app.innerHTML = html;
 
     on('goExam', function () { startExam(); });
+    on('goDe1', renderDe1);
     on('goPractice', function () { renderChapter(currentChapter); });
     on('goWrong', function () {
       if (!wrongAll.length) { toast('Chưa có câu sai nào'); return; }
@@ -261,6 +302,69 @@
       on('resumeExam', resumeExam);
       on('discardExam', function () { store.exam = null; saveStore(); renderHome(); });
     }
+  }
+
+  /* ---------- Đề 1 (mã đề 357) ---------- */
+
+  function renderDe1() {
+    stopTimer();
+    session = null;
+    if (!DE1) { renderHome(); return; }
+    var st = de1Stats();
+    var wrong = de1WrongQuestions();
+    var marked = de1MarkedQuestions();
+
+    var html = '' +
+      '<button class="back-link" id="back">← Trang chủ</button>' +
+      '<section class="hero">' +
+        '<div class="eyebrow">Đề thi tham khảo</div>' +
+        '<h1>Đề 1</h1>' +
+        '<p class="lead">' + esc(DE1.meta.exam) + ' · ' + esc(DE1.meta.subject) + ' · mã đề ' + esc(DE1.meta.code) + '</p>' +
+      '</section>' +
+      '<div class="panel">' +
+        '<div class="panel-head"><h3>Thông tin đề thi</h3><span class="badge badge-accent">' + DE1_QUESTIONS.length + '/' + DE1.meta.totalQuestions + ' câu</span></div>' +
+        '<div class="de1-meta-grid">' +
+          '<div><b>Trường:</b> ' + esc(DE1.meta.school) + '</div>' +
+          '<div><b>Khoa:</b> ' + esc(DE1.meta.faculty) + '</div>' +
+          '<div><b>Học phần:</b> ' + esc(DE1.meta.subject) + '</div>' +
+          '<div><b>Hình thức:</b> ' + DE1.meta.totalQuestions + ' câu trắc nghiệm · ' + DE1.meta.minutes + ' phút</div>' +
+        '</div>' +
+        '<p class="small muted" style="margin:10px 0 0">' + esc(DE1.meta.note) + '.</p>' +
+      '</div>' +
+      '<div class="de1-warn"><b>Ảnh chụp thiếu:</b> ' + esc(DE1.meta.missing) + ' Các câu 49-50 sẽ được bổ sung khi có ảnh trang 7/7.</div>' +
+      '<div class="panel">' +
+        '<div class="panel-head"><h3>Tiến độ Đề 1</h3><span class="badge ' + (st.answered ? (st.accuracy >= 70 ? 'badge-ok' : 'badge-bad') : '') + '">' + (st.answered ? st.accuracy + '% đúng' : 'chưa làm') + '</span></div>' +
+        '<div class="progress-track"><div class="progress-fill" style="width:' + pct(st.unique, DE1_QUESTIONS.length) + '%"></div></div>' +
+        '<div class="de1-stats"><span><b>' + st.unique + '</b>/' + DE1_QUESTIONS.length + ' câu đã làm</span><span><b>' + st.right + '</b> lượt đúng</span><span><b>' + (st.answered - st.right) + '</b> lượt sai</span></div>' +
+        '<div class="btn-row" style="margin-top:14px">' +
+          '<button class="btn btn-primary" id="de1Practice">Làm cả đề (' + DE1_QUESTIONS.length + ' câu)</button>' +
+          '<button class="btn" id="de1Exam">Thi thử Đề 1 (' + DE1.meta.minutes + ' phút)</button>' +
+          '<button class="btn" id="de1Wrong"' + (wrong.length ? '' : ' disabled') + '>Câu sai (' + wrong.length + ')</button>' +
+          '<button class="btn" id="de1Marked"' + (marked.length ? '' : ' disabled') + '>Câu đánh dấu (' + marked.length + ')</button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="panel">' +
+        '<div class="panel-head"><h3>Danh sách câu</h3><span class="small muted">bấm số câu để làm từ đó</span></div>' +
+        '<div class="de1-grid">' + DE1_QUESTIONS.map(function (q, i) {
+          var r = store.q[q.id];
+          var cls = r && r.lastCorrect === true ? 'ok' : r && r.lastCorrect === false ? 'bad' : '';
+          return '<button class="' + cls + '" data-de1q="' + i + '">' + q.number + '</button>';
+        }).join('') + '</div>' +
+        '<div class="de1-legend"><span><i class="ok"></i>đúng lần cuối</span><span><i class="bad"></i>sai lần cuối</span><span><i></i>chưa làm</span></div>' +
+      '</div>';
+
+    app.innerHTML = html;
+    on('back', renderHome);
+    on('de1Practice', function () { startSession('de1', DE1_QUESTIONS.slice(), 'Đề 1 · ' + DE1_QUESTIONS.length + ' câu', true); });
+    on('de1Exam', function () { startDe1Exam(); });
+    on('de1Wrong', function () { if (wrong.length) startSession('de1-wrong', shuffle(wrong), 'Đề 1 · câu sai'); });
+    on('de1Marked', function () { if (marked.length) startSession('de1-marked', shuffle(marked), 'Đề 1 · câu đánh dấu'); });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-de1q]'), function (b) {
+      b.addEventListener('click', function () {
+        var i = parseInt(b.getAttribute('data-de1q'), 10);
+        startSession('de1', DE1_QUESTIONS.slice(i), 'Đề 1 · từ câu ' + (i + 1), true);
+      });
+    });
   }
 
   function historyRows(list) {
@@ -354,19 +458,19 @@
 
   /* ---------- phiên luyện / thi ---------- */
 
-  function buildItems(questions, savedOptionOrders) {
+  function buildItems(questions, savedOptionOrders, keepOrder) {
     return questions.map(function (q, i) {
       var opts = q.options.map(function (o, oi) { return { text: o.text, correct: !!o.correct, why: o.why || '', oi: oi }; });
-      opts = savedOptionOrders ? savedOptionOrders[i].map(function (oi) { return opts[oi]; }) : shuffle(opts);
+      opts = savedOptionOrders ? savedOptionOrders[i].map(function (oi) { return opts[oi]; }) : (keepOrder ? opts : shuffle(opts));
       return { q: q, opts: opts, chosen: null, answered: false };
     });
   }
 
-  function startSession(mode, questions, label) {
+  function startSession(mode, questions, label, keepOrder) {
     session = {
       mode: mode,
       label: label,
-      items: buildItems(questions),
+      items: buildItems(questions, null, keepOrder),
       index: 0,
       startedAt: Date.now(),
       finished: false,
@@ -398,6 +502,7 @@
   }
 
   function startExam(saved) {
+    if (saved && saved.kind === 'de1') { startDe1Exam(saved); return; }
     var questions, optionOrders, chosen, deadline, startedAt;
     if (saved) {
       questions = saved.qids.map(function (id) { return QBYID[id]; }).filter(Boolean);
@@ -414,8 +519,46 @@
     }
     session = {
       mode: 'exam',
+      examKind: 'chapter',
+      historyLabel: 'Thi thử · ' + questions.length + ' câu / ' + EXAM_MINUTES + ' phút',
       label: 'Thi thử ' + questions.length + ' câu',
       items: buildItems(questions, optionOrders),
+      index: saved ? saved.index : 0,
+      startedAt: startedAt,
+      deadline: deadline,
+      finished: false,
+      isExam: true,
+      submitted: false
+    };
+    if (chosen) {
+      chosen.forEach(function (c, i) { if (session.items[i] && c != null) session.items[i].chosen = c; });
+    }
+    saveExamState();
+    renderSession();
+  }
+
+  function startDe1Exam(saved) {
+    if (!DE1) return;
+    var questions, optionOrders, chosen, deadline, startedAt;
+    if (saved) {
+      questions = saved.qids.map(function (id) { return DE1_BYID[id]; }).filter(Boolean);
+      optionOrders = saved.optionOrders;
+      chosen = saved.chosen;
+      deadline = saved.deadline;
+      startedAt = saved.startedAt;
+    } else {
+      questions = DE1_QUESTIONS.slice();
+      optionOrders = null;
+      chosen = null;
+      deadline = Date.now() + DE1.meta.minutes * 60 * 1000;
+      startedAt = Date.now();
+    }
+    session = {
+      mode: 'exam',
+      examKind: 'de1',
+      historyLabel: 'Thi thử Đề 1 · ' + questions.length + ' câu / ' + DE1.meta.minutes + ' phút',
+      label: 'Đề 1 · thi thử ' + questions.length + ' câu',
+      items: buildItems(questions, optionOrders, true),
       index: saved ? saved.index : 0,
       startedAt: startedAt,
       deadline: deadline,
@@ -433,6 +576,7 @@
   function saveExamState() {
     if (!session || !session.isExam || session.submitted) return;
     store.exam = {
+      kind: session.examKind || 'chapter',
       qids: session.items.map(function (it) { return it.q.id; }),
       optionOrders: session.items.map(function (it) { return it.opts.map(function (o) { return o.oi; }); }),
       chosen: session.items.map(function (it) { return it.chosen; }),
@@ -447,7 +591,7 @@
     if (!store.exam) return false;
     var remaining = Math.round((store.exam.deadline - Date.now()) / 1000);
     if (remaining <= 0) { store.exam = null; saveStore(); return false; }
-    return { remaining: remaining };
+    return { remaining: remaining, kind: store.exam.kind || 'chapter' };
   }
 
   function resumeExam() {
@@ -495,13 +639,14 @@
       (isExam ? '<p class="small muted">Chọn đáp án rồi bấm “Nộp bài” khi xong. Bài thi không chấm ngay từng câu.</p>' : '') +
       '<div class="question-card">' +
         '<div class="q-meta">' +
-          '<span class="badge badge-accent">Chương ' + q.chapter + '</span>' +
+          (q.de1 ? '<span class="badge badge-accent">Đề 1 · câu ' + q.number + '</span>' : '<span class="badge badge-accent">Chương ' + q.chapter + '</span>') +
           '<span class="badge">' + esc(q.section) + '</span>' +
-          '<span class="badge">' + (LEVEL_SHORT[q.level] || q.level) + '</span>' +
+          (q.level ? '<span class="badge">' + (LEVEL_SHORT[q.level] || q.level) + '</span>' : '') +
           '<span class="badge">Trang PDF ' + q.page + '</span>' +
         '</div>' +
         (it.answered && !isExam ? '<div class="feedback-banner ' + (optionCorrect(it, it.chosen) ? 'ok' : 'bad') + '">' + (optionCorrect(it, it.chosen) ? 'Chính xác' : 'Chưa đúng') + '</div>' : '') +
         '<div class="q-text">' + esc(q.question) + '</div>' +
+        (q.note ? '<div class="q-note"><b>Lưu ý:</b> ' + esc(q.note) + '</div>' : '') +
         '<div class="option-list">' + it.opts.map(function (o, oi) {
           var cls = '';
           if (it.answered && !isExam) {
@@ -517,7 +662,7 @@
           return '<div class="explain-item ' + kind + '"><div class="why-title">' + title + ' · ' + esc(o.text) + '</div>' +
             '<div class="why-text">' + esc(o.why) + '</div></div>';
         }).join('') + '</div>' : '') +
-        (it.answered && !isExam ? '<div class="source-line"><span><strong>Nguồn:</strong> ' + esc(q.sectionTitle) + ' · trang PDF ' + q.page + '</span>' +
+        (it.answered && !isExam ? '<div class="source-line"><span><strong>Nguồn:</strong> ' + (q.de1 ? 'Đề 1 · mục ' + esc(q.section) + ' · ' : '') + esc(q.sectionTitle) + ' · trang PDF ' + q.page + '</span>' +
           '<span><strong>Căn cứ:</strong> “' + esc(q.quote) + '”</span></div>' : '') +
       '</div>' +
       '<div class="quiz-nav">' +
@@ -630,7 +775,8 @@
       '</div>';
     on('home', renderHome);
     on('again', function () {
-      startSession(mode, shuffle(allQs), label + ' · làm lại');
+      if (mode === 'de1') startSession('de1', allQs, label + ' · làm lại', true);
+      else startSession(mode, shuffle(allQs), label + ' · làm lại');
     });
     on('redoWrong', function () {
       var qs = shuffle(wrongItems.map(function (x) { return x.q; }));
@@ -656,7 +802,7 @@
       if (x.chosen != null) recordAnswer(x.q.id, ok);
     });
     store.exam = null;
-    store.history.unshift({ ts: Date.now(), mode: 'exam', label: 'Thi thử · 40 câu / 45 phút', score: right, total: total });
+    store.history.unshift({ ts: Date.now(), mode: 'exam', label: session.historyLabel || ('Thi thử · ' + total + ' câu / ' + EXAM_MINUTES + ' phút'), score: right, total: total });
     store.history = store.history.slice(0, 100);
     saveStore();
     renderExamResult(right, total, auto);
@@ -665,6 +811,7 @@
   function renderExamResult(right, total, auto) {
     var items = session.items;
     var label = session.label;
+    var examKind = session.examKind || 'chapter';
     session = null;
     app.innerHTML =
       '<div class="result-hero">' +
@@ -691,10 +838,10 @@
           '</div></details>';
       }).join('') + '</div>';
     on('home', renderHome);
-    on('again', startExam);
+    on('again', function () { if (examKind === 'de1') startDe1Exam(); else startExam(); });
     on('redoWrong', function () {
       var wrong = items.filter(function (x) { return !(x.chosen != null && x.opts[x.chosen].correct); }).map(function (x) { return x.q; });
-      if (wrong.length) startSession('wrong', shuffle(wrong), 'Thi thử · làm lại câu sai');
+      if (wrong.length) startSession('wrong', shuffle(wrong), (examKind === 'de1' ? 'Đề 1' : 'Thi thử') + ' · làm lại câu sai');
       else toast('Không có câu sai');
     });
   }

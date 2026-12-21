@@ -1,6 +1,15 @@
 # Theo dõi tiến độ
 
-Cập nhật lần cuối: 17/12/2026 12:33
+Cập nhật lần cuối: 21/12/2026
+
+## Đề 1 - mã đề 357 (21/12/2026)
+
+- Nguồn: 6 ảnh chụp đề (trang 1-6/7), Câu 1-48; **thiếu trang 7/7 (Câu 49-50)**.
+- Đã số hóa **48/48 câu có trong ảnh**, mỗi câu 4 đáp án + giải thích, phân loại theo chương/mục/trang giáo trình.
+- Kiểm định dữ liệu: 0 lỗi (48 câu, đúng 1 đáp án/câu, quote khớp trang OCR).
+- Test giao diện `smoke-de1.js`: đạt.
+- Đưa lên web: ✅ (cùng repo `on-tap-tthcm`).
+- Lưu ý: Câu 24 đề in nhầm Đại hội VIII (đúng là XIII); Câu 40 mốc 1927 không có căn cứ trong giáo trình; Câu 8 dòng đầu bị cắt; Câu 3/9/27 bị watermark che.
 
 ## Đợt nâng cấp: câu hỏi khó hơn (v2)
 
