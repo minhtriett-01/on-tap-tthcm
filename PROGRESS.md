@@ -11,6 +11,14 @@ Cập nhật lần cuối: 21/12/2026
 - Đưa lên web: ✅ (cùng repo `on-tap-tthcm`).
 - Lưu ý: Câu 24 đề in nhầm Đại hội VIII (đúng là XIII); Câu 40 mốc 1927 không có căn cứ trong giáo trình; Câu 8 dòng đầu bị cắt; Câu 3/9/27 bị watermark che.
 
+## Đề 2 - đề tham khảo tổng hợp (21/12/2026)
+
+- **50 câu tự soạn** theo phong cách Đề 1, phủ 6 chương (6/8/10/9/8/9), mỗi câu 4 đáp án + giải thích.
+- Không phải đề thi chính thức; đáp án đối chiếu giáo trình.
+- Kiểm định dữ liệu: 0 lỗi (quote khớp trang OCR, đúng 1 đáp án/câu, không trùng câu với ngân hàng 500 câu và Đề 1).
+- Test giao diện `smoke-de2.js`: đạt.
+- Đưa lên web: ✅.
+
 ## Đợt nâng cấp: câu hỏi khó hơn (v2)
 
 Mục tiêu: làm lại toàn bộ 500 câu hỏi khó hơn nhiều theo `docs/QUESTION_SPEC_V2.md` (20% nhớ, 45% hiểu & phân tích, 35% vận dụng), giữ nguyên cấu trúc 6 chương và số trang nguồn. Web đang chạy vẫn là bản v1 đã kiểm định cho tới khi cả 6 chương soạn + rà soát xong mới thay thế.
