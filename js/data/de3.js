@@ -1,15 +1,15 @@
-/* Đề 3 - đề tham khảo tổng hợp 50 câu, tự soạn theo phong cách Đề 1 */
+/* Đề 3 - đề tham khảo tổng hợp 50 câu, SIÊU KHÓ, tự soạn theo phong cách Đề 1 */
 window.TTHCM_DE3 = {
   id: 'de3',
   name: 'Đề 3',
-  title: 'Đề tham khảo tổng hợp - 50 câu, 60 phút',
+  title: 'Đề tham khảo tổng hợp - Siêu khó - 50 câu, 60 phút',
   meta: {
-    exam: 'Đề tham khảo tổng hợp - 50 câu, 60 phút',
+    exam: 'Đề tham khảo tổng hợp - Siêu khó - 50 câu, 60 phút',
     subject: 'Tư tưởng Hồ Chí Minh',
     code: '',
     minutes: 60,
     totalQuestions: 50,
-    note: 'Đề do web tự soạn theo phong cách Đề 1, không phải đề thi chính thức; đáp án đối chiếu giáo trình',
+    note: 'Đề do web tự soạn theo phong cách Đề 1 ở mức siêu khó, không phải đề thi chính thức; đáp án đối chiếu giáo trình',
     missing: ''
   },
   questions: [
@@ -21,12 +21,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Cơ sở phương pháp luận của việc nghiên cứu tư tưởng Hồ Chí Minh',
       page: 22,
       quote: 'Nếu tách rời một yếu tố nào đó khỏi hệ thống sẽ hiểu sai tư tưởng Hồ Chí Minh',
-      question: 'Theo quan điểm toàn diện và hệ thống, việc tách rời một yếu tố khỏi hệ thống tư tưởng Hồ Chí Minh dẫn đến điều gì?',
+      question: 'Vì sao khi nghiên cứu tư tưởng Hồ Chí Minh phải quán triệt quan điểm toàn diện và hệ thống?',
       options: [
-        { text: 'Hiểu sai tư tưởng Hồ Chí Minh', correct: true, why: 'Đúng. Giáo trình tr.22: “Nếu tách rời một yếu tố nào đó khỏi hệ thống sẽ hiểu sai tư tưởng Hồ Chí Minh”.' },
-        { text: 'Hiểu sâu hơn tư tưởng Hồ Chí Minh', correct: false, why: 'Sai. Ngược lại với cảnh báo của giáo trình.' },
-        { text: 'Không ảnh hưởng đến kết quả nghiên cứu', correct: false, why: 'Sai. Giáo trình khẳng định sẽ hiểu sai.' },
-        { text: 'Chỉ thiếu một chi tiết nhỏ', correct: false, why: 'Sai. Mỗi yếu tố gắn với hệ thống các quan điểm.' }
+        { text: 'Vì tư tưởng Hồ Chí Minh là một hệ thống, tách rời một yếu tố sẽ hiểu sai tư tưởng đó', correct: true, why: 'Đúng. Giáo trình tr.22: “Nếu tách rời một yếu tố nào đó khỏi hệ thống sẽ hiểu sai tư tưởng Hồ Chí Minh”.' },
+        { text: 'Vì tư tưởng Hồ Chí Minh chỉ gồm một yếu tố duy nhất', correct: false, why: 'Sai. Đó là một hệ thống nhiều yếu tố.' },
+        { text: 'Vì chỉ cần nghiên cứu từng câu nói riêng lẻ', correct: false, why: 'Sai. Trái với yêu cầu xem xét trong tổng thể.' },
+        { text: 'Vì các chi tiết quan trọng hơn hệ thống', correct: false, why: 'Sai. Giáo trình nhấn mạnh tính bao quát, hệ thống.' }
       ]
     },
     {
@@ -37,12 +37,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Cơ sở phương pháp luận của việc nghiên cứu tư tưởng Hồ Chí Minh',
       page: 23,
       quote: 'không chỉ biết kế thừa, vận dụng mà còn phải biết phát triển sáng tạo tư tưởng của Người trong điều kiện lịch sử mới',
-      question: 'Nghiên cứu, học tập tư tưởng Hồ Chí Minh đòi hỏi gì theo quan điểm kế thừa và phát triển?',
+      question: 'Quan điểm kế thừa và phát triển yêu cầu gì khi vận dụng tư tưởng Hồ Chí Minh vào bối cảnh hiện nay?',
       options: [
-        { text: 'Không chỉ kế thừa, vận dụng mà còn phát triển sáng tạo trong điều kiện lịch sử mới', correct: true, why: 'Đúng. Giáo trình tr.23: “không chỉ biết kế thừa, vận dụng mà còn phải biết phát triển sáng tạo tư tưởng của Người trong điều kiện lịch sử mới, trong bối cảnh cụ thể của đất nước và quốc tế”.' },
-        { text: 'Chỉ học thuộc lòng các câu nói của Hồ Chí Minh', correct: false, why: 'Sai. Học thuộc lòng không phải kế thừa và phát triển.' },
-        { text: 'Không được vận dụng tư tưởng Hồ Chí Minh', correct: false, why: 'Sai. Giáo trình yêu cầu vận dụng và phát triển sáng tạo.' },
-        { text: 'Chỉ giữ nguyên, không đổi mới', correct: false, why: 'Sai. Trái với yêu cầu phát triển sáng tạo.' }
+        { text: 'Kế thừa, vận dụng và phát triển sáng tạo tư tưởng của Người trong điều kiện lịch sử mới', correct: true, why: 'Đúng. Giáo trình tr.23: “không chỉ biết kế thừa, vận dụng mà còn phải biết phát triển sáng tạo tư tưởng của Người trong điều kiện lịch sử mới, trong bối cảnh cụ thể của đất nước và quốc tế”.' },
+        { text: 'Chỉ lặp lại nguyên văn câu nói của Người', correct: false, why: 'Sai. Giáo trình yêu cầu phát triển sáng tạo.' },
+        { text: 'Chỉ kế thừa, không được phát triển', correct: false, why: 'Sai. Trái với yêu cầu của quan điểm.' },
+        { text: 'Từ bỏ tư tưởng của Người để đổi mới', correct: false, why: 'Sai. Phải kế thừa trên cơ sở tư tưởng của Người.' }
       ]
     },
     {
@@ -53,12 +53,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Một số phương pháp cụ thể',
       page: 23,
       quote: 'nghiên cứu một cách tổng quát nhằm tìm ra được bản chất vốn có của sự vật, hiện tượng và khái quát thành lý luận',
-      question: 'Phương pháp lôgíc trong nghiên cứu tư tưởng Hồ Chí Minh nhằm mục đích gì?',
+      question: 'Điểm khác nhau cơ bản giữa phương pháp lôgíc và phương pháp lịch sử trong nghiên cứu tư tưởng Hồ Chí Minh là gì?',
       options: [
-        { text: 'Tìm ra bản chất vốn có của sự vật, hiện tượng và khái quát thành lý luận', correct: true, why: 'Đúng. Giáo trình tr.23: “Phương pháp lôgíc nghiên cứu một cách tổng quát nhằm tìm ra được bản chất vốn có của sự vật, hiện tượng và khái quát thành lý luận”.' },
-        { text: 'Miêu tả sự kiện theo trình tự thời gian', correct: false, why: 'Sai. Đó là phương pháp lịch sử.' },
-        { text: 'Thống kê số liệu', correct: false, why: 'Sai. Đó là phương pháp thống kê.' },
-        { text: 'Điều tra xã hội học', correct: false, why: 'Sai. Đó là phương pháp điều tra xã hội học.' }
+        { text: 'Lôgíc tìm bản chất, khái quát thành lý luận; lịch sử theo trình tự thời gian từ phát sinh đến hệ quả', correct: true, why: 'Đúng. Giáo trình tr.23-24: phương pháp lôgíc “nghiên cứu một cách tổng quát nhằm tìm ra được bản chất vốn có của sự vật, hiện tượng và khái quát thành lý luận”; phương pháp lịch sử nghiên cứu “theo trình tự thời gian, quá trình diễn biến đi từ phát sinh, phát triển đến hệ quả của nó”.' },
+        { text: 'Lôgíc theo thời gian; lịch sử tìm bản chất', correct: false, why: 'Sai. Đây là sự đảo ngược nội dung hai phương pháp.' },
+        { text: 'Hai phương pháp hoàn toàn giống nhau', correct: false, why: 'Sai. Giáo trình phân biệt rõ và yêu cầu kết hợp cả hai.' },
+        { text: 'Lôgíc chỉ dùng trong khoa học tự nhiên', correct: false, why: 'Sai. Phương pháp lôgíc được dùng trong nghiên cứu tư tưởng Hồ Chí Minh.' }
       ]
     },
     {
@@ -68,13 +68,13 @@ window.TTHCM_DE3 = {
       section: '1.5',
       sectionTitle: 'Một số phương pháp cụ thể',
       page: 24,
-      quote: 'nghiên cứu sự vật và hiện tượng theo trình tự thời gian, quá trình diễn biến đi từ phát sinh, phát triển đến hệ quả của nó',
-      question: 'Phương pháp lịch sử trong nghiên cứu tư tưởng Hồ Chí Minh được mô tả như thế nào?',
+      quote: 'không chỉ là những tác phẩm, mà còn ở toàn bộ cuộc đời hoạt động của Người',
+      question: 'Vì sao khi nghiên cứu tư tưởng Hồ Chí Minh không thể chỉ dựa vào tác phẩm của Người?',
       options: [
-        { text: 'Nghiên cứu sự vật, hiện tượng theo trình tự thời gian, từ phát sinh, phát triển đến hệ quả', correct: true, why: 'Đúng. Giáo trình tr.24: “Phương pháp lịch sử nghiên cứu sự vật và hiện tượng theo trình tự thời gian, quá trình diễn biến đi từ phát sinh, phát triển đến hệ quả của nó”.' },
-        { text: 'Nghiên cứu khái quát để tìm bản chất và khái quát thành lý luận', correct: false, why: 'Sai. Đó là phương pháp lôgíc.' },
-        { text: 'Điều tra xã hội học', correct: false, why: 'Sai. Đó là phương pháp khác.' },
-        { text: 'So sánh số liệu thống kê', correct: false, why: 'Sai. Đó là phương pháp thống kê, so sánh.' }
+        { text: 'Vì tư tưởng của Người còn thể hiện trong toàn bộ cuộc đời hoạt động thực tiễn, không chỉ ở văn bản', correct: true, why: 'Đúng. Giáo trình tr.24: di sản tinh thần của Người “không chỉ là những tác phẩm, mà còn ở toàn bộ cuộc đời hoạt động của Người...”.' },
+        { text: 'Vì tác phẩm của Người không có giá trị', correct: false, why: 'Sai. Tác phẩm là nguồn quan trọng, chỉ là không đủ.' },
+        { text: 'Vì chỉ cần nghe lời kể', correct: false, why: 'Sai. Không phải phương pháp giáo trình nêu.' },
+        { text: 'Vì hoạt động thực tiễn là nguồn duy nhất, không cần văn bản', correct: false, why: 'Sai. Giáo trình yêu cầu kết hợp cả văn bản và hoạt động thực tiễn.' }
       ]
     },
     {
@@ -83,14 +83,14 @@ window.TTHCM_DE3 = {
       chapter: 1,
       section: '1.5',
       sectionTitle: 'Một số phương pháp cụ thể',
-      page: 24,
-      quote: 'Phương pháp phân tích văn bản kết hợp với nghiên cứu hoạt động thực tiễn của Hồ Chí Minh',
-      question: 'Ngoài việc phân tích văn bản, nghiên cứu tư tưởng Hồ Chí Minh còn phải kết hợp với gì?',
+      page: 26,
+      quote: 'Những phương pháp nghiên cứu cụ thể được sử dụng cần xuất phát từ yêu cầu nghiên cứu nội dung cụ thể của tư tưởng Hồ Chí Minh',
+      question: 'Việc lựa chọn phương pháp nghiên cứu cụ thể phải xuất phát từ đâu?',
       options: [
-        { text: 'Nghiên cứu hoạt động thực tiễn của Hồ Chí Minh', correct: true, why: 'Đúng. Giáo trình tr.24 nêu “Phương pháp phân tích văn bản kết hợp với nghiên cứu hoạt động thực tiễn của Hồ Chí Minh”; di sản của Người không chỉ là tác phẩm mà còn là toàn bộ cuộc đời hoạt động.' },
-        { text: 'Chỉ đọc các tác phẩm đã in', correct: false, why: 'Sai. Giáo trình nhấn mạnh cả hoạt động thực tiễn.' },
-        { text: 'Chỉ dựa vào lời kể', correct: false, why: 'Sai. Không phải phương pháp giáo trình nêu.' },
-        { text: 'Chỉ nghiên cứu văn học', correct: false, why: 'Sai. Tư tưởng thể hiện qua nhiều lĩnh vực chứ không chỉ văn học.' }
+        { text: 'Từ yêu cầu nghiên cứu nội dung cụ thể của tư tưởng Hồ Chí Minh', correct: true, why: 'Đúng. Giáo trình tr.26: “Những phương pháp nghiên cứu cụ thể được sử dụng cần xuất phát từ yêu cầu nghiên cứu nội dung cụ thể của tư tưởng Hồ Chí Minh”.' },
+        { text: 'Từ sở thích cá nhân', correct: false, why: 'Sai. Không phải căn cứ giáo trình nêu.' },
+        { text: 'Từ phương pháp phổ biến ở nước ngoài', correct: false, why: 'Sai. Không phải căn cứ giáo trình nêu.' },
+        { text: 'Từ số lượng trang tài liệu', correct: false, why: 'Sai. Không phải căn cứ giáo trình nêu.' }
       ]
     },
     {
@@ -101,12 +101,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Giáo dục và định hướng thực hành đạo đức cách mạng, củng cố niềm tin khoa học gắn liền với trau dồi tình cảm cách mạng, bồi dưỡng lòng yêu nước',
       page: 28,
       quote: 'chống chủ nghĩa cá nhân, sống có ích cho xã hội',
-      question: 'Nghiên cứu môn học Tư tưởng Hồ Chí Minh góp phần thực hành đạo đức cách mạng và chống tư tưởng nào?',
+      question: 'Nghiên cứu môn học hướng tới thực hành đạo đức cách mạng. Nội dung nào sau đây KHÔNG thuộc định hướng đó?',
       options: [
-        { text: 'Chủ nghĩa cá nhân', correct: true, why: 'Đúng. Giáo trình tr.28: nghiên cứu môn học góp phần “thực hành đạo đức cách mạng, chống chủ nghĩa cá nhân, sống có ích cho xã hội”.' },
-        { text: 'Chủ nghĩa yêu nước', correct: false, why: 'Sai. Yêu nước là giá trị được đề cao, không phải để chống.' },
-        { text: 'Tinh thần tập thể', correct: false, why: 'Sai. Tập thể là giá trị được đề cao.' },
-        { text: 'Đoàn kết', correct: false, why: 'Sai. Đoàn kết là giá trị được đề cao.' }
+        { text: 'Đề cao chủ nghĩa cá nhân', correct: true, why: 'Đúng với câu hỏi “KHÔNG”: giáo trình tr.28 yêu cầu “chống chủ nghĩa cá nhân”, nên “đề cao chủ nghĩa cá nhân” là điều trái ngược.' },
+        { text: 'Chống chủ nghĩa cá nhân', correct: false, why: 'Đây LÀ nội dung được yêu cầu (tr.28).' },
+        { text: 'Sống có ích cho xã hội', correct: false, why: 'Đây LÀ nội dung được yêu cầu (tr.28).' },
+        { text: 'Yêu và làm điều thiện, ghét điều ác', correct: false, why: 'Đây LÀ nội dung được yêu cầu: yêu và làm những điều tốt, điều thiện, ghét và tránh cái xấu, cái ác.' }
       ]
     },
     {
@@ -117,11 +117,11 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Cơ sở thực tiễn hình thành tư tưởng Hồ Chí Minh',
       page: 31,
       quote: 'Từ năm 1858, thực dân Pháp bắt đầu tiến hành xâm lược Việt Nam',
-      question: 'Thực dân Pháp bắt đầu tiến hành xâm lược Việt Nam từ năm nào?',
+      question: 'Mốc nào mở đầu quá trình thực dân Pháp xâm lược Việt Nam?',
       options: [
         { text: 'Năm 1858', correct: true, why: 'Đúng. Giáo trình tr.31: “Từ năm 1858, thực dân Pháp bắt đầu tiến hành xâm lược Việt Nam”.' },
-        { text: 'Năm 1884', correct: false, why: 'Sai. Năm 1884 gắn với Hòa ước Patenôtre, triều Nguyễn đầu hàng, không phải mốc bắt đầu xâm lược.' },
-        { text: 'Năm 1911', correct: false, why: 'Sai. Năm 1911 là mốc Hồ Chí Minh ra đi tìm đường cứu nước.' },
+        { text: 'Năm 1884', correct: false, why: 'Sai. Năm 1884 gắn với Hòa ước Patenôtre (triều Nguyễn đầu hàng), sau khi xâm lược đã bắt đầu.' },
+        { text: 'Năm 1920', correct: false, why: 'Sai. Năm 1920 là mốc Hồ Chí Minh đọc Luận cương Lênin.' },
         { text: 'Năm 1930', correct: false, why: 'Sai. Năm 1930 là mốc thành lập Đảng Cộng sản Việt Nam.' }
       ]
     },
@@ -133,12 +133,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Thời kỳ trước năm 1911: Hình thành tư tưởng yêu nước và chí hướng tìm đường cứu nước mới',
       page: 48,
       quote: 'sinh ngày 19/5/1890',
-      question: 'Hồ Chí Minh sinh ngày nào?',
+      question: 'Hồ Chí Minh sinh năm nào và trong hoàn cảnh gia đình như thế nào?',
       options: [
-        { text: '19/5/1890', correct: true, why: 'Đúng. Giáo trình tr.48: Hồ Chí Minh “sinh ngày 19/5/1890, được sinh ra trong một gia đình khoa bảng”.' },
-        { text: '2/9/1945', correct: false, why: 'Sai. 2/9/1945 là ngày đọc Tuyên ngôn độc lập.' },
-        { text: '3/2/1930', correct: false, why: 'Sai. 3/2/1930 là ngày thành lập Đảng Cộng sản Việt Nam.' },
-        { text: '19/5/1945', correct: false, why: 'Sai. Năm sinh là 1890, không phải 1945.' }
+        { text: 'Năm 1890, trong gia đình khoa bảng', correct: true, why: 'Đúng. Giáo trình tr.48: Người “sinh ngày 19/5/1890, được sinh ra trong một gia đình khoa bảng” (thân sinh là cụ Nguyễn Sinh Sắc, đỗ phó bảng).' },
+        { text: 'Năm 1890, trong gia đình nông dân nghèo', correct: false, why: 'Sai. Gia đình khoa bảng, không phải nông dân nghèo.' },
+        { text: 'Năm 1895, trong gia đình khoa bảng', correct: false, why: 'Sai. Không đúng năm sinh.' },
+        { text: 'Năm 1911, trong gia đình trí thức', correct: false, why: 'Sai. Không đúng năm sinh; 1911 là năm ra đi tìm đường cứu nước.' }
       ]
     },
     {
@@ -148,13 +148,13 @@ window.TTHCM_DE3 = {
       section: '2.5',
       sectionTitle: 'Thời kỳ trước năm 1911: Hình thành tư tưởng yêu nước và chí hướng tìm đường cứu nước mới',
       page: 49,
-      quote: 'đức tính nhân hậu, tần tảo, đảm đang, hết mực thương yêu chồng, con',
-      question: 'Hồ Chí Minh chịu ảnh hưởng sâu sắc tình cảm của người mẹ - Cụ Hoàng Thị Loan, người mẹ Việt Nam điển hình với đức tính gì?',
+      quote: 'tấm lòng nhân hậu và mẫn cảm của người mẹ',
+      question: 'Cụ Hoàng Thị Loan ảnh hưởng đến Hồ Chí Minh chủ yếu qua điều gì?',
       options: [
-        { text: 'Nhân hậu, tần tảo, đảm đang, hết mực thương yêu chồng con', correct: true, why: 'Đúng. Giáo trình tr.49 mô tả Cụ Hoàng Thị Loan “người mẹ Việt Nam điển hình với đức tính nhân hậu, tần tảo, đảm đang, hết mực thương yêu chồng, con và hòa thuận nhân đức với mọi người”.' },
-        { text: 'Nghiêm khắc, xa cách với con', correct: false, why: 'Sai. Giáo trình nhấn mạnh tấm lòng nhân hậu, mẫn cảm của người mẹ.' },
-        { text: 'Giàu sang, quyền thế', correct: false, why: 'Sai. Gia đình là gia đình khoa bảng, không phải quyền thế.' },
-        { text: 'Bảo thủ, kín đáo', correct: false, why: 'Sai. Không đúng mô tả của giáo trình.' }
+        { text: 'Tấm lòng nhân hậu và sự mẫn cảm của người mẹ', correct: true, why: 'Đúng. Giáo trình tr.49: Cụ Hoàng Thị Loan có ảnh hưởng lớn đến các con “bằng tấm lòng nhân hậu và mẫn cảm của người mẹ”.' },
+        { text: 'Tài sản thừa kế', correct: false, why: 'Sai. Không phải nội dung giáo trình nêu.' },
+        { text: 'Quan hệ chính trị', correct: false, why: 'Sai. Không phải nội dung giáo trình nêu.' },
+        { text: 'Nghề nghiệp của mẹ', correct: false, why: 'Sai. Không phải nội dung giáo trình nêu.' }
       ]
     },
     {
@@ -165,12 +165,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Cơ sở lý luận hình thành tư tưởng Hồ Chí Minh',
       page: 40,
       quote: 'khuyên con người nên sống gắn bó với thiên nhiên, hòa đồng với thiên nhiên',
-      question: 'Đối với Lão giáo, Hồ Chí Minh chú ý kế thừa, phát triển tư tưởng nào?',
+      question: 'Trong các học thuyết phương Đông, Hồ Chí Minh kế thừa tư tưởng nào của Lão giáo?',
       options: [
-        { text: 'Sống gắn bó, hòa đồng với thiên nhiên', correct: true, why: 'Đúng. Giáo trình tr.40: Người kế thừa tư tưởng của Lão Tử, “khuyên con người nên sống gắn bó với thiên nhiên, hòa đồng với thiên nhiên”, biết bảo vệ môi trường sống.' },
-        { text: 'Tranh giành quyền lực', correct: false, why: 'Sai. Không phải nội dung được kế thừa.' },
-        { text: 'Xa rời nhân dân', correct: false, why: 'Sai. Không phải nội dung được kế thừa.' },
-        { text: 'Đề cao hình phạt', correct: false, why: 'Sai. Không phải nội dung được kế thừa.' }
+        { text: 'Sống gắn bó, hòa đồng với thiên nhiên, bảo vệ môi trường', correct: true, why: 'Đúng. Giáo trình tr.40: Người kế thừa tư tưởng Lão Tử, “khuyên con người nên sống gắn bó với thiên nhiên, hòa đồng với thiên nhiên”, biết bảo vệ môi trường sống.' },
+        { text: 'Nhân trị, đức trị', correct: false, why: 'Sai. Đó là nội dung kế thừa từ Nho giáo (tr.38).' },
+        { text: 'Từ bi, vị tha', correct: false, why: 'Sai. Đó là nội dung kế thừa từ Phật giáo (tr.39).' },
+        { text: 'Pháp trị, hình phạt', correct: false, why: 'Sai. Không phải nội dung được kế thừa.' }
       ]
     },
     {
@@ -181,12 +181,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Thời kỳ 1941 – 1969: Tư tưởng Hồ Chí Minh tiếp tục phát triển, soi đường cho sự nghiệp cách mạng của Đảng và nhân dân ta',
       page: 59,
       quote: 'Ngày 19/5/1941, Hồ Chí Minh sáng lập Mặt trận Việt Minh',
-      question: 'Hồ Chí Minh sáng lập Mặt trận Việt Minh vào thời gian nào?',
+      question: 'Sự kiện Hồ Chí Minh sáng lập Mặt trận Việt Minh diễn ra vào thời gian nào?',
       options: [
-        { text: '19/5/1941', correct: true, why: 'Đúng. Giáo trình tr.59: “Ngày 19/5/1941, Hồ Chí Minh sáng lập Mặt trận Việt Minh”.' },
-        { text: '22/12/1944', correct: false, why: 'Sai. 22/12/1944 là ngày thành lập Đội Việt Nam Tuyên truyền Giải phóng quân.' },
-        { text: '2/9/1945', correct: false, why: 'Sai. 2/9/1945 là ngày đọc Tuyên ngôn độc lập.' },
-        { text: '3/2/1930', correct: false, why: 'Sai. 3/2/1930 là ngày thành lập Đảng.' }
+        { text: 'Năm 1941', correct: true, why: 'Đúng. Giáo trình tr.59: “Ngày 19/5/1941, Hồ Chí Minh sáng lập Mặt trận Việt Minh”.' },
+        { text: 'Năm 1930', correct: false, why: 'Sai. Năm 1930 là thành lập Đảng và Hội Phản đế đồng minh.' },
+        { text: 'Năm 1945', correct: false, why: 'Sai. Năm 1945 là Cách mạng Tháng Tám.' },
+        { text: 'Năm 1951', correct: false, why: 'Sai. Năm 1951 là thành lập Mặt trận Liên Việt.' }
       ]
     },
     {
@@ -195,14 +195,14 @@ window.TTHCM_DE3 = {
       chapter: 2,
       section: '2.9',
       sectionTitle: 'Thời kỳ 1941 – 1969: Tư tưởng Hồ Chí Minh tiếp tục phát triển, soi đường cho sự nghiệp cách mạng của Đảng và nhân dân ta',
-      page: 57,
-      quote: 'đặt nhiệm vụ giải phóng dân tộc lên hàng đầu',
-      question: 'Hội nghị Trung ương Đảng tháng 5/1941 do Hồ Chí Minh chủ trì đã đặt nhiệm vụ nào lên hàng đầu?',
+      page: 58,
+      quote: 'tạm thời gác lại khẩu hiệu cách mạng',
+      question: 'Hội nghị Trung ương Đảng tháng 5/1941 đã tạm thời gác lại khẩu hiệu nào?',
       options: [
-        { text: 'Giải phóng dân tộc', correct: true, why: 'Đúng. Giáo trình tr.57: Hội nghị Trung ương Đảng tháng 5/1941 “đã đặt nhiệm vụ giải phóng dân tộc lên hàng đầu”.' },
-        { text: 'Cải cách ruộng đất', correct: false, why: 'Sai. Hội nghị tạm thời gác lại khẩu hiệu cách mạng điền địa.' },
-        { text: 'Hội nhập quốc tế', correct: false, why: 'Sai. Không phải nhiệm vụ được nêu.' },
-        { text: 'Phát triển kinh tế thị trường', correct: false, why: 'Sai. Không phải nhiệm vụ được nêu.' }
+        { text: 'Khẩu hiệu cách mạng điền địa', correct: true, why: 'Đúng. Giáo trình tr.58: “Hội nghị Trung ương Đảng đã tạm thời gác lại khẩu hiệu cách mạng điền địa” để tập trung cho giải phóng dân tộc.' },
+        { text: 'Khẩu hiệu giải phóng dân tộc', correct: false, why: 'Sai. Hội nghị đặt giải phóng dân tộc lên hàng đầu.' },
+        { text: 'Khẩu hiệu thành lập Việt Minh', correct: false, why: 'Sai. Hội nghị chủ trương lập Mặt trận Việt Minh.' },
+        { text: 'Khẩu hiệu khởi nghĩa vũ trang', correct: false, why: 'Sai. Hội nghị nêu phương hướng khởi nghĩa vũ trang giành chính quyền.' }
       ]
     },
     {
@@ -212,13 +212,13 @@ window.TTHCM_DE3 = {
       section: '2.9',
       sectionTitle: 'Thời kỳ 1941 – 1969: Tư tưởng Hồ Chí Minh tiếp tục phát triển, soi đường cho sự nghiệp cách mạng của Đảng và nhân dân ta',
       page: 62,
-      quote: 'Không có gì quý hơn độc lập, tự do',
-      question: 'Chân lý “Không có gì quý hơn độc lập, tự do” được Hồ Chí Minh nêu trong Lời kêu gọi năm nào?',
+      quote: 'ngày 17/7/1966, Hồ Chí Minh ra Lời kêu gọi đồng bào và chiến sĩ cả nước',
+      question: 'Câu “Không có gì quý hơn độc lập, tự do” được Hồ Chí Minh nêu trong bối cảnh nào?',
       options: [
-        { text: 'Năm 1966', correct: true, why: 'Đúng. Giáo trình tr.62: ngày 17/7/1966, Hồ Chí Minh ra Lời kêu gọi đồng bào và chiến sĩ cả nước, nêu chân lý lớn của thời đại: “Không có gì quý hơn độc lập, tự do”.' },
-        { text: 'Năm 1945', correct: false, why: 'Sai. Năm 1945 là Tuyên ngôn độc lập và Tổng khởi nghĩa.' },
-        { text: 'Năm 1954', correct: false, why: 'Sai. Năm 1954 là chiến thắng Điện Biên Phủ và Hiệp định Genève.' },
-        { text: 'Năm 1969', correct: false, why: 'Sai. Câu nói thuộc Lời kêu gọi năm 1966, không phải năm mất 1969.' }
+        { text: 'Khi đế quốc Mỹ tăng cường chiến tranh xâm lược, trong Lời kêu gọi ngày 17/7/1966', correct: true, why: 'Đúng. Giáo trình tr.61-62: trong những giờ phút gay go nhất của cuộc kháng chiến chống Mỹ, ngày 17/7/1966, Người ra Lời kêu gọi và nêu chân lý “Không có gì quý hơn độc lập, tự do”.' },
+        { text: 'Khi đọc Tuyên ngôn độc lập năm 1945', correct: false, why: 'Sai. Tuyên ngôn 1945 nêu “Nước Việt Nam có quyền hưởng tự do và độc lập...”.' },
+        { text: 'Khi kết thúc kháng chiến chống Pháp năm 1954', correct: false, why: 'Sai. Không phải mốc 1954.' },
+        { text: 'Trong Di chúc năm 1969', correct: false, why: 'Sai. Di chúc không phải nguồn của câu nói này.' }
       ]
     },
     {
@@ -229,12 +229,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Giá trị tư tưởng Hồ Chí Minh đối với cách mạng Việt Nam',
       page: 63,
       quote: 'ngọn cờ tư tưởng dẫn đường cách mạng Việt Nam',
-      question: 'Giáo trình khẳng định tư tưởng Hồ Chí Minh có vai trò gì đối với cách mạng Việt Nam?',
+      question: 'Theo giáo trình, vì sao tư tưởng Hồ Chí Minh được coi là ngọn cờ tư tưởng dẫn đường cách mạng Việt Nam?',
       options: [
-        { text: 'Là ngọn cờ tư tưởng dẫn đường cách mạng Việt Nam', correct: true, why: 'Đúng. Giáo trình tr.63: “tư tưởng Hồ Chí Minh từ khi ra đời đã trở thành ngọn cờ tư tưởng dẫn đường cách mạng Việt Nam đi từ thắng lợi này đến thắng lợi khác”.' },
-        { text: 'Chỉ là di sản lịch sử không còn giá trị', correct: false, why: 'Sai. Giáo trình khẳng định tư tưởng đó tiếp tục soi đường hôm nay và tương lai.' },
-        { text: 'Chỉ có giá trị trong kháng chiến chống Pháp', correct: false, why: 'Sai. Tư tưởng Hồ Chí Minh là hệ thống mở, tiếp tục được vận dụng.' },
-        { text: 'Là tư tưởng riêng của một cá nhân, không ảnh hưởng thực tiễn', correct: false, why: 'Sai. Thực tiễn thắng lợi của cách mạng Việt Nam đã chứng minh giá trị của tư tưởng đó.' }
+        { text: 'Vì thực tiễn thắng lợi của cách mạng Việt Nam đã chứng minh tính đúng đắn, giàu sáng tạo của tư tưởng đó', correct: true, why: 'Đúng. Giáo trình tr.63-64: tư tưởng Hồ Chí Minh là ngọn cờ dẫn đường “đi từ thắng lợi này đến thắng lợi khác”, và chính thực tiễn thắng lợi đã chứng minh tính đúng đắn, giàu sáng tạo của tư tưởng đó.' },
+        { text: 'Vì đó là lý thuyết chưa được kiểm nghiệm', correct: false, why: 'Sai. Đã được thực tiễn cách mạng Việt Nam kiểm nghiệm.' },
+        { text: 'Vì chỉ có giá trị trong một giai đoạn', correct: false, why: 'Sai. Đó là hệ thống mở, tiếp tục được vận dụng.' },
+        { text: 'Vì không được Đảng vận dụng', correct: false, why: 'Sai. Đảng vẫn tiếp tục vận dụng và phát triển.' }
       ]
     },
     {
@@ -245,12 +245,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam',
       page: 100,
       quote: 'với công nghiệp và nông nghiệp hiện đại, khoa học và kỹ thuật tiên tiến',
-      question: 'Theo Hồ Chí Minh, nền kinh tế của chủ nghĩa xã hội ở Việt Nam phải là nền kinh tế như thế nào?',
+      question: 'Theo Hồ Chí Minh, điểm khác biệt của mục tiêu kinh tế chủ nghĩa xã hội so với các chế độ trước là gì?',
       options: [
-        { text: 'Có công nghiệp và nông nghiệp hiện đại, khoa học và kỹ thuật tiên tiến', correct: true, why: 'Đúng. Giáo trình tr.100: mục tiêu kinh tế là nền kinh tế phát triển cao “với công nghiệp và nông nghiệp hiện đại, khoa học và kỹ thuật tiên tiến”.' },
-        { text: 'Chỉ dựa vào nông nghiệp thủ công', correct: false, why: 'Sai. Giáo trình nói đến công nghiệp và nông nghiệp hiện đại.' },
-        { text: 'Phụ thuộc hoàn toàn vào nước ngoài', correct: false, why: 'Sai. Không phải quan điểm của Người.' },
-        { text: 'Kinh tế hàng hóa tư bản chủ nghĩa', correct: false, why: 'Sai. Đây là mục tiêu của chủ nghĩa xã hội, không phải tư bản chủ nghĩa.' }
+        { text: 'Nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại, công hữu tư liệu sản xuất chủ yếu, vì nhân dân', correct: true, why: 'Đúng. Giáo trình tr.100 và tr.96: nền kinh tế phát triển cao “với công nghiệp và nông nghiệp hiện đại, khoa học và kỹ thuật tiên tiến”, dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu.' },
+        { text: 'Chỉ phát triển nông nghiệp thủ công', correct: false, why: 'Sai. Giáo trình nói đến công nghiệp và nông nghiệp hiện đại.' },
+        { text: 'Dựa hoàn toàn vào sở hữu tư nhân', correct: false, why: 'Sai. Công hữu là chủ yếu.' },
+        { text: 'Không cần công nghiệp hiện đại', correct: false, why: 'Sai. Cần công nghiệp và khoa học kỹ thuật tiên tiến.' }
       ]
     },
     {
@@ -261,12 +261,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam',
       page: 102,
       quote: 'nội lực dân tộc, là nhân dân',
-      question: 'Theo Hồ Chí Minh, trong hệ thống động lực của chủ nghĩa xã hội, yếu tố nào giữ vai trò quyết định?',
+      question: 'Hồ Chí Minh coi nội lực dân tộc, nhân dân là động lực quyết định. Điều đó thể hiện quan điểm nào?',
       options: [
-        { text: 'Nội lực dân tộc, là nhân dân', correct: true, why: 'Đúng. Giáo trình tr.102: “giữ vai trò quyết định là nội lực dân tộc, là nhân dân”.' },
-        { text: 'Nguồn viện trợ nước ngoài', correct: false, why: 'Sai. Ngoại lực quan trọng nhưng không giữ vai trò quyết định.' },
-        { text: 'Vũ khí hiện đại', correct: false, why: 'Sai. Không phải nội dung giáo trình nêu.' },
-        { text: 'Sự giàu có của giai cấp tư sản', correct: false, why: 'Sai. Không phải động lực được nêu.' }
+        { text: 'Cách mạng là sự nghiệp của quần chúng, phải dựa vào nhân dân', correct: true, why: 'Đúng. Giáo trình tr.102 nói giữ vai trò quyết định là nội lực dân tộc, là nhân dân; điều đó nhất quán với quan điểm cách mạng là sự nghiệp của quần chúng.' },
+        { text: 'Dựa hoàn toàn vào nước ngoài', correct: false, why: 'Sai. Ngoại lực chỉ là bổ sung, không quyết định.' },
+        { text: 'Chỉ dựa vào lãnh tụ', correct: false, why: 'Sai. Giáo trình nhấn mạnh nhân dân.' },
+        { text: 'Không cần đoàn kết', correct: false, why: 'Sai. Trái với tư tưởng đại đoàn kết.' }
       ]
     },
     {
@@ -277,12 +277,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Tư tưởng Hồ Chí Minh về chủ nghĩa xã hội',
       page: 97,
       quote: 'chỉ ở trong chế độ xã hội chủ nghĩa thì mỗi người mới có điều kiện để cải thiện đời sống riêng của mình, phát huy tính cách riêng và sở trường riêng của mình',
-      question: 'Theo Hồ Chí Minh, chế độ nào bảo đảm cho mỗi người có điều kiện cải thiện đời sống riêng và phát huy sở trường riêng?',
+      question: 'Đoạn trích trên cho thấy Hồ Chí Minh đánh giá chủ nghĩa xã hội ở điểm nào?',
       options: [
-        { text: 'Chế độ xã hội chủ nghĩa', correct: true, why: 'Đúng. Giáo trình tr.97: “chỉ ở trong chế độ xã hội chủ nghĩa thì mỗi người mới có điều kiện để cải thiện đời sống riêng của mình, phát huy tính cách riêng và sở trường riêng của mình”.' },
-        { text: 'Chế độ phong kiến', correct: false, why: 'Sai. Chế độ phong kiến dựa trên áp bức, bóc lột.' },
-        { text: 'Chế độ chiếm hữu nô lệ', correct: false, why: 'Sai. Chế độ nô lệ không bảo đảm quyền con người.' },
-        { text: 'Chế độ tư bản chủ nghĩa', correct: false, why: 'Sai. Giáo trình đặt chế độ xã hội chủ nghĩa cao hơn chủ nghĩa tư bản về mặt bảo đảm lợi ích con người.' }
+        { text: 'Bảo đảm hài hòa lợi ích cá nhân chính đáng với lợi ích tập thể, tạo điều kiện phát huy sở trường mỗi người', correct: true, why: 'Đúng. Giáo trình tr.97: chủ nghĩa xã hội chú ý xem xét những lợi ích cá nhân đúng đắn và bảo đảm cho nó được thỏa mãn, giúp mỗi người cải thiện đời sống riêng và phát huy sở trường.' },
+        { text: 'Xóa bỏ hoàn toàn lợi ích cá nhân', correct: false, why: 'Sai. Không xóa bỏ lợi ích chính đáng.' },
+        { text: 'Chỉ bảo vệ lợi ích tập thể, phủ nhận cá nhân', correct: false, why: 'Sai. Giáo trình nói chú ý lợi ích cá nhân đúng đắn.' },
+        { text: 'Không quan tâm đến đời sống riêng của con người', correct: false, why: 'Sai. Trái với nội dung câu trích.' }
       ]
     },
     {
@@ -292,13 +292,13 @@ window.TTHCM_DE3 = {
       section: '3.4',
       sectionTitle: 'Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam',
       page: 103,
-      quote: 'dân chủ là của quý báu nhất',
-      question: 'Hồ Chí Minh gọi dân chủ là gì?',
+      quote: 'dân chủ của dân, sức mạnh đoàn kết toàn dân',
+      question: 'Theo Hồ Chí Minh, những động lực hàng đầu của chủ nghĩa xã hội là gì?',
       options: [
-        { text: 'Của quý báu nhất của nhân dân', correct: true, why: 'Đúng. Giáo trình tr.103: “dân chủ là của quý báu nhất của nhân dân”; “địa vị cao nhất là dân, vì dân là chủ”.' },
-        { text: 'Công cụ của giai cấp thống trị', correct: false, why: 'Sai. Trái với quan điểm của Người.' },
-        { text: 'Thủ tục hành chính', correct: false, why: 'Sai. Không phải cách Người nói.' },
-        { text: 'Hình thức trang trí', correct: false, why: 'Sai. Không phải cách Người nói.' }
+        { text: 'Lợi ích của dân, dân chủ của dân, sức mạnh đoàn kết toàn dân', correct: true, why: 'Đúng. Giáo trình tr.103: “phải bảo đảm lợi ích của dân, dân chủ của dân, sức mạnh đoàn kết toàn dân. Trong tư tưởng Hồ Chí Minh, đây là những động lực hàng đầu của chủ nghĩa xã hội”.' },
+        { text: 'Viện trợ nước ngoài, vũ khí, tài nguyên', correct: false, why: 'Sai. Không phải những động lực hàng đầu giáo trình nêu.' },
+        { text: 'Chủ nghĩa cá nhân, quan liêu, tham ô', correct: false, why: 'Sai. Đó là những cái phải chống.' },
+        { text: 'Sự phụ thuộc vào nước lớn', correct: false, why: 'Sai. Trái với độc lập, tự chủ.' }
       ]
     },
     {
@@ -309,12 +309,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam',
       page: 104,
       quote: 'người cầm lái có vững thì thuyền mới chạy',
-      question: 'Hồ Chí Minh ví Đảng như gì trong sự nghiệp cách mạng?',
+      question: 'Hình ảnh “người cầm lái” của Hồ Chí Minh nhằm khẳng định điều gì?',
       options: [
-        { text: 'Người cầm lái con thuyền', correct: true, why: 'Đúng. Giáo trình tr.104: “Đảng như người cầm lái, người cầm lái có vững thì thuyền mới chạy”.' },
-        { text: 'Người hành khách', correct: false, why: 'Sai. Không phải hình ảnh Người dùng.' },
-        { text: 'Con thuyền', correct: false, why: 'Sai. Đảng là người cầm lái, không phải con thuyền.' },
-        { text: 'Bến đỗ', correct: false, why: 'Sai. Không phải hình ảnh Người dùng.' }
+        { text: 'Vai trò lãnh đạo quyết định của Đảng đối với cách mạng', correct: true, why: 'Đúng. Giáo trình tr.104: “Đảng như người cầm lái, người cầm lái có vững thì thuyền mới chạy” - Đảng lãnh đạo vững thì cách mạng mới thắng lợi.' },
+        { text: 'Vai trò của thuyền trưởng trong giao thông', correct: false, why: 'Sai. Đây là hình ảnh ẩn dụ, không nói về giao thông.' },
+        { text: 'Đảng chỉ là người quan sát', correct: false, why: 'Sai. Đảng là người cầm lái, giữ vai trò lãnh đạo.' },
+        { text: 'Cách mạng tự thành công', correct: false, why: 'Sai. Cần sự lãnh đạo của Đảng.' }
       ]
     },
     {
@@ -325,12 +325,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam',
       page: 98,
       quote: 'công trình tập thể của nhân dân',
-      question: 'Theo Hồ Chí Minh, chủ thể xây dựng chủ nghĩa xã hội là ai?',
+      question: 'Vì sao Hồ Chí Minh nói chủ nghĩa xã hội là “công trình tập thể của nhân dân”?',
       options: [
-        { text: 'Nhân dân dưới sự lãnh đạo của Đảng Cộng sản', correct: true, why: 'Đúng. Giáo trình tr.98: “Chủ nghĩa xã hội là công trình tập thể của nhân dân dưới sự lãnh đạo của Đảng Cộng sản”.' },
-        { text: 'Một nhóm quan lại', correct: false, why: 'Sai. Trái với quan điểm nhân dân là chủ thể.' },
-        { text: 'Giai cấp tư sản', correct: false, why: 'Sai. Không phải chủ thể xây dựng chủ nghĩa xã hội.' },
-        { text: 'Các nước đế quốc', correct: false, why: 'Sai. Không phải chủ thể xây dựng chủ nghĩa xã hội.' }
+        { text: 'Vì nhân dân là chủ thể, là lực lượng quyết định tốc độ xây dựng và sự vững mạnh của chủ nghĩa xã hội dưới sự lãnh đạo của Đảng', correct: true, why: 'Đúng. Giáo trình tr.98: “Chủ nghĩa xã hội là công trình tập thể của nhân dân dưới sự lãnh đạo của Đảng Cộng sản”; nhân dân là chủ thể, là lực lượng quyết định.' },
+        { text: 'Vì chỉ cán bộ xây dựng', correct: false, why: 'Sai. Nhân dân là chủ thể.' },
+        { text: 'Vì chỉ nhà nước xây dựng', correct: false, why: 'Sai. Nhà nước có vai trò quản lý nhưng nhân dân là chủ thể.' },
+        { text: 'Vì nước ngoài xây dựng', correct: false, why: 'Sai. Không phải nội dung giáo trình.' }
       ]
     },
     {
@@ -340,13 +340,13 @@ window.TTHCM_DE3 = {
       section: '3.4',
       sectionTitle: 'Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam',
       page: 98,
-      quote: 'toàn tâm toàn ý phục vụ nhân dân',
-      question: 'Hồ Chí Minh yêu cầu Đảng lãnh đạo xây dựng chủ nghĩa xã hội phải là Đảng như thế nào?',
+      quote: 'vào điều kiện cụ thể của nước mình',
+      question: 'Hồ Chí Minh yêu cầu Đảng phải “biết vận dụng một cách sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước mình”. Điều đó có nghĩa là gì?',
       options: [
-        { text: 'Đảng cách mạng chân chính của giai cấp công nhân, toàn tâm toàn ý phục vụ nhân dân', correct: true, why: 'Đúng. Giáo trình tr.98: “Cần có sự lãnh đạo của một đảng cách mạng chân chính của giai cấp công nhân, toàn tâm toàn ý phục vụ nhân dân”.' },
-        { text: 'Đảng của giai cấp địa chủ', correct: false, why: 'Sai. Đảng là của giai cấp công nhân và nhân dân lao động.' },
-        { text: 'Đảng chỉ lo lợi ích của mình', correct: false, why: 'Sai. Trái với “toàn tâm toàn ý phục vụ nhân dân”.' },
-        { text: 'Đảng không cần quần chúng', correct: false, why: 'Sai. Đảng phục vụ nhân dân và dựa vào nhân dân.' }
+        { text: 'Chống giáo điều, vận dụng phù hợp hoàn cảnh Việt Nam', correct: true, why: 'Đúng. Giáo trình tr.98 và ch4 tr.128: phải trung thành với Mác - Lênin nhưng sáng tạo, phù hợp điều kiện hoàn cảnh từng lúc, từng nơi, không giáo điều.' },
+        { text: 'Lặp lại máy móc kinh nghiệm nước ngoài', correct: false, why: 'Sai. Đó chính là giáo điều mà Người phản đối.' },
+        { text: 'Từ bỏ chủ nghĩa Mác - Lênin', correct: false, why: 'Sai. Là vận dụng sáng tạo, không phải từ bỏ.' },
+        { text: 'Chỉ dựa vào kinh nghiệm', correct: false, why: 'Sai. Phải dựa trên lý luận Mác - Lênin.' }
       ]
     },
     {
@@ -357,12 +357,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam',
       page: 101,
       quote: 'đẩy mạnh công cuộc khôi phục kinh tế',
-      question: 'Theo Hồ Chí Minh, nâng cao trình độ văn hóa của nhân dân có tác dụng gì?',
+      question: 'Theo Hồ Chí Minh, nâng cao trình độ văn hóa của nhân dân không chỉ để giải trí mà còn để làm gì?',
       options: [
-        { text: 'Giúp đẩy mạnh khôi phục kinh tế, phát triển dân chủ', correct: true, why: 'Đúng. Giáo trình tr.101: “Trình độ văn hóa của nhân dân nâng cao sẽ giúp chúng ta đẩy mạnh công cuộc khôi phục kinh tế, phát triển dân chủ”.' },
-        { text: 'Không có tác dụng gì', correct: false, why: 'Sai. Trái với khẳng định của Người.' },
-        { text: 'Chỉ để giải trí', correct: false, why: 'Sai. Không phải ý của Người.' },
-        { text: 'Gây chia rẽ dân tộc', correct: false, why: 'Sai. Không phải ý của Người.' }
+        { text: 'Phát triển kinh tế và dân chủ', correct: true, why: 'Đúng. Giáo trình tr.101: trình độ văn hóa của nhân dân nâng cao sẽ giúp “đẩy mạnh công cuộc khôi phục kinh tế, phát triển dân chủ”.' },
+        { text: 'Tăng thuế', correct: false, why: 'Sai. Không phải nội dung Người nêu.' },
+        { text: 'Giảm dân chủ', correct: false, why: 'Sai. Ngược lại với phát triển dân chủ.' },
+        { text: 'Kìm hãm kinh tế', correct: false, why: 'Sai. Ngược lại với khôi phục kinh tế.' }
       ]
     },
     {
@@ -372,12 +372,12 @@ window.TTHCM_DE3 = {
       section: '3.4',
       sectionTitle: 'Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam',
       page: 102,
-      quote: 'xã hội dân chủ, công bằng, văn minh',
-      question: 'Theo Hồ Chí Minh, mục tiêu về quan hệ xã hội của chủ nghĩa xã hội là gì?',
+      quote: 'dân chủ, công bằng, văn minh',
+      question: 'Trong mục tiêu về quan hệ xã hội của chủ nghĩa xã hội, Hồ Chí Minh yêu cầu gì?',
       options: [
-        { text: 'Bảo đảm dân chủ, công bằng, văn minh', correct: true, why: 'Đúng. Giáo trình tr.102: mục tiêu về quan hệ xã hội là “phải bảo đảm dân chủ, công bằng, văn minh”.' },
-        { text: 'Duy trì áp bức, bóc lột', correct: false, why: 'Sai. Trái với bản chất chủ nghĩa xã hội.' },
-        { text: 'Phân biệt đẳng cấp', correct: false, why: 'Sai. Trái với mục tiêu công bằng.' },
+        { text: 'Bảo đảm dân chủ, công bằng, văn minh, tôn trọng con người', correct: true, why: 'Đúng. Giáo trình tr.102: xã hội xã hội chủ nghĩa mà nhân dân ta xây dựng là xã hội “dân chủ, công bằng, văn minh, tôn trọng con người”.' },
+        { text: 'Duy trì áp bức, bất bình đẳng', correct: false, why: 'Sai. Trái với bản chất chủ nghĩa xã hội.' },
+        { text: 'Phân biệt đối xử', correct: false, why: 'Sai. Trái với mục tiêu công bằng.' },
         { text: 'Độc quyền quyền lực', correct: false, why: 'Sai. Trái với mục tiêu dân chủ.' }
       ]
     },
@@ -388,13 +388,13 @@ window.TTHCM_DE3 = {
       section: '3.4',
       sectionTitle: 'Tư tưởng Hồ Chí Minh về xây dựng chủ nghĩa xã hội ở Việt Nam',
       page: 104,
-      quote: 'ý chí và quyền lực của nhân dân',
-      question: 'Theo Hồ Chí Minh, Nhà nước trong hệ thống chính trị có vai trò gì?',
+      quote: 'thực hiện chức năng quản lý xã hội',
+      question: 'Theo Hồ Chí Minh, Nhà nước trong hệ thống chính trị có chức năng gì?',
       options: [
-        { text: 'Là tổ chức đại diện cho ý chí và quyền lực của nhân dân', correct: true, why: 'Đúng. Giáo trình tr.104: “Nhà nước là tổ chức đại diện cho ý chí và quyền lực của nhân dân, thực hiện chức năng quản lý xã hội”.' },
-        { text: 'Là tổ chức đứng trên nhân dân', correct: false, why: 'Sai. Nhà nước là công bộc của dân.' },
-        { text: 'Là tổ chức của giai cấp bóc lột', correct: false, why: 'Sai. Nhà nước Việt Nam là của nhân dân.' },
-        { text: 'Không có vai trò gì', correct: false, why: 'Sai. Nhà nước quản lý xã hội theo đường lối của Đảng.' }
+        { text: 'Đại diện cho ý chí và quyền lực của nhân dân, thực hiện chức năng quản lý xã hội', correct: true, why: 'Đúng. Giáo trình tr.104: “Nhà nước là tổ chức đại diện cho ý chí và quyền lực của nhân dân, thực hiện chức năng quản lý xã hội để biến đường lối, chủ trương của Đảng thành hiện thực”.' },
+        { text: 'Chỉ đại diện cho Đảng', correct: false, why: 'Sai. Nhà nước đại diện cho ý chí và quyền lực của nhân dân.' },
+        { text: 'Chỉ quản lý kinh tế', correct: false, why: 'Sai. Quản lý xã hội nói chung.' },
+        { text: 'Không có chức năng', correct: false, why: 'Sai. Trái với nội dung giáo trình.' }
       ]
     },
     {
@@ -404,13 +404,13 @@ window.TTHCM_DE3 = {
       section: '4.5',
       sectionTitle: 'Xây dựng đội ngũ cán bộ, đảng viên',
       page: 135,
-      quote: 'đặt lợi ích của Đảng lên trên hết, lên trước hết',
-      question: 'Theo Hồ Chí Minh, cán bộ, đảng viên phải đặt lợi ích nào lên trên hết, trước hết?',
+      quote: 'Vì lợi ích của Đảng tức là lợi ích của dân tộc, của Tổ quốc',
+      question: 'Vì sao Hồ Chí Minh yêu cầu cán bộ, đảng viên đặt lợi ích của Đảng lên trên hết?',
       options: [
-        { text: 'Lợi ích của Đảng, tức là lợi ích của dân tộc, Tổ quốc', correct: true, why: 'Đúng. Giáo trình tr.135: cán bộ, đảng viên phải “đặt lợi ích của Đảng lên trên hết, lên trước hết. Vì lợi ích của Đảng tức là lợi ích của dân tộc, của Tổ quốc”.' },
-        { text: 'Lợi ích cá nhân', correct: false, why: 'Sai. Giáo trình nói nếu lợi ích chung mâu thuẫn thì phải hy sinh lợi ích cá nhân.' },
-        { text: 'Lợi ích gia đình', correct: false, why: 'Sai. Không phải nội dung giáo trình nêu.' },
-        { text: 'Lợi ích của nước ngoài', correct: false, why: 'Sai. Không phải nội dung giáo trình nêu.' }
+        { text: 'Vì lợi ích của Đảng tức là lợi ích của dân tộc, Tổ quốc', correct: true, why: 'Đúng. Giáo trình tr.135: “Vì lợi ích của Đảng tức là lợi ích của dân tộc, của Tổ quốc”.' },
+        { text: 'Vì Đảng có đặc quyền', correct: false, why: 'Sai. Đảng không có lợi ích riêng.' },
+        { text: 'Vì đảng viên phải giàu', correct: false, why: 'Sai. Trái với đạo đức cách mạng.' },
+        { text: 'Vì cá nhân quan trọng hơn tập thể', correct: false, why: 'Sai. Ngược lại với yêu cầu của Người.' }
       ]
     },
     {
@@ -420,13 +420,13 @@ window.TTHCM_DE3 = {
       section: '4.5',
       sectionTitle: 'Xây dựng đội ngũ cán bộ, đảng viên',
       page: 136,
-      quote: 'Cán bộ, đảng viên là người đầy tớ thật trung thành của nhân dân',
-      question: 'Theo Hồ Chí Minh, cán bộ, đảng viên là gì của nhân dân?',
+      quote: 'tôn trọng và phát huy quyền làm chủ của nhân dân',
+      question: 'Hồ Chí Minh gọi cán bộ, đảng viên là “người đầy tớ thật trung thành của nhân dân” và yêu cầu họ làm gì?',
       options: [
-        { text: 'Người đầy tớ thật trung thành', correct: true, why: 'Đúng. Giáo trình tr.136: “Cán bộ, đảng viên là người đầy tớ thật trung thành của nhân dân, tôn trọng và phát huy quyền làm chủ của nhân dân”.' },
-        { text: 'Người đứng trên nhân dân', correct: false, why: 'Sai. Trái với tư tưởng phục vụ nhân dân.' },
-        { text: 'Chủ nhân của nhân dân', correct: false, why: 'Sai. Nhân dân là chủ thể, cán bộ là người phục vụ.' },
-        { text: 'Quan cách mạng', correct: false, why: 'Sai. Hồ Chí Minh phê phán thói “quan cách mạng”.' }
+        { text: 'Tôn trọng và phát huy quyền làm chủ của nhân dân', correct: true, why: 'Đúng. Giáo trình tr.136: “Cán bộ, đảng viên là người đầy tớ thật trung thành của nhân dân, tôn trọng và phát huy quyền làm chủ của nhân dân”.' },
+        { text: 'Đứng trên nhân dân', correct: false, why: 'Sai. Trái với tư tưởng phục vụ nhân dân.' },
+        { text: 'Cai trị nhân dân', correct: false, why: 'Sai. Cán bộ là đầy tớ, không phải quan cai trị.' },
+        { text: 'Hưởng đặc quyền', correct: false, why: 'Sai. Không có đặc quyền đặc lợi.' }
       ]
     },
     {
@@ -435,14 +435,14 @@ window.TTHCM_DE3 = {
       chapter: 4,
       section: '4.5',
       sectionTitle: 'Xây dựng đội ngũ cán bộ, đảng viên',
-      page: 136,
-      quote: 'giặc nội xâm',
-      question: 'Hồ Chí Minh gọi tham ô, lãng phí, quan liêu là gì?',
+      page: 137,
+      quote: 'Địch bên trong đáng sợ hơn',
+      question: 'Vì sao Hồ Chí Minh coi tham ô, lãng phí, quan liêu là “giặc nội xâm” nguy hiểm?',
       options: [
-        { text: 'Giặc nội xâm', correct: true, why: 'Đúng. Giáo trình tr.136: cán bộ, đảng viên phải đặc biệt phòng, chống tham ô, lãng phí, quan liêu bởi Hồ Chí Minh cho đó là “giặc nội xâm”, những kẻ địch bên trong.' },
-        { text: 'Bạn đồng minh', correct: false, why: 'Sai. Đó là kẻ địch bên trong, không phải bạn.' },
-        { text: 'Căn bệnh nhẹ', correct: false, why: 'Sai. Người coi là giặc, rất nguy hiểm.' },
-        { text: 'Việc bình thường', correct: false, why: 'Sai. Người yêu cầu phòng, chống quyết liệt.' }
+        { text: 'Vì là kẻ địch bên trong, phá hoại từ trong ra', correct: true, why: 'Đúng. Giáo trình tr.136-137: “mỗi kẻ địch bên trong là một bạn đồng minh của kẻ địch bên ngoài. Địch bên ngoài không đáng sợ. Địch bên trong đáng sợ hơn, vì nó phá hoại từ trong phá ra”.' },
+        { text: 'Vì chúng ở ngoài đất nước', correct: false, why: 'Sai. “Nội xâm” nghĩa là kẻ địch bên trong.' },
+        { text: 'Vì không nguy hiểm', correct: false, why: 'Sai. Người coi rất nguy hiểm.' },
+        { text: 'Vì chỉ là lỗi nhỏ', correct: false, why: 'Sai. Đó là tệ nạn lớn cần quét sạch.' }
       ]
     },
     {
@@ -452,13 +452,13 @@ window.TTHCM_DE3 = {
       section: '4.5',
       sectionTitle: 'Xây dựng đội ngũ cán bộ, đảng viên',
       page: 137,
-      quote: 'Đảng không che giấu những khuyết điểm của mình, không sợ phê bình',
-      question: 'Hồ Chí Minh yêu cầu Đảng đối với khuyết điểm của mình như thế nào?',
+      quote: 'Đảng phải nhận khuyết điểm của mình mà tự sửa chữa, để tiến bộ',
+      question: 'Vì sao Hồ Chí Minh cho rằng Đảng che giấu khuyết điểm là “Đảng hỏng”?',
       options: [
-        { text: 'Không che giấu, không sợ phê bình, nhận khuyết điểm và tự sửa chữa', correct: true, why: 'Đúng. Giáo trình tr.137: “Đảng không che giấu những khuyết điểm của mình, không sợ phê bình. Đảng phải nhận khuyết điểm của mình mà tự sửa chữa, để tiến bộ...”.' },
-        { text: 'Che giấu để giữ uy tín', correct: false, why: 'Sai. Trái với yêu cầu của Người.' },
-        { text: 'Đổ lỗi cho người khác', correct: false, why: 'Sai. Trái với tinh thần tự phê bình.' },
-        { text: 'Bỏ qua không cần sửa', correct: false, why: 'Sai. Phải tự sửa chữa để tiến bộ.' }
+        { text: 'Vì không nhận khuyết điểm thì không thể tự sửa chữa và tiến bộ', correct: true, why: 'Đúng. Giáo trình tr.137: Đảng phải nhận khuyết điểm mà tự sửa chữa để tiến bộ, và để dạy bảo cán bộ, đảng viên.' },
+        { text: 'Vì khuyết điểm không tồn tại', correct: false, why: 'Sai. Khuyết điểm có thể có; vấn đề là thái độ với nó.' },
+        { text: 'Vì che giấu làm Đảng mạnh hơn', correct: false, why: 'Sai. Giáo trình nói ngược lại.' },
+        { text: 'Vì phê bình là xấu', correct: false, why: 'Sai. Tự phê bình và phê bình được coi là “thang thuốc” tốt.' }
       ]
     },
     {
@@ -469,12 +469,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Nhà nước dân chủ',
       page: 148,
       quote: 'Việc gì có lợi cho dân thì làm. Việc gì có hại cho dân thì phải tránh',
-      question: 'Hồ Chí Minh yêu cầu Chính phủ nhân dân phải làm gì?',
+      question: 'Nguyên tắc “việc gì có lợi cho dân thì làm” phản ánh đặc trưng nào của Nhà nước vì dân?',
       options: [
-        { text: 'Việc gì có lợi cho dân thì làm, việc gì có hại cho dân thì tránh', correct: true, why: 'Đúng. Giáo trình tr.148: Chính phủ nhân dân “Việc gì có lợi cho dân thì làm. Việc gì có hại cho dân thì phải tránh”.' },
-        { text: 'Chỉ lo lợi ích của cán bộ', correct: false, why: 'Sai. Trái với yêu cầu vì dân.' },
-        { text: 'Đặt quyền lợi của nhà nước lên trên dân', correct: false, why: 'Sai. Giáo trình nói đặt quyền lợi của dân lên trên hết.' },
-        { text: 'Không cần nghe dân', correct: false, why: 'Sai. Nhà nước vì dân phải được lòng dân.' }
+        { text: 'Mọi hoạt động nhà nước lấy lợi ích nhân dân làm thước đo', correct: true, why: 'Đúng. Giáo trình tr.148: Chính phủ nhân dân bao giờ cũng phải đặt quyền lợi dân lên trên hết thảy; “Việc gì có lợi cho dân thì làm. Việc gì có hại cho dân thì phải tránh”.' },
+        { text: 'Nhà nước có đặc quyền', correct: false, why: 'Sai. Nhà nước vì dân không có đặc quyền đặc lợi.' },
+        { text: 'Nhà nước phục vụ quan chức', correct: false, why: 'Sai. Phục vụ nhân dân.' },
+        { text: 'Nhà nước đứng trên dân', correct: false, why: 'Sai. Cán bộ là công bộc của dân.' }
       ]
     },
     {
@@ -485,12 +485,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Nhà nước pháp quyền',
       page: 149,
       quote: 'Thay thế chế độ ra các sắc lệnh bằng chế độ ra các đạo luật',
-      question: 'Trong bản Yêu sách năm 1919, Hồ Chí Minh yêu cầu cải cách pháp lý ở Đông Dương như thế nào?',
+      question: 'Yêu cầu “thay chế độ ra sắc lệnh bằng chế độ ra đạo luật” (1919) hướng tới mục đích gì?',
       options: [
-        { text: 'Thay chế độ ra sắc lệnh bằng chế độ ra đạo luật', correct: true, why: 'Đúng. Giáo trình tr.149: Yêu sách năm 1919 nêu yêu cầu “Thay thế chế độ ra các sắc lệnh bằng chế độ ra các đạo luật”.' },
-        { text: 'Tăng cường tòa án đặc biệt', correct: false, why: 'Sai. Yêu sách đòi xóa bỏ các tòa án đặc biệt dùng làm công cụ khủng bố, áp bức.' },
-        { text: 'Duy trì chế độ ra sắc lệnh', correct: false, why: 'Sai. Yêu cầu là thay thế chế độ đó.' },
-        { text: 'Bãi bỏ mọi luật lệ', correct: false, why: 'Sai. Yêu cầu là có đạo luật thay sắc lệnh, không phải bỏ hết luật.' }
+        { text: 'Xây dựng nền tảng pháp lý dân chủ, hạn chế sự tùy tiện', correct: true, why: 'Đúng. Giáo trình tr.149: Yêu sách đòi cải cách nền pháp lý, “Thay thế chế độ ra các sắc lệnh bằng chế độ ra các đạo luật”, tức Nhà nước phải được tổ chức và vận hành phù hợp pháp luật.' },
+        { text: 'Tăng quyền cho quan cai trị', correct: false, why: 'Sai. Mục đích là hạn chế sự tùy tiện của quan cai trị.' },
+        { text: 'Bỏ pháp luật', correct: false, why: 'Sai. Yêu cầu là có đạo luật thay sắc lệnh.' },
+        { text: 'Duy trì tòa án đặc biệt', correct: false, why: 'Sai. Yêu sách đòi xóa bỏ tòa án đặc biệt.' }
       ]
     },
     {
@@ -500,13 +500,13 @@ window.TTHCM_DE3 = {
       section: '4.7',
       sectionTitle: 'Nhà nước pháp quyền',
       page: 152,
-      quote: 'Pháp luật Việt Nam tuy khoan hồng với những người biết cải tà quy chính, nhưng sẽ thẳng tay trừng trị những tên Việt gian đầu số đã bán nước buôn dân',
-      question: 'Hồ Chí Minh nêu quan điểm về tính nghiêm minh của pháp luật: khoan hồng với ai, trừng trị ai?',
+      quote: 'khoan hồng với những người biết cải tà quy chính',
+      question: 'Chính sách pháp luật “khoan hồng với người cải tà quy chính, thẳng tay trừng trị Việt gian” thể hiện sự kết hợp giữa gì?',
       options: [
-        { text: 'Khoan hồng với người biết cải tà quy chính, trừng trị Việt gian bán nước', correct: true, why: 'Đúng. Giáo trình tr.152 dẫn: “Pháp luật Việt Nam tuy khoan hồng với những người biết cải tà quy chính, nhưng sẽ thẳng tay trừng trị những tên Việt gian đầu số đã bán nước buôn dân”.' },
-        { text: 'Khoan hồng với mọi tội phạm', correct: false, why: 'Sai. Vẫn thẳng tay trừng trị Việt gian bán nước.' },
-        { text: 'Trừng trị người vô tội', correct: false, why: 'Sai. Pháp luật phải đúng và đủ, công tâm, nghiêm minh.' },
-        { text: 'Không cần pháp luật', correct: false, why: 'Sai. Trái với quan điểm nhà nước pháp quyền.' }
+        { text: 'Nhân nghĩa và nghiêm minh', correct: true, why: 'Đúng. Giáo trình tr.152: pháp luật khoan hồng với người biết cải tà quy chính nhưng thẳng tay trừng trị kẻ bán nước; đồng thời Người nêu cao tính nghiêm minh của pháp luật.' },
+        { text: 'Dung túng và tùy tiện', correct: false, why: 'Sai. Không phải dung túng; kẻ bán nước vẫn bị trừng trị.' },
+        { text: 'Áp bức và bất công', correct: false, why: 'Sai. Pháp luật phải đúng, đủ, công tâm.' },
+        { text: 'Không có nguyên tắc', correct: false, why: 'Sai. Chính sách có nguyên tắc rõ ràng.' }
       ]
     },
     {
@@ -517,12 +517,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Nhà nước pháp quyền',
       page: 153,
       quote: 'phụng công, thủ pháp, chí công vô tư',
-      question: 'Hồ Chí Minh nhắc người phụ trách thi hành pháp luật nêu cao gương gì?',
+      question: 'Câu “phụng công, thủ pháp, chí công vô tư” được Hồ Chí Minh dành cho đối tượng nào?',
       options: [
-        { text: 'Phụng công, thủ pháp, chí công vô tư', correct: true, why: 'Đúng. Giáo trình tr.153: trong thư gửi Hội nghị Tư pháp toàn quốc, Người viết các bạn cần nêu cao cái gương “phụng công, thủ pháp, chí công vô tư” cho nhân dân noi theo.' },
-        { text: 'Dĩ công vi tư', correct: false, why: 'Sai. Đó là thói xấu Người phê phán.' },
-        { text: 'Cậy quyền cậy thế', correct: false, why: 'Sai. Đó là thói xấu Người phê phán.' },
-        { text: 'Quan liêu, tham nhũng', correct: false, why: 'Sai. Đó là thói xấu Người phê phán.' }
+        { text: 'Cán bộ ngành tư pháp, người thi hành pháp luật', correct: true, why: 'Đúng. Giáo trình tr.153: trong thư gửi Hội nghị Tư pháp toàn quốc, Người viết các bạn là những người phụ trách thi hành pháp luật, cần nêu cao cái gương “phụng công, thủ pháp, chí công vô tư” cho nhân dân noi theo.' },
+        { text: 'Học sinh', correct: false, why: 'Sai. Không phải đối tượng của bức thư này.' },
+        { text: 'Doanh nghiệp', correct: false, why: 'Sai. Không phải đối tượng của bức thư này.' },
+        { text: 'Nhà báo', correct: false, why: 'Sai. Không phải đối tượng của bức thư này.' }
       ]
     },
     {
@@ -532,13 +532,13 @@ window.TTHCM_DE3 = {
       section: '4.7',
       sectionTitle: 'Nhà nước pháp quyền',
       page: 153,
-      quote: 'bảo đảm thực hiện đầy đủ các quyền con người, chăm lo đến lợi ích của mọi người',
-      question: 'Theo Hồ Chí Minh, “pháp quyền nhân nghĩa” là Nhà nước phải như thế nào?',
+      quote: 'chăm lo đến lợi ích của mọi người',
+      question: 'Khái niệm “pháp quyền nhân nghĩa” nhấn mạnh điều gì khác với nhà nước pháp quyền thuần túy hình thức?',
       options: [
-        { text: 'Tôn trọng, bảo đảm đầy đủ quyền con người, chăm lo lợi ích của mọi người', correct: true, why: 'Đúng. Giáo trình tr.153: “Pháp quyền nhân nghĩa” tức là Nhà nước phải tôn trọng, bảo đảm thực hiện đầy đủ các quyền con người, chăm lo đến lợi ích của mọi người.' },
-        { text: 'Chỉ bảo vệ lợi ích của quan chức', correct: false, why: 'Sai. Trái với “chăm lo đến lợi ích của mọi người”.' },
-        { text: 'Đặt pháp luật trên quyền con người để hạn chế dân', correct: false, why: 'Sai. Pháp quyền nhân nghĩa lấy con người làm trung tâm.' },
-        { text: 'Không cần pháp luật', correct: false, why: 'Sai. Nhà nước pháp quyền phải quản lý bằng pháp luật.' }
+        { text: 'Pháp luật phải xuất phát từ quyền con người và lợi ích nhân dân', correct: true, why: 'Đúng. Giáo trình tr.153: “Pháp quyền nhân nghĩa” tức là Nhà nước phải tôn trọng, bảo đảm thực hiện đầy đủ các quyền con người, chăm lo đến lợi ích của mọi người.' },
+        { text: 'Pháp luật chỉ để trừng trị', correct: false, why: 'Sai. Nhấn mạnh nhân nghĩa, quyền con người.' },
+        { text: 'Pháp luật đứng trên con người', correct: false, why: 'Sai. Pháp luật phục vụ con người.' },
+        { text: 'Không cần pháp luật', correct: false, why: 'Sai. Nhà nước pháp quyền phải có pháp luật.' }
       ]
     },
     {
@@ -548,13 +548,13 @@ window.TTHCM_DE3 = {
       section: '5.9',
       sectionTitle: '3. Nguyên tắc đoàn kết quốc tế',
       page: 192,
-      quote: 'đoàn kết thống nhất trên nền tảng của chủ nghĩa Mác - Lênin và chủ nghĩa quốc tế vô sản',
-      question: 'Đoàn kết quốc tế của Hồ Chí Minh được xây dựng trên nền tảng nào?',
+      quote: 'có lý, có tình',
+      question: 'Trong đoàn kết quốc tế, Hồ Chí Minh thực hiện đoàn kết thống nhất trên nền tảng chủ nghĩa Mác - Lênin và chủ nghĩa quốc tế vô sản theo nguyên tắc nào?',
       options: [
-        { text: 'Chủ nghĩa Mác - Lênin và chủ nghĩa quốc tế vô sản', correct: true, why: 'Đúng. Giáo trình tr.192: đoàn kết thống nhất trên nền tảng của chủ nghĩa Mác - Lênin và chủ nghĩa quốc tế vô sản, “có lý, có tình”.' },
-        { text: 'Chủ nghĩa dân tộc hẹp hòi', correct: false, why: 'Sai. Trái với chủ nghĩa quốc tế vô sản.' },
-        { text: 'Lợi ích cá nhân', correct: false, why: 'Sai. Không phải nền tảng giáo trình nêu.' },
-        { text: 'Sự phụ thuộc nước lớn', correct: false, why: 'Sai. Đoàn kết trên tinh thần bình đẳng, tự chủ.' }
+        { text: 'Có lý, có tình', correct: true, why: 'Đúng. Giáo trình tr.192: đoàn kết thống nhất trên nền tảng chủ nghĩa Mác - Lênin và chủ nghĩa quốc tế vô sản, “có lý, có tình”.' },
+        { text: 'Có thù, có oán', correct: false, why: 'Sai. Trái với tinh thần đoàn kết hữu nghị.' },
+        { text: 'Có tiền, có quyền', correct: false, why: 'Sai. Không phải nguyên tắc của Người.' },
+        { text: 'Không nguyên tắc', correct: false, why: 'Sai. Đoàn kết dựa trên nguyên tắc Mác - Lênin và quốc tế vô sản.' }
       ]
     },
     {
@@ -565,12 +565,12 @@ window.TTHCM_DE3 = {
       sectionTitle: '3. Nguyên tắc đoàn kết quốc tế',
       page: 192,
       quote: 'quyền tự quyết của tất cả các quốc gia - dân tộc trên thế giới',
-      question: 'Theo Hồ Chí Minh, trong quan hệ với các nước, dân tộc Việt Nam tôn trọng những gì?',
+      question: 'Trong quan hệ quốc tế, Hồ Chí Minh đòi Việt Nam tôn trọng những quyền gì của các quốc gia - dân tộc?',
       options: [
-        { text: 'Độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ và quyền tự quyết của tất cả các quốc gia - dân tộc', correct: true, why: 'Đúng. Giáo trình tr.192: “Dân tộc Việt Nam tôn trọng độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ và quyền tự quyết của tất cả các quốc gia - dân tộc trên thế giới”.' },
-        { text: 'Chỉ tôn trọng nước lớn', correct: false, why: 'Sai. Người nói tôn trọng tất cả các quốc gia - dân tộc.' },
-        { text: 'Chỉ tôn trọng đồng minh', correct: false, why: 'Sai. Không phân biệt đối tượng như vậy.' },
-        { text: 'Không tôn trọng nước nào', correct: false, why: 'Sai. Trái với quan điểm của Người.' }
+        { text: 'Độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ và quyền tự quyết', correct: true, why: 'Đúng. Giáo trình tr.192: “Dân tộc Việt Nam tôn trọng độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ và quyền tự quyết của tất cả các quốc gia - dân tộc trên thế giới”.' },
+        { text: 'Quyền can thiệp nội bộ nước khác', correct: false, why: 'Sai. Trái với tôn trọng chủ quyền.' },
+        { text: 'Quyền xâm lược', correct: false, why: 'Sai. Trái với tôn trọng độc lập.' },
+        { text: 'Quyền áp đặt chế độ', correct: false, why: 'Sai. Trái với quyền tự quyết.' }
       ]
     },
     {
@@ -581,12 +581,12 @@ window.TTHCM_DE3 = {
       sectionTitle: '3. Nguyên tắc đoàn kết quốc tế',
       page: 192,
       quote: 'làm bạn với tất cả mọi nước dân chủ',
-      question: 'Tháng 9/1947, Hồ Chí Minh tuyên bố chính sách đối ngoại của nước Việt Nam là gì?',
+      question: 'Chính sách “làm bạn với tất cả mọi nước dân chủ và không gây thù oán với một ai” (9/1947) thể hiện đường lối gì?',
       options: [
-        { text: 'Làm bạn với tất cả mọi nước dân chủ và không gây thù oán với một ai', correct: true, why: 'Đúng. Giáo trình tr.192: tháng 9/1947, trả lời nhà báo Mỹ, Người tuyên bố chính sách đối ngoại là “làm bạn với tất cả mọi nước dân chủ và không gây thù oán với một ai”.' },
-        { text: 'Đóng cửa với thế giới', correct: false, why: 'Sai. Trái với chính sách làm bạn.' },
-        { text: 'Chỉ quan hệ với một nước', correct: false, why: 'Sai. Người nói mọi nước dân chủ.' },
-        { text: 'Gây thù oán với nhiều nước', correct: false, why: 'Sai. Người chủ trương không gây thù oán.' }
+        { text: 'Đoàn kết rộng rãi, mở rộng quan hệ, gắn với độc lập tự chủ', correct: true, why: 'Đúng. Giáo trình tr.192 dẫn chính sách đối ngoại của Hồ Chí Minh; tinh thần là mở rộng quan hệ hữu nghị, không gây thù oán, trên cơ sở độc lập tự chủ.' },
+        { text: 'Biệt lập với thế giới', correct: false, why: 'Sai. Chính sách là mở rộng quan hệ.' },
+        { text: 'Phụ thuộc vào nước lớn', correct: false, why: 'Sai. Gắn với độc lập tự chủ.' },
+        { text: 'Hiếu chiến', correct: false, why: 'Sai. “Không gây thù oán với một ai”.' }
       ]
     },
     {
@@ -597,12 +597,12 @@ window.TTHCM_DE3 = {
       sectionTitle: '3. Nguyên tắc đoàn kết quốc tế',
       page: 193,
       quote: 'công bình và lý tưởng dân chủ',
-      question: 'Hồ Chí Minh quan niệm nền hòa bình chân chính phải được xây trên cơ sở nào?',
+      question: 'Quan niệm hòa bình của Hồ Chí Minh khác “hòa bình trừu tượng” ở chỗ nào?',
       options: [
-        { text: 'Công bình và lý tưởng dân chủ', correct: true, why: 'Đúng. Giáo trình tr.193: nền hòa bình đó “không phải là một nền hòa bình trừu tượng, mà là một nền hòa bình chân chính xây trên công bình và lý tưởng dân chủ”.' },
-        { text: 'Sức mạnh vũ khí', correct: false, why: 'Sai. Không phải nội dung Người nêu.' },
-        { text: 'Sự phụ thuộc nước lớn', correct: false, why: 'Sai. Không phải nội dung Người nêu.' },
-        { text: 'Lợi ích cá nhân', correct: false, why: 'Sai. Không phải nội dung Người nêu.' }
+        { text: 'Gắn với công bình và lý tưởng dân chủ, hòa bình trong độc lập tự do', correct: true, why: 'Đúng. Giáo trình tr.193: nền hòa bình đó “không phải là một nền hòa bình trừu tượng, mà là một nền hòa bình chân chính xây trên công bình và lý tưởng dân chủ”, hòa bình trong độc lập, tự do.' },
+        { text: 'Hòa bình bằng mọi giá', correct: false, why: 'Sai. Người đấu tranh cho hòa bình chân chính, không phải hòa bình bằng mọi giá.' },
+        { text: 'Hòa bình dưới ách thực dân', correct: false, why: 'Sai. Người chống chiến tranh xâm lược.' },
+        { text: 'Không cần dân chủ', correct: false, why: 'Sai. Gắn với lý tưởng dân chủ.' }
       ]
     },
     {
@@ -612,13 +612,13 @@ window.TTHCM_DE3 = {
       section: '5.11',
       sectionTitle: '2. Xây dựng khối đại đoàn kết toàn dân tộc trên nền tảng liên minh công - nông - trí dưới sự lãnh đạo của Đảng',
       page: 199,
-      quote: 'quan điểm xuyên suốt đường lối chiến lược của Đảng Cộng sản Việt Nam',
-      question: 'Giáo trình khẳng định đại đoàn kết toàn dân tộc đã trở thành gì trong đường lối của Đảng?',
+      quote: 'quan điểm xuyên suốt đường lối chiến lược',
+      question: 'Việc đại đoàn kết trở thành “quan điểm xuyên suốt đường lối chiến lược của Đảng” chứng tỏ điều gì?',
       options: [
-        { text: 'Quan điểm xuyên suốt đường lối chiến lược của Đảng', correct: true, why: 'Đúng. Giáo trình tr.199: đại đoàn kết toàn dân tộc “đã trở thành quan điểm xuyên suốt đường lối chiến lược của Đảng Cộng sản Việt Nam”.' },
-        { text: 'Khẩu hiệu tạm thời', correct: false, why: 'Sai. Là quan điểm xuyên suốt, không tạm thời.' },
-        { text: 'Chính sách ngắn hạn', correct: false, why: 'Sai. Là chiến lược lâu dài.' },
-        { text: 'Nội dung thứ yếu', correct: false, why: 'Sai. Là vấn đề chiến lược.' }
+        { text: 'Đó là chiến lược lâu dài, nhất quán, không phải sách lược tạm thời', correct: true, why: 'Đúng. Giáo trình tr.199: đại đoàn kết đã trở thành “quan điểm xuyên suốt đường lối chiến lược của Đảng Cộng sản Việt Nam” - nhất quán, lâu dài.' },
+        { text: 'Chỉ là khẩu hiệu ngắn hạn', correct: false, why: 'Sai. Là chiến lược lâu dài.' },
+        { text: 'Chỉ dùng khi khó khăn', correct: false, why: 'Sai. Được duy trì trong mọi giai đoạn.' },
+        { text: 'Không cần trong xã hội chủ nghĩa', correct: false, why: 'Sai. Tiếp tục cần trong cách mạng xã hội chủ nghĩa.' }
       ]
     },
     {
@@ -629,12 +629,12 @@ window.TTHCM_DE3 = {
       sectionTitle: '3. Đại đoàn kết toàn dân tộc phải kết hợp với đoàn kết quốc tế',
       page: 200,
       quote: 'Đại đoàn kết toàn dân tộc phải kết hợp với đoàn kết quốc tế',
-      question: 'Theo Hồ Chí Minh, đại đoàn kết toàn dân tộc phải được kết hợp với gì?',
+      question: 'Vì sao Hồ Chí Minh chủ trương đại đoàn kết toàn dân tộc phải kết hợp với đoàn kết quốc tế?',
       options: [
-        { text: 'Đoàn kết quốc tế', correct: true, why: 'Đúng. Giáo trình tr.200: “Đại đoàn kết toàn dân tộc phải kết hợp với đoàn kết quốc tế”.' },
-        { text: 'Đấu tranh giai cấp trong nước', correct: false, why: 'Sai. Không phải nội dung câu trên.' },
-        { text: 'Chính sách biệt lập', correct: false, why: 'Sai. Trái với kết hợp quốc tế.' },
-        { text: 'Sự phụ thuộc nước ngoài', correct: false, why: 'Sai. Kết hợp trên cơ sở độc lập, tự chủ.' }
+        { text: 'Vì cách mạng mỗi nước là bộ phận của cách mạng thế giới, cần tranh thủ ủng hộ và góp phần vào mục tiêu chung', correct: true, why: 'Đúng. Giáo trình tr.184: “cách mạng Việt Nam chỉ có thể thành công khi thực hiện đoàn kết chặt chẽ với phong trào cách mạng thế giới”; tr.200 nêu đại đoàn kết toàn dân tộc phải kết hợp với đoàn kết quốc tế.' },
+        { text: 'Vì không cần đoàn kết trong nước', correct: false, why: 'Sai. Đại đoàn kết dân tộc là cơ sở.' },
+        { text: 'Vì muốn phụ thuộc nước ngoài', correct: false, why: 'Sai. Kết hợp trên cơ sở độc lập, tự chủ.' },
+        { text: 'Vì đoàn kết quốc tế thay thế đoàn kết dân tộc', correct: false, why: 'Sai. Hai mặt kết hợp, không thay thế nhau.' }
       ]
     },
     {
@@ -645,12 +645,12 @@ window.TTHCM_DE3 = {
       sectionTitle: '3. Điều kiện để xây dựng khối đại đoàn kết toàn dân tộc',
       page: 174,
       quote: 'phải có niềm tin vào nhân dân',
-      question: 'Theo Hồ Chí Minh, một trong những điều kiện xây dựng khối đại đoàn kết là gì?',
+      question: 'Điều kiện “có niềm tin vào nhân dân” dựa trên quan điểm nào?',
       options: [
-        { text: 'Có niềm tin vào nhân dân', correct: true, why: 'Đúng. Giáo trình tr.174: “Bốn là, phải có niềm tin vào nhân dân” - yêu dân, tin dân, dựa vào dân.' },
-        { text: 'Chỉ tin vào lãnh tụ', correct: false, why: 'Sai. Phải tin vào nhân dân.' },
-        { text: 'Không cần dân', correct: false, why: 'Sai. Trái với tư tưởng lấy dân làm gốc.' },
-        { text: 'Chỉ dựa vào nước ngoài', correct: false, why: 'Sai. Không phải điều kiện giáo trình nêu.' }
+        { text: 'Nước lấy dân làm gốc, cách mạng là sự nghiệp của quần chúng', correct: true, why: 'Đúng. Giáo trình tr.174: niềm tin vào nhân dân vừa tiếp nối truyền thống “Nước lấy dân làm gốc”, vừa quán triệt nguyên lý mácxít “Cách mạng là sự nghiệp của quần chúng”.' },
+        { text: 'Chỉ dựa vào lãnh tụ', correct: false, why: 'Sai. Giáo trình nhấn mạnh dân là chỗ dựa.' },
+        { text: 'Dân không có vai trò', correct: false, why: 'Sai. Trái với “dân là gốc”.' },
+        { text: 'Phụ thuộc nước ngoài', correct: false, why: 'Sai. Không phải nội dung giáo trình.' }
       ]
     },
     {
@@ -661,12 +661,12 @@ window.TTHCM_DE3 = {
       sectionTitle: '4. Hình thức, nguyên tắc tổ chức của khối đại đoàn kết toàn dân tộc - Mặt trận dân tộc thống nhất',
       page: 175,
       quote: 'Hội Phản đế đồng minh (năm 1930)',
-      question: 'Tên gọi đầu tiên của Mặt trận dân tộc thống nhất (năm 1930) là gì?',
+      question: 'Tên gọi của Mặt trận dân tộc thống nhất thay đổi qua các thời kỳ. Thứ tự nào sau đây đúng?',
       options: [
-        { text: 'Hội Phản đế đồng minh', correct: true, why: 'Đúng. Giáo trình tr.175: Mặt trận dân tộc thống nhất có nhiều tên gọi, bắt đầu từ “Hội Phản đế đồng minh (năm 1930)”.' },
-        { text: 'Mặt trận Việt Minh', correct: false, why: 'Sai. Việt Minh thành lập năm 1941.' },
-        { text: 'Mặt trận Liên Việt', correct: false, why: 'Sai. Liên Việt thành lập năm 1951.' },
-        { text: 'Mặt trận Tổ quốc Việt Nam', correct: false, why: 'Sai. Tên này xuất hiện sau này (1955, 1976).' }
+        { text: 'Hội Phản đế đồng minh (1930) → Mặt trận Dân chủ Đông Dương (1936) → Mặt trận Việt Minh (1941)', correct: true, why: 'Đúng. Giáo trình tr.175-176 liệt kê: Hội Phản đế đồng minh (1930), Mặt trận Dân chủ Đông Dương (1936), Mặt trận Việt Minh (1941)... (bản OCR có thể đọc nhầm 1936 thành 1986).' },
+        { text: 'Việt Minh → Hội Phản đế → Liên Việt', correct: false, why: 'Sai. Việt Minh (1941) ra đời sau Hội Phản đế (1930).' },
+        { text: 'Mặt trận Tổ quốc → Việt Minh → Hội Phản đế', correct: false, why: 'Sai. Mặt trận Tổ quốc ra đời sau này (1955, 1976).' },
+        { text: 'Mặt trận Liên Việt → Dân chủ Đông Dương → Việt Minh', correct: false, why: 'Sai. Liên Việt (1951) ra đời sau Việt Minh.' }
       ]
     },
     {
@@ -676,13 +676,13 @@ window.TTHCM_DE3 = {
       section: '6.3',
       sectionTitle: 'Một số nhận thức chung về văn hóa và quan hệ giữa văn hóa với các lĩnh vực khác',
       page: 206,
-      quote: 'Văn hóa là sự tổng hợp của mọi phương thức sinh hoạt cùng với biểu hiện của nó mà loài người đã sản sinh ra',
-      question: 'Theo Hồ Chí Minh, văn hóa là gì?',
+      quote: 'Toàn bộ những sáng tạo và phát minh đó tức là văn hóa',
+      question: 'Vì sao quan niệm văn hóa của Hồ Chí Minh năm 1943 được đánh giá là quan niệm theo nghĩa rộng nhất?',
       options: [
-        { text: 'Sự tổng hợp của mọi phương thức sinh hoạt cùng với biểu hiện của nó mà loài người đã sản sinh ra', correct: true, why: 'Đúng. Giáo trình tr.206: “Văn hóa là sự tổng hợp của mọi phương thức sinh hoạt cùng với biểu hiện của nó mà loài người đã sản sinh ra nhằm thích ứng những nhu cầu đời sống và đòi hỏi của sự sinh tồn”.' },
-        { text: 'Kinh tế', correct: false, why: 'Sai. Văn hóa rộng hơn kinh tế.' },
-        { text: 'Chính trị', correct: false, why: 'Sai. Văn hóa rộng hơn chính trị.' },
-        { text: 'Quân sự', correct: false, why: 'Sai. Không đúng định nghĩa của Người.' }
+        { text: 'Vì bao gồm mọi sáng tạo và phát minh của loài người: ngôn ngữ, chữ viết, đạo đức, pháp luật, khoa học, tôn giáo, văn học, nghệ thuật, công cụ sinh hoạt', correct: true, why: 'Đúng. Giáo trình tr.205-206: Người nêu ngôn ngữ, chữ viết, đạo đức, pháp luật, khoa học, tôn giáo, văn học, nghệ thuật, công cụ sinh hoạt... và kết luận “Toàn bộ những sáng tạo và phát minh đó tức là văn hóa”.' },
+        { text: 'Vì chỉ nói về văn học nghệ thuật', correct: false, why: 'Sai. Văn học nghệ thuật chỉ là một bộ phận.' },
+        { text: 'Vì chỉ nói về trường học', correct: false, why: 'Sai. Đó là nghĩa hẹp hơn.' },
+        { text: 'Vì chỉ nói về tôn giáo', correct: false, why: 'Sai. Tôn giáo chỉ là một bộ phận.' }
       ]
     },
     {
@@ -693,12 +693,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Một số nhận thức chung về văn hóa và quan hệ giữa văn hóa với các lĩnh vực khác',
       page: 206,
       quote: 'giải phóng chính trị để mở đường cho văn hóa phát triển',
-      question: 'Theo Hồ Chí Minh, giải phóng chính trị có ý nghĩa gì với văn hóa?',
+      question: 'Thứ tự “giải phóng chính trị trước, văn hóa phát triển sau” phản ánh quan điểm gì của Hồ Chí Minh?',
       options: [
-        { text: 'Mở đường cho văn hóa phát triển', correct: true, why: 'Đúng. Giáo trình tr.206: ở nước thuộc địa trước hết phải tiến hành cách mạng giải phóng dân tộc, giành độc lập - đó là sự “giải phóng chính trị để mở đường cho văn hóa phát triển”.' },
-        { text: 'Kìm hãm văn hóa', correct: false, why: 'Sai. Trái với nội dung giáo trình.' },
-        { text: 'Không liên quan đến văn hóa', correct: false, why: 'Sai. Giáo trình nói giải phóng chính trị mở đường cho văn hóa.' },
-        { text: 'Thay thế văn hóa', correct: false, why: 'Sai. Không phải nội dung giáo trình.' }
+        { text: 'Cách mạng chính trị là tiền đề để giải phóng văn hóa', correct: true, why: 'Đúng. Giáo trình tr.206: ở nước thuộc địa trước hết phải tiến hành cách mạng giải phóng dân tộc, giành độc lập - đó là “giải phóng chính trị để mở đường cho văn hóa phát triển”.' },
+        { text: 'Văn hóa tự phát triển không cần chính trị', correct: false, why: 'Sai. Giáo trình nêu quan hệ biện chứng, chính trị mở đường.' },
+        { text: 'Văn hóa độc lập hoàn toàn', correct: false, why: 'Sai. Văn hóa có quan hệ với chính trị, kinh tế, xã hội.' },
+        { text: 'Chính trị không liên quan', correct: false, why: 'Sai. Trái với nội dung giáo trình.' }
       ]
     },
     {
@@ -709,12 +709,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Quan điểm của Hồ Chí Minh về vai trò của văn hóa',
       page: 211,
       quote: 'quyền tự do, quyền mưu cầu hạnh phúc',
-      question: 'Theo Hồ Chí Minh, văn hóa là mục tiêu được hiểu một cách tổng quát là gì?',
+      question: 'Khi coi văn hóa là mục tiêu, Hồ Chí Minh muốn nói văn hóa là gì của con người?',
       options: [
-        { text: 'Quyền sống, quyền sung sướng, quyền tự do, quyền mưu cầu hạnh phúc', correct: true, why: 'Đúng. Giáo trình tr.211: văn hóa là mục tiêu - nhìn tổng quát - là quyền sống, quyền sung sướng, quyền tự do, quyền mưu cầu hạnh phúc; là khát vọng của nhân dân về chân, thiện, mỹ.' },
-        { text: 'Lợi nhuận', correct: false, why: 'Sai. Không phải cách hiểu của Người.' },
-        { text: 'Quyền lực nhà nước', correct: false, why: 'Sai. Không phải cách hiểu của Người.' },
-        { text: 'Sản xuất vật chất', correct: false, why: 'Sai. Không phải cách hiểu của Người.' }
+        { text: 'Quyền sống, quyền sung sướng, quyền tự do, quyền mưu cầu hạnh phúc - khát vọng chân, thiện, mỹ', correct: true, why: 'Đúng. Giáo trình tr.211: văn hóa là mục tiêu - nhìn tổng quát - là quyền sống, quyền sung sướng, quyền tự do, quyền mưu cầu hạnh phúc; là khát vọng của nhân dân về chân, thiện, mỹ.' },
+        { text: 'Công cụ kiếm lợi nhuận', correct: false, why: 'Sai. Không phải cách hiểu của Người.' },
+        { text: 'Phương tiện giải trí đơn thuần', correct: false, why: 'Sai. Văn hóa là mục tiêu rộng lớn.' },
+        { text: 'Sản phẩm ngoài đời sống', correct: false, why: 'Sai. Văn hóa gắn với đời sống con người.' }
       ]
     },
     {
@@ -725,12 +725,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Quan điểm của Hồ Chí Minh về vai trò của văn hóa',
       page: 212,
       quote: 'động lực cộng đồng và cá nhân; nội lực và ngoại lực',
-      question: 'Theo Hồ Chí Minh, động lực phát triển đất nước bao gồm những gì?',
+      question: 'Hồ Chí Minh cho rằng văn hóa là động lực. Động lực đó được hiểu cụ thể ra sao?',
       options: [
-        { text: 'Động lực vật chất và tinh thần; cộng đồng và cá nhân; nội lực và ngoại lực', correct: true, why: 'Đúng. Giáo trình tr.212: “động lực phát triển đất nước bao gồm động lực vật chất và tinh thần; động lực cộng đồng và cá nhân; nội lực và ngoại lực”.' },
-        { text: 'Chỉ động lực kinh tế', correct: false, why: 'Sai. Còn động lực tinh thần, cộng đồng, cá nhân, nội lực, ngoại lực.' },
-        { text: 'Chỉ ngoại lực', correct: false, why: 'Sai. Còn nội lực và các động lực khác.' },
-        { text: 'Chỉ động lực quân sự', correct: false, why: 'Sai. Không phải cách phân loại của Người.' }
+        { text: 'Bao gồm động lực vật chất và tinh thần, cộng đồng và cá nhân, nội lực và ngoại lực', correct: true, why: 'Đúng. Giáo trình tr.212: “động lực phát triển đất nước bao gồm động lực vật chất và tinh thần; động lực cộng đồng và cá nhân; nội lực và ngoại lực”.' },
+        { text: 'Chỉ là động lực kinh tế', correct: false, why: 'Sai. Còn nhiều loại động lực khác.' },
+        { text: 'Chỉ là ngoại lực', correct: false, why: 'Sai. Còn nội lực.' },
+        { text: 'Chỉ là động lực cá nhân', correct: false, why: 'Sai. Còn cộng đồng.' }
       ]
     },
     {
@@ -740,13 +740,13 @@ window.TTHCM_DE3 = {
       section: '6.4',
       sectionTitle: 'Quan điểm của Hồ Chí Minh về vai trò của văn hóa',
       page: 214,
-      quote: 'Văn hóa phục vụ quần chúng nhân dân',
-      question: 'Theo Hồ Chí Minh, văn hóa phải phục vụ ai?',
+      quote: 'cuộc sống thực tại của quần chúng',
+      question: 'Yêu cầu văn hóa phục vụ quần chúng đòi hỏi người hoạt động văn hóa phải làm gì?',
       options: [
-        { text: 'Quần chúng nhân dân', correct: true, why: 'Đúng. Giáo trình tr.214 nêu quan điểm “Văn hóa phục vụ quần chúng nhân dân”: mọi hoạt động văn hóa phải trở về với cuộc sống thực tại của quần chúng.' },
-        { text: 'Giai cấp thống trị', correct: false, why: 'Sai. Trái với tư tưởng của Người.' },
-        { text: 'Chỉ trí thức', correct: false, why: 'Sai. Văn hóa phục vụ quần chúng nhân dân.' },
-        { text: 'Chỉ cán bộ', correct: false, why: 'Sai. Văn hóa phục vụ quần chúng nhân dân.' }
+        { text: 'Trở về với cuộc sống thực tại của quần chúng, phản ánh tư tưởng và khát vọng của quần chúng', correct: true, why: 'Đúng. Giáo trình tr.214: mọi hoạt động văn hóa phải trở về với cuộc sống thực tại của quần chúng, phản ánh được tư tưởng và khát vọng của quần chúng.' },
+        { text: 'Chỉ viết cho giới trí thức', correct: false, why: 'Sai. Văn hóa phục vụ quần chúng nhân dân.' },
+        { text: 'Tránh xa nhân dân', correct: false, why: 'Sai. Phải gắn với quần chúng.' },
+        { text: 'Chỉ sáng tác cho quan chức', correct: false, why: 'Sai. Phục vụ nhân dân, không chỉ quan chức.' }
       ]
     },
     {
@@ -757,12 +757,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Đạo đức là gốc, là nền tảng tinh thần của xã hội, của người cách mạng',
       page: 216,
       quote: 'đạo đức là nguồn nuôi dưỡng và phát triển con người',
-      question: 'Theo Hồ Chí Minh, đạo đức có vai trò gì đối với con người?',
+      question: 'Hồ Chí Minh coi đạo đức là “nguồn nuôi dưỡng và phát triển con người”. Điều đó có nghĩa gì?',
       options: [
-        { text: 'Là nguồn nuôi dưỡng và phát triển con người', correct: true, why: 'Đúng. Giáo trình tr.216: “đạo đức là nguồn nuôi dưỡng và phát triển con người”; đạo đức là gốc, là nền tảng, là sức mạnh của người cách mạng.' },
-        { text: 'Cản trở sự phát triển của con người', correct: false, why: 'Sai. Trái với khẳng định của Người.' },
-        { text: 'Chỉ là hình thức bề ngoài', correct: false, why: 'Sai. Đạo đức là gốc, không phải hình thức.' },
-        { text: 'Không cần thiết', correct: false, why: 'Sai. Trái với khẳng định của Người.' }
+        { text: 'Đạo đức tạo nền tảng cho sự phát triển nhân cách, giúp con người vững vàng', correct: true, why: 'Đúng. Giáo trình tr.216: “đạo đức là nguồn nuôi dưỡng và phát triển con người”; đạo đức là gốc, là nền tảng, là sức mạnh của người cách mạng.' },
+        { text: 'Đạo đức là thứ xa xỉ', correct: false, why: 'Sai. Đạo đức là nền tảng. ' },
+        { text: 'Đạo đức chỉ là hình thức', correct: false, why: 'Sai. Đạo đức là gốc, không phải hình thức.' },
+        { text: 'Không cần đạo đức', correct: false, why: 'Sai. Trái với khẳng định của Người.' }
       ]
     },
     {
@@ -772,13 +772,13 @@ window.TTHCM_DE3 = {
       section: '6.6',
       sectionTitle: 'Đạo đức là gốc, là nền tảng tinh thần của xã hội, của người cách mạng',
       page: 218,
-      quote: 'đạo đức cách mạng là chỗ dựa giúp cho con người vững vàng trong mọi thử thách',
-      question: 'Theo Hồ Chí Minh, đạo đức cách mạng giúp con người điều gì?',
+      quote: 'khi gặp khó khăn, gian khổ, thất bại, cũng không sợ sệt, rụt rè',
+      question: 'Vì sao đạo đức cách mạng giúp con người “vững vàng trong mọi thử thách”?',
       options: [
-        { text: 'Vững vàng trong mọi thử thách', correct: true, why: 'Đúng. Giáo trình tr.218: “đạo đức cách mạng là chỗ dựa giúp cho con người vững vàng trong mọi thử thách”.' },
-        { text: 'Tránh được mọi khó khăn', correct: false, why: 'Sai. Đạo đức giúp vững vàng khi gặp khó khăn, không phải tránh khó khăn.' },
-        { text: 'Được giàu có', correct: false, why: 'Sai. Không phải ý của Người.' },
-        { text: 'Không cần phấn đấu', correct: false, why: 'Sai. Trái với tinh thần tu dưỡng của Người.' }
+        { text: 'Vì có đạo đức thì gặp khó khăn không sợ sệt, rụt rè, lùi bước; gặp thuận lợi vẫn giữ tinh thần gian khổ, chất phác, khiêm tốn', correct: true, why: 'Đúng. Giáo trình tr.218: “Có đạo đức cách mạng thì khi gặp khó khăn, gian khổ, thất bại, cũng không sợ sệt, rụt rè, lòi bước..., khi gặp thuận lợi và thành công vẫn giữ vững tỉnh thần gian khổ, chất phác, khiêm tốn”.' },
+        { text: 'Vì đạo đức đem lại tiền bạc', correct: false, why: 'Sai. Đạo đức không phải phương tiện kiếm tiền.' },
+        { text: 'Vì đạo đức tránh được mọi khó khăn', correct: false, why: 'Sai. Đạo đức giúp đứng vững trước khó khăn, không phải tránh khó khăn.' },
+        { text: 'Vì đạo đức làm người khác sợ', correct: false, why: 'Sai. Không phải ý của Người.' }
       ]
     },
     {
@@ -789,12 +789,12 @@ window.TTHCM_DE3 = {
       sectionTitle: 'Quan điểm của Hồ Chí Minh về những nguyên tắc xây dựng đạo đức cách mạng',
       page: 236,
       quote: 'Nguồn gốc của mọi thứ tệ nạn là chủ nghĩa cá nhân',
-      question: 'Theo Hồ Chí Minh, nguồn gốc của mọi thứ tệ nạn là gì?',
+      question: 'Vì sao Hồ Chí Minh coi chủ nghĩa cá nhân là nguồn gốc của mọi thứ tệ nạn?',
       options: [
-        { text: 'Chủ nghĩa cá nhân', correct: true, why: 'Đúng. Giáo trình tr.236: “Nguồn gốc của mọi thứ tệ nạn là chủ nghĩa cá nhân”.' },
-        { text: 'Thiếu tiền', correct: false, why: 'Sai. Không phải nguồn gốc Người nêu.' },
-        { text: 'Trình độ văn hóa thấp', correct: false, why: 'Sai. Không phải nguồn gốc Người nêu.' },
-        { text: 'Chiến tranh', correct: false, why: 'Sai. Không phải nguồn gốc Người nêu.' }
+        { text: 'Vì nó đặt lợi ích cá nhân lên trên lợi ích chung, dẫn đến tham ô, lãng phí, quan liêu, vô kỷ luật...', correct: true, why: 'Đúng. Giáo trình tr.236: “Nguồn gốc của mọi thứ tệ nạn là chủ nghĩa cá nhân”; Người nói do cá nhân chủ nghĩa mà phạm nhiều sai lầm, phải quét sạch nó để nâng cao đạo đức cách mạng.' },
+        { text: 'Vì nó tôn trọng lợi ích chính đáng', correct: false, why: 'Sai. Chủ nghĩa cá nhân là đặt lợi ích riêng lên trên hết, khác với lợi ích cá nhân chính đáng.' },
+        { text: 'Vì nó đề cao tập thể', correct: false, why: 'Sai. Đó không phải chủ nghĩa cá nhân.' },
+        { text: 'Vì nó chống tham ô', correct: false, why: 'Sai. Nó là nguồn gốc của tệ nạn, không phải chống tệ nạn.' }
       ]
     },
     {
@@ -804,13 +804,13 @@ window.TTHCM_DE3 = {
       section: '6.9',
       sectionTitle: 'Quan niệm của Hồ Chí Minh về con người',
       page: 239,
-      quote: 'con người là một chỉnh thể, thống nhất về trí lực, tâm lực, thể lực',
-      question: 'Theo Hồ Chí Minh, con người được hiểu là gì?',
+      quote: 'đa dạng bởi mối quan hệ giữa cá nhân và xã hội',
+      question: 'Hồ Chí Minh nhìn con người đa dạng trong những mối quan hệ nào?',
       options: [
-        { text: 'Một chỉnh thể thống nhất về trí lực, tâm lực, thể lực', correct: true, why: 'Đúng. Giáo trình tr.239: “con người là một chỉnh thể, thống nhất về trí lực, tâm lực, thể lực”, đa dạng trong các mối quan hệ xã hội.' },
-        { text: 'Chỉ là thể xác', correct: false, why: 'Sai. Con người gồm trí lực, tâm lực, thể lực.' },
-        { text: 'Chỉ là tâm hồn', correct: false, why: 'Sai. Con người gồm cả thể lực và trí lực.' },
-        { text: 'Máy sản xuất', correct: false, why: 'Sai. Trái với quan niệm của Người.' }
+        { text: 'Gia đình, dòng tộc, làng xã, giai cấp, dân tộc và các quan hệ chính trị, văn hóa, đạo đức, tôn giáo...', correct: true, why: 'Đúng. Giáo trình tr.239: con người đa dạng bởi mối quan hệ giữa cá nhân và xã hội (gia đình, dòng tộc, làng xã, giai cấp, dân tộc...) và các quan hệ xã hội (chính trị, văn hóa, đạo đức, tôn giáo...).' },
+        { text: 'Chỉ quan hệ kinh tế', correct: false, why: 'Sai. Còn nhiều quan hệ khác.' },
+        { text: 'Chỉ quan hệ cá nhân', correct: false, why: 'Sai. Còn quan hệ xã hội.' },
+        { text: 'Không có quan hệ xã hội', correct: false, why: 'Sai. Con người có tính xã hội.' }
       ]
     }
   ]

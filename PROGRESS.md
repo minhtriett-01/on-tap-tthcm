@@ -19,17 +19,10 @@ Cập nhật lần cuối: 21/12/2026
 - Test giao diện `smoke-de2.js`: đạt.
 - Đưa lên web: ✅.
 
-## Đề 3 - đề tham khảo tổng hợp (21/12/2026)
 
-- **50 câu tự soạn** theo phong cách Đề 1, phủ 6 chương (6/8/10/9/8/9), mỗi câu 4 đáp án + giải thích.
-- Không phải đề thi chính thức; đáp án đối chiếu giáo trình.
-- Kiểm định dữ liệu: 0 lỗi (quote khớp trang OCR, đúng 1 đáp án/câu, không trùng câu với ngân hàng 500 câu, Đề 1 và Đề 2).
-- Test giao diện `smoke-de3.js`: đạt.
-- Đưa lên web: ✅.
+## Đề 3 - đề tham khảo tổng hợp, siêu khó (21/12/2026)
 
-## Đề 3 - đề tham khảo tổng hợp (21/12/2026)
-
-- **50 câu tự soạn** theo phong cách Đề 1, phủ 6 chương (6/8/10/9/8/9), mỗi câu 4 đáp án + giải thích.
+- **50 câu tự soạn** theo phong cách Đề 1 ở mức siêu khó (suy luận, phương án nhiễu sát nghĩa, câu “KHÔNG thuộc”, so sánh khái niệm), phủ 6 chương (6/8/10/9/8/9), mỗi câu 4 đáp án + giải thích.
 - Không phải đề thi chính thức; đáp án đối chiếu giáo trình.
 - Kiểm định dữ liệu: 0 lỗi (quote khớp trang OCR, đúng 1 đáp án/câu, không trùng câu với ngân hàng 500 câu, Đề 1 và Đề 2).
 - Test giao diện `smoke-de3.js`: đạt.

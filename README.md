@@ -8,7 +8,7 @@ Web trắc nghiệm ôn tập môn **Tư tưởng Hồ Chí Minh**, biên soạn
 
 - **500 câu hỏi** chia theo 6 chương và từng mục/tiểu mục.
 - **Đề 1 (mã đề 357)**: 48/50 câu số hóa từ ảnh chụp đề thi học kỳ 1 năm học 2023-2024, giữ nguyên thứ tự phương án A-D như đề in, làm cả đề hoặc thi thử 60 phút, lưu tiến độ chung với ngân hàng câu hỏi.
-- **Đề 2, Đề 3**: mỗi đề 50 câu tự soạn theo phong cách Đề 1 (đề tham khảo tổng hợp, không phải đề thi chính thức), thi thử 60 phút, cùng chung tiến độ và xuất/nhập.
+- **Đề 2, Đề 3**: mỗi đề 50 câu tự soạn theo phong cách Đề 1 (Đề 3 ở mức siêu khó; đều là đề tham khảo tổng hợp, không phải đề thi chính thức), thi thử 60 phút, cùng chung tiến độ và xuất/nhập.
 - Luyện theo chương hoặc theo mục, **lọc theo mức độ** (Nhớ – Hiểu & phân tích – Vận dụng).
 - **Chấm ngay** sau mỗi câu: hiện lời giải thích cho từng đáp án và trang nguồn của giáo trình.
 - **Thi thử**: 40 câu ngẫu nhiên từ cả 6 chương, 45 phút, nộp bài tự động khi hết giờ.
@@ -38,8 +38,7 @@ js/app.js              # toàn bộ logic ứng dụng
 js/data/ch1.js ... ch6.js  # ngân hàng câu hỏi nhúng theo chương
 js/data/de1.js            # Đề 1 (mã đề 357, 48 câu)
 js/data/de2.js            # Đề 2 (đề tham khảo tổng hợp, 50 câu)
-js/data/de3.js            # Đề 3 (đề tham khảo tổng hợp, 50 câu)
-js/data/de3.js            # Đề 3 (đề tham khảo tổng hợp, 50 câu)
+js/data/de3.js            # Đề 3 (đề tham khảo tổng hợp, siêu khó, 50 câu)
 ```
 
 Mỗi câu trong file dữ liệu có: `id`, `section`, `sectionTitle`, `page`, `level`, `quote`, `question`, `options` (mỗi đáp án gồm `text`, `correct`, `why`).
@@ -89,9 +88,7 @@ Script kiểm tra (chạy trong quá trình biên soạn, không nằm trên web
 - Đề 1: đủ 48 câu có trong ảnh, mỗi câu 4 đáp án/đúng 1 đáp án, `quote` khớp đúng trang OCR của giáo trình, mục/trang phân loại đúng chương.
 - Test giao diện Đề 1 (`smoke-de1.js`): luyện cả 48 câu, chấm ngay + giải thích, đánh dấu, câu sai, thi thử 48 câu/60 phút, thoát giữa chừng và làm tiếp, xuất/nhập tiến độ giữ các câu `D1-xx`.
 - Test giao diện Đề 2 (`smoke-de2.js`): 50 câu, 0 trùng id với Đề 1, luyện cả đề 50/50, thi thử 50 câu/60 phút, xuất tiến độ giữ các câu `D2-xx`.
-- Test giao diện Đề 3 (`smoke-de3.js`): 50 câu, luyện cả đề 50/50, thi thử 50 câu/60 phút, lịch sử ghi đúng Đề 3.
-- Kiểm tra dữ liệu 3 đề (`check-exams.js`): chạy độc lập, xác nhận quote khớp trang OCR, không trùng câu giữa các đề và với ngân hàng 500 câu.
-- Test giao diện Đề 3 (`smoke-de3.js`): 50 câu, 0 trùng id với Đề 1, luyện cả đề 50/50, thi thử 50 câu/60 phút.
+- Test giao diện Đề 3 (`smoke-de3.js`): 50 câu, 0 trùng id với Đề 1, luyện cả đề 50/50, thi thử 50 câu/60 phút, lịch sử ghi đúng Đề 3.
 - Kiểm tra dữ liệu cả 3 đề (`check-exams.js`): đúng 4 đáp án/1 đáp án đúng, `quote` khớp đúng trang OCR, mục/trang/chương nhất quán, không trùng câu với ngân hàng 500 câu và giữa các đề.
 
 ## Giấy phép và nguồn
